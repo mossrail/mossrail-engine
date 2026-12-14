@@ -6,7 +6,9 @@
 
 [Baixar código-fonte](https://github.com/mossrail/mossrail-engine/releases/download/art-intelligence-preview/mossrail-engine-source.tar.gz) · [Tutoriais](#tutoriais) · [Versões](https://github.com/mossrail/mossrail-engine/releases) · [Licença MIT](LICENSE)
 
-![Editor Mossrail em execução](workbench.png)
+![A Última Lanterna: conceito visual da partida](A-Ultima-Lanterna-Conceito-Partida.png)
+
+*Conceito visual da partida de A Última Lanterna. Não é captura da versão jogável.*
 
 ## Rode a primeira demo
 
@@ -20,7 +22,7 @@ make -j2
 ./build/engine --project demos/portable/ronda-neon-gerador --input demos/portable/ronda-neon-gerador/input.json --frames 179 --visual-frame 178 --scale 1 --capture 1 --out /tmp/mossrail-ronda
 ~~~
 
-Abra `/tmp/mossrail-ronda/screenshot.png` para ver o quadro capturado de Ronda Neon. O pacote também inclui demos 2.5D e 3D.
+Abra `/tmp/mossrail-ronda/screenshot.png` para ver o quadro capturado da demo. O pacote também inclui demos 2.5D e 3D.
 
 ## Tutoriais
 
