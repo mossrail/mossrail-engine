@@ -1,13 +1,11 @@
-# 03 · Workbench visual
+# 03 · Workbench
 
-Na raiz, sirva os arquivos localmente:
+Na raiz do código, inicie o servidor local:
 
-```sh
+~~~sh
 python3 -m http.server 8000 --bind 127.0.0.1
-```
+~~~
 
-Abra [Workbench local](http://127.0.0.1:8000/tools/creative-studio/workbench.html). Experimente o documento de demonstração na interface. Selecione a entidade na hierarquia, confira o enquadramento do canvas e navegue até um frame na timeline de animação. Antes de chamar um artefato de pronto, compare com a captura headless na mesma escala.
-
-Veja [Workbench e opções de verificação](../CREATIVE-UNIFIED-EDITOR.md). Referência de design e captura real são coisas diferentes: a imagem do README é do editor em execução.
+Abra `http://127.0.0.1:8000/tools/creative-studio/workbench.html` e selecione o projeto de exemplo. Escolha uma entidade na hierarquia, confira a posição no viewport e navegue pela aba de animação. Compare com uma captura do mesmo tick e na mesma escala.
 
 [04 · Fluxo para agentes →](04-agentes.md)
