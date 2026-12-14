@@ -1,0 +1,73 @@
+name: Import reviewed Mossrail source
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: mossrail-main-source-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'mossrail/mossrail-engine' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          ref: main
+      - name: Fetch and verify the public source snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 120 --max-filesize 50000000 -o "$RUNNER_TEMP/mossrail.tar.gz" https://github.com/mossrail/mossrail-engine/releases/download/art-intelligence-preview/mossrail-engine-source.tar.gz
+          printf '%s  %s\n' ac15a6ae38ccee0dabaacda2d3ad36f28200e7a8824f039ed99b65e88f675628 "$RUNNER_TEMP/mossrail.tar.gz" | sha256sum -c -
+          python3 - "$RUNNER_TEMP/mossrail.tar.gz" <<'PY'
+          from pathlib import Path, PurePosixPath
+          import shutil, sys, tarfile
+          root = Path.cwd().resolve()
+          seen = set()
+          total = 0
+          with tarfile.open(sys.argv[1], 'r:gz') as archive:
+              for item in archive:
+                  p = PurePosixPath(item.name)
+                  if p.is_absolute() or not p.parts or p.parts[0] != 'mossrail-engine' or '..' in p.parts:
+                      raise SystemExit('Unexpected archive path')
+                  if item.isdir():
+                      continue
+                  parts = p.parts[1:]
+                  if not item.isfile() or not parts or len(seen) >= 5000 or item.size > 35000000 or p in seen:
+                      raise SystemExit('Unexpected archive entry')
+                  seen.add(p)
+                  total += item.size
+                  if total > 140000000:
+                      raise SystemExit('Unexpected expanded size')
+                  if any(c in ('.git','.aws','.ssh','.codex','__pycache__','.env') for c in parts):
+                      raise SystemExit('Private or temporary path in snapshot')
+                  if parts[0] == '.github' or parts == ('README.md',):
+                      continue
+                  if parts[-1].endswith(('.pem','.key','.jks','.apk','.pyc')) or parts[-1] == 'user-reference.png':
+                      raise SystemExit('Excluded material in snapshot')
+                  target = root.joinpath(*parts)
+                  if not target.resolve().is_relative_to(root):
+                      raise SystemExit('Destination escapes checkout')
+                  if target.exists():
+                      if target.is_symlink() or not target.is_file():
+                          raise SystemExit('Unsafe existing destination')
+                      continue
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  with target.open('xb') as out:
+                      shutil.copyfileobj(archive.extractfile(item), out)
+                  target.chmod(0o755 if item.mode & 0o111 else 0o644)
+          for path in ('Makefile','cli/main.cpp','tests/native_checkpoints.py','tools/creative-studio/workbench.html','docs/MOSSRAIL_ART_INTELLIGENCE_LEDGER.json'):
+              if not (root / path).is_file():
+                  raise SystemExit('Missing required source: ' + path)
+          print(f'Verified {len(seen)} regular snapshot entries; existing docs preserved.')
+          PY
+      - name: Commit source on main without rewriting history
+        shell: bash
+        run: |
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import the reviewed Mossrail source tree and demos'
+          git push origin HEAD:refs/heads/main
