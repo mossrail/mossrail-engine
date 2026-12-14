@@ -1,15 +1,9 @@
 # 04 · Fluxo para agentes
 
-Comece com [AGENTS.md](../../AGENTS.md) e o [guia de fluxos e esquemas](../../AI_AGENT_GUIDE.md). Toda tarefa deve indicar projeto, resultado visível, limites de alteração e uma prova verificável.
+O pacote de código traz `AGENTS.md` e `AI_AGENT_GUIDE.md`. Toda tarefa deve nomear o projeto, o resultado visível, os limites da edição e uma forma de conferir.
 
-Exemplo de instrução:
+> Abra Ronda Neon. Mude apenas a posição do NPC, sem alterar os sprites. Rode o mesmo input antes e depois, e entregue duas capturas do mesmo tick mais o comando usado.
 
-> Abra Ronda Neon. Mude somente a posição do NPC no projeto, sem alterar os sprites. Rode o mesmo input antes e depois; entregue as duas imagens do mesmo tick, o diff da mudança e o comando para reproduzir.
+Valide a cena antes de renderizar. Preserve os originais e registre limitações. Se a mudança mexer na identidade visual, peça uma revisão independente.
 
-1. Faça uma captura de referência por seed/tick.
-2. Edite só os arquivos do escopo.
-3. Valide a definição do projeto antes de renderizar.
-4. Exporte resultados com o comando usado, hashes relevantes e limitações.
-5. Peça revisão independente quando a mudança afetar identidade ou aparência.
-
-[05 · Pipeline de pixel art →](05-pixel-art.md)
+[05 · Pixel art →](05-pixel-art.md)
