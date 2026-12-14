@@ -1,0 +1,74 @@
+name: Mossrail public validation
+"on":
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mossrail-public-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  public-validation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      CXX: g++-14
+      PYTHON: /usr/bin/python3
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      LC_ALL: C.UTF-8
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Install build and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends g++-14 make zlib1g-dev ffmpeg python3-pil python3-numpy python3-scipy python3-cryptography python3-jsonschema python3-yaml
+          mkdir -p "$RUNNER_TEMP/mossrail-ci"
+      - name: Build C++20 engine
+        run: |
+          "$CXX" --version | tee "$RUNNER_TEMP/mossrail-ci/compiler.txt"
+          make -j2 build/engine 2>&1 | tee "$RUNNER_TEMP/mossrail-ci/build.log"
+      - name: Run native and integration tests
+        run: make -j2 test 2>&1 | tee "$RUNNER_TEMP/mossrail-ci/test.log"
+      - name: Validate art and public regression fixtures
+        run: |
+          mkdir -p "$RUNNER_TEMP/mossrail-ci/art"
+          if [[ ! -f docs/evidence/studio-123-animation/ronda-animation.zip ]]; then
+            "$PYTHON" tests/acceptance_creative_animation.py --skip-ui --evidence "$RUNNER_TEMP/mossrail-ci/raster-animation" | tee "$RUNNER_TEMP/mossrail-ci/raster-animation-check.json"
+            install -D -m 0644 "$RUNNER_TEMP/mossrail-ci/raster-animation/ronda-animation.zip" docs/evidence/studio-123-animation/ronda-animation.zip
+          fi
+          for script in tests/acceptance_art_*.py; do
+            test -f "$script"
+            name="$(basename "$script")"
+            extra=()
+            if [[ "$name" == acceptance_art_intent.py ]]; then
+              extra=(--real-review docs/evidence/art-intelligence/173-independent-review.json)
+            elif [[ "$name" == acceptance_art_benchmark.py ]]; then
+              continue
+            fi
+            echo "::group::$name"
+            "$PYTHON" "$script" --evidence "$RUNNER_TEMP/mossrail-ci/art/$(basename "$name" .py).json" "${extra[@]}"
+            echo "::endgroup::"
+          done
+      - name: Run native benchmarks and art benchmark pilot
+        run: |
+          mkdir -p "$RUNNER_TEMP/mossrail-ci/benchmarks"
+          "$PYTHON" tools/native_benchmark.py --engine build/engine | tee "$RUNNER_TEMP/mossrail-ci/benchmarks/native.json"
+          "$PYTHON" tests/acceptance_art_benchmark.py --evidence "$RUNNER_TEMP/mossrail-ci/benchmarks/art-pilot.json"
+          echo "Art benchmark 193: pilot only; island gameplay benchmark not covered." >> "$GITHUB_STEP_SUMMARY"
+      - name: Store logs and test evidence
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: mossrail-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/mossrail-ci/
+          if-no-files-found: warn
+          retention-days: 14
