@@ -1,0 +1,40 @@
+154	Autocorrelação de bordas pré-multiplicadas e encaixe de fase; reconstrução da célula por cobertura e mediana.
+155	Resíduo de bordas e fase por janela para achar deslocamentos locais de grade.
+156	Mapeamento de origem e pivôs; ampliação nearest-neighbor com escala inteira.
+157	Componentes conexos 4/8, perímetro, buracos e contatos por cor.
+158	Detecção de outliers locais em cor e reparo por patch com máscara protegida.
+159	Teste da largura e cores da rampa de antialias e patch reversível.
+160	Bayer e difusão de erro isolada por material.
+161	Transformações sRGB/lineares, OKLab e conversão ICC com preservação de alpha.
+162	Quantização perceptual ponderada por paleta e papéis; locks e exceções regionais.
+163	Detecção de ordenação/contraste da rampa e rotação seletiva de matiz em OKLab.
+164	Gradientes, densidade de textura, contraste e normalização regional por material.
+165	Conversão para unidades de mundo por pixels por unidade, altura e pivôs.
+166	Projeção de marcos por câmera anotada, distância de contato e desvio angular.
+167	Comparação de direção anotada, intensidade e dominante com exceções de emissão.
+168	Alinhamento por pivô, área de silhueta e comparação de marcos marcados.
+169	Anatomia anotada: proporções, ângulos, membros e exceções registradas.
+170	Máscara luminosa, contorno e distância de Chamfer para comparar silhuetas.
+171	Contraste de componentes críticos em escala nativa sobre fundos escolhidos.
+172	Densidade de borda, entropia e frequência espacial por região protegida.
+173	Ficha de intenção com critérios e revisão externa estruturada.
+174	Heurísticas de prioridade por contraste, área, posição e textura.
+175	Composição por massa e quadrantes normalizados; recorte de regiões focais.
+176	Busca de rota 4-conexa com transformada de distância e áreas reservadas.
+177	Alinhamento temporal por pivô, médias de luminância e deslocamento de marcos.
+178	Área projetada e proporções de segmentos por quadro; preservação e exceções.
+179	Análise de apoios, trajetória e distribuição temporal do movimento.
+180	Validação de marcos e limites geométricos para flag de deformações.
+181	Fatiamento e validação de spritesheets por grade, ordem, intervalos e transparência.
+182	Comparação de vizinhança, bordas e colisões de conjuntos de tiles.
+183	Auditoria de conectividade e transições ambientais com máscaras e limites.
+184	Comparação de arte em múltiplos contextos com contraste e sobreposição.
+185	Delta local por coordenadas e RGBA com máscara e operações reversíveis.
+186	Memória estruturada de decisões, artefatos e regras com hashes e consulta.
+187	Aprendizado de referência restrito por autorização e escopo rastreável.
+188	Separação de criação e revisão com verificação de independência declarada.
+189	Regressão por estado anterior, máscaras autorizadas e comparação de modificações.
+190	Comparadores de identidade e similaridade; não equivalem a perícia jurídica.
+191	Rastreio de origem e licença por manifesto, regras e material fixado por hash.
+192	Processamento regional, compartilhamento de resultados e comparação de trabalho medida.
+193	Benchmark pareado, variantes densa/regional, hash RGBA e revisão cega; piloto sem paridade global.

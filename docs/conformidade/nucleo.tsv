@@ -1,0 +1,75 @@
+1	tools/mossrail_foundation_build.py;tools/mossrail_agent.py	Orquestração local de processos e comparação determinística de interfaces.
+2	core/kernel_clock.hpp;core/kernel_jobs.hpp;core/kernel_memory.hpp;core/kernel_session.cpp	Timestep e controle de sessão, filas de jobs e pools separados.
+3	tools/mossrail_ecs_flow.py;tools/mossrail_ecs_archetypes.py;core/ecs.cpp	Armazenamento por componentes, consultas de arquétipo e deltas.
+4	tools/mossrail_anchored_world.py;core/scene_graph.cpp	Particionamento ancorado, transmissão sob demanda e rebasing.
+5	tools/mossrail_cli_tools.py;tools/mossrail_cli_batch.py;tools/mossrail_cli_completion.py	Despacho por catálogo, lote validado e paginação de resultados.
+6	tools/mossrail_agent_ipc.py;tools/mossrail_agent_sdk.py	Enquadramento JSON-RPC, descoberta e filas de eventos locais.
+7	tools/mossrail_semantic_graph.py;tools/mossrail_semantic_code.py	Índice simbólico e travessia de dependências em grafo.
+8	tools/mossrail_agent_reference.py	Geração de referência vinculada ao catálogo de comandos e esquemas.
+9	tools/mossrail_agent.py	Projeção seletiva, deltas e consultas compactas; sem inferência de consumo de tokens.
+10	tools/mossrail_visual_diff.py;core/render.cpp	Diff de pixels com diferenças regionais e capturas de runtime.
+11	tools/mossrail_sim_gameplay.py;tools/mossrail_sim_native.py;tools/mossrail_sim_summary.py	Simulação headless de sequências de entrada com traço e critérios de sucesso.
+12	tools/mossrail_diag_build.py	Agrupamento de diagnósticos estruturados e códigos de saída.
+13	tools/mossrail_agent_contracts.py;tools/mossrail_agent_ipc.py	Contração por esquemas, isolamento e permissões por sessão.
+14	graphics/renderer.cpp;tools/mossrail_render2d_camera.py	Rasterização e composição em 2D, câmera e buffers.
+15	core/pose3d.cpp;core/skin3d.cpp;author/gltf_import.cpp	Amostragem e deformação de malhas; subcaminhos offscreen auditados.
+16	tools/mossrail_lighting.py;tools/mossrail_light_direct.py;tools/mossrail_light_indirect.py	Integração de luz e bake reproduzível com comparação de captura.
+17		Nenhum algoritmo de pós-processamento integral identificado de forma verificável.
+18		Não há comprovação de camada multiplataforma Vulkan/DX12/Metal/WebGPU.
+19	tools/mossrail_material_pipeline.py	Validação de grafo de material e atualização de recursos por versão.
+20	physics/query.cpp;physics/rigid2d.cpp;physics/rigid_shape2d_extended.cpp	Consultas geométricas, colisores 2D, sensores e passos de simulação.
+21		Nenhum conjunto integral de algoritmos de física 3D comprovado.
+22	core/timeline.cpp	Amostragem temporal, transições, crossfade e sincronização.
+23	core/pose3d.cpp;core/skin3d.cpp	Amostragem de pose e skinning com pesos.
+24	tools/mossrail_controller_camera.py;physics/query.cpp	Sondagens espaciais e controle de personagem em casos testados.
+25	game/framework_rules.cpp;game/framework_effects.cpp;tools/mossrail_gameplay_portable.py	Aplicação de regras, efeitos, estado e integração de observação em runtime.
+26	tools/arena-runtime.js;tools/combat-runtime.js	Resolução de ataque por fases e trilhas de ação e reação.
+27	tools/game-inventory-runtime.js;tools/gameplay-quest-inventory.js	Inventário por slot/peso, transações e snapshots versionados.
+28	tools/mossrail_narrative_native.cjs;tools/quest-web-runtime.js	Progressão por estados, ramificações e validação de flags.
+29	tools/mossrail_camera_director.py;tools/mossrail_camera_geometry.py	Posicionamento por limites, interpolação e enquadramento.
+30	tools/mossrail_npc_sim.py	Simulação de estados e objetivos de NPC com sequência de ações e traço.
+31	tools/mossrail_nav_router.py;tools/mossrail_nav_mesh.py;tools/mossrail_nav_crowd.py	Busca de caminho, representação navegável e coordenação de tráfego.
+32	tools/mossrail_region_stream.py	Carregamento regional sob demanda e consistência de fronteiras.
+33	tools/mossrail_procedural.py	Geração condicionada a semente com checagem de consistência regional.
+34	tools/mossrail_audio_mix.py;tools/mossrail_audio_spatial.py;tools/mossrail_audio_dsp.py	Mixagem, espacialização e operações DSP; emissão sem dispositivo.
+35	tools/mossrail_vfx_emit.py;tools/mossrail_vfx_compute.py;tools/mossrail_vfx_collision.py	Emissão e integração de partículas, colisões e execução de casos em GPU.
+36	tools/mossrail_asset_build.py;tools/asset_inventory.py	Inventário de assets e rebuild seletivo por referências.
+37	tools/mossrail_art_workflow.py	Preparação verificável de sprites e malhas com rastreio de origem.
+38	tools/ui-web-runtime.js	Layout, composição de controles e transições no ambiente Web.
+39	tools/portable_runtime/accessibility-prefs.js;tools/portable_runtime/accessibility-captions.js	Preferências, entrada alternativa e legendas no player.
+40	core/localization_native.cpp;tools/portable_runtime/localization-live.js	Resolução de textos por idioma e fallback.
+41	tools/mossrail_cinematic_camera.py;tools/cinema-web-runtime.js	Sequenciamento por ticks, enquadramento e estado ao pular.
+42		Sem rede de gameplay integral comprovada; simulações locais não equivalem.
+43		Sem serviço multiplayer integral comprovado.
+44	core/checkpoint.cpp;core/scene_checkpoint.cpp;game/framework_checkpoint.cpp	Serialização de snapshots, versionamento e recuperação.
+45	game/visual_graph.cpp;tools/mossrail_visual_script_runtime.js	Interpretador declarativo restrito e processamento de eventos; não é runtime geral de scripts.
+46	game/visual_graph.cpp;tools/mossrail_visual_script_runtime.js	Interpretador de grafo com validação de tipos e execução por evento.
+47		Sem ABI e ciclo completo de plugins validados.
+48	tools/scene-editor.html	Workbench com painéis, estado de seleção e caminhos de edição.
+49	tools/scene-editor.html;core/scene_graph.cpp	Edição de cena com histórico, gizmos, camadas e persistência.
+50	tools/mossrail_specialized_design.py	Ferramentas especializadas de projeto com verificação de escopo.
+51	tools/mossrail_monitor.py;tools/mossrail_monitor_runner.py	Observação de processos controlados, trilhas e cancelamento.
+52	tools/mossrail_test_framework.py	Execução ordenada de casos com coleta de códigos de saída e evidências.
+53	tools/mossrail_gameplay_validation.py	Replays, invariantes e comparação do resultado com uma suíte.
+54	tools/mossrail_art_check.py;tools/mossrail_visual_diff.py	Diff de RGBA e validação de limites visuais.
+55	tools/mossrail_profiler.py;tools/mossrail_profiler_gpu.py;core/profile.hpp	Amostragem de frame time e recursos, separada por backend.
+56	tools/mossrail_optimize.py;tools/mossrail_optimize_geometry.py	Transformações orientadas a orçamento e comparação após otimização.
+57	tools/replay-web-runtime.mjs;core/checkpoint.cpp	Reprodução de entrada, comparação de estado e snapshots.
+58	tools/mossrail_build_system.py;tools/mossrail_build_identity.py	Perfis de build, identidade do artefato e compilação reprodutível.
+59	tools/build_portable_runtime.py;tools/build_android_test.py	Empacotamento de runtime portátil e lotes de verificação por plataforma.
+60		Sem cobertura integral de distribuição em lojas, patching e integração com consentimento.
+61	tools/mossrail_ci_inventory.py	Checagem de inventário e execução de fluxos CI com limites de acesso.
+62	tools/mossrail_game_design.py;tools/mossrail_design_rules.py;tools/mossrail_design_combat.py	Simulação semeada de design, traço de regras e checagem de restrições.
+63	tools/mossrail_art_direction.py;tools/mossrail_art_direction_compare.py	Comparação de perfis artísticos em cenas fixadas.
+64	tools/mossrail_level_blockout.py;tools/mossrail_level_blockout_sim.py;tools/mossrail_level_mission.py	Validação de rotas, bloqueios, checkpoints e alcançabilidade.
+65	tools/mossrail_balance_battle.py	Amostragem semeada e comparação de distribuições.
+66	tools/mossrail_production.py;tools/mossrail_production_model.py;tools/mossrail_production_trace.py	Grafo de dependências de produção, estados e vínculos de rastreabilidade.
+67	tools/mossrail_playtest_cohorts.py;tools/portable_runtime/playtest-session.js	Agregação por coorte consentida, replays e comparação entre grupos.
+68	templates/platformer.cpp;templates/topdown.cpp;templates/roguelike.cpp	Geração de projetos iniciais por gênero com scaffold de runtime.
+69	core/ecs.cpp;core/runtime_ecs.hpp	Instanciação por composição e catálogo de componentes.
+70	tools/mossrail_architecture_build.py;engine.layout.json	Mapeamento de módulos canônicos e checagem estrutural.
+71	tools/mossrail_project_kit.py;tools/mossrail_project_index.py	Descoberta de projeto, esquemas de manifesto e compatibilidade.
+72	tools/mossrail_cycle_runtime.py	Execução de etapas, replays e verificação de artefatos.
+73	tools/mossrail_profiler_report.py;tools/mossrail_cli_output.py	Coleta de medidas e exportação estruturada por tarefa.
+74	tools/mossrail_agent_benchmark.py;tools/mossrail_agent_benchmark_compare.py	Benchmark controlado com comparadores e orçamento.
+75	tools/mossrail_architecture_runtime.py;tools/mossrail_architecture_build.py	Verificação declarativa de contratos, fronteiras e regras de arquitetura.
