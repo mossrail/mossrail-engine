@@ -1,0 +1,234 @@
+{
+  "schema": "mossrail.studio-first-session/v1",
+  "plan": {
+    "gates": [
+      {
+        "id": "move-east",
+        "event": "move-observed",
+        "hint": "hint-move-east",
+        "assist": "show-direction"
+      },
+      {
+        "id": "talk",
+        "event": "interact",
+        "hint": "hint-talk",
+        "assist": "show-interact"
+      },
+      {
+        "id": "listen",
+        "event": "dialogue_end",
+        "hint": "hint-listen",
+        "assist": null
+      },
+      {
+        "id": "reach-gate",
+        "event": "goal",
+        "hint": "hint-reach-gate",
+        "assist": "mark-exit"
+      }
+    ],
+    "hint_after": 5
+  },
+  "settings": {
+    "captions": true,
+    "reduced_motion": true,
+    "assist": true
+  },
+  "save": {
+    "schema": "mossrail.studio-onboarding-save/v1",
+    "state": {
+      "schema": "mossrail.studio-onboarding-state/v1",
+      "plan_sha256": "f21572f90d1d6480b06cad24fa1ec4ab9a35c632684a8cfce52e421cc1443ac4",
+      "settings": {
+        "captions": true,
+        "reduced_motion": true,
+        "assist": true
+      },
+      "next_gate": 2,
+      "last_tick": 94,
+      "since_tick": 29,
+      "hint_shown": true,
+      "complete": false
+    },
+    "sha256": "0844af1a95e7b4beb93535e95eccbcac112c4cf568a450b6e0a85b5e423d0882"
+  },
+  "resumed_native_frame": 95,
+  "native_from": "primary",
+  "final_state": {
+    "schema": "mossrail.studio-onboarding-state/v1",
+    "plan_sha256": "f21572f90d1d6480b06cad24fa1ec4ab9a35c632684a8cfce52e421cc1443ac4",
+    "settings": {
+      "captions": true,
+      "reduced_motion": true,
+      "assist": true
+    },
+    "next_gate": 4,
+    "last_tick": 209,
+    "since_tick": 188,
+    "hint_shown": false,
+    "complete": true
+  },
+  "first_context_action_tick": 29,
+  "goal_ticks": [
+    188
+  ],
+  "actions": [
+    {
+      "tick": 29,
+      "event": "interact"
+    },
+    {
+      "tick": 98,
+      "event": "dialogue_end"
+    },
+    {
+      "tick": 188,
+      "event": "goal"
+    }
+  ],
+  "directed_cues": [
+    {
+      "tick": 0,
+      "kind": "context-error",
+      "reason": "no-interaction-observed",
+      "text": "Aproxime-se do guardião para falar."
+    },
+    {
+      "tick": 5,
+      "kind": "hint",
+      "id": "hint-move-east",
+      "gate": "move-east",
+      "caption": true,
+      "reduced_motion": true,
+      "text": "Siga as lanternas até o guardião."
+    },
+    {
+      "tick": 5,
+      "kind": "assist",
+      "id": "show-direction",
+      "gate": "move-east",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 10,
+      "kind": "success",
+      "id": "gate-passed",
+      "gate": "move-east",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 15,
+      "kind": "hint",
+      "id": "hint-talk",
+      "gate": "talk",
+      "caption": true,
+      "reduced_motion": true,
+      "text": "Fale com o guardião quando estiver perto."
+    },
+    {
+      "tick": 15,
+      "kind": "assist",
+      "id": "show-interact",
+      "gate": "talk",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 29,
+      "kind": "success",
+      "id": "gate-passed",
+      "gate": "talk",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 34,
+      "kind": "hint",
+      "id": "hint-listen",
+      "gate": "listen",
+      "caption": true,
+      "reduced_motion": true,
+      "text": "Confirme para terminar a conversa."
+    },
+    {
+      "tick": 94,
+      "kind": "context-error",
+      "reason": "no-interaction-observed",
+      "text": "Aproxime-se do guardião para falar."
+    },
+    {
+      "tick": 98,
+      "kind": "success",
+      "id": "gate-passed",
+      "gate": "listen",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 103,
+      "kind": "hint",
+      "id": "hint-reach-gate",
+      "gate": "reach-gate",
+      "caption": true,
+      "reduced_motion": true,
+      "text": "A saída fica à direita, seguindo a rua alta."
+    },
+    {
+      "tick": 103,
+      "kind": "assist",
+      "id": "mark-exit",
+      "gate": "reach-gate",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 188,
+      "kind": "success",
+      "id": "gate-passed",
+      "gate": "reach-gate",
+      "caption": true,
+      "reduced_motion": true
+    },
+    {
+      "tick": 188,
+      "kind": "success",
+      "id": "tutorial-complete",
+      "gate": "reach-gate",
+      "caption": true,
+      "reduced_motion": true
+    }
+  ],
+  "idle_probe": {
+    "state": {
+      "schema": "mossrail.studio-onboarding-state/v1",
+      "plan_sha256": "f21572f90d1d6480b06cad24fa1ec4ab9a35c632684a8cfce52e421cc1443ac4",
+      "settings": {
+        "captions": true,
+        "reduced_motion": true,
+        "assist": false
+      },
+      "next_gate": 0,
+      "last_tick": 23,
+      "since_tick": 0,
+      "hint_shown": true,
+      "complete": false
+    },
+    "cues": [
+      {
+        "tick": 5,
+        "kind": "hint",
+        "id": "hint-move-east",
+        "gate": "move-east",
+        "caption": true,
+        "reduced_motion": true,
+        "text": "Siga as lanternas até o guardião."
+      }
+    ],
+    "observed_ticks": 24,
+    "classification": "scripted-censoring-not-player-abandonment"
+  },
+  "telemetry_sha256": "05a308bafa2e57f3500488334f23f5292e9d5876751c461382da432338b19fd3",
+  "scope": "Scripted naïve input and actual native resume; objective comprehension is an observable proxy, not human usability."
+}

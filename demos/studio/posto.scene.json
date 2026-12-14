@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "ticks": 192,
+  "scale": 2,
+  "capture": 70,
+  "replay": {
+    "project": "posto-game",
+    "input": "posto-game/input.json"
+  }
+}

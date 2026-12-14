@@ -1,0 +1,43 @@
+{
+  "section": 150,
+  "raster": {
+    "complete": true,
+    "completed": 1760,
+    "total": 1760,
+    "resumed_from": 384,
+    "result_sha256": "18bef2f11473390865b3f02cb1b6ba10e93e6c548720252e31fd76a0c64c6464",
+    "logical_rgba_bytes": 4294967296,
+    "cache_peak_bytes": 196608,
+    "working_set_declared_bound": 393216,
+    "cache_evictions": 1286,
+    "cache_hits": 78,
+    "wall_ms": 335.3399260013248,
+    "tile_latency_p50_ms": 0.5401180005719652,
+    "tile_latency_p95_ms": 0.7308187509806885,
+    "process_peak_rss_bytes": 73957376
+  },
+  "cancel_checkpoint_tiles": 384,
+  "animation": {
+    "frames": 1200,
+    "joints": 48,
+    "pack_ms": 360.47057200084964,
+    "seek_p95_ms": 20.834168500186934
+  },
+  "mesh": {
+    "triangles": 20736,
+    "bvh_build_ms": 305.08833400017465,
+    "p95_pick_ms": 0.10717015074988011,
+    "triangle_tests_vs_exhaustive": [
+      128,
+      2654208
+    ]
+  },
+  "gpu": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "pixels": 262144,
+    "change": 174762,
+    "allocated_integer_texture_bytes": 5242880,
+    "physical_vram_bytes": null
+  },
+  "observed_peak_rss_bytes": 104591360
+}

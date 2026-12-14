@@ -1,0 +1,148 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 51,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-monitor"
+      ],
+      "exit": 0,
+      "log_sha256": "a928ad87d01fa79090560e33fa2f4f6c003b18d6bb63d52f5360bbb20429899d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "monitor",
+        "create/mark/run/status",
+        "(120 frames native)"
+      ],
+      "exit": 0,
+      "log_sha256": "9f4d637ba782186ace95e00034d1ed2cee4aef123060ea2c0254e1dbf6c7ebae"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "fab6710ddb898602ad35dddff6a78f37aadc04e4aa4b9a8ce79e8ad41d497b80"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Agentes, sessões, operações, cancelamento e logs",
+      "verification": "Journal local compartilhado com estados atômicos, execução real com 120 frames e cancelamento real no teste via CLI (nenhum artefato de sessão cancelada).",
+      "result": "pass"
+    },
+    {
+      "criterion": "Arquivos, entidades, componentes, imports, testes, erros, propostas, alterações, diffs, aprovações e conflitos",
+      "verification": "Tipos de observações restritos e históricos consultáveis; todos os 13 tipos foram testados na CLI. Observação não executa nem autentica a decisão.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Histórico, snapshots e estado compartilhado entre pessoas e agentes",
+      "verification": "Visões JSON/texto com o mesmo digest e total; auditoria vinculada a uma mudança real de cena, snapshots verificados e valores apresentados sem copiar log bruto. Concorrência teve um único início.",
+      "result": "pass"
+    }
+  ],
+  "native_observation": {
+    "schema": "mossrail.monitor-status/v1",
+    "sessions": [
+      {
+        "session": "ronda",
+        "agent": "qa",
+        "state": "finished",
+        "event_counts": {
+          "created": 1,
+          "finished": 1,
+          "proposals": 1,
+          "started": 1
+        },
+        "event_total": 4,
+        "events_truncated": 0,
+        "history": [
+          {
+            "index": 0,
+            "kind": "created"
+          },
+          {
+            "index": 2,
+            "kind": "started"
+          },
+          {
+            "index": 3,
+            "kind": "finished"
+          }
+        ],
+        "events": [
+          {
+            "kind": "created"
+          },
+          {
+            "kind": "proposals",
+            "operation": "review",
+            "subject": "ronda/route",
+            "status": "pending",
+            "detail": "Inspect route before any changes."
+          },
+          {
+            "kind": "started",
+            "operation": "native-headless",
+            "at_ms": 1797167563390,
+            "project": "project/project.json",
+            "project_sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+            "frames_requested": 120
+          },
+          {
+            "kind": "finished",
+            "frames": 120,
+            "artifacts": [
+              {
+                "name": "telemetry.json",
+                "sha256": "d03e5dc46d661ac9412cddb0d009aca4566aa2d6cd062deccdf3157d7fb0e838",
+                "bytes": 33003
+              }
+            ],
+            "operation": "native-headless",
+            "at_ms": 1797167563421,
+            "duration_ms": 32
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "sessions": 1,
+      "agents": 1,
+      "events": 4,
+      "states": {
+        "finished": 1
+      },
+      "event_counts": {
+        "created": 1,
+        "finished": 1,
+        "proposals": 1,
+        "started": 1
+      }
+    },
+    "source_sha256": "4279f2d1231be9949ce263dfdfe97566a2f42e534ea5ce1ae04ed7d6c3171323"
+  },
+  "limits": [
+    "Cooperating local monitors only; not a distributed scheduler, authorship proof or sandbox.",
+    "Non-lifecycle annotations are declared; their presence does not authorize an action."
+  ]
+}

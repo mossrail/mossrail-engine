@@ -1,0 +1,1887 @@
+{
+  "schema": "mossrail.studio-material/v1",
+  "source": {
+    "schema": "mossrail.studio-surface-regions/v1",
+    "source_rgba_sha256": "4b28e3a00104a4c4571a0568e56192312e43a2cd194bcc221051ebc83d1218ae",
+    "size": [
+      2172,
+      724
+    ],
+    "regions": [
+      {
+        "id": "brass",
+        "rect_xywh": [
+          805,
+          63,
+          565,
+          565
+        ],
+        "rgba_sha256": "66ff80805654474cc151746493eac00800c070f2377edfe761c834fc244aab40",
+        "size": [
+          565,
+          565
+        ]
+      },
+      {
+        "id": "decal",
+        "rect_xywh": [
+          1508,
+          271,
+          646,
+          164
+        ],
+        "rgba_sha256": "80292b5f3a885009768ef229bea5549f8eb724592e31452c4644f92dd8297d3f",
+        "size": [
+          646,
+          164
+        ]
+      },
+      {
+        "id": "slate",
+        "rect_xywh": [
+          56,
+          65,
+          568,
+          568
+        ],
+        "rgba_sha256": "3ba02fe067defcb3502edade1791c483ba8f7ff750d4c5f6231fcd1c74cdf6a2",
+        "size": [
+          568,
+          568
+        ]
+      }
+    ],
+    "resampled": false,
+    "color": {
+      "source_profile": "author interpreted untagged ImageGen PNG as sRGB"
+    }
+  },
+  "materials": {
+    "slate": {
+      "bake": {
+        "size": [
+          96,
+          96
+        ],
+        "normal_invalid": 0,
+        "transfer": {
+          "albedo": "IEC-sRGB",
+          "normal": "linear-data",
+          "roughness": "linear-data",
+          "metallic": "linear-data",
+          "ao": "linear-data"
+        },
+        "rim_changed_channels": {
+          "normal": 1870,
+          "roughness": 80,
+          "metallic": 0,
+          "ao": 227
+        },
+        "approximation": "authored roughness/metallic with luma-derived wear, height/normal and AO proxy"
+      },
+      "pre_seam": {
+        "schema": "mossrail.studio-surface-periodic/v1",
+        "tile_size": [
+          96,
+          96
+        ],
+        "size": [
+          192,
+          192
+        ],
+        "repeat": [
+          2,
+          2
+        ],
+        "rgba_sha256": "fc20218cc1af0db544f1713b5e4c590a88beff06f65b0b39ea2d85be3b12bb8e",
+        "interior_delta_pixels": 0,
+        "seams": {
+          "x": {
+            "samples": 192,
+            "mismatched_pixels": 190,
+            "max_channel_delta": 54
+          },
+          "y": {
+            "samples": 192,
+            "mismatched_pixels": 192,
+            "max_channel_delta": 68
+          }
+        },
+        "opposite_edges_exact": false,
+        "method": "exact-modulo-repeat-no-blending"
+      },
+      "post_seam": {
+        "schema": "mossrail.studio-surface-periodic/v1",
+        "tile_size": [
+          96,
+          96
+        ],
+        "size": [
+          192,
+          192
+        ],
+        "repeat": [
+          2,
+          2
+        ],
+        "rgba_sha256": "9859ffcf3d2d15d1f466d9529083141946b97434374e821674e22b9fb265d265",
+        "interior_delta_pixels": 0,
+        "seams": {
+          "x": {
+            "samples": 192,
+            "mismatched_pixels": 0,
+            "max_channel_delta": 0
+          },
+          "y": {
+            "samples": 192,
+            "mismatched_pixels": 0,
+            "max_channel_delta": 0
+          }
+        },
+        "opposite_edges_exact": true,
+        "method": "exact-modulo-repeat-no-blending"
+      },
+      "rim_channel_changes": 7547,
+      "encodes": {
+        "desktop-albedo": {
+          "platform": "desktop",
+          "role": "albedo",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "6f8dee1f7293ad00c56f7608dc9ee096d7706a23f0ae2a6b31511bb7bee0faa3",
+          "output_sha256": "6f8dee1f7293ad00c56f7608dc9ee096d7706a23f0ae2a6b31511bb7bee0faa3",
+          "decoded_rgba_sha256": "7e0f24a23f534aeda9130b1e384fa23107138593f814f24584b22dadcab44168",
+          "bytes": 16792,
+          "source_bytes": 16792,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 394352,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-normal": {
+          "platform": "desktop",
+          "role": "normal",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a0df4539295a72f8cafb268f8e6e3892c18092fd0cba586d0b150cc32086cd99",
+          "output_sha256": "a0df4539295a72f8cafb268f8e6e3892c18092fd0cba586d0b150cc32086cd99",
+          "decoded_rgba_sha256": "354e0765b9048d17fb36b5911d11858940ac2d78291aaa84780f67e134851a18",
+          "bytes": 11366,
+          "source_bytes": 11366,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 124838,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-roughness": {
+          "platform": "desktop",
+          "role": "roughness",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "805e316d9a8dfe27e940772407e1dfafdefb3fc8c761c30e1084d314bd5fbf70",
+          "output_sha256": "805e316d9a8dfe27e940772407e1dfafdefb3fc8c761c30e1084d314bd5fbf70",
+          "decoded_rgba_sha256": "c662754db2ce23682d82082e4ed8528382c4957064a2bdc2ae28d1074e9b32b9",
+          "bytes": 1751,
+          "source_bytes": 1751,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41040,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-metallic": {
+          "platform": "desktop",
+          "role": "metallic",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "bbc9e663e0ae73fafb3638e8ca817bb39ba61d099fb5000ec9903df7f3630fce",
+          "output_sha256": "bbc9e663e0ae73fafb3638e8ca817bb39ba61d099fb5000ec9903df7f3630fce",
+          "decoded_rgba_sha256": "c07938b8f9ebd54a94dc7a60c2962f075f3383f9c8650f66ceb0624bb442102d",
+          "bytes": 756,
+          "source_bytes": 756,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 2904,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-ao": {
+          "platform": "desktop",
+          "role": "ao",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a191ebfbedb12c8b1b30878c266580818f2005e8b2b720238ba82944335c128e",
+          "output_sha256": "a191ebfbedb12c8b1b30878c266580818f2005e8b2b720238ba82944335c128e",
+          "decoded_rgba_sha256": "51c56c78c260e8927d60db0bc7c10a2a94772260db0594d8055e7ed7b1c8a14e",
+          "bytes": 3900,
+          "source_bytes": 3900,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 116340,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "web-albedo": {
+          "platform": "web",
+          "role": "albedo",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "6f8dee1f7293ad00c56f7608dc9ee096d7706a23f0ae2a6b31511bb7bee0faa3",
+          "output_sha256": "01b2e9adc1b26191aed4539aa93eb88e0df24794c6170e35b2d25bb86a0ac4b7",
+          "decoded_rgba_sha256": "7e0f24a23f534aeda9130b1e384fa23107138593f814f24584b22dadcab44168",
+          "bytes": 12372,
+          "source_bytes": 16792,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 394352,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 12372,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 394352,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-normal": {
+          "platform": "web",
+          "role": "normal",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a0df4539295a72f8cafb268f8e6e3892c18092fd0cba586d0b150cc32086cd99",
+          "output_sha256": "5e01ff42723e8734ebc18a419477bbcf4e628726b7f5836ce15aca38b8f896bd",
+          "decoded_rgba_sha256": "354e0765b9048d17fb36b5911d11858940ac2d78291aaa84780f67e134851a18",
+          "bytes": 8990,
+          "source_bytes": 11366,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 124838,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 8990,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 124838,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-roughness": {
+          "platform": "web",
+          "role": "roughness",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "805e316d9a8dfe27e940772407e1dfafdefb3fc8c761c30e1084d314bd5fbf70",
+          "output_sha256": "bf7508e72a221fe91b07a8e365a21033c84c0640470e1ced3d4e9e456a8c0168",
+          "decoded_rgba_sha256": "c662754db2ce23682d82082e4ed8528382c4957064a2bdc2ae28d1074e9b32b9",
+          "bytes": 1030,
+          "source_bytes": 1751,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41040,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 1030,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 41040,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-metallic": {
+          "platform": "web",
+          "role": "metallic",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "bbc9e663e0ae73fafb3638e8ca817bb39ba61d099fb5000ec9903df7f3630fce",
+          "output_sha256": "7a2f766ea114ba8d797b1d112aca48e510105ce5d361879c2d76b096a7e7c141",
+          "decoded_rgba_sha256": "c07938b8f9ebd54a94dc7a60c2962f075f3383f9c8650f66ceb0624bb442102d",
+          "bytes": 362,
+          "source_bytes": 756,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 2904,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 362,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 2904,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-ao": {
+          "platform": "web",
+          "role": "ao",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a191ebfbedb12c8b1b30878c266580818f2005e8b2b720238ba82944335c128e",
+          "output_sha256": "8fc0a2f63f85dba987f2d23ce226154f8d79ce5370ed23761c76a0d01e474e3b",
+          "decoded_rgba_sha256": "51c56c78c260e8927d60db0bc7c10a2a94772260db0594d8055e7ed7b1c8a14e",
+          "bytes": 2776,
+          "source_bytes": 3900,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 116340,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 2776,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 116340,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-albedo": {
+          "platform": "android",
+          "role": "albedo",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": "lossy_not_selected",
+          "width": 96,
+          "height": 96,
+          "source_sha256": "6f8dee1f7293ad00c56f7608dc9ee096d7706a23f0ae2a6b31511bb7bee0faa3",
+          "output_sha256": "01b2e9adc1b26191aed4539aa93eb88e0df24794c6170e35b2d25bb86a0ac4b7",
+          "decoded_rgba_sha256": "7e0f24a23f534aeda9130b1e384fa23107138593f814f24584b22dadcab44168",
+          "bytes": 12372,
+          "source_bytes": 16792,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 394352,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossy",
+              "quality": 84,
+              "bytes": 2006,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 4.0295090268772435,
+                "max_rgb_error": 31,
+                "detail_loss_ppm": 254641,
+                "source_edge_energy": 394352,
+                "lost_edge_energy": 100418,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossy",
+              "quality": 92,
+              "bytes": 3314,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 2.917367227373313,
+                "max_rgb_error": 27,
+                "detail_loss_ppm": 177667,
+                "source_edge_energy": 394352,
+                "lost_edge_energy": 70063,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossy",
+              "quality": 100,
+              "bytes": 5350,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 2.382875587355499,
+                "max_rgb_error": 25,
+                "detail_loss_ppm": 138849,
+                "source_edge_energy": 394352,
+                "lost_edge_energy": 54755,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 12372,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 394352,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-normal": {
+          "platform": "android",
+          "role": "normal",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a0df4539295a72f8cafb268f8e6e3892c18092fd0cba586d0b150cc32086cd99",
+          "output_sha256": "5e01ff42723e8734ebc18a419477bbcf4e628726b7f5836ce15aca38b8f896bd",
+          "decoded_rgba_sha256": "354e0765b9048d17fb36b5911d11858940ac2d78291aaa84780f67e134851a18",
+          "bytes": 8990,
+          "source_bytes": 11366,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 124838,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 8990,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 124838,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-roughness": {
+          "platform": "android",
+          "role": "roughness",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "805e316d9a8dfe27e940772407e1dfafdefb3fc8c761c30e1084d314bd5fbf70",
+          "output_sha256": "bf7508e72a221fe91b07a8e365a21033c84c0640470e1ced3d4e9e456a8c0168",
+          "decoded_rgba_sha256": "c662754db2ce23682d82082e4ed8528382c4957064a2bdc2ae28d1074e9b32b9",
+          "bytes": 1030,
+          "source_bytes": 1751,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41040,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 1030,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 41040,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-metallic": {
+          "platform": "android",
+          "role": "metallic",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "bbc9e663e0ae73fafb3638e8ca817bb39ba61d099fb5000ec9903df7f3630fce",
+          "output_sha256": "7a2f766ea114ba8d797b1d112aca48e510105ce5d361879c2d76b096a7e7c141",
+          "decoded_rgba_sha256": "c07938b8f9ebd54a94dc7a60c2962f075f3383f9c8650f66ceb0624bb442102d",
+          "bytes": 362,
+          "source_bytes": 756,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 2904,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 362,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 2904,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-ao": {
+          "platform": "android",
+          "role": "ao",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "a191ebfbedb12c8b1b30878c266580818f2005e8b2b720238ba82944335c128e",
+          "output_sha256": "8fc0a2f63f85dba987f2d23ce226154f8d79ce5370ed23761c76a0d01e474e3b",
+          "decoded_rgba_sha256": "51c56c78c260e8927d60db0bc7c10a2a94772260db0594d8055e7ed7b1c8a14e",
+          "bytes": 2776,
+          "source_bytes": 3900,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 116340,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 2776,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 116340,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        }
+      },
+      "shading_sha256": {
+        "warm": "73ccf76fbce0522d0fe2cd0fc4aa201913fda398c8e651b367cdee39a6719d7a",
+        "cold": "f7d31813f38f28e1a22888c3d7eb163e10feb1a6bbf94aa23176e1fdfc534224",
+        "toon": "802bc4a27d02ff37a0840271784482555e2642bf4153a960c39742451cb6d8e2"
+      },
+      "meters_per_tile": 1,
+      "pixel_density_per_m": 96.0
+    },
+    "brass": {
+      "bake": {
+        "size": [
+          96,
+          96
+        ],
+        "normal_invalid": 0,
+        "transfer": {
+          "albedo": "IEC-sRGB",
+          "normal": "linear-data",
+          "roughness": "linear-data",
+          "metallic": "linear-data",
+          "ao": "linear-data"
+        },
+        "rim_changed_channels": {
+          "normal": 846,
+          "roughness": 66,
+          "metallic": 56,
+          "ao": 315
+        },
+        "approximation": "authored roughness/metallic with luma-derived wear, height/normal and AO proxy"
+      },
+      "pre_seam": {
+        "schema": "mossrail.studio-surface-periodic/v1",
+        "tile_size": [
+          96,
+          96
+        ],
+        "size": [
+          192,
+          192
+        ],
+        "repeat": [
+          2,
+          2
+        ],
+        "rgba_sha256": "05660fb1b178842061151342c44277f7538b0004730ffcf791b1dd794bfbd0e6",
+        "interior_delta_pixels": 0,
+        "seams": {
+          "x": {
+            "samples": 192,
+            "mismatched_pixels": 192,
+            "max_channel_delta": 78
+          },
+          "y": {
+            "samples": 192,
+            "mismatched_pixels": 192,
+            "max_channel_delta": 81
+          }
+        },
+        "opposite_edges_exact": false,
+        "method": "exact-modulo-repeat-no-blending"
+      },
+      "post_seam": {
+        "schema": "mossrail.studio-surface-periodic/v1",
+        "tile_size": [
+          96,
+          96
+        ],
+        "size": [
+          192,
+          192
+        ],
+        "repeat": [
+          2,
+          2
+        ],
+        "rgba_sha256": "28020579b9eed80251b002857ec55649258139b202ed93b22a30f5959808cbc3",
+        "interior_delta_pixels": 0,
+        "seams": {
+          "x": {
+            "samples": 192,
+            "mismatched_pixels": 0,
+            "max_channel_delta": 0
+          },
+          "y": {
+            "samples": 192,
+            "mismatched_pixels": 0,
+            "max_channel_delta": 0
+          }
+        },
+        "opposite_edges_exact": true,
+        "method": "exact-modulo-repeat-no-blending"
+      },
+      "rim_channel_changes": 7443,
+      "encodes": {
+        "desktop-albedo": {
+          "platform": "desktop",
+          "role": "albedo",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "f7c3a69a34dd46416a3c65acca2b0f11ac99dad9a62f8154ee2795b166c67c84",
+          "output_sha256": "f7c3a69a34dd46416a3c65acca2b0f11ac99dad9a62f8154ee2795b166c67c84",
+          "decoded_rgba_sha256": "b2d82f16179f0b38cd5ae3caa34afddeb16aa1948715ee89ff68490715ff2911",
+          "bytes": 15141,
+          "source_bytes": 15141,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 208268,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-normal": {
+          "platform": "desktop",
+          "role": "normal",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "5ec914d651cff127d8a0b4127ebf605ad95aa7de0b172a65782b88fb892b9208",
+          "output_sha256": "5ec914d651cff127d8a0b4127ebf605ad95aa7de0b172a65782b88fb892b9208",
+          "decoded_rgba_sha256": "1bfef7f21927afc4c36e1d2da895bbe41e15a51b4aad7be9305ccaf5a1770173",
+          "bytes": 8551,
+          "source_bytes": 8551,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41722,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-roughness": {
+          "platform": "desktop",
+          "role": "roughness",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "7489fb431c6d35f7df4f36743d96a611324e1a62bb4b0205809d377d4a4961c5",
+          "output_sha256": "7489fb431c6d35f7df4f36743d96a611324e1a62bb4b0205809d377d4a4961c5",
+          "decoded_rgba_sha256": "016409d2f9ea9e6e47e0c6f4af76a489f0a3efb9bdc8abb5321d57bce78e1f6d",
+          "bytes": 825,
+          "source_bytes": 825,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 12714,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-metallic": {
+          "platform": "desktop",
+          "role": "metallic",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cf0b37879dcfdb37b212af9bfc3cdc08d7800facb25ad9f2ddac407aa4fefb04",
+          "output_sha256": "cf0b37879dcfdb37b212af9bfc3cdc08d7800facb25ad9f2ddac407aa4fefb04",
+          "decoded_rgba_sha256": "a54b7a2d05a57c3142cb78379ab7683cc793b6072c15292783829d1052685aeb",
+          "bytes": 783,
+          "source_bytes": 783,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 10398,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "desktop-ao": {
+          "platform": "desktop",
+          "role": "ao",
+          "format": "png",
+          "extension": ".png",
+          "profile": "png-source",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cbe33f7dcab005a0e900743b8f37fb5e2cf989bb303f8cbb26e1e274327ef332",
+          "output_sha256": "cbe33f7dcab005a0e900743b8f37fb5e2cf989bb303f8cbb26e1e274327ef332",
+          "decoded_rgba_sha256": "6634b8d5aa1f252a5266f7044bc75b8de3e1880d1e79b0ea44061a1b15e93fd1",
+          "bytes": 4032,
+          "source_bytes": 4032,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 107256,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": []
+        },
+        "web-albedo": {
+          "platform": "web",
+          "role": "albedo",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "f7c3a69a34dd46416a3c65acca2b0f11ac99dad9a62f8154ee2795b166c67c84",
+          "output_sha256": "db3f58e7b201eed6b7871b70124a487f2173037e50516c37dd116814b4911ebd",
+          "decoded_rgba_sha256": "b2d82f16179f0b38cd5ae3caa34afddeb16aa1948715ee89ff68490715ff2911",
+          "bytes": 11264,
+          "source_bytes": 15141,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 208268,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 11264,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 208268,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-normal": {
+          "platform": "web",
+          "role": "normal",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "5ec914d651cff127d8a0b4127ebf605ad95aa7de0b172a65782b88fb892b9208",
+          "output_sha256": "2792101392a47f9a2e82fa1844ff72d4c429cd73149fa4bb596f76412997ee15",
+          "decoded_rgba_sha256": "1bfef7f21927afc4c36e1d2da895bbe41e15a51b4aad7be9305ccaf5a1770173",
+          "bytes": 5456,
+          "source_bytes": 8551,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41722,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 5456,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 41722,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-roughness": {
+          "platform": "web",
+          "role": "roughness",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "7489fb431c6d35f7df4f36743d96a611324e1a62bb4b0205809d377d4a4961c5",
+          "output_sha256": "741200cdbd804361ea292eb70a019dbd96d2d2ae011d5949860fe195db7be6c1",
+          "decoded_rgba_sha256": "016409d2f9ea9e6e47e0c6f4af76a489f0a3efb9bdc8abb5321d57bce78e1f6d",
+          "bytes": 384,
+          "source_bytes": 825,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 12714,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 384,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 12714,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-metallic": {
+          "platform": "web",
+          "role": "metallic",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cf0b37879dcfdb37b212af9bfc3cdc08d7800facb25ad9f2ddac407aa4fefb04",
+          "output_sha256": "5a3aeb815dc82ee5873a9e6d60413ad1d5d7ba20afc48e76da813aa9071361f9",
+          "decoded_rgba_sha256": "a54b7a2d05a57c3142cb78379ab7683cc793b6072c15292783829d1052685aeb",
+          "bytes": 362,
+          "source_bytes": 783,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 10398,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 362,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 10398,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "web-ao": {
+          "platform": "web",
+          "role": "ao",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cbe33f7dcab005a0e900743b8f37fb5e2cf989bb303f8cbb26e1e274327ef332",
+          "output_sha256": "cf9075839f6dd988aa99f0006b54d2fdd412c34e0757e1992c06db92bd368c91",
+          "decoded_rgba_sha256": "6634b8d5aa1f252a5266f7044bc75b8de3e1880d1e79b0ea44061a1b15e93fd1",
+          "bytes": 2676,
+          "source_bytes": 4032,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 107256,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 2676,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 107256,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-albedo": {
+          "platform": "android",
+          "role": "albedo",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": "lossy_not_selected",
+          "width": 96,
+          "height": 96,
+          "source_sha256": "f7c3a69a34dd46416a3c65acca2b0f11ac99dad9a62f8154ee2795b166c67c84",
+          "output_sha256": "db3f58e7b201eed6b7871b70124a487f2173037e50516c37dd116814b4911ebd",
+          "decoded_rgba_sha256": "b2d82f16179f0b38cd5ae3caa34afddeb16aa1948715ee89ff68490715ff2911",
+          "bytes": 11264,
+          "source_bytes": 15141,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 208268,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossy",
+              "quality": 84,
+              "bytes": 1400,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 3.6383057208704326,
+                "max_rgb_error": 41,
+                "detail_loss_ppm": 429918,
+                "source_edge_energy": 208268,
+                "lost_edge_energy": 89538,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossy",
+              "quality": 92,
+              "bytes": 2462,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 2.829239025011522,
+                "max_rgb_error": 40,
+                "detail_loss_ppm": 269288,
+                "source_edge_energy": 208268,
+                "lost_edge_energy": 56084,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossy",
+              "quality": 100,
+              "bytes": 4450,
+              "reason": "distortion_budget",
+              "metrics": {
+                "rgb_rmse": 2.168251957436203,
+                "max_rgb_error": 37,
+                "detail_loss_ppm": 204722,
+                "source_edge_energy": 208268,
+                "lost_edge_energy": 42637,
+                "alpha_exact": true,
+                "rgba_exact": false
+              }
+            },
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 11264,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 208268,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-normal": {
+          "platform": "android",
+          "role": "normal",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "5ec914d651cff127d8a0b4127ebf605ad95aa7de0b172a65782b88fb892b9208",
+          "output_sha256": "2792101392a47f9a2e82fa1844ff72d4c429cd73149fa4bb596f76412997ee15",
+          "decoded_rgba_sha256": "1bfef7f21927afc4c36e1d2da895bbe41e15a51b4aad7be9305ccaf5a1770173",
+          "bytes": 5456,
+          "source_bytes": 8551,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 41722,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 5456,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 41722,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-roughness": {
+          "platform": "android",
+          "role": "roughness",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "7489fb431c6d35f7df4f36743d96a611324e1a62bb4b0205809d377d4a4961c5",
+          "output_sha256": "741200cdbd804361ea292eb70a019dbd96d2d2ae011d5949860fe195db7be6c1",
+          "decoded_rgba_sha256": "016409d2f9ea9e6e47e0c6f4af76a489f0a3efb9bdc8abb5321d57bce78e1f6d",
+          "bytes": 384,
+          "source_bytes": 825,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 12714,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 384,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 12714,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-metallic": {
+          "platform": "android",
+          "role": "metallic",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cf0b37879dcfdb37b212af9bfc3cdc08d7800facb25ad9f2ddac407aa4fefb04",
+          "output_sha256": "5a3aeb815dc82ee5873a9e6d60413ad1d5d7ba20afc48e76da813aa9071361f9",
+          "decoded_rgba_sha256": "a54b7a2d05a57c3142cb78379ab7683cc793b6072c15292783829d1052685aeb",
+          "bytes": 362,
+          "source_bytes": 783,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 10398,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 362,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 10398,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        },
+        "android-ao": {
+          "platform": "android",
+          "role": "ao",
+          "format": "webp",
+          "extension": ".webp",
+          "profile": "webp-lossless",
+          "fallback": null,
+          "width": 96,
+          "height": 96,
+          "source_sha256": "cbe33f7dcab005a0e900743b8f37fb5e2cf989bb303f8cbb26e1e274327ef332",
+          "output_sha256": "cf9075839f6dd988aa99f0006b54d2fdd412c34e0757e1992c06db92bd368c91",
+          "decoded_rgba_sha256": "6634b8d5aa1f252a5266f7044bc75b8de3e1880d1e79b0ea44061a1b15e93fd1",
+          "bytes": 2676,
+          "source_bytes": 4032,
+          "icc_sha256": null,
+          "alpha": {
+            "min": 255,
+            "max": 255
+          },
+          "sample_space": "decoded-8bit-rgba-code-values",
+          "source_bit_depth": 8,
+          "gpu_block_compressed": false,
+          "budgets": {
+            "max_rmse": 3.0,
+            "max_error": 24,
+            "max_detail_loss_ppm": 100000
+          },
+          "metrics": {
+            "rgb_rmse": 0.0,
+            "max_rgb_error": 0,
+            "detail_loss_ppm": 0,
+            "source_edge_energy": 107256,
+            "lost_edge_energy": 0,
+            "alpha_exact": true,
+            "rgba_exact": true
+          },
+          "attempts": [
+            {
+              "profile": "webp-lossless",
+              "quality": 100,
+              "bytes": 2676,
+              "reason": "accepted",
+              "metrics": {
+                "rgb_rmse": 0.0,
+                "max_rgb_error": 0,
+                "detail_loss_ppm": 0,
+                "source_edge_energy": 107256,
+                "lost_edge_energy": 0,
+                "alpha_exact": true,
+                "rgba_exact": true
+              }
+            }
+          ]
+        }
+      },
+      "shading_sha256": {
+        "warm": "d53ab888208f2537f7332710aaa483fbdd7bb3a149f4720548883ddf914c1d28",
+        "cold": "d61f7364e674ee2a7c4524fe828ff06a0020ce577a1370fcda6475f3c61d34be",
+        "toon": "2228840206073fcc93ac29db35c79500edc4429a49f192b9f2da73edc9446d0e"
+      },
+      "meters_per_tile": 0.75,
+      "pixel_density_per_m": 128.0
+    }
+  },
+  "stage_meters": 2,
+  "trim_atlas": {
+    "schema": "mossrail.studio-surface-atlas/v1",
+    "size": [
+      252,
+      100
+    ],
+    "padding": 2,
+    "strips": [
+      {
+        "id": "brass",
+        "rect_xywh": [
+          2,
+          2,
+          96,
+          96
+        ],
+        "padded_rect_xywh": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "rgba_sha256": "b2d82f16179f0b38cd5ae3caa34afddeb16aa1948715ee89ff68490715ff2911"
+      },
+      {
+        "id": "decal",
+        "rect_xywh": [
+          102,
+          2,
+          48,
+          12
+        ],
+        "padded_rect_xywh": [
+          100,
+          0,
+          52,
+          16
+        ],
+        "rgba_sha256": "f0b3b5d7d790fddb75f2ea5aa135a29802f809026aea1928d99054e1c10803a7"
+      },
+      {
+        "id": "slate",
+        "rect_xywh": [
+          154,
+          2,
+          96,
+          96
+        ],
+        "padded_rect_xywh": [
+          152,
+          0,
+          100,
+          100
+        ],
+        "rgba_sha256": "7e0f24a23f534aeda9130b1e384fa23107138593f814f24584b22dadcab44168"
+      }
+    ],
+    "extrusion_mismatches": 0,
+    "rgba_sha256": "1b2d2280e0662d5b0b0ac3732b13f06acf99df7b06afb88a3b96a3b4804b7ddf"
+  },
+  "decal": {
+    "schema": "mossrail.studio-surface-decal/v1",
+    "rect_xywh": [
+      24,
+      54,
+      48,
+      12
+    ],
+    "base_rgba_sha256": "7e0f24a23f534aeda9130b1e384fa23107138593f814f24584b22dadcab44168",
+    "decal_rgba_sha256": "f0b3b5d7d790fddb75f2ea5aa135a29802f809026aea1928d99054e1c10803a7",
+    "rgba_sha256": "b485caaca990fbbbbf0bcf6f4a7c4e2f20a0adc0822ee4a85abfe1f45dea595c",
+    "mask_sha256": "47b89aa287804c2e28de4d2503a61699bf2af00732f7bfb73e68551a9897d9e2",
+    "eligible_pixels": 390,
+    "changed_pixels": 389,
+    "unmasked_changed_pixels": 0,
+    "changed_bounds_xyxy": [
+      25,
+      56,
+      71,
+      65
+    ]
+  },
+  "preview_backend": "bounded CPU reference lighting, no GPU compression or device validation",
+  "bad_normal_detected": true,
+  "invalid_roughness_channel_detected": true
+}

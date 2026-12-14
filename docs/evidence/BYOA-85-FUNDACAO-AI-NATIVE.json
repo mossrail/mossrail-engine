@@ -1,0 +1,74 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 1,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "requirements": [
+    {
+      "criterion": "AI-native, independência de modelos/fornecedores e operação offline",
+      "verification": "Sandbox nativo pinado nega sockets, sem credenciais herdadas; 9 amostras deterministicamente idênticas e quatro interfaces independentes do modelo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Paridade funcional entre editor, CLI e API nas operações verificadas",
+      "verification": "CLI/RPC/SDK/MCP retornam a mesma consulta e revisão prevista. Editor Chromium com seleção, mudança, undo, hierarquia e recusa de colisor confirmou editável sem exigir UI em automação.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Arquitetura orientada a dados, módulos independentes, paralelismo/determinismo",
+      "verification": "Quatro jobs de componentes, asset e simulação em áreas separadas; transcrições iguais em série e paralelo inclusive diagnóstico inválido.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Segurança, retrocompatibilidade, incremental e custo de resultados",
+      "verification": "JSON, TOML e manifesto abrem a mesma Ronda Neon (200 quadros com telemetria e ECS exatos); cache incremental e clean dão o mesmo ELF. Consulta de 32 nós retorna a mesma projeção em 4.588 bytes canônicos a menos, sem inventar tokens.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Documentação sincronizada e propriedade de projeto sem alterar o núcleo",
+      "verification": "Índice de docs verificado; um diálogo atualizado em cópia, 17 outros arquivos intactos, ZIP editável preserva assets e reexecuta os 200 quadros da cópia sem alterar binário ou fontes centrais.",
+      "result": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "log_sha256": "94b5addad955bc087b1a7222b783465aa98dc0c2d10bf139a18e3ee4836da2ad",
+      "name": "unit.log",
+      "exit": 0
+    },
+    {
+      "log_sha256": "e85520c30da759c87c36bfb43bd92daac9c1d767a0766b4148a7a364d80ed44a",
+      "name": "e2e.log",
+      "exit": 0
+    },
+    {
+      "log_sha256": "f0cb73aa706495aa62ce2c89747925b77101a336ab152aff6cc9f6c7e8d8141c",
+      "name": "first.json",
+      "exit": 0
+    },
+    {
+      "log_sha256": "b1c3ba130614e6ff71ee6056b2569fa6faefb2c6d1baf537e7db5162b506e254",
+      "name": "editor.log",
+      "exit": 0
+    }
+  ],
+  "preview": {
+    "interfaces": 4,
+    "replay_frames": 200,
+    "formats": [
+      "JSON",
+      "TOML",
+      "mossrail.toml"
+    ],
+    "parallel_jobs": 4,
+    "preserved_project_files": 17,
+    "result_bytes_saved": 4588,
+    "original_engine_unchanged": true,
+    "pinned_native_frames": 9
+  },
+  "limits": [
+    "Provider-free local paths and tested read/edit parity; not all tools of external studios or runtimes.",
+    "Wall time/RSS are samples; no tokenizer, external connection or device test.",
+    "Project ZIP is editable sources only. No published application, no alteration to user originals."
+  ]
+}

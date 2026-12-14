@@ -1,0 +1,8 @@
+{
+  "section": 169,
+  "valid_pose_passed": true,
+  "missing_and_duplicate_detected": true,
+  "stylized_proportions_require_explicit_override": true,
+  "ambiguous_routes_to_review": true,
+  "joint_angle_checked": 90.0
+}

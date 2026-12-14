@@ -1,0 +1,1004 @@
+{
+  "schema": "mossrail.studio-cinema/v1",
+  "shots": [
+    {
+      "id": "entrada",
+      "virtual_lens_pct": 100,
+      "first_camera": [
+        156,
+        105
+      ],
+      "last_camera": [
+        165,
+        104
+      ],
+      "exposure_pct": 95,
+      "source_time_ms": 0,
+      "storyboard_panel": 1
+    },
+    {
+      "id": "recado",
+      "virtual_lens_pct": 143,
+      "first_camera": [
+        165,
+        104
+      ],
+      "last_camera": [
+        171,
+        103
+      ],
+      "exposure_pct": 108,
+      "source_time_ms": 1000,
+      "storyboard_panel": 2
+    },
+    {
+      "id": "saida",
+      "virtual_lens_pct": 100,
+      "first_camera": [
+        171,
+        103
+      ],
+      "last_camera": [
+        194,
+        105
+      ],
+      "exposure_pct": 98,
+      "source_time_ms": 2500,
+      "storyboard_panel": 3
+    }
+  ],
+  "timeline": {
+    "shots": [
+      {
+        "id": "entrada",
+        "start_ms": 0,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "id": "recado",
+        "start_ms": 1000,
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "id": "saida",
+        "start_ms": 2500,
+        "frames": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    ],
+    "frames": [
+      {
+        "index": 0,
+        "shot": "entrada",
+        "time_ms": 0,
+        "local_ms": 0
+      },
+      {
+        "index": 1,
+        "shot": "entrada",
+        "time_ms": 125,
+        "local_ms": 125
+      },
+      {
+        "index": 2,
+        "shot": "entrada",
+        "time_ms": 250,
+        "local_ms": 250
+      },
+      {
+        "index": 3,
+        "shot": "entrada",
+        "time_ms": 375,
+        "local_ms": 375
+      },
+      {
+        "index": 4,
+        "shot": "entrada",
+        "time_ms": 500,
+        "local_ms": 500
+      },
+      {
+        "index": 5,
+        "shot": "entrada",
+        "time_ms": 625,
+        "local_ms": 625
+      },
+      {
+        "index": 6,
+        "shot": "entrada",
+        "time_ms": 750,
+        "local_ms": 750
+      },
+      {
+        "index": 7,
+        "shot": "entrada",
+        "time_ms": 875,
+        "local_ms": 875
+      },
+      {
+        "index": 8,
+        "shot": "recado",
+        "time_ms": 1000,
+        "local_ms": 0
+      },
+      {
+        "index": 9,
+        "shot": "recado",
+        "time_ms": 1125,
+        "local_ms": 125
+      },
+      {
+        "index": 10,
+        "shot": "recado",
+        "time_ms": 1250,
+        "local_ms": 250
+      },
+      {
+        "index": 11,
+        "shot": "recado",
+        "time_ms": 1375,
+        "local_ms": 375
+      },
+      {
+        "index": 12,
+        "shot": "recado",
+        "time_ms": 1500,
+        "local_ms": 500
+      },
+      {
+        "index": 13,
+        "shot": "recado",
+        "time_ms": 1625,
+        "local_ms": 625
+      },
+      {
+        "index": 14,
+        "shot": "recado",
+        "time_ms": 1750,
+        "local_ms": 750
+      },
+      {
+        "index": 15,
+        "shot": "recado",
+        "time_ms": 1875,
+        "local_ms": 875
+      },
+      {
+        "index": 16,
+        "shot": "recado",
+        "time_ms": 2000,
+        "local_ms": 1000
+      },
+      {
+        "index": 17,
+        "shot": "recado",
+        "time_ms": 2125,
+        "local_ms": 1125
+      },
+      {
+        "index": 18,
+        "shot": "recado",
+        "time_ms": 2250,
+        "local_ms": 1250
+      },
+      {
+        "index": 19,
+        "shot": "recado",
+        "time_ms": 2375,
+        "local_ms": 1375
+      },
+      {
+        "index": 20,
+        "shot": "saida",
+        "time_ms": 2500,
+        "local_ms": 0
+      },
+      {
+        "index": 21,
+        "shot": "saida",
+        "time_ms": 2625,
+        "local_ms": 125
+      },
+      {
+        "index": 22,
+        "shot": "saida",
+        "time_ms": 2750,
+        "local_ms": 250
+      },
+      {
+        "index": 23,
+        "shot": "saida",
+        "time_ms": 2875,
+        "local_ms": 375
+      },
+      {
+        "index": 24,
+        "shot": "saida",
+        "time_ms": 3000,
+        "local_ms": 500
+      },
+      {
+        "index": 25,
+        "shot": "saida",
+        "time_ms": 3125,
+        "local_ms": 625
+      },
+      {
+        "index": 26,
+        "shot": "saida",
+        "time_ms": 3250,
+        "local_ms": 750
+      },
+      {
+        "index": 27,
+        "shot": "saida",
+        "time_ms": 3375,
+        "local_ms": 875
+      },
+      {
+        "index": 28,
+        "shot": "saida",
+        "time_ms": 3500,
+        "local_ms": 1000
+      },
+      {
+        "index": 29,
+        "shot": "saida",
+        "time_ms": 3625,
+        "local_ms": 1125
+      }
+    ],
+    "duration_ms": 3750,
+    "choices": {}
+  },
+  "native_frames": [
+    {
+      "shot": "entrada",
+      "time_ms": 0,
+      "camera": {
+        "x": 156,
+        "y": 105,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 125,
+      "camera": {
+        "x": 156.755859375,
+        "y": 104.916015625,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 250,
+      "camera": {
+        "x": 157.828125,
+        "y": 104.796875,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 375,
+      "camera": {
+        "x": 159.111328125,
+        "y": 104.654296875,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 500,
+      "camera": {
+        "x": 160.5,
+        "y": 104.5,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 625,
+      "camera": {
+        "x": 161.888671875,
+        "y": 104.345703125,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 750,
+      "camera": {
+        "x": 163.171875,
+        "y": 104.203125,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "entrada",
+      "time_ms": 875,
+      "camera": {
+        "x": 164.244140625,
+        "y": 104.083984375,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1000,
+      "camera": {
+        "x": 165,
+        "y": 104,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1125,
+      "camera": {
+        "x": 165.30902777777777,
+        "y": 103.94849537037037,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1250,
+      "camera": {
+        "x": 165.72222222222223,
+        "y": 103.87962962962963,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1375,
+      "camera": {
+        "x": 166.21875,
+        "y": 103.796875,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1500,
+      "camera": {
+        "x": 166.77777777777777,
+        "y": 103.7037037037037,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1625,
+      "camera": {
+        "x": 167.37847222222223,
+        "y": 103.60358796296296,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1750,
+      "camera": {
+        "x": 168.0,
+        "y": 103.5,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 1875,
+      "camera": {
+        "x": 168.62152777777777,
+        "y": 103.39641203703702,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 2000,
+      "camera": {
+        "x": 169.22222222222223,
+        "y": 103.29629629629629,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 2125,
+      "camera": {
+        "x": 169.78125,
+        "y": 103.203125,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 2250,
+      "camera": {
+        "x": 170.27777777777777,
+        "y": 103.12037037037037,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "recado",
+      "time_ms": 2375,
+      "camera": {
+        "x": 170.69097222222223,
+        "y": 103.05150462962963,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 2500,
+      "camera": {
+        "x": 171,
+        "y": 103,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 2625,
+      "camera": {
+        "x": 172.472,
+        "y": 103.128,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 2750,
+      "camera": {
+        "x": 174.496,
+        "y": 103.304,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 2875,
+      "camera": {
+        "x": 176.93399999999997,
+        "y": 103.51599999999999,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3000,
+      "camera": {
+        "x": 179.648,
+        "y": 103.75200000000001,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3125,
+      "camera": {
+        "x": 182.5,
+        "y": 104.0,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3250,
+      "camera": {
+        "x": 185.352,
+        "y": 104.24799999999999,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3375,
+      "camera": {
+        "x": 188.066,
+        "y": 104.48400000000001,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3500,
+      "camera": {
+        "x": 190.504,
+        "y": 104.696,
+        "width": 320,
+        "height": 180
+      }
+    },
+    {
+      "shot": "saida",
+      "time_ms": 3625,
+      "camera": {
+        "x": 192.528,
+        "y": 104.87200000000001,
+        "width": 320,
+        "height": 180
+      }
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "sha256": "3f916ccf3272df66aa82b55108a961dfa739b88c55486a0344ea84cafac45c8d",
+    "bytes": 180044,
+    "sample_rate": 24000,
+    "channels": 1,
+    "pcm_samples": 90000,
+    "duration_ms": 3750,
+    "clip_count": 3,
+    "clipped_samples": 0,
+    "cues": [
+      {
+        "index": 0,
+        "amplitude_ppm": 80596
+      },
+      {
+        "index": 1,
+        "amplitude_ppm": 80596
+      },
+      {
+        "index": 2,
+        "amplitude_ppm": 80535
+      },
+      {
+        "index": 3,
+        "amplitude_ppm": 41259
+      },
+      {
+        "index": 4,
+        "amplitude_ppm": 37902
+      },
+      {
+        "index": 5,
+        "amplitude_ppm": 37902
+      },
+      {
+        "index": 6,
+        "amplitude_ppm": 37902
+      },
+      {
+        "index": 7,
+        "amplitude_ppm": 0
+      },
+      {
+        "index": 8,
+        "amplitude_ppm": 1007
+      },
+      {
+        "index": 9,
+        "amplitude_ppm": 9887
+      },
+      {
+        "index": 10,
+        "amplitude_ppm": 407623
+      },
+      {
+        "index": 11,
+        "amplitude_ppm": 431976
+      },
+      {
+        "index": 12,
+        "amplitude_ppm": 402832
+      },
+      {
+        "index": 13,
+        "amplitude_ppm": 456787
+      },
+      {
+        "index": 14,
+        "amplitude_ppm": 449462
+      },
+      {
+        "index": 15,
+        "amplitude_ppm": 322875
+      },
+      {
+        "index": 16,
+        "amplitude_ppm": 356719
+      },
+      {
+        "index": 17,
+        "amplitude_ppm": 255706
+      },
+      {
+        "index": 18,
+        "amplitude_ppm": 134735
+      },
+      {
+        "index": 19,
+        "amplitude_ppm": 671
+      },
+      {
+        "index": 20,
+        "amplitude_ppm": 71655
+      },
+      {
+        "index": 21,
+        "amplitude_ppm": 71655
+      },
+      {
+        "index": 22,
+        "amplitude_ppm": 71594
+      },
+      {
+        "index": 23,
+        "amplitude_ppm": 36682
+      },
+      {
+        "index": 24,
+        "amplitude_ppm": 33691
+      },
+      {
+        "index": 25,
+        "amplitude_ppm": 33691
+      },
+      {
+        "index": 26,
+        "amplitude_ppm": 33691
+      },
+      {
+        "index": 27,
+        "amplitude_ppm": 0
+      },
+      {
+        "index": 28,
+        "amplitude_ppm": 64331
+      },
+      {
+        "index": 29,
+        "amplitude_ppm": 64331
+      }
+    ]
+  },
+  "subtitles": {
+    "file": "subtitles.srt",
+    "cues": [
+      {
+        "from_ms": 140,
+        "to_ms": 920,
+        "text": "A chuva encobriu os degraus.",
+        "shot": "entrada"
+      },
+      {
+        "from_ms": 1140,
+        "to_ms": 2420,
+        "text": "Siga as luzes.",
+        "shot": "recado"
+      },
+      {
+        "from_ms": 2640,
+        "to_ms": 3670,
+        "text": "O portão leste está aberto.",
+        "shot": "saida"
+      }
+    ]
+  },
+  "duration_ms": 3750,
+  "viewed": {
+    "state": {
+      "gate-open": true,
+      "briefed": true
+    },
+    "events_committed": [
+      "recebeu-aviso",
+      "liberou-saida"
+    ],
+    "state_sha256": "83a8c6a609d875faf3689530fb4da7549a0483d029af133c641726375fc7c04d"
+  },
+  "skipped": {
+    "state": {
+      "gate-open": true,
+      "briefed": true
+    },
+    "events_committed": [
+      "recebeu-aviso",
+      "liberou-saida"
+    ],
+    "state_sha256": "83a8c6a609d875faf3689530fb4da7549a0483d029af133c641726375fc7c04d"
+  },
+  "skip_rendered_frames": 0,
+  "streams": {
+    "animatic": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 640,
+        "height": 360,
+        "coded_width": 640,
+        "coded_height": 360,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 22,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "8/1",
+        "avg_frame_rate": "8/1",
+        "time_base": "1/16384",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 61440,
+        "duration": "3.750000",
+        "bit_rate": "397331",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "30",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "24000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/24000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 90000,
+        "duration": "3.750000",
+        "bit_rate": "72670",
+        "nb_frames": "89",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "final": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 640,
+        "height": 360,
+        "coded_width": 640,
+        "coded_height": 360,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 22,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "8/1",
+        "avg_frame_rate": "8/1",
+        "time_base": "1/16384",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 61440,
+        "duration": "3.750000",
+        "bit_rate": "239398",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "30",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "24000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/24000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 90000,
+        "duration": "3.750000",
+        "bit_rate": "72670",
+        "nb_frames": "89",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ]
+  },
+  "storyboard_pin": "82fe26f2439b9bd748017e3b828dd67223c106b24d0a89e4ab1885928bf8d167",
+  "scope": "Local standalone cinematic uses original generated sprites; state commit is a portable demo receipt, not injected into existing game saves."
+}

@@ -1,0 +1,20 @@
+{
+  "candidate_sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+  "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+  "profile": "viajante",
+  "reviewer": "Dot — revisão visual Mossrail",
+  "observations": {
+    "forms": {"pass": true, "note": "A bolsa diagonal marca a esquerda do desenho; pernas em passos alternados preservam a direção da folha."},
+    "proportions": {"pass": true, "note": "Cabeça e ombros são proporcionais ao tronco da referência; a pose não adota a cabeça caricatural do negativo."},
+    "density": {"pass": true, "note": "A redução preserva o cachecol e a bolsa, sem transportar o excesso de costuras da folha."},
+    "materials": {"pass": true, "note": "O couro fica quente e escuro, marcado pela alça; o cachecol claro continua leitura separada."},
+    "lighting": {"pass": true, "note": "Os poucos pontos claros acompanham o volume do rosto e o alto da alça, sem fundo ou brilho solto."},
+    "contrast": {"pass": true, "note": "Rosto e cachecol destacam-se da roupa escura e favorecem a leitura sobre a rua azul-escura."},
+    "silhouette": {"pass": false, "note": "Na escala nativa a mão e a ponta da bolsa misturam-se ao corpo na lateral."},
+    "scale": {"pass": true, "note": "Os 30 px de altura compatibilizam viajante e guardião, sem alterar escala do jogo."},
+    "composition": {"pass": true, "note": "Acento claro concentrado na metade superior; fundo transparente e botas inteiras."}
+  },
+  "exceptions": {
+    "visual:silhouette": "Aceitar só neste idle: a alça diagonal separa o volume pelo interior e compensa o contorno na lateral. Nas poses de ação a mão precisa aparecer separada."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "ticks": 64,
+  "scale": 1,
+  "capture": 36,
+  "replay": {
+    "project": "posto-game",
+    "input": "posto-game/input.json",
+    "materials": {"player": "traveller"},
+    "contact_shadow": true
+  },
+  "composition": {
+    "materials": [
+      {"id": "floor", "role": "ground", "polygons": [[[0, 0],[384, 0],[384, 224],[0, 224]]]},
+      {"id": "traveller", "role": "prop", "polygons": [[[0, 0],[1, 0],[1, 1],[0, 1]]]}
+    ],
+    "lights": [
+      {"id": "inspection", "purpose": "Checar recorte de material sobre movimento do jogador",
+       "at": [104, 124], "radius": 146, "strength": 0.8, "color": 11, "materials": ["traveller"]}
+    ]
+  }
+}

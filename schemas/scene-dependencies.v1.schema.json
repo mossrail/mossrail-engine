@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:scene-dependencies:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "ok", "scene", "summary", "errors"],
+  "dependentRequired": {"nodes": ["edges"], "edges": ["nodes"]},
+  "properties": {
+    "schema": {"const": "mossrail.scene-dependencies/v1"},
+    "ok": {"type": "boolean"},
+    "scene": {"type": ["string", "null"], "maxLength": 1024},
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodes", "edges", "input_bytes", "errors", "truncated"],
+      "properties": {
+        "nodes": {"type": "integer", "minimum": 0, "maximum": 1024},
+        "edges": {"type": "integer", "minimum": 0, "maximum": 4096},
+        "input_bytes": {"type": "integer", "minimum": 0, "maximum": 134217728},
+        "errors": {"type": "integer", "minimum": 0, "maximum": 4096},
+        "truncated": {"type": "boolean"}
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "maxItems": 1024,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "bytes", "sha256", "kind"],
+        "properties": {
+          "path": {"$ref": "#/$defs/path"},
+          "bytes": {"type": "integer", "minimum": 0, "maximum": 67108864},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "kind": {"$ref": "#/$defs/kind"}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "pointer", "target", "kind"],
+        "properties": {
+          "source": {"$ref": "#/$defs/path"},
+          "pointer": {"$ref": "#/$defs/pointer"},
+          "target": {"$ref": "#/$defs/path"},
+          "kind": {"$ref": "#/$defs/kind"},
+          "resolved_from": {"$ref": "#/$defs/path"}
+        }
+      }
+    },
+    "errors": {
+      "type": "array",
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "file", "pointer", "message"],
+        "properties": {
+          "code": {"type": "string", "pattern": "^MR_(DEP|ASSET)_[A-Z_]+$"},
+          "file": {"type": ["string", "null"], "maxLength": 1024},
+          "pointer": {"$ref": "#/$defs/pointer"},
+          "message": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "path": {"type": "string", "minLength": 1, "maxLength": 1024},
+    "pointer": {"type": "string", "pattern": "^(?:/(?:[^~]|~[01])*)*$"},
+    "kind": {
+      "enum": ["scene", "studio", "rig", "sprite", "font", "interface", "prefab",
+               "workshop-world", "workshop-input", "sfx", "music", "audio-wav",
+               "image-png", "gameplay-project", "gameplay-input"]
+    }
+  }
+}

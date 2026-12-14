@@ -1,0 +1,55 @@
+[
+  {
+    "action": "transaction",
+    "edits": [
+      {
+        "op": "workspace",
+        "workspace": "2d",
+        "active": "actor"
+      }
+    ]
+  },
+  {
+    "action": "transaction",
+    "edits": [
+      {
+        "op": "pixel",
+        "doc": "actor",
+        "x": 0,
+        "y": 0,
+        "rgba": [
+          67,
+          227,
+          205,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "action": "transaction",
+    "edits": [
+      {
+        "op": "workspace",
+        "workspace": "3d",
+        "active": "scene"
+      }
+    ]
+  },
+  {
+    "action": "transaction",
+    "edits": [
+      {
+        "op": "workspace",
+        "workspace": "hybrid",
+        "active": "scene"
+      }
+    ]
+  },
+  {
+    "action": "undo"
+  },
+  {
+    "action": "redo"
+  }
+]

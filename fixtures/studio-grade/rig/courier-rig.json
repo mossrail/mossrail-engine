@@ -1,0 +1,854 @@
+{
+  "joint_spec": [
+    {
+      "id": "root",
+      "parent": null,
+      "at": [
+        0,
+        0.74,
+        0
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "head",
+      "parent": "root",
+      "at": [
+        0,
+        1.54,
+        0
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "arm-l",
+      "parent": "root",
+      "at": [
+        -0.34,
+        1.28,
+        0
+      ],
+      "limits": [
+        -155,
+        160
+      ]
+    },
+    {
+      "id": "wrist-l",
+      "parent": "arm-l",
+      "at": [
+        -0.81,
+        1.28,
+        0
+      ],
+      "limits": [
+        -90,
+        100
+      ]
+    },
+    {
+      "id": "arm-r",
+      "parent": "root",
+      "at": [
+        0.34,
+        1.28,
+        0
+      ],
+      "limits": [
+        -145,
+        140
+      ]
+    },
+    {
+      "id": "wrist-r",
+      "parent": "arm-r",
+      "at": [
+        0.81,
+        1.28,
+        0
+      ],
+      "limits": [
+        -100,
+        100
+      ]
+    },
+    {
+      "id": "leg-l",
+      "parent": "root",
+      "at": [
+        -0.15,
+        0.68,
+        0
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "leg-r",
+      "parent": "root",
+      "at": [
+        0.15,
+        0.68,
+        0
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "eye-l",
+      "parent": "head",
+      "at": [
+        -0.105,
+        1.73,
+        0.16
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    },
+    {
+      "id": "eye-r",
+      "parent": "head",
+      "at": [
+        0.105,
+        1.73,
+        0.16
+      ],
+      "limits": [
+        -30,
+        30
+      ]
+    }
+  ],
+  "part_spec": [
+    {
+      "id": "torso",
+      "layer": "body",
+      "joint": "root",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.31,
+            0.63,
+            -0.19
+          ],
+          "max": [
+            0.31,
+            1.37,
+            0.19
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.31,
+            0.63,
+            -0.19
+          ],
+          "max": [
+            0.31,
+            1.37,
+            0.19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coat",
+      "layer": "clothes",
+      "joint": "root",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.33,
+            0.57,
+            -0.205
+          ],
+          "max": [
+            0.33,
+            1.31,
+            0.205
+          ]
+        },
+        {
+          "min": [
+            -0.25,
+            0.56,
+            0.18
+          ],
+          "max": [
+            0.25,
+            0.68,
+            0.226
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.32,
+            0.57,
+            -0.2
+          ],
+          "max": [
+            0.32,
+            1.29,
+            0.205
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "layer": "clothes",
+      "joint": "head",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.212,
+            1.381,
+            -0.167
+          ],
+          "max": [
+            0.212,
+            1.494,
+            0.184
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.212,
+            1.381,
+            -0.167
+          ],
+          "max": [
+            0.212,
+            1.494,
+            0.184
+          ]
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "layer": "face",
+      "joint": "head",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.189,
+            1.475,
+            -0.153
+          ],
+          "max": [
+            0.189,
+            1.88,
+            0.157
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.189,
+            1.475,
+            -0.153
+          ],
+          "max": [
+            0.189,
+            1.88,
+            0.157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mouth",
+      "layer": "face",
+      "joint": "head",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.071,
+            1.55,
+            0.15
+          ],
+          "max": [
+            0.071,
+            1.594,
+            0.177
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.071,
+            1.55,
+            0.15
+          ],
+          "max": [
+            0.071,
+            1.594,
+            0.177
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eye-l",
+      "layer": "eyes",
+      "joint": "eye-l",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.137,
+            1.675,
+            0.154
+          ],
+          "max": [
+            -0.066,
+            1.737,
+            0.18
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.137,
+            1.675,
+            0.154
+          ],
+          "max": [
+            -0.066,
+            1.737,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eye-r",
+      "layer": "eyes",
+      "joint": "eye-r",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            0.066,
+            1.675,
+            0.154
+          ],
+          "max": [
+            0.137,
+            1.737,
+            0.18
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            0.066,
+            1.675,
+            0.154
+          ],
+          "max": [
+            0.137,
+            1.737,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hair-cap",
+      "layer": "hair",
+      "joint": "head",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.216,
+            1.833,
+            -0.178
+          ],
+          "max": [
+            0.216,
+            1.958,
+            0.182
+          ]
+        },
+        {
+          "min": [
+            -0.21,
+            1.71,
+            -0.175
+          ],
+          "max": [
+            -0.13,
+            1.884,
+            0.104
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.207,
+            1.833,
+            -0.169
+          ],
+          "max": [
+            0.208,
+            1.949,
+            0.177
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hair-hood",
+      "layer": "clothes",
+      "joint": "head",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.227,
+            1.808,
+            -0.18
+          ],
+          "max": [
+            0.227,
+            1.98,
+            0.188
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.227,
+            1.808,
+            -0.18
+          ],
+          "max": [
+            0.227,
+            1.98,
+            0.188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arm-l",
+      "layer": "body",
+      "joint": "arm-l",
+      "blend": {
+        "joint": "wrist-l",
+        "axis": "x",
+        "from": -0.5,
+        "to": -0.79
+      },
+      "near": [
+        {
+          "min": [
+            -0.84,
+            1.2,
+            -0.1
+          ],
+          "max": [
+            -0.35,
+            1.36,
+            0.1
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.84,
+            1.2,
+            -0.1
+          ],
+          "max": [
+            -0.35,
+            1.36,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arm-r",
+      "layer": "body",
+      "joint": "arm-r",
+      "blend": {
+        "joint": "wrist-r",
+        "axis": "x",
+        "from": 0.5,
+        "to": 0.79
+      },
+      "near": [
+        {
+          "min": [
+            0.35,
+            1.2,
+            -0.1
+          ],
+          "max": [
+            0.84,
+            1.36,
+            0.1
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            0.35,
+            1.2,
+            -0.1
+          ],
+          "max": [
+            0.84,
+            1.36,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glove-r",
+      "layer": "accessory",
+      "joint": "wrist-r",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            0.82,
+            1.2,
+            -0.105
+          ],
+          "max": [
+            0.94,
+            1.36,
+            0.105
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            0.82,
+            1.2,
+            -0.105
+          ],
+          "max": [
+            0.94,
+            1.36,
+            0.105
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg-l",
+      "layer": "body",
+      "joint": "leg-l",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            -0.25,
+            0.11,
+            -0.13
+          ],
+          "max": [
+            -0.05,
+            0.68,
+            0.13
+          ]
+        },
+        {
+          "min": [
+            -0.257,
+            0.01,
+            -0.135
+          ],
+          "max": [
+            -0.05,
+            0.13,
+            0.198
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            -0.249,
+            0.02,
+            -0.13
+          ],
+          "max": [
+            -0.052,
+            0.67,
+            0.177
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg-r",
+      "layer": "body",
+      "joint": "leg-r",
+      "blend": null,
+      "near": [
+        {
+          "min": [
+            0.05,
+            0.11,
+            -0.13
+          ],
+          "max": [
+            0.25,
+            0.68,
+            0.13
+          ]
+        },
+        {
+          "min": [
+            0.05,
+            0.01,
+            -0.135
+          ],
+          "max": [
+            0.257,
+            0.13,
+            0.198
+          ]
+        }
+      ],
+      "low": [
+        {
+          "min": [
+            0.052,
+            0.02,
+            -0.13
+          ],
+          "max": [
+            0.249,
+            0.67,
+            0.177
+          ]
+        }
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "id": "bind",
+      "time": 0,
+      "angles": {},
+      "expression": {}
+    },
+    {
+      "id": "reach",
+      "time": 0.8,
+      "angles": {
+        "arm-l": -110,
+        "arm-r": 60,
+        "wrist-r": 24,
+        "head": 13
+      },
+      "expression": {
+        "smile": 800000
+      }
+    },
+    {
+      "id": "crossed",
+      "time": 1.6,
+      "angles": {
+        "arm-l": 145,
+        "arm-r": -105,
+        "head": -20
+      },
+      "expression": {
+        "worried": 650000
+      }
+    }
+  ],
+  "expressions": {
+    "smile": {
+      "lip-up": 900000
+    },
+    "worried": {
+      "lip-down": 800000
+    }
+  },
+  "corrective": [
+    {
+      "morph": "coat-correct",
+      "joint": "arm-l",
+      "start_deg": 80,
+      "end_deg": 140
+    }
+  ],
+  "attachments": [
+    {
+      "id": "socket-eye-l",
+      "category": "eyes",
+      "joint": "eye-l",
+      "offset": [
+        0,
+        0,
+        0.019
+      ]
+    },
+    {
+      "id": "socket-eye-r",
+      "category": "eyes",
+      "joint": "eye-r",
+      "offset": [
+        0,
+        0,
+        0.019
+      ]
+    },
+    {
+      "id": "hair-cap",
+      "category": "hair",
+      "joint": "head",
+      "offset": [
+        0,
+        0.38,
+        0
+      ],
+      "variant": "cap"
+    },
+    {
+      "id": "hair-hood",
+      "category": "hair",
+      "joint": "head",
+      "offset": [
+        0,
+        0.39,
+        -0.01
+      ],
+      "variant": "hood"
+    },
+    {
+      "id": "scarf-clothes",
+      "category": "clothes",
+      "joint": "head",
+      "offset": [
+        0,
+        -0.1,
+        0.12
+      ]
+    },
+    {
+      "id": "socket-glove",
+      "category": "accessory",
+      "joint": "wrist-r",
+      "offset": [
+        0.08,
+        0,
+        0.006
+      ]
+    }
+  ],
+  "variants": {
+    "hair": "cap"
+  },
+  "variant_parts": {
+    "hair-cap": "cap",
+    "hair-hood": "hood"
+  },
+  "morphs": {
+    "lip-up": {
+      "part": "mouth",
+      "delta": [
+        0,
+        0.034,
+        0.015
+      ],
+      "threshold_y": 1.58,
+      "axis_side": "above"
+    },
+    "lip-down": {
+      "part": "mouth",
+      "delta": [
+        0,
+        -0.02,
+        0.012
+      ],
+      "threshold_y": 1.57,
+      "axis_side": "below"
+    },
+    "coat-correct": {
+      "part": "coat",
+      "delta": [
+        0,
+        0,
+        0.052
+      ],
+      "threshold_y": 0.6,
+      "axis_side": "above"
+    }
+  },
+  "collision_pairs": [
+    [
+      "arm-l",
+      "torso"
+    ],
+    [
+      "arm-l",
+      "head"
+    ],
+    [
+      "arm-r",
+      "torso"
+    ]
+  ],
+  "retarget_scale": 1.15,
+  "retarget_joint_offsets": {
+    "head": [
+      0,
+      0.12,
+      0
+    ],
+    "wrist-r": [
+      0.09,
+      0,
+      0
+    ],
+    "wrist-l": [
+      -0.09,
+      0,
+      0
+    ]
+  }
+}

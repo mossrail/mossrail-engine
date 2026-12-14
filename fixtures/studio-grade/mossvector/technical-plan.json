@@ -1,0 +1,14 @@
+{
+  "size":[120,90],
+  "draws":[
+    {"id":"winding","d":"M 8 8 L 48 8 L 48 46 L 8 46 Z M 16 16 L 16 32 L 33 32 L 33 16 Z","winding":"nonzero","fill":{"from":[8,8],"to":[48,46],"a":"#30c9ac","b":"#6587df"},"stroke":"#dcf1f8","stroke_width":1},
+    {"id":"overlap","d":"M 40 20 L 72 20 L 72 42 L 40 42 Z","winding":"evenodd","fill":"#ed825799","stroke":null,"stroke_width":0},
+    {"id":"bow","d":"M 80 12 L 100 32 L 80 32 L 100 12 Z","winding":"evenodd","fill":"#3fd8ae","stroke":null,"stroke_width":0},
+    {"id":"curve","d":"M 14 72 C 38 48 77 48 105 72","winding":"evenodd","fill":null,"stroke":"#ed8257","stroke_width":1.5}
+  ],
+  "geometry":[
+    {"id":"cross","kind":"intersect","a":"winding","b":"overlap","distance":null,"color":"#f4cf62"},
+    {"id":"offset","kind":"offset","a":"overlap","b":null,"distance":1.25,"color":null}
+  ],
+  "text":[{"path":"curve","color":"#e8f0f7","size":10,"offset":9,"text":"GRID 2D"}]
+}

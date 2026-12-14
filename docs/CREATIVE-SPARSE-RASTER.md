@@ -1,0 +1,7 @@
+# Canvas esparso e pilha raster
+
+`python tools/mossrail_creative_raster.py --document fixtures/studio-grade/raster-layers/analytic-16.json --edit fixtures/studio-grade/raster-layers/edit.json --zip > raster.zip` aplica um lote declarativo e exporta o documento em camadas, prévia sRGB e recibo. Para telas de até 128×128 o ZIP contém também uma cópia achatada compatível com o editor MossCanvas. Abra o documento em camadas pela CLI para manter a profundidade e a estrutura. `--with-reference` inclui camadas de referência somente na prévia; as fontes não são removidas do documento.
+
+O raster usa tiles 16×16 alocados sob demanda, tuplas imutáveis compartilhadas entre snapshots e cópia somente do tile modificado. A composição armazena RGBA reta em linear; usa fatores Porter–Duff com composição premultiplicada intermediária. Aceita 8 e 16 bits quantizados por canal ou float32 linear entre 0 e 1, paleta indexada com índice 0 transparente, grupos isolados, máscaras por tile, clipping local, trava de alfa, grade de ajustes linear e referências somente leitura. O cache das duas modalidades (com/sem referência) é invalidado só no tile tocado.
+
+`python tests/acceptance_creative_raster.py` valida fórmulas, índices, máscaras, ajustes, travas e round-trip com 8, 16 e 32 bits. A edição recompõe um tile e reaproveita dois. PNG e MossCanvas exportados são prévias sRGB 8-bit; profundidade original e camadas persistem no documento JSON. Esta versão não cobre HDR, gestão ICC ou mistura colorimétrica em gamut amplo.

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "profiles": {
+    "clareira-backdrop": {
+      "frame": [480, 270], "scales": [1], "alpha": "opaque",
+      "max_colors": 128, "origins": ["user-supplied"]
+    },
+    "clareira-character-sheet": {
+      "frame": [168, 128], "scales": [1], "frames": 4, "alpha": "sprite",
+      "max_colors": 6000, "origins": ["user-supplied"],
+      "pose": {"min_alpha": 128, "safe_margin": 16, "min_support_pixels": 600, "max_baseline_error": 0}
+    }
+  },
+  "assets": [
+    {
+      "path": "demos/scene-visual/clareira.json",
+      "sprite": "Fundo original",
+      "profile": "clareira-backdrop",
+      "provenance": {
+        "origin": "user-supplied",
+        "source": "PNGs originais do Trinca de Barro trazidos da prévia local autorizada (SCENE-VISUAL.md).",
+        "sha256": "9b21d9c96678a37142353ecc33e46d902271b73c269c5b6529fca7b068f288ed"
+      }
+    },
+    {
+      "path": "demos/scene-visual/clareira.json",
+      "sprite": "Onça",
+      "profile": "clareira-character-sheet",
+      "provenance": {
+        "origin": "user-supplied",
+        "source": "PNGs originais do Trinca de Barro trazidos da prévia local autorizada (SCENE-VISUAL.md).",
+        "sha256": "c8f2240ef9588b2ec19049d2f7dc258c797467fa3e6135ee5083e538ce4664f1"
+      }
+    },
+    {
+      "path": "demos/scene-visual/clareira.json",
+      "sprite": "Batedora",
+      "profile": "clareira-character-sheet",
+      "provenance": {
+        "origin": "user-supplied",
+        "source": "PNGs originais do Trinca de Barro trazidos da prévia local autorizada (SCENE-VISUAL.md).",
+        "sha256": "7f917f99e1f8362eae408226b916b264d18170822ad83f4862df4057a3324dbf"
+      }
+    }
+  ]
+}

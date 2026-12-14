@@ -1,0 +1,7 @@
+{
+  "decay": 0.28,
+  "freq_end": 880,
+  "freq_start": 440,
+  "gain": 0.36,
+  "wave": "triangle"
+}

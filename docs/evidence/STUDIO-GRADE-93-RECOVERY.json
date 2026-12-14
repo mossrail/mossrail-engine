@@ -1,0 +1,6011 @@
+{
+  "schema": "mossrail.studio-world-story/v1",
+  "history": {
+    "water-gate": {
+      "history": "Sluice crews raised the bronze gate after the third flood.",
+      "module": "bridge",
+      "condition": "Verdigris below the historic waterline.",
+      "clue": "Old survey mark on the entrance pier."
+    },
+    "wet-bridge": {
+      "history": "The crews replaced only the middle planks.",
+      "module": "bridge",
+      "condition": "Patchwork timber over wet stones.",
+      "clue": "New bolts interrupt the original row."
+    },
+    "moss-bank": {
+      "history": "The bank was terraced before the settlement moved uphill.",
+      "module": "canopy",
+      "condition": "Moss grows where shade keeps water.",
+      "clue": "Old terrace edge survives by the rail."
+    },
+    "mill-lane": {
+      "history": "The empty mill supplied boards to the crossing.",
+      "module": "roof",
+      "condition": "Rain darkens the lower facade.",
+      "clue": "Shutter heights align with the bridge planks."
+    },
+    "upper-stairs": {
+      "history": "An abandoned footpath links the terrace and lane.",
+      "module": "ramp",
+      "condition": "Foot traffic wore the center of each tread.",
+      "clue": "Two earlier stair landings remain."
+    },
+    "roof-row": {
+      "history": "Ridge housing replaced the flooded lower quarter.",
+      "module": "roof",
+      "condition": "Dry wind strips exposed roof edges.",
+      "clue": "Reused bronze fasteners from the old gate."
+    },
+    "ridge-lookout": {
+      "history": "The lantern mast became a weather station.",
+      "module": "roof",
+      "condition": "Grit collects on the leeward curb.",
+      "clue": "Its lens still points toward the sluice."
+    },
+    "east-passage": {
+      "history": "The upper gate marked the edge of pumping jurisdiction.",
+      "module": "door",
+      "condition": "Runoff exposes structural stones.",
+      "clue": "The crest matches the survey mark."
+    }
+  },
+  "ecology": {
+    "schema": "mossrail.studio-world-ecology/v1",
+    "ok": true,
+    "seed": 35,
+    "ticks": [
+      0,
+      12,
+      24,
+      48,
+      72,
+      96,
+      120
+    ],
+    "placements": [
+      {
+        "cell": "east-passage",
+        "biome": "ridge",
+        "prop": "ramp",
+        "reason": {
+          "cell_elevation": 850,
+          "cell_moisture": 200,
+          "matched_elevation": [
+            511,
+            1000
+          ],
+          "matched_moisture": [
+            0,
+            400
+          ],
+          "roll": 1,
+          "total_weight": 5,
+          "selection_span": [
+            0,
+            2
+          ],
+          "eligible": [
+            {
+              "id": "ramp",
+              "weight": 2
+            },
+            {
+              "id": "roof",
+              "weight": 3
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 246,
+            "raw": 246,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 44,
+            "weather": "rain"
+          },
+          {
+            "tick": 12,
+            "style_wear": 246,
+            "raw": 246,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 44,
+            "weather": "rain"
+          },
+          {
+            "tick": 24,
+            "style_wear": 246,
+            "raw": 246,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 44,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 180,
+            "raw": 180,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 44,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 246,
+            "raw": 246,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 44,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 246,
+            "raw": 246,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 44,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 180,
+            "raw": 180,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 44,
+            "weather": "overcast"
+          }
+        ]
+      },
+      {
+        "cell": "mill-lane",
+        "biome": "grove",
+        "prop": "rail",
+        "reason": {
+          "cell_elevation": 340,
+          "cell_moisture": 680,
+          "matched_elevation": [
+            221,
+            510
+          ],
+          "matched_moisture": [
+            510,
+            800
+          ],
+          "roll": 4,
+          "total_weight": 5,
+          "selection_span": [
+            3,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "canopy",
+              "weight": 3
+            },
+            {
+              "id": "rail",
+              "weight": 2
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 318,
+            "raw": 318,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 149,
+            "weather": "overcast"
+          },
+          {
+            "tick": 12,
+            "style_wear": 318,
+            "raw": 318,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 149,
+            "weather": "overcast"
+          },
+          {
+            "tick": 24,
+            "style_wear": 484,
+            "raw": 484,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 149,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 318,
+            "raw": 318,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 149,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 484,
+            "raw": 484,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 149,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 484,
+            "raw": 484,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 149,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 484,
+            "raw": 484,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 149,
+            "weather": "rain"
+          }
+        ]
+      },
+      {
+        "cell": "moss-bank",
+        "biome": "grove",
+        "prop": "rail",
+        "reason": {
+          "cell_elevation": 290,
+          "cell_moisture": 740,
+          "matched_elevation": [
+            221,
+            510
+          ],
+          "matched_moisture": [
+            510,
+            800
+          ],
+          "roll": 3,
+          "total_weight": 5,
+          "selection_span": [
+            3,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "canopy",
+              "weight": 3
+            },
+            {
+              "id": "rail",
+              "weight": 2
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 331,
+            "raw": 331,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 162,
+            "weather": "overcast"
+          },
+          {
+            "tick": 12,
+            "style_wear": 331,
+            "raw": 331,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 162,
+            "weather": "overcast"
+          },
+          {
+            "tick": 24,
+            "style_wear": 497,
+            "raw": 497,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 162,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 331,
+            "raw": 331,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 162,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 497,
+            "raw": 497,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 162,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 497,
+            "raw": 497,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 162,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 497,
+            "raw": 497,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 162,
+            "weather": "rain"
+          }
+        ]
+      },
+      {
+        "cell": "ridge-lookout",
+        "biome": "ridge",
+        "prop": "roof",
+        "reason": {
+          "cell_elevation": 790,
+          "cell_moisture": 220,
+          "matched_elevation": [
+            511,
+            1000
+          ],
+          "matched_moisture": [
+            0,
+            400
+          ],
+          "roll": 3,
+          "total_weight": 5,
+          "selection_span": [
+            2,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "ramp",
+              "weight": 2
+            },
+            {
+              "id": "roof",
+              "weight": 3
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 250,
+            "raw": 250,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 48,
+            "weather": "rain"
+          },
+          {
+            "tick": 12,
+            "style_wear": 250,
+            "raw": 250,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 48,
+            "weather": "rain"
+          },
+          {
+            "tick": 24,
+            "style_wear": 250,
+            "raw": 250,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 48,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 184,
+            "raw": 184,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 48,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 250,
+            "raw": 250,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 48,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 250,
+            "raw": 250,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 48,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 184,
+            "raw": 184,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 48,
+            "weather": "overcast"
+          }
+        ]
+      },
+      {
+        "cell": "roof-row",
+        "biome": "ridge",
+        "prop": "roof",
+        "reason": {
+          "cell_elevation": 670,
+          "cell_moisture": 310,
+          "matched_elevation": [
+            511,
+            1000
+          ],
+          "matched_moisture": [
+            0,
+            400
+          ],
+          "roll": 3,
+          "total_weight": 5,
+          "selection_span": [
+            2,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "ramp",
+              "weight": 2
+            },
+            {
+              "id": "roof",
+              "weight": 3
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 270,
+            "raw": 270,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 68,
+            "weather": "rain"
+          },
+          {
+            "tick": 12,
+            "style_wear": 270,
+            "raw": 270,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 68,
+            "weather": "rain"
+          },
+          {
+            "tick": 24,
+            "style_wear": 270,
+            "raw": 270,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 68,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 204,
+            "raw": 204,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 68,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 270,
+            "raw": 270,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 68,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 270,
+            "raw": 270,
+            "base": 115,
+            "rain_term": 87,
+            "moisture_term": 68,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 204,
+            "raw": 204,
+            "base": 115,
+            "rain_term": 21,
+            "moisture_term": 68,
+            "weather": "overcast"
+          }
+        ]
+      },
+      {
+        "cell": "upper-stairs",
+        "biome": "grove",
+        "prop": "rail",
+        "reason": {
+          "cell_elevation": 410,
+          "cell_moisture": 540,
+          "matched_elevation": [
+            221,
+            510
+          ],
+          "matched_moisture": [
+            510,
+            800
+          ],
+          "roll": 3,
+          "total_weight": 5,
+          "selection_span": [
+            3,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "canopy",
+              "weight": 3
+            },
+            {
+              "id": "rail",
+              "weight": 2
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 287,
+            "raw": 287,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 118,
+            "weather": "overcast"
+          },
+          {
+            "tick": 12,
+            "style_wear": 287,
+            "raw": 287,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 118,
+            "weather": "overcast"
+          },
+          {
+            "tick": 24,
+            "style_wear": 453,
+            "raw": 453,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 118,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 287,
+            "raw": 287,
+            "base": 115,
+            "rain_term": 54,
+            "moisture_term": 118,
+            "weather": "overcast"
+          },
+          {
+            "tick": 72,
+            "style_wear": 453,
+            "raw": 453,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 118,
+            "weather": "rain"
+          },
+          {
+            "tick": 96,
+            "style_wear": 453,
+            "raw": 453,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 118,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 453,
+            "raw": 453,
+            "base": 115,
+            "rain_term": 220,
+            "moisture_term": 118,
+            "weather": "rain"
+          }
+        ]
+      },
+      {
+        "cell": "water-gate",
+        "biome": "floodplain",
+        "prop": "bridge",
+        "reason": {
+          "cell_elevation": 120,
+          "cell_moisture": 960,
+          "matched_elevation": [
+            0,
+            220
+          ],
+          "matched_moisture": [
+            700,
+            1000
+          ],
+          "roll": 0,
+          "total_weight": 5,
+          "selection_span": [
+            0,
+            3
+          ],
+          "eligible": [
+            {
+              "id": "bridge",
+              "weight": 3
+            },
+            {
+              "id": "curb",
+              "weight": 2
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 403,
+            "raw": 403,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 211,
+            "weather": "overcast"
+          },
+          {
+            "tick": 12,
+            "style_wear": 403,
+            "raw": 403,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 211,
+            "weather": "overcast"
+          },
+          {
+            "tick": 24,
+            "style_wear": 634,
+            "raw": 634,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 211,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 634,
+            "raw": 634,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 211,
+            "weather": "rain"
+          },
+          {
+            "tick": 72,
+            "style_wear": 403,
+            "raw": 403,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 211,
+            "weather": "overcast"
+          },
+          {
+            "tick": 96,
+            "style_wear": 634,
+            "raw": 634,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 211,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 634,
+            "raw": 634,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 211,
+            "weather": "rain"
+          }
+        ]
+      },
+      {
+        "cell": "wet-bridge",
+        "biome": "floodplain",
+        "prop": "curb",
+        "reason": {
+          "cell_elevation": 170,
+          "cell_moisture": 830,
+          "matched_elevation": [
+            0,
+            220
+          ],
+          "matched_moisture": [
+            700,
+            1000
+          ],
+          "roll": 3,
+          "total_weight": 5,
+          "selection_span": [
+            3,
+            5
+          ],
+          "eligible": [
+            {
+              "id": "bridge",
+              "weight": 3
+            },
+            {
+              "id": "curb",
+              "weight": 2
+            }
+          ]
+        },
+        "wear": [
+          {
+            "tick": 0,
+            "style_wear": 374,
+            "raw": 374,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 182,
+            "weather": "overcast"
+          },
+          {
+            "tick": 12,
+            "style_wear": 374,
+            "raw": 374,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 182,
+            "weather": "overcast"
+          },
+          {
+            "tick": 24,
+            "style_wear": 605,
+            "raw": 605,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 182,
+            "weather": "rain"
+          },
+          {
+            "tick": 48,
+            "style_wear": 605,
+            "raw": 605,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 182,
+            "weather": "rain"
+          },
+          {
+            "tick": 72,
+            "style_wear": 374,
+            "raw": 374,
+            "base": 115,
+            "rain_term": 77,
+            "moisture_term": 182,
+            "weather": "overcast"
+          },
+          {
+            "tick": 96,
+            "style_wear": 605,
+            "raw": 605,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 182,
+            "weather": "rain"
+          },
+          {
+            "tick": 120,
+            "style_wear": 605,
+            "raw": 605,
+            "base": 115,
+            "rain_term": 308,
+            "moisture_term": 182,
+            "weather": "rain"
+          }
+        ]
+      }
+    ],
+    "unmatched_cells": [],
+    "climates": {
+      "floodplain": [
+        {
+          "tick": 0,
+          "epoch": 0,
+          "weather": "overcast",
+          "rain": 220,
+          "fog": 100,
+          "reason": {
+            "roll": 0,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 12,
+          "epoch": 0,
+          "weather": "overcast",
+          "rain": 220,
+          "fog": 100,
+          "reason": {
+            "roll": 0,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 24,
+          "epoch": 1,
+          "weather": "rain",
+          "rain": 880,
+          "fog": 250,
+          "reason": {
+            "roll": 4,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 48,
+          "epoch": 2,
+          "weather": "rain",
+          "rain": 880,
+          "fog": 250,
+          "reason": {
+            "roll": 4,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 72,
+          "epoch": 3,
+          "weather": "overcast",
+          "rain": 220,
+          "fog": 100,
+          "reason": {
+            "roll": 1,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 96,
+          "epoch": 4,
+          "weather": "rain",
+          "rain": 880,
+          "fog": 250,
+          "reason": {
+            "roll": 2,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 120,
+          "epoch": 5,
+          "weather": "rain",
+          "rain": 880,
+          "fog": 250,
+          "reason": {
+            "roll": 2,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        }
+      ],
+      "grove": [
+        {
+          "tick": 0,
+          "epoch": 0,
+          "weather": "overcast",
+          "rain": 157,
+          "fog": 100,
+          "reason": {
+            "roll": 0,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 12,
+          "epoch": 0,
+          "weather": "overcast",
+          "rain": 157,
+          "fog": 100,
+          "reason": {
+            "roll": 0,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 24,
+          "epoch": 1,
+          "weather": "rain",
+          "rain": 630,
+          "fog": 250,
+          "reason": {
+            "roll": 2,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 48,
+          "epoch": 2,
+          "weather": "overcast",
+          "rain": 157,
+          "fog": 100,
+          "reason": {
+            "roll": 1,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 72,
+          "epoch": 3,
+          "weather": "rain",
+          "rain": 630,
+          "fog": 250,
+          "reason": {
+            "roll": 3,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 96,
+          "epoch": 4,
+          "weather": "rain",
+          "rain": 630,
+          "fog": 250,
+          "reason": {
+            "roll": 3,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 120,
+          "epoch": 5,
+          "weather": "rain",
+          "rain": 630,
+          "fog": 250,
+          "reason": {
+            "roll": 4,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        }
+      ],
+      "ridge": [
+        {
+          "tick": 0,
+          "epoch": 0,
+          "weather": "rain",
+          "rain": 250,
+          "fog": 250,
+          "reason": {
+            "roll": 3,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 12,
+          "epoch": 0,
+          "weather": "rain",
+          "rain": 250,
+          "fog": 250,
+          "reason": {
+            "roll": 3,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 24,
+          "epoch": 1,
+          "weather": "rain",
+          "rain": 250,
+          "fog": 250,
+          "reason": {
+            "roll": 2,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 48,
+          "epoch": 2,
+          "weather": "overcast",
+          "rain": 62,
+          "fog": 100,
+          "reason": {
+            "roll": 1,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 72,
+          "epoch": 3,
+          "weather": "rain",
+          "rain": 250,
+          "fog": 250,
+          "reason": {
+            "roll": 3,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 96,
+          "epoch": 4,
+          "weather": "rain",
+          "rain": 250,
+          "fog": 250,
+          "reason": {
+            "roll": 2,
+            "total_weight": 5,
+            "selection_span": [
+              2,
+              5
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        },
+        {
+          "tick": 120,
+          "epoch": 5,
+          "weather": "overcast",
+          "rain": 62,
+          "fog": 100,
+          "reason": {
+            "roll": 1,
+            "total_weight": 5,
+            "selection_span": [
+              0,
+              2
+            ],
+            "eligible": [
+              {
+                "id": "overcast",
+                "weight": 2
+              },
+              {
+                "id": "rain",
+                "weight": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "npcs": [
+      {
+        "id": "sluice-keeper",
+        "period": 48,
+        "schedule": [
+          {
+            "start": 0,
+            "end": 12,
+            "cell": "water-gate",
+            "activity": "read-waterline",
+            "biome": "floodplain"
+          },
+          {
+            "start": 12,
+            "end": 32,
+            "cell": "moss-bank",
+            "activity": "inspect-drains",
+            "biome": "grove"
+          },
+          {
+            "start": 32,
+            "end": 48,
+            "cell": "ridge-lookout",
+            "activity": "record-weather",
+            "biome": "ridge"
+          }
+        ],
+        "observations": [
+          {
+            "tick": 0,
+            "phase": 0,
+            "schedule_index": 0,
+            "cell": "water-gate",
+            "activity": "read-waterline",
+            "biome": "floodplain"
+          },
+          {
+            "tick": 12,
+            "phase": 12,
+            "schedule_index": 1,
+            "cell": "moss-bank",
+            "activity": "inspect-drains",
+            "biome": "grove"
+          },
+          {
+            "tick": 24,
+            "phase": 24,
+            "schedule_index": 1,
+            "cell": "moss-bank",
+            "activity": "inspect-drains",
+            "biome": "grove"
+          },
+          {
+            "tick": 48,
+            "phase": 0,
+            "schedule_index": 0,
+            "cell": "water-gate",
+            "activity": "read-waterline",
+            "biome": "floodplain"
+          },
+          {
+            "tick": 72,
+            "phase": 24,
+            "schedule_index": 1,
+            "cell": "moss-bank",
+            "activity": "inspect-drains",
+            "biome": "grove"
+          },
+          {
+            "tick": 96,
+            "phase": 0,
+            "schedule_index": 0,
+            "cell": "water-gate",
+            "activity": "read-waterline",
+            "biome": "floodplain"
+          },
+          {
+            "tick": 120,
+            "phase": 24,
+            "schedule_index": 1,
+            "cell": "moss-bank",
+            "activity": "inspect-drains",
+            "biome": "grove"
+          }
+        ],
+        "transition_count": 7,
+        "transition_witnesses": [
+          {
+            "tick": 12,
+            "from_cell": "water-gate",
+            "to_cell": "moss-bank",
+            "from_activity": "read-waterline",
+            "to_activity": "inspect-drains"
+          },
+          {
+            "tick": 32,
+            "from_cell": "moss-bank",
+            "to_cell": "ridge-lookout",
+            "from_activity": "inspect-drains",
+            "to_activity": "record-weather"
+          },
+          {
+            "tick": 48,
+            "from_cell": "ridge-lookout",
+            "to_cell": "water-gate",
+            "from_activity": "record-weather",
+            "to_activity": "read-waterline"
+          },
+          {
+            "tick": 60,
+            "from_cell": "water-gate",
+            "to_cell": "moss-bank",
+            "from_activity": "read-waterline",
+            "to_activity": "inspect-drains"
+          },
+          {
+            "tick": 80,
+            "from_cell": "moss-bank",
+            "to_cell": "ridge-lookout",
+            "from_activity": "inspect-drains",
+            "to_activity": "record-weather"
+          },
+          {
+            "tick": 96,
+            "from_cell": "ridge-lookout",
+            "to_cell": "water-gate",
+            "from_activity": "record-weather",
+            "to_activity": "read-waterline"
+          },
+          {
+            "tick": 108,
+            "from_cell": "water-gate",
+            "to_cell": "moss-bank",
+            "from_activity": "read-waterline",
+            "to_activity": "inspect-drains"
+          }
+        ]
+      }
+    ],
+    "scope": "declarative placement/weather/wear/schedule, not native simulation or physical climate"
+  },
+  "tour": {
+    "schema": "mossrail.studio-world-tour/v1",
+    "world_sha256": "798ba54170020815400e760fcb597d42b8b0333fff5b9fe92b6da0370eb29647",
+    "frames": [
+      {
+        "tick": 0,
+        "x": 0,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 1,
+        "x": 1,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 2,
+        "x": 2,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 3,
+        "x": 3,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 4,
+        "x": 4,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 5,
+        "x": 5,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 6,
+        "x": 6,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 7,
+        "x": 7,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 8,
+        "x": 8,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 9,
+        "x": 9,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 10,
+        "x": 10,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 11,
+        "x": 11,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 12,
+        "x": 12,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 13,
+        "x": 13,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 14,
+        "x": 14,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 15,
+        "x": 15,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 16,
+        "x": 16,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [
+          "moss-bank"
+        ],
+        "unloaded": [
+          "water-gate"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 17,
+        "x": 17,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 18,
+        "x": 18,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 19,
+        "x": 19,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 20,
+        "x": 20,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 21,
+        "x": 21,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 22,
+        "x": 22,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 23,
+        "x": 23,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 24,
+        "x": 24,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 25,
+        "x": 25,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 26,
+        "x": 26,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 27,
+        "x": 27,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 28,
+        "x": 28,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 29,
+        "x": 29,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 30,
+        "x": 30,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 31,
+        "x": 31,
+        "chunk": "wet-bridge",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 32,
+        "x": 32,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [
+          "mill-lane"
+        ],
+        "unloaded": [
+          "wet-bridge"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 33,
+        "x": 33,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 34,
+        "x": 34,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 35,
+        "x": 35,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 36,
+        "x": 36,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 37,
+        "x": 37,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 38,
+        "x": 38,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 39,
+        "x": 39,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 40,
+        "x": 40,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 41,
+        "x": 41,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 42,
+        "x": 42,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 43,
+        "x": 43,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 44,
+        "x": 44,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 45,
+        "x": 45,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 46,
+        "x": 46,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 47,
+        "x": 47,
+        "chunk": "moss-bank",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 48,
+        "x": 48,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [
+          "upper-stairs"
+        ],
+        "unloaded": [
+          "moss-bank"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 49,
+        "x": 49,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 50,
+        "x": 50,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 51,
+        "x": 51,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 52,
+        "x": 52,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 53,
+        "x": 53,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 54,
+        "x": 54,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 55,
+        "x": 55,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 56,
+        "x": 56,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 57,
+        "x": 57,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 58,
+        "x": 58,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 59,
+        "x": 59,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 60,
+        "x": 60,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 61,
+        "x": 61,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 62,
+        "x": 62,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 63,
+        "x": 63,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 64,
+        "x": 64,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [
+          "roof-row"
+        ],
+        "unloaded": [
+          "mill-lane"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 65,
+        "x": 65,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 66,
+        "x": 66,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 67,
+        "x": 67,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 68,
+        "x": 68,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 69,
+        "x": 69,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 70,
+        "x": 70,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 71,
+        "x": 71,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 72,
+        "x": 72,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 73,
+        "x": 73,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 74,
+        "x": 74,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 75,
+        "x": 75,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 76,
+        "x": 76,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 77,
+        "x": 77,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 78,
+        "x": 78,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 79,
+        "x": 79,
+        "chunk": "upper-stairs",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 80,
+        "x": 80,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [
+          "ridge-lookout"
+        ],
+        "unloaded": [
+          "upper-stairs"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 81,
+        "x": 81,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 82,
+        "x": 82,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 83,
+        "x": 83,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 84,
+        "x": 84,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 85,
+        "x": 85,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 86,
+        "x": 86,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 87,
+        "x": 87,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 88,
+        "x": 88,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 89,
+        "x": 89,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 90,
+        "x": 90,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 91,
+        "x": 91,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 92,
+        "x": 92,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 93,
+        "x": 93,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 94,
+        "x": 94,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 95,
+        "x": 95,
+        "chunk": "roof-row",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 96,
+        "x": 96,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [
+          "east-passage"
+        ],
+        "unloaded": [
+          "roof-row"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 97,
+        "x": 97,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 98,
+        "x": 98,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 99,
+        "x": 99,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 100,
+        "x": 100,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 101,
+        "x": 101,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 102,
+        "x": 102,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 103,
+        "x": 103,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 104,
+        "x": 104,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 105,
+        "x": 105,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 106,
+        "x": 106,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 107,
+        "x": 107,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 108,
+        "x": 108,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 109,
+        "x": 109,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 110,
+        "x": 110,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 111,
+        "x": 111,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 112,
+        "x": 112,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [
+          "ridge-lookout"
+        ],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 113,
+        "x": 113,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 114,
+        "x": 114,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 115,
+        "x": 115,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 116,
+        "x": 116,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 117,
+        "x": 117,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 118,
+        "x": 118,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 119,
+        "x": 119,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 120,
+        "x": 120,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 121,
+        "x": 121,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 122,
+        "x": 122,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 123,
+        "x": 123,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 124,
+        "x": 124,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 125,
+        "x": 125,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 126,
+        "x": 126,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 127,
+        "x": 127,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 128,
+        "x": 126,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [
+          "ridge-lookout"
+        ],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 129,
+        "x": 125,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 130,
+        "x": 124,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 131,
+        "x": 123,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 132,
+        "x": 122,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 133,
+        "x": 121,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 134,
+        "x": 120,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 135,
+        "x": 119,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 136,
+        "x": 118,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 137,
+        "x": 117,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 138,
+        "x": 116,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 139,
+        "x": 115,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 140,
+        "x": 114,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 141,
+        "x": 113,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 142,
+        "x": 112,
+        "chunk": "east-passage",
+        "resident": [
+          "east-passage",
+          "ridge-lookout"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 143,
+        "x": 111,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [
+          "roof-row"
+        ],
+        "unloaded": [
+          "east-passage"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 144,
+        "x": 110,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 145,
+        "x": 109,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 146,
+        "x": 108,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 147,
+        "x": 107,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 148,
+        "x": 106,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 149,
+        "x": 105,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 150,
+        "x": 104,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 151,
+        "x": 103,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 152,
+        "x": 102,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 153,
+        "x": 101,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 154,
+        "x": 100,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 155,
+        "x": 99,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 156,
+        "x": 98,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 157,
+        "x": 97,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 158,
+        "x": 96,
+        "chunk": "ridge-lookout",
+        "resident": [
+          "ridge-lookout",
+          "roof-row"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 159,
+        "x": 95,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [
+          "upper-stairs"
+        ],
+        "unloaded": [
+          "ridge-lookout"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 160,
+        "x": 94,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 161,
+        "x": 93,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 162,
+        "x": 92,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 163,
+        "x": 91,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 164,
+        "x": 90,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 165,
+        "x": 89,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 166,
+        "x": 88,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 167,
+        "x": 87,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 168,
+        "x": 86,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 169,
+        "x": 85,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 170,
+        "x": 84,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 171,
+        "x": 83,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 172,
+        "x": 82,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 173,
+        "x": 81,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 174,
+        "x": 80,
+        "chunk": "roof-row",
+        "resident": [
+          "roof-row",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 175,
+        "x": 79,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [
+          "mill-lane"
+        ],
+        "unloaded": [
+          "roof-row"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 176,
+        "x": 78,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 177,
+        "x": 77,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 178,
+        "x": 76,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 179,
+        "x": 75,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 180,
+        "x": 74,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 181,
+        "x": 73,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 182,
+        "x": 72,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 183,
+        "x": 71,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 184,
+        "x": 70,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 185,
+        "x": 69,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 186,
+        "x": 68,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 187,
+        "x": 67,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 188,
+        "x": 66,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 189,
+        "x": 65,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 190,
+        "x": 64,
+        "chunk": "upper-stairs",
+        "resident": [
+          "mill-lane",
+          "upper-stairs"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 191,
+        "x": 63,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [
+          "moss-bank"
+        ],
+        "unloaded": [
+          "upper-stairs"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 192,
+        "x": 62,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 193,
+        "x": 61,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 194,
+        "x": 60,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 195,
+        "x": 59,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 196,
+        "x": 58,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 197,
+        "x": 57,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 198,
+        "x": 56,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 199,
+        "x": 55,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 200,
+        "x": 54,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 201,
+        "x": 53,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 202,
+        "x": 52,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 203,
+        "x": 51,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 204,
+        "x": 50,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 205,
+        "x": 49,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 206,
+        "x": 48,
+        "chunk": "mill-lane",
+        "resident": [
+          "mill-lane",
+          "moss-bank"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 207,
+        "x": 47,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [
+          "wet-bridge"
+        ],
+        "unloaded": [
+          "mill-lane"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 208,
+        "x": 46,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 209,
+        "x": 45,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 210,
+        "x": 44,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 211,
+        "x": 43,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 212,
+        "x": 42,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 213,
+        "x": 41,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 214,
+        "x": 40,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 215,
+        "x": 39,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 216,
+        "x": 38,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 217,
+        "x": 37,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 218,
+        "x": 36,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 219,
+        "x": 35,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 220,
+        "x": 34,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 221,
+        "x": 33,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 222,
+        "x": 32,
+        "chunk": "moss-bank",
+        "resident": [
+          "moss-bank",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 223,
+        "x": 31,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [
+          "water-gate"
+        ],
+        "unloaded": [
+          "moss-bank"
+        ],
+        "revisited": true,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 224,
+        "x": 30,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 225,
+        "x": 29,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 226,
+        "x": 28,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 227,
+        "x": 27,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 228,
+        "x": 26,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 229,
+        "x": 25,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 230,
+        "x": 24,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 231,
+        "x": 23,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 232,
+        "x": 22,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 233,
+        "x": 21,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 234,
+        "x": 20,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 235,
+        "x": 19,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 236,
+        "x": 18,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 237,
+        "x": 17,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 238,
+        "x": 16,
+        "chunk": "wet-bridge",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "visible_count": 0
+      },
+      {
+        "tick": 239,
+        "x": 15,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [
+          "wet-bridge"
+        ],
+        "revisited": true,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 240,
+        "x": 14,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 241,
+        "x": 13,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 242,
+        "x": 12,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 243,
+        "x": 11,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 244,
+        "x": 10,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 245,
+        "x": 9,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 246,
+        "x": 8,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 247,
+        "x": 7,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 248,
+        "x": 6,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 249,
+        "x": 5,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 250,
+        "x": 4,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 251,
+        "x": 3,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 252,
+        "x": 2,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 253,
+        "x": 1,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 254,
+        "x": 0,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      }
+    ],
+    "journal": [
+      {
+        "tick": 13,
+        "chunk": "water-gate",
+        "key": "survey-mark-read",
+        "before_present": false,
+        "before": null,
+        "after": true
+      }
+    ],
+    "snapshot": {
+      "schema": "mossrail.studio-world-tour-state/v1",
+      "world_sha256": "798ba54170020815400e760fcb597d42b8b0333fff5b9fe92b6da0370eb29647",
+      "edits": {
+        "water-gate": {
+          "survey-mark-read": true
+        }
+      },
+      "sha256": "3877d63c5661c36863760c982fe0c6b05d6b01e741e2453a4195a942eee8c464"
+    },
+    "capacity": 3,
+    "peak_resident": 2,
+    "required_chunk_always_resident": true
+  },
+  "fresh_session_retry": {
+    "schema": "mossrail.studio-world-tour/v1",
+    "world_sha256": "798ba54170020815400e760fcb597d42b8b0333fff5b9fe92b6da0370eb29647",
+    "frames": [
+      {
+        "tick": 0,
+        "x": 0,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      },
+      {
+        "tick": 1,
+        "x": 13,
+        "chunk": "water-gate",
+        "resident": [
+          "water-gate",
+          "wet-bridge"
+        ],
+        "loaded": [],
+        "unloaded": [],
+        "revisited": false,
+        "visible_sha256": "c28a043f94f7b1d65f5229e756bf0b5b9b298c65ff671e7ec550d64e6d2b6492",
+        "visible_count": 1
+      }
+    ],
+    "journal": [],
+    "snapshot": {
+      "schema": "mossrail.studio-world-tour-state/v1",
+      "world_sha256": "798ba54170020815400e760fcb597d42b8b0333fff5b9fe92b6da0370eb29647",
+      "edits": {
+        "water-gate": {
+          "survey-mark-read": true
+        }
+      },
+      "sha256": "3877d63c5661c36863760c982fe0c6b05d6b01e741e2453a4195a942eee8c464"
+    },
+    "capacity": 2,
+    "peak_resident": 2,
+    "required_chunk_always_resident": true
+  },
+  "existing_open_world": {
+    "loads": 43,
+    "evictions": 34,
+    "reuses": 11,
+    "misses": 0,
+    "max_active": 9,
+    "invalidations": 2,
+    "frames": [
+      {
+        "frame": 0,
+        "camera": [
+          7,
+          1
+        ],
+        "loaded": [
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 1
+          },
+          {
+            "region": [
+              -1,
+              -1
+            ],
+            "id": "-1:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              -1,
+              0
+            ],
+            "id": "-1:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              -1,
+              1
+            ],
+            "id": "-1:1",
+            "lod": 2
+          },
+          {
+            "region": [
+              0,
+              -1
+            ],
+            "id": "0:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              0,
+              1
+            ],
+            "id": "0:1",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              -1
+            ],
+            "id": "1:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              1
+            ],
+            "id": "1:1",
+            "lod": 2
+          }
+        ],
+        "unloaded": [],
+        "weather": "clear",
+        "center": [
+          0,
+          0
+        ],
+        "missing": []
+      },
+      {
+        "frame": 1,
+        "camera": [
+          8,
+          1
+        ],
+        "loaded": [
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 1
+          },
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              -1
+            ],
+            "id": "2:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              0
+            ],
+            "id": "2:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              1
+            ],
+            "id": "2:1",
+            "lod": 2
+          }
+        ],
+        "unloaded": [
+          {
+            "region": [
+              -1,
+              -1
+            ],
+            "id": "-1:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              -1,
+              0
+            ],
+            "id": "-1:0",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              -1,
+              1
+            ],
+            "id": "-1:1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 1,
+            "reason": "invalidated"
+          },
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 2,
+            "reason": "invalidated"
+          }
+        ],
+        "weather": "clear",
+        "center": [
+          1,
+          0
+        ],
+        "missing": []
+      },
+      {
+        "frame": 2,
+        "camera": [
+          32,
+          32
+        ],
+        "loaded": [
+          {
+            "region": [
+              4,
+              4
+            ],
+            "id": "4:4",
+            "lod": 1
+          },
+          {
+            "region": [
+              3,
+              3
+            ],
+            "id": "3:3",
+            "lod": 2
+          },
+          {
+            "region": [
+              3,
+              4
+            ],
+            "id": "3:4",
+            "lod": 2
+          },
+          {
+            "region": [
+              3,
+              5
+            ],
+            "id": "3:5",
+            "lod": 2
+          },
+          {
+            "region": [
+              4,
+              3
+            ],
+            "id": "4:3",
+            "lod": 2
+          },
+          {
+            "region": [
+              4,
+              5
+            ],
+            "id": "4:5",
+            "lod": 2
+          },
+          {
+            "region": [
+              5,
+              3
+            ],
+            "id": "5:3",
+            "lod": 2
+          },
+          {
+            "region": [
+              5,
+              4
+            ],
+            "id": "5:4",
+            "lod": 2
+          },
+          {
+            "region": [
+              5,
+              5
+            ],
+            "id": "5:5",
+            "lod": 2
+          }
+        ],
+        "unloaded": [
+          {
+            "region": [
+              0,
+              -1
+            ],
+            "id": "0:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              0,
+              1
+            ],
+            "id": "0:1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              1,
+              -1
+            ],
+            "id": "1:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 1,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              1,
+              1
+            ],
+            "id": "1:1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              -1
+            ],
+            "id": "2:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              0
+            ],
+            "id": "2:0",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              1
+            ],
+            "id": "2:1",
+            "lod": 2,
+            "reason": "not_selected"
+          }
+        ],
+        "weather": "clear",
+        "center": [
+          4,
+          4
+        ],
+        "missing": []
+      },
+      {
+        "frame": 3,
+        "camera": [
+          8,
+          1
+        ],
+        "loaded": [
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 1
+          },
+          {
+            "region": [
+              0,
+              -1
+            ],
+            "id": "0:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              0,
+              1
+            ],
+            "id": "0:1",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              -1
+            ],
+            "id": "1:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              1
+            ],
+            "id": "1:1",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              -1
+            ],
+            "id": "2:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              0
+            ],
+            "id": "2:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              2,
+              1
+            ],
+            "id": "2:1",
+            "lod": 2
+          }
+        ],
+        "unloaded": [
+          {
+            "region": [
+              3,
+              3
+            ],
+            "id": "3:3",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              3,
+              4
+            ],
+            "id": "3:4",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              3,
+              5
+            ],
+            "id": "3:5",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              4,
+              3
+            ],
+            "id": "4:3",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              4,
+              4
+            ],
+            "id": "4:4",
+            "lod": 1,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              4,
+              5
+            ],
+            "id": "4:5",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              5,
+              3
+            ],
+            "id": "5:3",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              5,
+              4
+            ],
+            "id": "5:4",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              5,
+              5
+            ],
+            "id": "5:5",
+            "lod": 2,
+            "reason": "not_selected"
+          }
+        ],
+        "weather": "rain",
+        "center": [
+          1,
+          0
+        ],
+        "missing": []
+      },
+      {
+        "frame": 4,
+        "camera": [
+          -1,
+          1
+        ],
+        "loaded": [
+          {
+            "region": [
+              -1,
+              0
+            ],
+            "id": "-1:0",
+            "lod": 1
+          },
+          {
+            "region": [
+              -2,
+              -1
+            ],
+            "id": "-2:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              -2,
+              0
+            ],
+            "id": "-2:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              -2,
+              1
+            ],
+            "id": "-2:1",
+            "lod": 2
+          },
+          {
+            "region": [
+              -1,
+              -1
+            ],
+            "id": "-1:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              -1,
+              1
+            ],
+            "id": "-1:1",
+            "lod": 2
+          }
+        ],
+        "unloaded": [
+          {
+            "region": [
+              1,
+              -1
+            ],
+            "id": "1:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 1,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              1,
+              1
+            ],
+            "id": "1:1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              -1
+            ],
+            "id": "2:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              0
+            ],
+            "id": "2:0",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              2,
+              1
+            ],
+            "id": "2:1",
+            "lod": 2,
+            "reason": "not_selected"
+          }
+        ],
+        "weather": "rain",
+        "center": [
+          -1,
+          0
+        ],
+        "missing": []
+      },
+      {
+        "frame": 5,
+        "camera": [
+          0,
+          1
+        ],
+        "loaded": [
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 1
+          },
+          {
+            "region": [
+              -1,
+              0
+            ],
+            "id": "-1:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              -1
+            ],
+            "id": "1:-1",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              0
+            ],
+            "id": "1:0",
+            "lod": 2
+          },
+          {
+            "region": [
+              1,
+              1
+            ],
+            "id": "1:1",
+            "lod": 2
+          }
+        ],
+        "unloaded": [
+          {
+            "region": [
+              -2,
+              -1
+            ],
+            "id": "-2:-1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              -2,
+              0
+            ],
+            "id": "-2:0",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              -2,
+              1
+            ],
+            "id": "-2:1",
+            "lod": 2,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              -1,
+              0
+            ],
+            "id": "-1:0",
+            "lod": 1,
+            "reason": "not_selected"
+          },
+          {
+            "region": [
+              0,
+              0
+            ],
+            "id": "0:0",
+            "lod": 2,
+            "reason": "not_selected"
+          }
+        ],
+        "weather": "rain",
+        "center": [
+          0,
+          0
+        ],
+        "missing": []
+      }
+    ],
+    "checkpoint": {
+      "schema": "mossrail.region-checkpoint/v1",
+      "base_sha256": "be11dde74ba56e66bcabceb54d8a2c67645721f428807a4831b25f240cc56c5f",
+      "patches": [
+        {
+          "x": 8,
+          "z": 1,
+          "height": 14,
+          "material": "clay"
+        }
+      ],
+      "revision": "cd2d112ba8df34d98aa33194f901ec995b1d42d6503e4b732a3cd4f268cff4a4"
+    }
+  },
+  "traversal_steps": 255,
+  "biome_transitions": [
+    {
+      "x": 32,
+      "tick": 32,
+      "from": "floodplain",
+      "to": "grove"
+    },
+    {
+      "x": 80,
+      "tick": 80,
+      "from": "grove",
+      "to": "ridge"
+    },
+    {
+      "x": 79,
+      "tick": 175,
+      "from": "ridge",
+      "to": "grove"
+    },
+    {
+      "x": 31,
+      "tick": 223,
+      "from": "grove",
+      "to": "floodplain"
+    }
+  ],
+  "art_scale": {
+    "source_avatar_size": [
+      14,
+      30
+    ],
+    "tile_px": 32
+  },
+  "scope": "authored side-trail along one axis, separate 3D terrain streaming probe, mockup composition not a published open world"
+}

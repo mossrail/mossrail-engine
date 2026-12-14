@@ -1,0 +1,435 @@
+{
+  "schema": "mossrail.optimization-plan/v1",
+  "cases": {
+    "render": {
+      "sprites": {
+        "courier-front": {
+          "path": "fixtures/workshop/courier-front.png",
+          "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+        },
+        "courier-side": {
+          "path": "fixtures/workshop/courier-side.png",
+          "sha256": "d9d4c735cd71b78dd5f78ba4f48622483a1982225357eb9e7a14f189315a9cc6"
+        }
+      },
+      "grid": {
+        "columns": 36,
+        "rows": 24,
+        "step": 28,
+        "origin": [
+          -8,
+          -4
+        ]
+      },
+      "viewport": [
+        176,
+        96
+      ],
+      "cameras": [
+        [
+          0,
+          0
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          458,
+          160
+        ],
+        [
+          620,
+          296
+        ],
+        [
+          1020,
+          680
+        ]
+      ],
+      "gles": true
+    },
+    "stream": {
+      "assets": [
+        {
+          "id": "keeper",
+          "path": "demos/portable/ronda-neon/sprites/keeper.json",
+          "sha256": "a344dcdcf1fe54259f94dfef7ce9837dcce4daf861d474a165d73c548aea25d8"
+        },
+        {
+          "id": "street",
+          "path": "demos/portable/ronda-neon/sprites/street.json",
+          "sha256": "e1740051d521813b80bd87aba31023f1f3fc004ec61c31ae56fe86e6a27f1ea0"
+        },
+        {
+          "id": "step",
+          "path": "demos/portable/ronda-neon/sfx/step.json",
+          "sha256": "d7b4186cb911c8adbf067d5197908b90d56a99fb43517420d6aba621c7d9043f"
+        }
+      ],
+      "sequence": [
+        "keeper",
+        "street",
+        "keeper",
+        "street",
+        "keeper",
+        "step",
+        "keeper",
+        "street",
+        "street"
+      ],
+      "budget_bytes": 1100,
+      "prefetch": 2
+    },
+    "media": {
+      "texture": "fixtures/workshop/courier-front.png",
+      "audio": "fixtures/workshop/bank-loop.wav"
+    },
+    "geometry": {
+      "schema": "mossrail.optimize-geometry/v1",
+      "mesh": "fixtures/anim3d-flow/workshop.json",
+      "animation": "demos/pose3d/arm.json",
+      "precision": 6
+    },
+    "schedule": {
+      "ticks": 12,
+      "near_radius": 6,
+      "far_period": 3,
+      "camera": [
+        [
+          0,
+          0
+        ]
+      ],
+      "bodies": [
+        {
+          "id": "near-a",
+          "position": [
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0
+          ],
+          "grounded": true
+        },
+        {
+          "id": "near-b",
+          "position": [
+            0,
+            0
+          ],
+          "velocity": [
+            0,
+            0
+          ],
+          "grounded": true
+        },
+        {
+          "id": "far",
+          "position": [
+            100,
+            0
+          ],
+          "velocity": [
+            0,
+            0
+          ],
+          "grounded": true
+        }
+      ],
+      "impulses": [
+        {
+          "tick": 3,
+          "id": "far",
+          "delta": [
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    "quality": {
+      "scene": "fixtures/optimization/quality-scene.json",
+      "width": 224,
+      "height": 128,
+      "target_us": 16000,
+      "downgrade_after": 2,
+      "upgrade_after": 3,
+      "headroom_ppm": 750000,
+      "presets": [
+        {
+          "id": "low",
+          "scale_ppm": 750000,
+          "particle_limit": 24,
+          "ui_interval": 3
+        },
+        {
+          "id": "high",
+          "scale_ppm": 1000000,
+          "particle_limit": 80,
+          "ui_interval": 1
+        }
+      ],
+      "frames": [
+        {
+          "frame_us": 18000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 19000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 18000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 16500,
+          "particles": 60,
+          "ui_dirty": true
+        },
+        {
+          "frame_us": 8000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 9000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 10000,
+          "particles": 60,
+          "ui_dirty": false
+        },
+        {
+          "frame_us": 12000,
+          "particles": 60,
+          "ui_dirty": false
+        }
+      ],
+      "minimum": "low",
+      "initial": "high"
+    },
+    "hlod": {
+      "sprites": {
+        "courier-front": {
+          "path": "fixtures/workshop/courier-front.png",
+          "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+        },
+        "courier-side": {
+          "path": "fixtures/workshop/courier-side.png",
+          "sha256": "d9d4c735cd71b78dd5f78ba4f48622483a1982225357eb9e7a14f189315a9cc6"
+        }
+      },
+      "viewport": [
+        384,
+        240
+      ],
+      "group_size": [
+        92,
+        66
+      ],
+      "members": [
+        {
+          "sprite": "courier-front",
+          "at": [
+            2,
+            0
+          ]
+        },
+        {
+          "sprite": "courier-side",
+          "at": [
+            28,
+            0
+          ]
+        },
+        {
+          "sprite": "courier-front",
+          "at": [
+            56,
+            3
+          ]
+        },
+        {
+          "sprite": "courier-side",
+          "at": [
+            4,
+            26
+          ]
+        },
+        {
+          "sprite": "courier-front",
+          "at": [
+            29,
+            26
+          ]
+        },
+        {
+          "sprite": "courier-side",
+          "at": [
+            56,
+            30
+          ]
+        },
+        {
+          "sprite": "courier-front",
+          "at": [
+            14,
+            5
+          ]
+        },
+        {
+          "sprite": "courier-side",
+          "at": [
+            38,
+            11
+          ]
+        },
+        {
+          "sprite": "courier-front",
+          "at": [
+            12,
+            22
+          ]
+        },
+        {
+          "sprite": "courier-side",
+          "at": [
+            41,
+            28
+          ]
+        }
+      ],
+      "instances": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          40
+        ],
+        [
+          101,
+          72
+        ],
+        [
+          142,
+          82
+        ],
+        [
+          245,
+          16
+        ],
+        [
+          248,
+          72
+        ],
+        [
+          266,
+          130
+        ],
+        [
+          286,
+          154
+        ],
+        [
+          350,
+          185
+        ]
+      ],
+      "near_radius": 70,
+      "camera": [
+        0,
+        0
+      ]
+    },
+    "precompile": {
+      "profile": "release"
+    },
+    "prune": {
+      "schema": "mossrail.optimize-prune/v1",
+      "entrypoints": [
+        "tests/runtime_ecs.cpp"
+      ],
+      "scene_roots": [
+        "demos/studio/posto-luz.scene.json"
+      ],
+      "inputs": [
+        {
+          "path": "tests/runtime_ecs.cpp",
+          "sha256": "551dbce4bb49e9f6b24cc0d2240e7349b103ce816ec1e0b58f06e96276a6c7c8",
+          "deps": [],
+          "kind": "code"
+        },
+        {
+          "path": "core/runtime_ecs.hpp",
+          "sha256": "8126283efff4fdf94f5381dc4f52b437597c32192940b2bd38f57af6570d678d",
+          "deps": [],
+          "kind": "code"
+        },
+        {
+          "path": "core/ecs_entity.hpp",
+          "sha256": "be0ff3b9674bd6ca22421b127f3ca3bde4ebe5d920166a70ca70b3d631109765",
+          "deps": [],
+          "kind": "code"
+        },
+        {
+          "path": "core/profile.hpp",
+          "sha256": "b26884c9f469568e1c735d71101c39a5e3ff20d00f7e18d6279c0a620c515676",
+          "deps": [],
+          "kind": "code"
+        },
+        {
+          "path": "demos/studio/posto-luz.scene.json",
+          "sha256": "2e7e46162ae6f13a62d906621744afe46e1dc37b5adfc55c32163e097b70fd6d",
+          "deps": [],
+          "kind": "asset"
+        },
+        {
+          "path": "demos/studio/posto-game/project.json",
+          "sha256": "7b89d8d331bf55fb2100c895b5debdf32d2326f34e57ca174b78af7c9e0845e1",
+          "deps": [],
+          "kind": "asset"
+        },
+        {
+          "path": "demos/studio/posto-game/input.json",
+          "sha256": "393b77b019844a35b9cb5ac7fd96be394e2477391b174c7eeeb10a2cb51952a0",
+          "deps": [],
+          "kind": "asset"
+        },
+        {
+          "path": "fixtures/workshop/courier-front.png",
+          "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+          "deps": [],
+          "kind": "asset"
+        }
+      ]
+    },
+    "effects": {
+      "graph": "fixtures/vfx-graph/impact.json",
+      "particle_budget": 5,
+      "protected_emitter": "sparks",
+      "hud": "fixtures/game-ui/hud.json",
+      "widget": "progress",
+      "hud_values": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5
+      ]
+    }
+  }
+}

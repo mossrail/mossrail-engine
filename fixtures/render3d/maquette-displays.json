@@ -1,0 +1,72 @@
+{
+  "schema": "mossrail.render3d.displays-job/v1",
+  "scene": "fixtures/render3d/maquette-deferred.json",
+  "stereo": {
+    "right": [
+      1,
+      0,
+      0
+    ],
+    "separation": 0.4
+  },
+  "targets": [
+    {
+      "id": "left",
+      "profile": {
+        "size": [
+          120,
+          90
+        ],
+        "layout": [
+          {
+            "camera": "left",
+            "rect": [
+              0,
+              0,
+              120,
+              90
+            ]
+          }
+        ],
+        "transfer": "srgb",
+        "tone": "reinhard",
+        "exposure_ev": 0,
+        "background": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "right",
+      "profile": {
+        "size": [
+          120,
+          90
+        ],
+        "layout": [
+          {
+            "camera": "right",
+            "rect": [
+              0,
+              0,
+              120,
+              90
+            ]
+          }
+        ],
+        "transfer": "srgb",
+        "tone": "reinhard",
+        "exposure_ev": 0,
+        "background": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

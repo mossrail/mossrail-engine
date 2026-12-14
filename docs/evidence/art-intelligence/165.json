@@ -1,0 +1,8 @@
+{
+  "section": 165,
+  "shared_world_scale_objects": 4,
+  "avatar_clearance_passed": true,
+  "enemy_clearance_refused": true,
+  "double_height_ppu_error_detected": true,
+  "world_height_error": 1.875
+}

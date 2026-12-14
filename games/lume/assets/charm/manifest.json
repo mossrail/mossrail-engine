@@ -1,0 +1,15 @@
+{
+  "asset": "asset.json",
+  "color": {
+    "alpha": "straight",
+    "policy": "sRGB assumed for display",
+    "preview_space": "sRGB",
+    "source_chunks": []
+  },
+  "original": "9d93716f8744d6865182a81c167e0220048778430f225a1d34149c142ce6092f.png",
+  "original_sha256": "9d93716f8744d6865182a81c167e0220048778430f225a1d34149c142ce6092f",
+  "output": "games/lume/assets/charm",
+  "revision": "97314a21097b25cbe1b352e021f65677bf6822b395fcb8870241d498640ba3a1",
+  "version": 2,
+  "visible_rgba_values": 57
+}

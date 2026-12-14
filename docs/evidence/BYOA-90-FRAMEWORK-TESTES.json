@@ -1,0 +1,475 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 52,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "./mossrail test-framework run",
+    "receipt_sha256": "18de54fff654504adbf82515f18f2a3e898cb783751f7a007882a58483cd6992"
+  },
+  "result": {
+    "ok": true,
+    "local": {
+      "schema": "mossrail.test-framework/v1",
+      "profile": "integrated-headless",
+      "engine_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+      "local_ok": true,
+      "physical_device_verified": false,
+      "framework_ready": false,
+      "passed": [
+        "native-regression",
+        "pixels-and-audio",
+        "physics-and-properties",
+        "web-interface",
+        "unix-and-checkpoint",
+        "performance-stress",
+        "native-coverage"
+      ],
+      "blocked": [
+        "device-observation"
+      ],
+      "failed": [],
+      "groups": [
+        {
+          "id": "native-regression",
+          "claims": [
+            "native",
+            "unit",
+            "integration",
+            "systems",
+            "components",
+            "scenes",
+            "gameplay"
+          ],
+          "status": "passed",
+          "duration_ns": 780577335,
+          "facts": {
+            "status": "passed",
+            "native_invocations": 9,
+            "cases": [
+              {
+                "id": "navigation-clareira",
+                "proof": {
+                  "found": true,
+                  "cost": 11828,
+                  "cells": 12
+                },
+                "stable": true
+              },
+              {
+                "id": "physics-sensors",
+                "proof": {
+                  "queries": 3,
+                  "nearest_hit": 3
+                },
+                "stable": true
+              },
+              {
+                "id": "ronda-neon-replay",
+                "proof": {
+                  "frames": 200,
+                  "goal": true,
+                  "fps": 60,
+                  "first_goal_tick": 178
+                },
+                "stable": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "pixels-and-audio",
+          "claims": [
+            "render",
+            "audio",
+            "headless"
+          ],
+          "status": "passed",
+          "duration_ns": 236884535,
+          "facts": {
+            "status": "passed",
+            "size": [
+              320,
+              180
+            ],
+            "rgb_sha256": "a0181407423818b444782362263f2ce4fa69103692dd8684de9db0174a511c2f",
+            "pcm_sha256": "2bc261cbcfb7ed661776ae638f58646800479687816acee35e19c1f06ec81f02",
+            "pcm": {
+              "frames": 32000,
+              "rate": 48000,
+              "channels": 1
+            }
+          }
+        },
+        {
+          "id": "physics-and-properties",
+          "claims": [
+            "physics",
+            "seed",
+            "properties",
+            "defensive-validation",
+            "determinism"
+          ],
+          "status": "passed",
+          "duration_ns": 257959485,
+          "facts": {
+            "status": "passed",
+            "seed": 1511516791,
+            "generator": "xorshift32-v1",
+            "physics": {
+              "input_sha256": "3d6318efb9dee5db9f8dceb2e3463661e7ae849d70c0e7ec1b069229f604f546",
+              "translated_sha256": "0064347a8ffa0bfec8696a339206f813472214f83be4b744ff91c194c48f6958",
+              "oracle_queries": 96,
+              "translation_queries": 96,
+              "rays": 48,
+              "ray_hits": 23,
+              "overlap_hits": 12,
+              "invalid_cases_rejected": [
+                "negative_extent",
+                "repeated_id",
+                "invalid_filter",
+                "unknown_query",
+                "point_arity"
+              ],
+              "dimensions": "axis-aligned 2D rectangles, cardinal segments, layer/area filters"
+            },
+            "replay": {
+              "project": "demos/portable/ronda-neon/project.json",
+              "frames_per_run": 48,
+              "runs": 2,
+              "input_events": 12,
+              "input_sha256": "59797fc3251e54d4e597ebe7db02ca2a97e1e8a00c698506ea4acf81489e4af8",
+              "telemetry_sha256": "81530ff6072b44861cefea48ddb1ccd1e64e2b35c2db9a48b5618f821e53edd6",
+              "ecs_sha256": "cf3dcefd5b6ffa6206f8d649970a3ab9a10f316cedce538d9a6c269693e90236",
+              "byte_identical": true,
+              "invalid_cases_rejected": [
+                "duplicate_key"
+              ],
+              "seed_scope": "test input generation; native project seed unchanged"
+            },
+            "scope": "Deterministic bounded functional tests; invalid schema inputs only, no security exploit tests or global coverage claim."
+          }
+        },
+        {
+          "id": "web-interface",
+          "claims": [
+            "ui",
+            "locale",
+            "accessibility",
+            "web"
+          ],
+          "status": "passed",
+          "duration_ns": 2838599779,
+          "facts": {
+            "schema": "mossrail.test-visual-ui/v1",
+            "status": "passed",
+            "chromium": "131.0.6778.0",
+            "scope": "headless-mobile-emulation",
+            "localization": {
+              "selected": [
+                "pt-BR",
+                "en",
+                "ar"
+              ],
+              "plural_forms": [
+                "2 itens",
+                "2 items",
+                "Arabic-dual"
+              ],
+              "document": "rtl",
+              "plural": "rtl",
+              "controls": "ltr",
+              "overflow": 0
+            },
+            "ui": {
+              "canvas_mounted": true,
+              "keyboard_moved_player_px": 3,
+              "locale_switch_preserved_player": true
+            },
+            "accessibility": {
+              "named_combobox": true,
+              "named_captions": true,
+              "focusable_preferences": true,
+              "text_scale_pct": 150,
+              "font_px_before": 14,
+              "font_px_after": 21,
+              "contrast_fg": "rgb(255, 255, 255)",
+              "contrast_bg": "rgb(0, 0, 0)",
+              "caption_live_region": "polite"
+            },
+            "attempted_external_requests": 0,
+            "page_errors": 0,
+            "base_index_sha256": "853c01023ce395158f622f22447bce56a84d7821d525b3ccc57a27d22a027946",
+            "wasm_sha256": "782394156f87e66ad9ea02000beabe1361b156510ff0c32539418543bce6f79b",
+            "native_engine_invoked": false
+          }
+        },
+        {
+          "id": "unix-and-checkpoint",
+          "claims": [
+            "transport",
+            "persistence"
+          ],
+          "status": "passed",
+          "duration_ns": 1549650995,
+          "facts": {
+            "status": "passed",
+            "unix_requests": 3,
+            "unix_refusals": 1,
+            "transport": "AF_UNIX socketpair",
+            "checkpoint_byte_equal": true,
+            "resumed_frames": 100,
+            "replay_frames": 200,
+            "ecs_byte_equal": true
+          }
+        },
+        {
+          "id": "performance-stress",
+          "claims": [
+            "performance",
+            "memory",
+            "loading",
+            "stress"
+          ],
+          "status": "passed",
+          "duration_ns": 425206949,
+          "facts": {
+            "schema": "mossrail.test-stress/v1",
+            "mode": "headless-native",
+            "frames": 240,
+            "project_json_sha256": "56a4b9ec63ad9035367c036b09033ddc245b2331dde797b234d93a6b275ef872",
+            "workload": {
+              "authored_npcs": 49,
+              "stress_actors_observed": 48,
+              "stress_colliders_observed": 48,
+              "native_frame_sequence_verified": true
+            },
+            "observed": {
+              "wall_ns": 129412985,
+              "max_rss_bytes": 29863936,
+              "load_project_ns": 2435754,
+              "frame_p95_ns": 1932782,
+              "receipt_bytes_each": 1834037
+            },
+            "profile_frames": {
+              "count": 240,
+              "p50_ns": 201910,
+              "p95_ns": 1932782,
+              "max_ns": 6025515,
+              "wall_ns": 107433294,
+              "rate_milli": 2233944,
+              "pacing": {
+                "count": 239,
+                "p50_ns": 201950,
+                "p95_ns": 1932832,
+                "max_ns": 6025675
+              }
+            },
+            "process": {
+              "wall_ns": 129412985,
+              "cpu_user_ns": 120876000,
+              "cpu_system_ns": 4870000,
+              "max_rss_bytes": 29863936,
+              "observed_rss_max_bytes": 6184960,
+              "observed_threads_max": 1,
+              "samples": 21,
+              "sample_period_ms": 5,
+              "hardware_counters": null,
+              "allocation_counters": null,
+              "network_counters": null
+            },
+            "budgets": {
+              "wall_ns": 20000000000,
+              "max_rss_bytes": 268435456,
+              "load_project_ns": 5000000000,
+              "frame_p95_ns": 100000000,
+              "receipt_bytes_each": 8388608
+            },
+            "checks": {
+              "wall_ns": true,
+              "max_rss_bytes": true,
+              "load_project_ns": true,
+              "frame_p95_ns": true,
+              "receipt_bytes_each": true
+            },
+            "passed": true,
+            "receipts": {
+              "world.ecs.json": {
+                "bytes": 27172,
+                "sha256": "a152e379f306f1448193e1bf1fb516f9ac29777712d718b043ee4c8a45024b8b"
+              },
+              "telemetry.json": {
+                "bytes": 1834037,
+                "sha256": "6e4308b41e06511a2ae0a6694b74a007fb68f3a3e4a63ee3a8d6c7bff84b6de3"
+              },
+              "profile.json": {
+                "bytes": 147960,
+                "sha256": "ca327f3a5af1723113b839d381d6336b784e79a9fc2d95f752a10f13bbfc773b"
+              }
+            },
+            "limits": {
+              "child_file_ceiling_bytes": 16777216,
+              "peak_rss_is_process_not_heap": true,
+              "fps_hardware_claim": false,
+              "sampled_peaks_may_be_missed": true
+            }
+          }
+        },
+        {
+          "id": "native-coverage",
+          "claims": [
+            "coverage",
+            "native-unit"
+          ],
+          "status": "passed",
+          "duration_ns": 17428754878,
+          "facts": {
+            "status": "passed",
+            "source": "core/timeline.cpp",
+            "source_sha256": "d462477ffdf1c49efed56170a01aa104fb6227472ce3fb8a1731f92e4ef30094",
+            "scope": "one instrumented translation unit, not the prebuilt engine",
+            "compiler": "14.2.0",
+            "assertions_passed": true,
+            "harness_sha256": "a5e2327cf8676019129fdfc38ac301dbea1da75620fb3c5972ea59dd7a70e09f",
+            "lines": {
+              "covered": 62,
+              "total": 129
+            },
+            "branches": {
+              "covered": 102,
+              "total": 488
+            },
+            "uncovered_lines": [
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              43,
+              45,
+              47,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              56,
+              57,
+              58,
+              59,
+              82,
+              107,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146,
+              147,
+              148,
+              149,
+              150,
+              151,
+              152,
+              153,
+              155,
+              156,
+              161,
+              162,
+              163,
+              164,
+              165,
+              166,
+              167,
+              168,
+              169,
+              170,
+              171,
+              172,
+              173,
+              174,
+              175,
+              176,
+              177,
+              178,
+              179
+            ]
+          }
+        },
+        {
+          "id": "device-observation",
+          "claims": [
+            "physical-device",
+            "host-platform"
+          ],
+          "status": "blocked",
+          "duration_ns": 12731382,
+          "facts": {
+            "schema": "mossrail.test-devices/v1",
+            "host": {
+              "os": "Linux",
+              "architecture": "x86_64",
+              "execution": "unknown",
+              "signals": [],
+              "physical_hardware_verified": false,
+              "matrix_scope": "local observed host only; other hosts require separate execution"
+            },
+            "android": {
+              "status": "absent",
+              "reason": "no-explicitly-authorized-usb-observation"
+            },
+            "physical_device_tested": false
+          }
+        }
+      ],
+      "verification_mode": "single integrated scenario, retried only missing Chromium environment with pinned executable"
+    },
+    "physical_verification": "not run"
+  },
+  "requirements": [
+    {
+      "criterion": "Unidades, integração, componentes, cenas, gameplay, física e regressão",
+      "verification": "Oráculos nativos, physics batch comparado com implementação independente, replay de 200 quadros e número/compatibilidade de estado verificáveis.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Renderização, áudio, UI, localização e acessibilidade",
+      "verification": "Conferidos pixels e PCM nativos, Chromium headless com locale PT/EN/AR, RTL, teclado, árvore AX, contraste e texto ampliado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Saúde, desempenho, memória, carregamento, estresse, fuzz defensivo, determinismo e cobertura",
+      "verification": "240 ticks com 48 atores e colisores adicionais; comparação de propriedades por seed e gcov do arquivo timeline (62 linhas e 102 branches cobertos). Só essa unidade foi instrumentada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Rede, persistência e relatórios em pipelines",
+      "verification": "Dois reads e recusa de write por RPC Unix, retomada nativa byte a byte até 200 frames; runner reúne fatos estruturados para CI.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Suporte a testes multiplataforma e coleta de evidência de dispositivo real",
+      "verification": "Execução local Linux e Chromium/WASM; bind USB explicitamente autorizado, contrato de recibo familiar e testemunha HTML. Dispositivo físico não foi exercitado.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Implementação aceita e sete grupos locais passaram. Nenhum Android físico foi conectado ou verificado.",
+    "Chromium emulação móvel não é prova física; o check ADB vincula recibo externo, não executa instalação/teste.",
+    "Sem hardware físico, CI remoto, outros hosts ou cobertura global comprovada."
+  ]
+}

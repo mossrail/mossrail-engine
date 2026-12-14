@@ -1,0 +1,942 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 74,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "python3 tests/acceptance_agent_benchmark.py",
+    "receipt_sha256": "ea641dbf2b0c2dc6dd98949af6d8b3277f71e229c604ff4671567098aa5c43f3"
+  },
+  "result": {
+    "ok": true,
+    "local": {
+      "schema": "mossrail.agent-benchmark-baselines/v1",
+      "host": {
+        "os": "Linux",
+        "kernel": "6.18.64",
+        "arch": "x86_64",
+        "logical_cpus": 9,
+        "cpu": {
+          "vendor": "AuthenticAMD",
+          "cpu": "AMD EPYC 9V74 80-Core Processor"
+        }
+      },
+      "host_sha256": "474aa0576aed6c5602c4dad416e7a6c0877e2d2793884e1a0b15a6a6ed9d3006",
+      "engine_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+      "wall_ms": 17125,
+      "scope": "observed local runtime/artefact baselines, not a matched AI-agent trial",
+      "cases": [
+        {
+          "id": "platformer-2d",
+          "requirements": [
+            "movimento",
+            "colisões",
+            "inimigos",
+            "níveis",
+            "menus",
+            "saves"
+          ]
+        },
+        {
+          "id": "metroidvania",
+          "requirements": [
+            "mapa interconectado",
+            "habilidades",
+            "combate",
+            "progressão"
+          ]
+        },
+        {
+          "id": "rpg-3d",
+          "requirements": [
+            "NPCs",
+            "missões",
+            "inventário",
+            "animação",
+            "combate"
+          ]
+        },
+        {
+          "id": "fps-multiplayer",
+          "requirements": [
+            "rede",
+            "replicação",
+            "partidas",
+            "servidores"
+          ]
+        },
+        {
+          "id": "mundo-aberto",
+          "requirements": [
+            "streaming",
+            "terreno",
+            "navegação",
+            "otimização"
+          ]
+        },
+        {
+          "id": "estrategia",
+          "requirements": [
+            "multidões",
+            "pathfinding",
+            "economia",
+            "decisões"
+          ]
+        },
+        {
+          "id": "correcao-sem-regressoes",
+          "requirements": [
+            "projeto existente",
+            "correção reproduzível",
+            "sem regressões"
+          ]
+        },
+        {
+          "id": "polimento",
+          "requirements": [
+            "animação",
+            "áudio",
+            "UI",
+            "VFX",
+            "desempenho"
+          ]
+        },
+        {
+          "id": "exportacao-multiplataforma",
+          "requirements": [
+            "pacotes funcionais",
+            "execução nos alvos declarados",
+            "provas independentes por alvo"
+          ]
+        }
+      ],
+      "observed": {
+        "gameplay": {
+          "schema": "mossrail.agent-benchmark-games/v1",
+          "engine": "mossrail",
+          "engine_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+          "passed": true,
+          "cases": [
+            {
+              "id": "platformer",
+              "status": "passed",
+              "scope": "Native built-in starter; authored input, headless ECS.",
+              "frames": 120,
+              "goal_frame": 103,
+              "telemetry_sha256": "dab59b37eaaf99775daa3511100fce45d435baf71ab85ce579b1aca15cd0cdd9",
+              "ecs_sha256": "06b94022f5150ba9028c735131f09c5ffa2d957d6cde1c00c2550301dce02c7e"
+            },
+            {
+              "id": "metroidvania",
+              "status": "passed",
+              "scope": "Bounded room/ability gate rules, not a full metroidvania level.",
+              "starter": "metroidvania",
+              "seed": 73,
+              "steps": 10,
+              "rules_state_sha256": "e18a0695461f773695c5d6ca2c4bc7c6717913b22d17216c9a05724cfa18b4e1",
+              "abilities": [
+                "dash",
+                "jump"
+              ],
+              "gates": {
+                "magnetic": true,
+                "ledge": true
+              }
+            },
+            {
+              "id": "rpg-3d",
+              "status": "passed",
+              "scope": "RPG rules synchronized with an existing Space3D action replay; not a complete 3D RPG.",
+              "starter": "action-rpg",
+              "seed": 73,
+              "steps": 9,
+              "rules_state_sha256": "0766b6fcef05a1109d07729feab87a17fab352490942c853e533cf60d74928cd",
+              "guardian_defeated": true,
+              "relic_equipped": true,
+              "native_frames": 9,
+              "last_native_frame_sha256": "c9ac8ae59cd7b7c3104dae2efa2bccaa19a8762595eef43cdd7419103e39f74d",
+              "scene_sha256": "6903509972459ee7a14a99e54556b6249f37c45b219b3379299c568077feea8a",
+              "last_native_tick": 27
+            },
+            {
+              "id": "fps-plus-local-multiplayer",
+              "status": "passed",
+              "scope": "FPS starter and a separate two-peer local arena. Not a networked FPS or public server.",
+              "starter": "fps",
+              "seed": 73,
+              "steps": 6,
+              "rules_state_sha256": "ba3eaeb17469630773b30e8ec2312ef21d1108f0abd8ffb7f53fe9a91026eccc",
+              "fps_objective": true,
+              "local_match_only": true,
+              "fps_networked": false,
+              "local_arena_actions": 5,
+              "local_arena_state_sha256": "dab469c8f9ea56534d1cc79581f74efd7fcd25cfa01a5aa304b3ebac002ea577",
+              "native_frames": 6,
+              "last_native_frame_sha256": "c8b93be2f540e70ed2bef21c89c1601321145876b0ce5e1577a6fcdc6ebef4b3",
+              "scene_sha256": "fd42cb0589a525ee710ec6962bb55786d03067ee72aaec4d13e68bb8ea2afeb5",
+              "last_native_tick": 18
+            },
+            {
+              "id": "open-world",
+              "status": "passed",
+              "scope": "Three surveyed procedural chunks, two resident and a native spatial preview; not a whole world.",
+              "starter": "open-world",
+              "seed": 73,
+              "steps": 12,
+              "rules_state_sha256": "feaa7f473de599db7801639901a9eb0ca67b0321c2a16de5a77c8e441a888aad",
+              "surveyed": 3,
+              "resident": 2,
+              "returned_to_origin": true,
+              "terrain_pins": {
+                "0:0": "febe6e54f3b2077a238fd8389bbddffa6022d749e8683241bfd5939147c6c9c1",
+                "1:0": "60012153bc6e6e14351251f69dd84aa707af92244b0d78c7379f94c33a782059",
+                "2:0": "69a538f92f2c85e2a75c2d264acf2910e8765465518d1f748ef8cdb94d307718"
+              },
+              "native_frames": 12,
+              "last_native_frame_sha256": "f0db9051af54f871b0c10f1c5dcb75e2876bb03e4d121e29b73dcba477826d5f",
+              "scene_sha256": "94dc05d70290ca2ee41280dcab28e0c39eb32839ecff46d097389fa52f54df74",
+              "last_native_tick": 36
+            },
+            {
+              "id": "strategy",
+              "status": "passed",
+              "scope": "Deterministic strategy starter with resource income, orders and objective, not a full strategy game.",
+              "starter": "rts",
+              "seed": 73,
+              "steps": 7,
+              "rules_state_sha256": "4f1cad478a0d3216352060767f030af0a68b6f594c18886af19a1e759f4458ef",
+              "objective": "captured-post",
+              "economy": {
+                "remaining_ore": 11,
+                "surviving_army": 2
+              }
+            },
+            {
+              "id": "correction-replay",
+              "status": "passed",
+              "scope": "Fixed test input repair, not autonomous agent debugging.",
+              "before": {
+                "goal_frame": null,
+                "telemetry_sha256": "808a0a57b3159b43e37bf80063d21711aa9a427ee1f389fa8d625e7d6f1f83a3",
+                "input_sha256": "24de1c4a19c43ad41b013f13dcd858c17b0daa7f33a53f19913e5b11366d1c2e"
+              },
+              "after": {
+                "goal_frame": 103,
+                "telemetry_sha256": "dab59b37eaaf99775daa3511100fce45d435baf71ab85ce579b1aca15cd0cdd9",
+                "input_sha256": "3113fd6ba39a8b0d51d1c3e5d82c4d3a13a1be641080234fd725ad494d78d07b"
+              },
+              "repeat_telemetry_equal": true,
+              "repeat_ecs_equal": true
+            }
+          ],
+          "evidence_sha256": "6e8d6f04a81d89f4659231d023ac6113060afad6a31564f851a10087b3151467",
+          "scope": {
+            "runtime_baselines_only": true,
+            "complete_games": false,
+            "model_driven_generation_tested": false,
+            "external_network_used": false,
+            "external_engines_run": false,
+            "human_quality_claim": false,
+            "hardware_performance_claim": false,
+            "tokens_measured": null
+          }
+        },
+        "portable-polish": {
+          "schema": "mossrail.agent-benchmark-visual/v1",
+          "scope": "local-mossrail-no-cross-engine-quality-or-hardware-conclusions",
+          "comparators": [],
+          "cases": {
+            "art": {
+              "status": "passed",
+              "scope": "exact-source-crops-not-artistic-score",
+              "source_sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+              "size": [
+                72,
+                36
+              ],
+              "frames": 2,
+              "matching_source_pixels": 1986,
+              "openraster_sha256": "a4cb70782df3e36d30a5d9ff3729bdd915de1e426da13ef77abaa92858894284",
+              "atlas": {
+                "file": "atlas.png",
+                "bytes": 614,
+                "sha256": "ceb685445a4a6ff62d55f9c4736c1252ffcc90697fd9fd7abdf93d62826fcace"
+              }
+            },
+            "ui": {
+              "status": "passed",
+              "artifact": {
+                "file": "hud.html",
+                "bytes": 36610,
+                "sha256": "44105af6dced84bcde19801a6b567201036b2dce59cc36f6755c9e80a1f27614"
+              },
+              "component_count": 24,
+              "scene_sha256": "4658b99d632efa9ca8c1767a0662d4fcb907a1ba0ab660ea65b58ea43a1d3060",
+              "keyboard_open": true,
+              "escape_closed": true,
+              "focus_returned": true,
+              "attempted_http_requests": 0,
+              "page_errors": 0
+            },
+            "portability": {
+              "status": "passed",
+              "artifact": {
+                "file": "ronda.html",
+                "bytes": 845196,
+                "sha256": "853c01023ce395158f622f22447bce56a84d7821d525b3ccc57a27d22a027946"
+              },
+              "wasm_sha256": "782394156f87e66ad9ea02000beabe1361b156510ff0c32539418543bce6f79b",
+              "native_companion_sha256": "f63a1492daa268d5f76782628674ba151bca4f9053b1bcb9787b04517a918cbc",
+              "input": {
+                "file": "input-masks.json",
+                "bytes": 405,
+                "sha256": "fd745ac64cecd6c16236f6101834bbbca3ea17d8f0a18a4343f959707961fcaa"
+              },
+              "native_transcript": {
+                "file": "native-replay.json",
+                "bytes": 72998,
+                "sha256": "e8da40a33a315b9e5ac8659a22a8999d2d2f282d66636f9bfb6f85602e400b05"
+              },
+              "ticks": 200,
+              "offline": true,
+              "exact_state_rgba_pcm": true,
+              "final_goal": true,
+              "attempted_http_requests": 0,
+              "page_errors": 0
+            },
+            "audio": {
+              "status": "passed",
+              "rate_hz": 48000,
+              "frames": 192000,
+              "channels": 2,
+              "peak_ppm": 651769,
+              "clipped_samples": 0,
+              "scheduled": [
+                {
+                  "id": "bed",
+                  "event_frame": null,
+                  "start_sample": 0
+                },
+                {
+                  "id": "keeper-cue",
+                  "event_frame": 19,
+                  "start_sample": 15200
+                },
+                {
+                  "id": "exit-cue",
+                  "event_frame": 178,
+                  "start_sample": 142400
+                },
+                {
+                  "id": "beacon",
+                  "event_frame": null,
+                  "start_sample": 33600
+                }
+              ],
+              "pcm_sha256": "25bf66c769e85d8e9d0d77c103f34afa6d544b5ef3606c51ca70e79ef178f0ce",
+              "artifact": {
+                "file": "score.wav",
+                "bytes": 768044,
+                "sha256": "0f091b1315294f87e29e0db2ed79dfbf588888ea0dd0cfa0ee39bec574515959"
+              }
+            }
+          },
+          "evidence_directory": "visual-benchmark",
+          "status": "passed",
+          "chromium": "131.0.6778.0"
+        },
+        "godot-runtime-oracle": {
+          "schema": "mossrail.agent-benchmark-godot/v1",
+          "status": "passed",
+          "subsystem": "2d-grid-shortest-path",
+          "agent_task_equivalence": false,
+          "timing_scope": "one new headless process per query in each engine; startup, parsing and path included",
+          "algorithm_only_timing": false,
+          "engine_quality_ranking": false,
+          "identity": {
+            "godot_version": "4.7.2.stable.official.ed1daf0bf",
+            "godot_sha256": "8d106cbe6144c2dc7e881d61d2429c1a8a76e6b22ef48bd5e48dcf934953f71e",
+            "mossrail_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+            "godot_oracle_sha256": "c7a11ca42db9be49fb04ccaa5607acc93b2ca1bd5b1791abf3d0bba31772ab02"
+          },
+          "check": "independent Dijkstra and native path witness",
+          "matched_cases": 6,
+          "repetitions_per_case": 2,
+          "cases": [
+            {
+              "case": 0,
+              "input_sha256": "8e0af64e0f97e5b90385b26e3f409b1059957102fb0eb8dbe61b96c3526cbb49",
+              "reachable": true,
+              "cost": 42000,
+              "diagonal": "never",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 3490672,
+                "median_ns": 4333151,
+                "max_ns": 5175631
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 492093155,
+                "median_ns": 561927476,
+                "max_ns": 631761798
+              }
+            },
+            {
+              "case": 1,
+              "input_sha256": "4931f8bd6739f9ae963fb7a0cfd741f35d2d1ba7a9582b3a800fc03294ebbbd5",
+              "reachable": true,
+              "cost": 34968,
+              "diagonal": "no_corner_cut",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 2533582,
+                "median_ns": 6389613,
+                "max_ns": 10245644
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 316855182,
+                "median_ns": 671310756,
+                "max_ns": 1025766330
+              }
+            },
+            {
+              "case": 2,
+              "input_sha256": "28490cf8a2eb0cfcab4e62c8210c9818957d8ec3d795a01e1413be88ae074f73",
+              "reachable": true,
+              "cost": 37000,
+              "diagonal": "never",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 2098428,
+                "median_ns": 2331043,
+                "max_ns": 2563659
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 342811915,
+                "median_ns": 345482971,
+                "max_ns": 348154028
+              }
+            },
+            {
+              "case": 3,
+              "input_sha256": "5d5a970e65ddd986439e0f68142b31ad14daf8193350ecb33113b11cd239f199",
+              "reachable": false,
+              "cost": 0,
+              "diagonal": "no_corner_cut",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 3328172,
+                "median_ns": 5219134,
+                "max_ns": 7110097
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 403552102,
+                "median_ns": 621383830,
+                "max_ns": 839215558
+              }
+            },
+            {
+              "case": 4,
+              "input_sha256": "654824e22c31e15c46aed9b2ccae50592909f53861066873ee787d44b87ef803",
+              "reachable": false,
+              "cost": 0,
+              "diagonal": "never",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 2143076,
+                "median_ns": 2590271,
+                "max_ns": 3037467
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 370400347,
+                "median_ns": 379233558,
+                "max_ns": 388066769
+              }
+            },
+            {
+              "case": 5,
+              "input_sha256": "061de5fbeb06a251d0391c161c7bcdbf3181fdea8979aba0283faa1fea5a5cd6",
+              "reachable": true,
+              "cost": 0,
+              "diagonal": "no_corner_cut",
+              "mossrail": {
+                "samples": 2,
+                "min_ns": 1738066,
+                "median_ns": 1775396,
+                "max_ns": 1812726
+              },
+              "godot": {
+                "samples": 2,
+                "min_ns": 359169753,
+                "median_ns": 405495414,
+                "max_ns": 451821075
+              }
+            }
+          ],
+          "mossrail": {
+            "samples": 12,
+            "min_ns": 1738066,
+            "median_ns": 2800563,
+            "max_ns": 10245644
+          },
+          "godot": {
+            "samples": 12,
+            "min_ns": 316855182,
+            "median_ns": 395809435,
+            "max_ns": 1025766330
+          }
+        }
+      },
+      "published": false,
+      "budget_measurement": {
+        "schema": "mossrail.agent-benchmark-budget/v1",
+        "limits": {
+          "wall_ms": 120000,
+          "tool_calls": 3,
+          "tokens": null
+        },
+        "allowed_tools": [
+          "gameplay",
+          "godot-runtime-oracle",
+          "portable-polish"
+        ],
+        "token_mode": "unmeasured",
+        "status": "complete",
+        "reason": null,
+        "measured": {
+          "wall_ms": 17093,
+          "tool_calls": 3,
+          "tokens": null
+        },
+        "events": [
+          {
+            "sequence": 1,
+            "method": "gameplay",
+            "outcome": "ok",
+            "wall_ms": 2171,
+            "elapsed_ms": 2114,
+            "tokens": null,
+            "tokens_delta": null,
+            "previous_sha256": "8d0e69b6ea129310ea2d3893eaa29f213d99eb4c329897c4783007645cb41b0f",
+            "sha256": "f086280973b6397cc462bca48f42a059f14991eb8b6a4fd3b49f72c726cbe54a"
+          },
+          {
+            "sequence": 2,
+            "method": "portable-polish",
+            "outcome": "ok",
+            "wall_ms": 10737,
+            "elapsed_ms": 8490,
+            "tokens": null,
+            "tokens_delta": null,
+            "previous_sha256": "f086280973b6397cc462bca48f42a059f14991eb8b6a4fd3b49f72c726cbe54a",
+            "sha256": "4dac5246d0a4a78d3011796f7099f3e3ae09392c522129ad2a966339063813bd"
+          },
+          {
+            "sequence": 3,
+            "method": "godot-runtime-oracle",
+            "outcome": "ok",
+            "wall_ms": 17092,
+            "elapsed_ms": 6338,
+            "tokens": null,
+            "tokens_delta": null,
+            "previous_sha256": "4dac5246d0a4a78d3011796f7099f3e3ae09392c522129ad2a966339063813bd",
+            "sha256": "0149556b29b1112c8320f796bd53f1faa83fd392a5a369ac9789da955940497d"
+          }
+        ],
+        "chain_sha256": "0149556b29b1112c8320f796bd53f1faa83fd392a5a369ac9789da955940497d",
+        "receipt_sha256": "1334d0ed859029ba1397329d1593b3528bcd2e68c86d26e38a3b7fa820e3899a"
+      },
+      "external_handoff": {
+        "schema": "mossrail.external-benchmark-inventory/v1",
+        "executed": false,
+        "receipt_schema": "mossrail.agent-benchmark-receipt/v1",
+        "engines": [
+          {
+            "engine": "godot",
+            "host_label": null,
+            "status": "not-declared",
+            "measurements": null,
+            "runtime_verified": false,
+            "license_verified": false,
+            "handoff": {
+              "requires_operator_approval": true,
+              "shell": false,
+              "argv": [
+                "$APPROVED_EXECUTABLE",
+                "--headless",
+                "--path",
+                "$AUTHORIZED_PROJECT",
+                "--script",
+                "res://benchmark.gd"
+              ],
+              "requirements": [
+                "Authorized project and independently reviewed local res://benchmark.gd.",
+                "Use independent authorized copies and schema-pinned test input.",
+                "Respect local sandbox, timeout, and same plan identity."
+              ]
+            }
+          },
+          {
+            "engine": "unity",
+            "host_label": null,
+            "status": "not-declared",
+            "measurements": null,
+            "runtime_verified": false,
+            "license_verified": false,
+            "handoff": {
+              "requires_operator_approval": true,
+              "shell": false,
+              "argv": [
+                "$APPROVED_EXECUTABLE",
+                "-batchmode",
+                "-nographics",
+                "-quit",
+                "-projectPath",
+                "$AUTHORIZED_PROJECT",
+                "-executeMethod",
+                "MossrailBench.Entry.Run",
+                "-logFile",
+                "$LOCAL_LOG"
+              ],
+              "requirements": [
+                "Approved Unity activation and independently reviewed editor method MossrailBench.Entry.Run.",
+                "Use independent authorized copies and schema-pinned test input.",
+                "Respect local sandbox, timeout, and same plan identity."
+              ]
+            }
+          },
+          {
+            "engine": "unreal",
+            "host_label": null,
+            "status": "not-declared",
+            "measurements": null,
+            "runtime_verified": false,
+            "license_verified": false,
+            "handoff": {
+              "requires_operator_approval": true,
+              "shell": false,
+              "argv": [
+                "$APPROVED_EXECUTABLE",
+                "$AUTHORIZED_UPROJECT",
+                "-run=MossrailBench",
+                "-unattended",
+                "-NullRHI",
+                "-NoSound",
+                "-stdout"
+              ],
+              "requirements": [
+                "Approved Unreal EULA/project and independently reviewed commandlet MossrailBench.",
+                "Use independent authorized copies and schema-pinned test input.",
+                "Respect local sandbox, timeout, and same plan identity."
+              ]
+            }
+          }
+        ]
+      },
+      "comparative_agent_receipts": [],
+      "full_agent_benchmark": "not-run-for-all-engines",
+      "comparison_without_agent_receipts": {
+        "schema": "mossrail.agent-benchmark-comparison/v1",
+        "ok": true,
+        "plan_sha256": "3be043d80125bc027a5a0a8a8b40dc81693a69b7544411f527ccaa894f416fe3",
+        "identity_sha256": "cd2b8bdefdfaf47b93d246e5543732b9c944274a2ce29e25cc1ed0e4028a73a6",
+        "engines": [
+          {
+            "engine": "mossrail",
+            "status": "missing",
+            "engine_version": null,
+            "engine_sha256": null,
+            "evidence_sha256": null,
+            "receipt_sha256": null,
+            "usage": null,
+            "budget_status": "unmeasured",
+            "over_budget": [],
+            "metrics": {
+              "api_calls": null,
+              "requirements_passed": null,
+              "tokens": null,
+              "wall_ms": null
+            }
+          },
+          {
+            "engine": "godot",
+            "status": "missing",
+            "engine_version": null,
+            "engine_sha256": null,
+            "evidence_sha256": null,
+            "receipt_sha256": null,
+            "usage": null,
+            "budget_status": "unmeasured",
+            "over_budget": [],
+            "metrics": {
+              "api_calls": null,
+              "requirements_passed": null,
+              "tokens": null,
+              "wall_ms": null
+            }
+          },
+          {
+            "engine": "unity",
+            "status": "missing",
+            "engine_version": null,
+            "engine_sha256": null,
+            "evidence_sha256": null,
+            "receipt_sha256": null,
+            "usage": null,
+            "budget_status": "unmeasured",
+            "over_budget": [],
+            "metrics": {
+              "api_calls": null,
+              "requirements_passed": null,
+              "tokens": null,
+              "wall_ms": null
+            }
+          },
+          {
+            "engine": "unreal",
+            "status": "missing",
+            "engine_version": null,
+            "engine_sha256": null,
+            "evidence_sha256": null,
+            "receipt_sha256": null,
+            "usage": null,
+            "budget_status": "unmeasured",
+            "over_budget": [],
+            "metrics": {
+              "api_calls": null,
+              "requirements_passed": null,
+              "tokens": null,
+              "wall_ms": null
+            }
+          }
+        ],
+        "comparisons": [
+          {
+            "first": "mossrail",
+            "second": "godot",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          },
+          {
+            "first": "mossrail",
+            "second": "unity",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          },
+          {
+            "first": "mossrail",
+            "second": "unreal",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          },
+          {
+            "first": "godot",
+            "second": "unity",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          },
+          {
+            "first": "godot",
+            "second": "unreal",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          },
+          {
+            "first": "unity",
+            "second": "unreal",
+            "metrics": {
+              "api_calls": {
+                "unit": "calls",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "requirements_passed": {
+                "unit": "checks",
+                "direction": "higher",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "tokens": {
+                "unit": "tokens",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              },
+              "wall_ms": {
+                "unit": "ms",
+                "direction": "lower",
+                "second_minus_first": null,
+                "reason": "missing_or_unsuccessful_run"
+              }
+            }
+          }
+        ],
+        "scope": "Declared receipts and comparable units only. Missing is not zero; hashes are not authentication, and incomplete results do not establish relative superiority."
+      },
+      "schema_negative_controls": {
+        "synthetic_only": true,
+        "mismatched_host_rejected": true,
+        "missing_not_zero": true,
+        "budget_tamper_rejected": true
+      }
+    }
+  },
+  "requirements": [
+    {
+      "criterion": "Nove requisitos comuns e identidade de agente, modelo, orçamento e hardware",
+      "verification": "Plano fixa cargas e requisitos por SHA, identidade de agente/modelo/host e limites. Comparador recusa divergência, diferencia ausência de zero e não calcula delta para orçamento sem medição.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Sete baselines de jogo e correção controlada",
+      "verification": "Plataforma, metroidvania, RPG3D, FPS com arena local separada, mundo aberto, estratégia e correção/replay. Demos funcionais, não jogos completos por equipes/IA.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Polimento e exportação",
+      "verification": "Crops RGBA, HUD offline, áudio de eventos reais e export/replay WASM contra C++ nativo durante 200 frames. Sem julgamento objetivo de qualidade artística.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Comparativo de runtime e recebimento de resultados externos",
+      "verification": "Mossrail e Godot coincidiram em seis casos de navegação contra Dijkstra. Recibos Unity/Unreal ficaram ausentes, sem vantagem assumida; adapters de handoff não executam projetos externos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Resultado reprodutível e custódia",
+      "verification": "Um cenário integrado produz arquivos de evidência privada com hashes, medição de três chamadas de lanes e tempo local, sem estimar tokens ou publicar externamente.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Entrega do protocolo e baselines locais, não uma comparação de produção real nos quatro motores.",
+    "Unity/Unreal sem rodada e nenhuma rodada equivalente com o mesmo agente/modelo nos quatro motores.",
+    "Comparativo Godot restrito à navegação; tempos incluem cold start/JSON. Sem publicação externa."
+  ]
+}

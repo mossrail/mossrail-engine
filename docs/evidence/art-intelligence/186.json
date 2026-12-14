@@ -1,0 +1,13 @@
+{
+  "section": 186,
+  "active_rules": [
+    "palette-choice",
+    "world-guide"
+  ],
+  "stale_refs": [
+    "approved-pose"
+  ],
+  "historic_version": 1,
+  "current_version": 2,
+  "bad_chain_and_stale_write_rejected": true
+}

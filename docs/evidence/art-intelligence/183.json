@@ -1,0 +1,188 @@
+{
+  "section": 183,
+  "changed": [
+    {
+      "cell": [
+        6,
+        2
+      ],
+      "before": "~",
+      "after": "~"
+    },
+    {
+      "cell": [
+        6,
+        3
+      ],
+      "before": "~",
+      "after": "."
+    }
+  ],
+  "before_after_boundaries": [
+    13,
+    13
+  ],
+  "walk": [
+    {
+      "step": 1,
+      "action": "e",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "result": "traversed",
+      "reason": null,
+      "edge_heights": {
+        "from": 0,
+        "to": 0
+      },
+      "at": [
+        2,
+        2
+      ],
+      "height": 0,
+      "surface": "terrain",
+      "occluders": [
+        "canopy"
+      ]
+    },
+    {
+      "step": 3,
+      "action": "e",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "result": "blocked",
+      "reason": "closed_door",
+      "edge_heights": {
+        "from": 0,
+        "to": 0
+      },
+      "at": [
+        3,
+        2
+      ],
+      "height": 0,
+      "surface": "terrain",
+      "occluders": [
+        "roof"
+      ]
+    },
+    {
+      "step": 5,
+      "action": "e",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "result": "traversed",
+      "reason": null,
+      "edge_heights": {
+        "from": 0,
+        "to": 0
+      },
+      "at": [
+        4,
+        2
+      ],
+      "height": 0,
+      "surface": "terrain",
+      "occluders": []
+    },
+    {
+      "step": 8,
+      "action": "e",
+      "from": [
+        5,
+        2
+      ],
+      "to": [
+        6,
+        2
+      ],
+      "result": "traversed",
+      "reason": null,
+      "edge_heights": {
+        "from": 1,
+        "to": 1
+      },
+      "at": [
+        6,
+        2
+      ],
+      "height": 1,
+      "surface": "bridge",
+      "occluders": [
+        "bridge-canopy"
+      ]
+    },
+    {
+      "step": 9,
+      "action": "s",
+      "from": [
+        6,
+        2
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "result": "blocked",
+      "reason": "height_mismatch",
+      "edge_heights": {
+        "from": 1,
+        "to": 2
+      },
+      "at": [
+        6,
+        2
+      ],
+      "height": 1,
+      "surface": "bridge",
+      "occluders": [
+        "bridge-canopy"
+      ]
+    },
+    {
+      "step": 12,
+      "action": "e",
+      "from": [
+        7,
+        2
+      ],
+      "to": [
+        8,
+        2
+      ],
+      "result": "traversed",
+      "reason": null,
+      "edge_heights": {
+        "from": 1,
+        "to": 1
+      },
+      "at": [
+        8,
+        2
+      ],
+      "height": 1,
+      "surface": "terrain",
+      "occluders": []
+    }
+  ],
+  "rollback_exact": true,
+  "art_only_edit_rejected": true,
+  "scope": "headless Studio terrain/renderer replay with existing authorized ImageGen props"
+}

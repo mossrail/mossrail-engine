@@ -1,0 +1,3775 @@
+{
+  "agent": [
+    {
+      "help": "usage: mossrail [-h] [--workspace WORKSPACE] [--access-policy ACCESS_POLICY]\n                [--project-id PROJECT_ID] [--session-actor SESSION_ACTOR]\n                [--approval-inbox APPROVAL_INBOX] [--approval-key APPROVAL_KEY]\n                [--engine-sha256 ENGINE_SHA256] [--engine ENGINE]\n                [--isolated-budget ISOLATED_BUDGET] [--version]\n                {capabilities,kernel,foundation,architecture,pixelorama,governance,optimize,specialized,render2d,render3d,genres,test-framework,platforms,agent-benchmark,components,build-system,game-ui,world-stream,art-workflow,lighting,animation3d,ecs-flow,vfx,arena,profiler,simulate,material,controller,asset-build,balance,api,tool,batch,completion,collab,docs,cinematic,feedback,diagnostics,cycle,procedural,monitor,gameplay,art-direction,design,metrics,context,inspect,validate,query,npc,project,level,visual-script,replay,prefab,scene,rpc,mcp}\n                ...\n\nMossrail AI-native scene interface; offline, model agnostic.\n\npositional arguments:\n  {capabilities,kernel,foundation,architecture,pixelorama,governance,optimize,specialized,render2d,render3d,genres,test-framework,platforms,agent-benchmark,components,build-system,game-ui,world-stream,art-workflow,lighting,animation3d,ecs-flow,vfx,arena,profiler,simulate,material,controller,asset-build,balance,api,tool,batch,completion,collab,docs,cinematic,feedback,diagnostics,cycle,procedural,monitor,gameplay,art-direction,design,metrics,context,inspect,validate,query,npc,project,level,visual-script,replay,prefab,scene,rpc,mcp}\n    capabilities        Machine-readable discovery\n    kernel              Drive the native lifecycle and time scheduler offline\n    foundation          Verify provider-free project and engine fundamentals\n    architecture        Run scoped production architecture contracts\n    pixelorama          Inspect exported Pixelorama RGBA spritesheets\n    governance          Validate read-only local governance evidence\n    optimize            Measure explicit local before/after optimization flows\n    specialized         Inspect and preview specialized editor tools\n    render2d            Render bounded 2D scenes offline\n    render3d            Operate the headless 3D render pipeline\n    genres              Catalog, scaffold and run distinct genre starters\n    test-framework      Run one integrated QA scenario\n    platforms           Inspect engine platform routes and create pinned export handoffs\n    agent-benchmark     Plan or reproduce an offline fair-comparison benchmark\n    components          Run optional reusable data-driven gameplay components\n    build-system        Plan, build and verify actual local artifacts\n    game-ui             Compile inspectable offline game interfaces\n    world-stream        Stream deterministic terrain regions and edits\n    art-workflow        Exchange source pixels and technical geometry\n    lighting            Evaluate direct and indirect 3D lighting probes\n    animation3d         Run the native 3D animation graph pipeline\n    ecs-flow            Schedule native ECS command buffers and check replica deltas\n    vfx                 Run an offline particle effects graph\n    arena               Run an offline game-fantasy combat scenario\n    profiler            Capture and compare measured native runtime costs\n    simulate            Execute bounded native gameplay simulation\n    material            Compile and preview a declarative material\n    controller          Run a deterministic character controller course\n    asset-build         Import and reimport a pinned offline asset plan\n    balance             Run a bounded deterministic balance experiment\n    api                 Discover and serve the local agent API\n    tool                Discover and run typed local tool capabilities\n    batch               Validate and run a bounded local transaction plan\n    completion          Print a local shell completion script without running a tool\n    collab              Local collaboration review and controlled branch updates\n    docs                Discover and verify the versioned offline documentation\n    cinematic           Render a deterministic branching authored timeline offline\n    feedback            Capture real offscreen visual evidence and technical buffers\n    diagnostics         Normalize and compare pinned local diagnostic observations\n    cycle               Review and export a verified local production candidate\n    procedural          Generate and validate reproducible procedural worlds\n    monitor             Track bounded local agent sessions and review shared observations\n    gameplay            Evaluate gameplay design and observed runtime invariants\n    art-direction       Review a scoped 2D art direction against pinned art\n    design              Analyze a bounded structured game design model\n    metrics             Report measured production and runtime metrics\n    context             Build bounded, selective context for agents\n    project             Initialize, migrate, seal or verify a game directory (CLI only)\n    level               Check a top-down game map against design constraints\n    visual-script       Inspect, run or diff a typed gameplay graph\n    replay              Record, reproduce and inspect deterministic local gameplay\n    prefab              Pin, validate or materialize linked local prefabs\n    rpc                 JSON-RPC 2.0 over stdin/stdout\n    mcp                 MCP tools-only (2025-11-25) over stdin/stdout\n\noptions:\n  -h, --help            show this help message and exit\n  --workspace WORKSPACE\n                        Only this project is accessible to the session\n  --access-policy ACCESS_POLICY\n                        Absolute, host-owned access policy outside the workspace; stdio only\n  --project-id PROJECT_ID\n                        Trusted project ID of a managed stdio session\n  --session-actor SESSION_ACTOR\n                        Trusted actor of a managed stdio session\n  --approval-inbox APPROVAL_INBOX\n                        External private approval inbox for managed stdio only\n  --approval-key APPROVAL_KEY\n                        External owner-only raw key for managed approvals, never the key\n                        itself\n  --engine-sha256 ENGINE_SHA256\n                        Host SHA-256 pin: require native Linux isolation in managed stdio\n  --engine ENGINE       Trusted local Mossrail native executable\n  --isolated-budget ISOLATED_BUDGET\n                        Private host slot directory for pinned managed Linux RPC/MCP\n  --version             show program's version number and exit",
+      "options": [
+        "-h",
+        "--help",
+        "--workspace",
+        "--access-policy",
+        "--project-id",
+        "--session-actor",
+        "--approval-inbox",
+        "--approval-key",
+        "--engine-sha256",
+        "--engine",
+        "--isolated-budget",
+        "--version"
+      ],
+      "path": [],
+      "subcommands": [
+        "capabilities",
+        "kernel",
+        "foundation",
+        "architecture",
+        "pixelorama",
+        "governance",
+        "optimize",
+        "specialized",
+        "render2d",
+        "render3d",
+        "genres",
+        "test-framework",
+        "platforms",
+        "agent-benchmark",
+        "components",
+        "build-system",
+        "game-ui",
+        "world-stream",
+        "art-workflow",
+        "lighting",
+        "animation3d",
+        "ecs-flow",
+        "vfx",
+        "arena",
+        "profiler",
+        "simulate",
+        "material",
+        "controller",
+        "asset-build",
+        "balance",
+        "api",
+        "tool",
+        "batch",
+        "completion",
+        "collab",
+        "docs",
+        "cinematic",
+        "feedback",
+        "diagnostics",
+        "cycle",
+        "procedural",
+        "monitor",
+        "gameplay",
+        "art-direction",
+        "design",
+        "metrics",
+        "context",
+        "inspect",
+        "validate",
+        "query",
+        "npc",
+        "project",
+        "level",
+        "visual-script",
+        "replay",
+        "prefab",
+        "scene",
+        "rpc",
+        "mcp"
+      ],
+      "usage": "mossrail [-h] [--workspace WORKSPACE] [--access-policy ACCESS_POLICY]\n                [--project-id PROJECT_ID] [--session-actor SESSION_ACTOR]\n                [--approval-inbox APPROVAL_INBOX] [--approval-key APPROVAL_KEY]\n                [--engine-sha256 ENGINE_SHA256] [--engine ENGINE]\n                [--isolated-budget ISOLATED_BUDGET] [--version]\n                {capabilities,kernel,foundation,architecture,pixelorama,governance,optimize,specialized,render2d,render3d,genres,test-framework,platforms,agent-benchmark,components,build-system,game-ui,world-stream,art-workflow,lighting,animation3d,ecs-flow,vfx,arena,profiler,simulate,material,controller,asset-build,balance,api,tool,batch,completion,collab,docs,cinematic,feedback,diagnostics,cycle,procedural,monitor,gameplay,art-direction,design,metrics,context,inspect,validate,query,npc,project,level,visual-script,replay,prefab,scene,rpc,mcp}\n                ..."
+    },
+    {
+      "help": "usage: mossrail capabilities [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "capabilities"
+      ],
+      "subcommands": [],
+      "usage": "mossrail capabilities [-h]"
+    },
+    {
+      "help": "usage: mossrail kernel [-h] {replay} ...\n\npositional arguments:\n  {replay}\n    replay    Run a native project with a typed time schedule\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "kernel"
+      ],
+      "subcommands": [
+        "replay"
+      ],
+      "usage": "mossrail kernel [-h] {replay} ..."
+    },
+    {
+      "help": "usage: mossrail kernel replay [-h] --project PROJECT --schedule SCHEDULE --input CONTROLS\n\noptions:\n  -h, --help           show this help message and exit\n  --project PROJECT\n  --schedule SCHEDULE\n  --input CONTROLS",
+      "options": [
+        "-h",
+        "--help",
+        "--project",
+        "--schedule",
+        "--input"
+      ],
+      "path": [
+        "kernel",
+        "replay"
+      ],
+      "subcommands": [],
+      "usage": "mossrail kernel replay [-h] --project PROJECT --schedule SCHEDULE --input CONTROLS"
+    },
+    {
+      "help": "usage: mossrail foundation [-h] {verify} ...\n\npositional arguments:\n  {verify}\n    verify    Run typed local foundation acceptance cases\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "foundation"
+      ],
+      "subcommands": [
+        "verify"
+      ],
+      "usage": "mossrail foundation [-h] {verify} ..."
+    },
+    {
+      "help": "usage: mossrail foundation verify [-h] --plan PLAN\n                                  [--part {interfaces,compat,custody,parallel,budget,build,baseline}]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative typed JSON\n  --part {interfaces,compat,custody,parallel,budget,build,baseline}",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--part"
+      ],
+      "path": [
+        "foundation",
+        "verify"
+      ],
+      "subcommands": [],
+      "usage": "mossrail foundation verify [-h] --plan PLAN\n                                  [--part {interfaces,compat,custody,parallel,budget,build,baseline}]"
+    },
+    {
+      "help": "usage: mossrail architecture [-h] {verify} ...\n\npositional arguments:\n  {verify}\n    verify    Run a typed local architecture verification plan\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "architecture"
+      ],
+      "subcommands": [
+        "verify"
+      ],
+      "usage": "mossrail architecture [-h] {verify} ..."
+    },
+    {
+      "help": "usage: mossrail architecture verify [-h] --plan PLAN\n                                    [--part {visual,contracts,inspection,transactions,runtime,build,release}]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative typed JSON\n  --part {visual,contracts,inspection,transactions,runtime,build,release}",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--part"
+      ],
+      "path": [
+        "architecture",
+        "verify"
+      ],
+      "subcommands": [],
+      "usage": "mossrail architecture verify [-h] --plan PLAN\n                                    [--part {visual,contracts,inspection,transactions,runtime,build,release}]"
+    },
+    {
+      "help": "usage: mossrail pixelorama [-h] {import} ...\n\npositional arguments:\n  {import}\n    import    Validate a PNG and optional sidecar and emit a pinned atlas\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "pixelorama"
+      ],
+      "subcommands": [
+        "import"
+      ],
+      "usage": "mossrail pixelorama [-h] {import} ..."
+    },
+    {
+      "help": "usage: mossrail pixelorama import [-h] --plan PLAN\n\noptions:\n  -h, --help   show this help message and exit\n  --plan PLAN  Workspace-relative typed JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--plan"
+      ],
+      "path": [
+        "pixelorama",
+        "import"
+      ],
+      "subcommands": [],
+      "usage": "mossrail pixelorama import [-h] --plan PLAN"
+    },
+    {
+      "help": "usage: mossrail governance [-h] {verify} ...\n\npositional arguments:\n  {verify}\n    verify    Evaluate an explicit defensive governance plan\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "governance"
+      ],
+      "subcommands": [
+        "verify"
+      ],
+      "usage": "mossrail governance [-h] {verify} ..."
+    },
+    {
+      "help": "usage: mossrail governance verify [-h] --plan PLAN\n                                  [--part {access,import,storage,limits,concurrency,recovery,attestation}]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative typed JSON\n  --part {access,import,storage,limits,concurrency,recovery,attestation}",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--part"
+      ],
+      "path": [
+        "governance",
+        "verify"
+      ],
+      "subcommands": [],
+      "usage": "mossrail governance verify [-h] --plan PLAN\n                                  [--part {access,import,storage,limits,concurrency,recovery,attestation}]"
+    },
+    {
+      "help": "usage: mossrail optimize [-h] {compare} ...\n\npositional arguments:\n  {compare}\n    compare   Run a bounded optimization comparison plan\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "optimize"
+      ],
+      "subcommands": [
+        "compare"
+      ],
+      "usage": "mossrail optimize [-h] {compare} ..."
+    },
+    {
+      "help": "usage: mossrail optimize compare [-h] --plan PLAN\n                                 [--part {render,stream,media,geometry,schedule,quality,effects,hlod,precompile,prune}]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative typed JSON\n  --part {render,stream,media,geometry,schedule,quality,effects,hlod,precompile,prune}",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--part"
+      ],
+      "path": [
+        "optimize",
+        "compare"
+      ],
+      "subcommands": [],
+      "usage": "mossrail optimize compare [-h] --plan PLAN\n                                 [--part {render,stream,media,geometry,schedule,quality,effects,hlod,precompile,prune}]"
+    },
+    {
+      "help": "usage: mossrail specialized [-h] {catalog,run} ...\n\npositional arguments:\n  {catalog,run}\n    catalog      List installed contracts with job examples\n    run          Execute a registered specialized preview\n\noptions:\n  -h, --help     show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "specialized"
+      ],
+      "subcommands": [
+        "catalog",
+        "run"
+      ],
+      "usage": "mossrail specialized [-h] {catalog,run} ..."
+    },
+    {
+      "help": "usage: mossrail specialized catalog [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "specialized",
+        "catalog"
+      ],
+      "subcommands": [],
+      "usage": "mossrail specialized catalog [-h]"
+    },
+    {
+      "help": "usage: mossrail specialized run [-h] (--job JOB_PATH | --sample) [--raw] tool\n\npositional arguments:\n  tool\n\noptions:\n  -h, --help      show this help message and exit\n  --job JOB_PATH  Workspace-relative tool job JSON\n  --sample\n  --raw           Return the verified backend output directly",
+      "options": [
+        "-h",
+        "--help",
+        "--job",
+        "--sample",
+        "--raw"
+      ],
+      "path": [
+        "specialized",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail specialized run [-h] (--job JOB_PATH | --sample) [--raw] tool"
+    },
+    {
+      "help": "usage: mossrail render2d [-h] {render} ...\n\npositional arguments:\n  {render}\n    render    Render a deterministic RGBA frame\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "render2d"
+      ],
+      "subcommands": [
+        "render"
+      ],
+      "usage": "mossrail render2d [-h] {render} ..."
+    },
+    {
+      "help": "usage: mossrail render2d render [-h] --scene SCENE [--tick TICK] [--format {json,png}]\n\noptions:\n  -h, --help           show this help message and exit\n  --scene SCENE        Workspace-relative render scene JSON\n  --tick TICK\n  --format {json,png}",
+      "options": [
+        "-h",
+        "--help",
+        "--scene",
+        "--tick",
+        "--format"
+      ],
+      "path": [
+        "render2d",
+        "render"
+      ],
+      "subcommands": [],
+      "usage": "mossrail render2d render [-h] --scene SCENE [--tick TICK] [--format {json,png}]"
+    },
+    {
+      "help": "usage: mossrail render3d [-h] {visibility,present,post,displays} ...\n\npositional arguments:\n  {visibility,present,post,displays}\n    visibility          Dispatch visibility and draw existing maquette instances\n    present             Render and compose headless camera views\n    post                Composite projected decals, optical layers and volumes\n    displays            Route camera views to independent monitor targets\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "render3d"
+      ],
+      "subcommands": [
+        "visibility",
+        "present",
+        "post",
+        "displays"
+      ],
+      "usage": "mossrail render3d [-h] {visibility,present,post,displays} ..."
+    },
+    {
+      "help": "usage: mossrail render3d visibility [-h] --job JOB_PATH\n\noptions:\n  -h, --help      show this help message and exit\n  --job JOB_PATH  Workspace-relative visibility job JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--job"
+      ],
+      "path": [
+        "render3d",
+        "visibility"
+      ],
+      "subcommands": [],
+      "usage": "mossrail render3d visibility [-h] --job JOB_PATH"
+    },
+    {
+      "help": "usage: mossrail render3d present [-h] --job JOB_PATH [--format {json,png}]\n\noptions:\n  -h, --help           show this help message and exit\n  --job JOB_PATH       Workspace-relative presentation job JSON\n  --format {json,png}",
+      "options": [
+        "-h",
+        "--help",
+        "--job",
+        "--format"
+      ],
+      "path": [
+        "render3d",
+        "present"
+      ],
+      "subcommands": [],
+      "usage": "mossrail render3d present [-h] --job JOB_PATH [--format {json,png}]"
+    },
+    {
+      "help": "usage: mossrail render3d post [-h] --job JOB_PATH [--format {json,png}]\n\noptions:\n  -h, --help           show this help message and exit\n  --job JOB_PATH       Workspace-relative effects job JSON\n  --format {json,png}",
+      "options": [
+        "-h",
+        "--help",
+        "--job",
+        "--format"
+      ],
+      "path": [
+        "render3d",
+        "post"
+      ],
+      "subcommands": [],
+      "usage": "mossrail render3d post [-h] --job JOB_PATH [--format {json,png}]"
+    },
+    {
+      "help": "usage: mossrail render3d displays [-h] --job JOB_PATH [--format {json,zip}]\n                                  [--desktop-preflight]\n                                  [--show-seconds SHOW_SECONDS | --sdl-dummy]\n                                  [--display-index TARGET=INDEX]\n\noptions:\n  -h, --help            show this help message and exit\n  --job JOB_PATH        Workspace-relative monitor layout JSON\n  --format {json,zip}\n  --desktop-preflight\n  --show-seconds SHOW_SECONDS\n  --sdl-dummy           Verify through SDL without opening desktop windows\n  --display-index TARGET=INDEX",
+      "options": [
+        "-h",
+        "--help",
+        "--job",
+        "--format",
+        "--desktop-preflight",
+        "--show-seconds",
+        "--sdl-dummy",
+        "--display-index"
+      ],
+      "path": [
+        "render3d",
+        "displays"
+      ],
+      "subcommands": [],
+      "usage": "mossrail render3d displays [-h] --job JOB_PATH [--format {json,zip}]\n                                  [--desktop-preflight]\n                                  [--show-seconds SHOW_SECONDS | --sdl-dummy]\n                                  [--display-index TARGET=INDEX]"
+    },
+    {
+      "help": "usage: mossrail genres [-h] {catalog,demo,run,scaffold} ...\n\npositional arguments:\n  {catalog,demo,run,scaffold}\n    catalog             List named genre starters and their actions\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "genres"
+      ],
+      "subcommands": [
+        "catalog",
+        "demo",
+        "run",
+        "scaffold"
+      ],
+      "usage": "mossrail genres [-h] {catalog,demo,run,scaffold} ..."
+    },
+    {
+      "help": "usage: mossrail genres catalog [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "genres",
+        "catalog"
+      ],
+      "subcommands": [],
+      "usage": "mossrail genres catalog [-h]"
+    },
+    {
+      "help": "usage: mossrail genres demo [-h] [--seed SEED] slug\n\npositional arguments:\n  slug\n\noptions:\n  -h, --help   show this help message and exit\n  --seed SEED",
+      "options": [
+        "-h",
+        "--help",
+        "--seed"
+      ],
+      "path": [
+        "genres",
+        "demo"
+      ],
+      "subcommands": [],
+      "usage": "mossrail genres demo [-h] [--seed SEED] slug"
+    },
+    {
+      "help": "usage: mossrail genres run [-h] [--seed SEED] --script SCRIPT [--saved SAVED] slug\n\npositional arguments:\n  slug\n\noptions:\n  -h, --help       show this help message and exit\n  --seed SEED\n  --script SCRIPT\n  --saved SAVED    Workspace-relative checkpoint JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--seed",
+        "--script",
+        "--saved"
+      ],
+      "path": [
+        "genres",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail genres run [-h] [--seed SEED] --script SCRIPT [--saved SAVED] slug"
+    },
+    {
+      "help": "usage: mossrail genres scaffold [-h] [--seed SEED] --directory DIRECTORY slug\n\npositional arguments:\n  slug\n\noptions:\n  -h, --help            show this help message and exit\n  --seed SEED\n  --directory DIRECTORY",
+      "options": [
+        "-h",
+        "--help",
+        "--seed",
+        "--directory"
+      ],
+      "path": [
+        "genres",
+        "scaffold"
+      ],
+      "subcommands": [],
+      "usage": "mossrail genres scaffold [-h] [--seed SEED] --directory DIRECTORY slug"
+    },
+    {
+      "help": "usage: mossrail test-framework [-h] {catalog,run,device} ...\n\npositional arguments:\n  {catalog,run,device}\n    catalog             List the fixed QA groups and their scope\n    run                 Run the QA scenario on the current host\n    device              Verify independently recorded evidence on a chosen local USB device\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "test-framework"
+      ],
+      "subcommands": [
+        "catalog",
+        "run",
+        "device"
+      ],
+      "usage": "mossrail test-framework [-h] {catalog,run,device} ..."
+    },
+    {
+      "help": "usage: mossrail test-framework catalog [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "test-framework",
+        "catalog"
+      ],
+      "subcommands": [],
+      "usage": "mossrail test-framework catalog [-h]"
+    },
+    {
+      "help": "usage: mossrail test-framework run [-h] [--require-device]\n\noptions:\n  -h, --help        show this help message and exit\n  --require-device  Exit 3 unless physical device proof exists",
+      "options": [
+        "-h",
+        "--help",
+        "--require-device"
+      ],
+      "path": [
+        "test-framework",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail test-framework run [-h] [--require-device]"
+    },
+    {
+      "help": "usage: mossrail test-framework device [-h] --adb ADB --adb-sha256 ADB_SHA256 --serial SERIAL\n                                      --receipt RECEIPT --receipt-sha256 RECEIPT_SHA256\n                                      --artifact ARTIFACT --instrumentation-sha256\n                                      INSTRUMENTATION_SHA256 --authorize-usb\n\noptions:\n  -h, --help            show this help message and exit\n  --adb ADB\n  --adb-sha256 ADB_SHA256\n  --serial SERIAL\n  --receipt RECEIPT\n  --receipt-sha256 RECEIPT_SHA256\n  --artifact ARTIFACT\n  --instrumentation-sha256 INSTRUMENTATION_SHA256\n  --authorize-usb",
+      "options": [
+        "-h",
+        "--help",
+        "--adb",
+        "--adb-sha256",
+        "--serial",
+        "--receipt",
+        "--receipt-sha256",
+        "--artifact",
+        "--instrumentation-sha256",
+        "--authorize-usb"
+      ],
+      "path": [
+        "test-framework",
+        "device"
+      ],
+      "subcommands": [],
+      "usage": "mossrail test-framework device [-h] --adb ADB --adb-sha256 ADB_SHA256 --serial SERIAL\n                                      --receipt RECEIPT --receipt-sha256 RECEIPT_SHA256\n                                      --artifact ARTIFACT --instrumentation-sha256\n                                      INSTRUMENTATION_SHA256 --authorize-usb"
+    },
+    {
+      "help": "usage: mossrail platforms [-h] {catalog,probe,desktop,web,apple,inspect-android,xr} ...\n\npositional arguments:\n  {catalog,probe,desktop,web,apple,inspect-android,xr}\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "platforms"
+      ],
+      "subcommands": [
+        "catalog",
+        "probe",
+        "desktop",
+        "web",
+        "apple",
+        "inspect-android",
+        "xr"
+      ],
+      "usage": "mossrail platforms [-h] {catalog,probe,desktop,web,apple,inspect-android,xr} ..."
+    },
+    {
+      "help": "usage: mossrail platforms catalog [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "platforms",
+        "catalog"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms catalog [-h]"
+    },
+    {
+      "help": "usage: mossrail platforms probe [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "platforms",
+        "probe"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms probe [-h]"
+    },
+    {
+      "help": "usage: mossrail platforms desktop [-h] --spec SPEC [--out OUT]\n\noptions:\n  -h, --help   show this help message and exit\n  --spec SPEC\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--spec",
+        "--out"
+      ],
+      "path": [
+        "platforms",
+        "desktop"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms desktop [-h] --spec SPEC [--out OUT]"
+    },
+    {
+      "help": "usage: mossrail platforms web [-h] --base BASE --out OUT [--force-canvas]\n\noptions:\n  -h, --help      show this help message and exit\n  --base BASE\n  --out OUT\n  --force-canvas",
+      "options": [
+        "-h",
+        "--help",
+        "--base",
+        "--out",
+        "--force-canvas"
+      ],
+      "path": [
+        "platforms",
+        "web"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms web [-h] --base BASE --out OUT [--force-canvas]"
+    },
+    {
+      "help": "usage: mossrail platforms apple [-h] --base BASE --out OUT [--appid APPID]\n\noptions:\n  -h, --help     show this help message and exit\n  --base BASE\n  --out OUT\n  --appid APPID",
+      "options": [
+        "-h",
+        "--help",
+        "--base",
+        "--out",
+        "--appid"
+      ],
+      "path": [
+        "platforms",
+        "apple"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms apple [-h] --base BASE --out OUT [--appid APPID]"
+    },
+    {
+      "help": "usage: mossrail platforms inspect-android [-h] --apk APK --sdk SDK --package PACKAGE\n\noptions:\n  -h, --help         show this help message and exit\n  --apk APK\n  --sdk SDK\n  --package PACKAGE",
+      "options": [
+        "-h",
+        "--help",
+        "--apk",
+        "--sdk",
+        "--package"
+      ],
+      "path": [
+        "platforms",
+        "inspect-android"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms inspect-android [-h] --apk APK --sdk SDK --package PACKAGE"
+    },
+    {
+      "help": "usage: mossrail platforms xr [-h] --snapshot SNAPSHOT\n\noptions:\n  -h, --help           show this help message and exit\n  --snapshot SNAPSHOT",
+      "options": [
+        "-h",
+        "--help",
+        "--snapshot"
+      ],
+      "path": [
+        "platforms",
+        "xr"
+      ],
+      "subcommands": [],
+      "usage": "mossrail platforms xr [-h] --snapshot SNAPSHOT"
+    },
+    {
+      "help": "usage: mossrail agent-benchmark [-h] {cases,baseline,plan,compare} ...\n\npositional arguments:\n  {cases,baseline,plan,compare}\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "agent-benchmark"
+      ],
+      "subcommands": [
+        "cases",
+        "baseline",
+        "plan",
+        "compare"
+      ],
+      "usage": "mossrail agent-benchmark [-h] {cases,baseline,plan,compare} ..."
+    },
+    {
+      "help": "usage: mossrail agent-benchmark cases [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "agent-benchmark",
+        "cases"
+      ],
+      "subcommands": [],
+      "usage": "mossrail agent-benchmark cases [-h]"
+    },
+    {
+      "help": "usage: mossrail agent-benchmark baseline [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "agent-benchmark",
+        "baseline"
+      ],
+      "subcommands": [],
+      "usage": "mossrail agent-benchmark baseline [-h]"
+    },
+    {
+      "help": "usage: mossrail agent-benchmark plan [-h] --scenario SCENARIO --agent AGENT --model MODEL\n                                     --wall-ms WALL_MS --tokens TOKENS --api-calls API_CALLS\n\noptions:\n  -h, --help            show this help message and exit\n  --scenario SCENARIO\n  --agent AGENT\n  --model MODEL\n  --wall-ms WALL_MS\n  --tokens TOKENS\n  --api-calls API_CALLS",
+      "options": [
+        "-h",
+        "--help",
+        "--scenario",
+        "--agent",
+        "--model",
+        "--wall-ms",
+        "--tokens",
+        "--api-calls"
+      ],
+      "path": [
+        "agent-benchmark",
+        "plan"
+      ],
+      "subcommands": [],
+      "usage": "mossrail agent-benchmark plan [-h] --scenario SCENARIO --agent AGENT --model MODEL\n                                     --wall-ms WALL_MS --tokens TOKENS --api-calls API_CALLS"
+    },
+    {
+      "help": "usage: mossrail agent-benchmark compare [-h] --plan PLAN_PATH [--receipt RECEIPTS]\n\noptions:\n  -h, --help          show this help message and exit\n  --plan PLAN_PATH\n  --receipt RECEIPTS",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--receipt"
+      ],
+      "path": [
+        "agent-benchmark",
+        "compare"
+      ],
+      "subcommands": [],
+      "usage": "mossrail agent-benchmark compare [-h] --plan PLAN_PATH [--receipt RECEIPTS]"
+    },
+    {
+      "help": "usage: mossrail components [-h] {catalog,run} ...\n\npositional arguments:\n  {catalog,run}\n    catalog      Inspect shipped and optional component contracts\n    run          Apply ordered atomic component commands\n\noptions:\n  -h, --help     show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "components"
+      ],
+      "subcommands": [
+        "catalog",
+        "run"
+      ],
+      "usage": "mossrail components [-h] {catalog,run} ..."
+    },
+    {
+      "help": "usage: mossrail components catalog [-h] [--plan PLAN]\n\noptions:\n  -h, --help   show this help message and exit\n  --plan PLAN  Optional component definitions plan",
+      "options": [
+        "-h",
+        "--help",
+        "--plan"
+      ],
+      "path": [
+        "components",
+        "catalog"
+      ],
+      "subcommands": [],
+      "usage": "mossrail components catalog [-h] [--plan PLAN]"
+    },
+    {
+      "help": "usage: mossrail components run [-h] --plan PLAN [--restore RESTORE_FILE] [--format FORMAT]\n                               [--local-transport] [--native-check]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative component plan JSON\n  --restore RESTORE_FILE\n                        Workspace-relative component checkpoint\n  --format FORMAT\n  --local-transport     Exchange declared peer frames over a private Unix socket pair\n  --native-check        Use the fixed native runtime telemetry binding",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--restore",
+        "--format",
+        "--local-transport",
+        "--native-check"
+      ],
+      "path": [
+        "components",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail components run [-h] --plan PLAN [--restore RESTORE_FILE] [--format FORMAT]\n                               [--local-transport] [--native-check]"
+    },
+    {
+      "help": "usage: mossrail build-system [-h] {plan,run,inspect,split-debug,compare,package,verify} ...\n\npositional arguments:\n  {plan,run,inspect,split-debug,compare,package,verify}\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "build-system"
+      ],
+      "subcommands": [
+        "plan",
+        "run",
+        "inspect",
+        "split-debug",
+        "compare",
+        "package",
+        "verify"
+      ],
+      "usage": "mossrail build-system [-h] {plan,run,inspect,split-debug,compare,package,verify} ..."
+    },
+    {
+      "help": "usage: mossrail build-system plan [-h] [--profile PROFILE] [--toolchain TOOLCHAIN]\n                                  [--arch ARCH] [--jobs JOBS] [--target TARGET]\n\noptions:\n  -h, --help            show this help message and exit\n  --profile PROFILE\n  --toolchain TOOLCHAIN\n  --arch ARCH           Target machine; mandatory for cross toolchains\n  --jobs JOBS\n  --target TARGET",
+      "options": [
+        "-h",
+        "--help",
+        "--profile",
+        "--toolchain",
+        "--arch",
+        "--jobs",
+        "--target"
+      ],
+      "path": [
+        "build-system",
+        "plan"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system plan [-h] [--profile PROFILE] [--toolchain TOOLCHAIN]\n                                  [--arch ARCH] [--jobs JOBS] [--target TARGET]"
+    },
+    {
+      "help": "usage: mossrail build-system run [-h] [--profile PROFILE] [--toolchain TOOLCHAIN]\n                                 [--arch ARCH] [--jobs JOBS] [--target TARGET] [--mode MODE]\n                                 [--cache CACHE]\n\noptions:\n  -h, --help            show this help message and exit\n  --profile PROFILE\n  --toolchain TOOLCHAIN\n  --arch ARCH           Target machine; mandatory for cross toolchains\n  --jobs JOBS\n  --target TARGET\n  --mode MODE\n  --cache CACHE         Trusted private workspace-relative cache directory",
+      "options": [
+        "-h",
+        "--help",
+        "--profile",
+        "--toolchain",
+        "--arch",
+        "--jobs",
+        "--target",
+        "--mode",
+        "--cache"
+      ],
+      "path": [
+        "build-system",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system run [-h] [--profile PROFILE] [--toolchain TOOLCHAIN]\n                                 [--arch ARCH] [--jobs JOBS] [--target TARGET] [--mode MODE]\n                                 [--cache CACHE]"
+    },
+    {
+      "help": "usage: mossrail build-system inspect [-h] --file FILE\n\noptions:\n  -h, --help   show this help message and exit\n  --file FILE  Workspace-relative path",
+      "options": [
+        "-h",
+        "--help",
+        "--file"
+      ],
+      "path": [
+        "build-system",
+        "inspect"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system inspect [-h] --file FILE"
+    },
+    {
+      "help": "usage: mossrail build-system split-debug [-h] --file FILE --output OUTPUT --debug DEBUG\n\noptions:\n  -h, --help       show this help message and exit\n  --file FILE      Workspace-relative path\n  --output OUTPUT  Workspace-relative path\n  --debug DEBUG    Workspace-relative path",
+      "options": [
+        "-h",
+        "--help",
+        "--file",
+        "--output",
+        "--debug"
+      ],
+      "path": [
+        "build-system",
+        "split-debug"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system split-debug [-h] --file FILE --output OUTPUT --debug DEBUG"
+    },
+    {
+      "help": "usage: mossrail build-system compare [-h] --left LEFT --right RIGHT\n\noptions:\n  -h, --help     show this help message and exit\n  --left LEFT    Workspace-relative path\n  --right RIGHT  Workspace-relative path",
+      "options": [
+        "-h",
+        "--help",
+        "--left",
+        "--right"
+      ],
+      "path": [
+        "build-system",
+        "compare"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system compare [-h] --left LEFT --right RIGHT"
+    },
+    {
+      "help": "usage: mossrail build-system package [-h] --plan PLAN --private-key PRIVATE_KEY\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative path\n  --private-key PRIVATE_KEY\n                        Workspace-relative path",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--private-key"
+      ],
+      "path": [
+        "build-system",
+        "package"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system package [-h] --plan PLAN --private-key PRIVATE_KEY"
+    },
+    {
+      "help": "usage: mossrail build-system verify [-h] --file FILE --public-key PUBLIC_KEY\n\noptions:\n  -h, --help            show this help message and exit\n  --file FILE           Workspace-relative path\n  --public-key PUBLIC_KEY\n                        Workspace-relative path",
+      "options": [
+        "-h",
+        "--help",
+        "--file",
+        "--public-key"
+      ],
+      "path": [
+        "build-system",
+        "verify"
+      ],
+      "subcommands": [],
+      "usage": "mossrail build-system verify [-h] --file FILE --public-key PUBLIC_KEY"
+    },
+    {
+      "help": "usage: mossrail game-ui [-h] {render,inspect} ...\n\npositional arguments:\n  {render,inspect}\n\noptions:\n  -h, --help        show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "game-ui"
+      ],
+      "subcommands": [
+        "render",
+        "inspect"
+      ],
+      "usage": "mossrail game-ui [-h] {render,inspect} ..."
+    },
+    {
+      "help": "usage: mossrail game-ui render [-h] --scene SCENE\n\noptions:\n  -h, --help     show this help message and exit\n  --scene SCENE  Workspace-relative UI scene JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--scene"
+      ],
+      "path": [
+        "game-ui",
+        "render"
+      ],
+      "subcommands": [],
+      "usage": "mossrail game-ui render [-h] --scene SCENE"
+    },
+    {
+      "help": "usage: mossrail game-ui inspect [-h] --scene SCENE\n\noptions:\n  -h, --help     show this help message and exit\n  --scene SCENE  Workspace-relative UI scene JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--scene"
+      ],
+      "path": [
+        "game-ui",
+        "inspect"
+      ],
+      "subcommands": [],
+      "usage": "mossrail game-ui inspect [-h] --scene SCENE"
+    },
+    {
+      "help": "usage: mossrail world-stream [-h] {run} ...\n\npositional arguments:\n  {run}\n    run       Load bounded regions, LOD and environment data\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "world-stream"
+      ],
+      "subcommands": [
+        "run"
+      ],
+      "usage": "mossrail world-stream [-h] {run} ..."
+    },
+    {
+      "help": "usage: mossrail world-stream run [-h] --plan PLAN [--restore RESTORE] [--format FORMAT]\n\noptions:\n  -h, --help         show this help message and exit\n  --plan PLAN        Workspace-relative open-world plan\n  --restore RESTORE  Workspace-relative sparse region checkpoint\n  --format FORMAT",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--restore",
+        "--format"
+      ],
+      "path": [
+        "world-stream",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail world-stream run [-h] --plan PLAN [--restore RESTORE] [--format FORMAT]"
+    },
+    {
+      "help": "usage: mossrail art-workflow [-h] {sprites,inspect-ora,inspect-aseprite,mesh} ...\n\npositional arguments:\n  {sprites,inspect-ora,inspect-aseprite,mesh}\n    sprites             Slice, pack and verify pinned RGBA pixels\n    inspect-ora         Verify and inspect an OpenRaster stack\n    inspect-aseprite    Validate an Aseprite atlas rectangle index\n    mesh                Run a fixed trusted background Blender geometry workflow\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "art-workflow"
+      ],
+      "subcommands": [
+        "sprites",
+        "inspect-ora",
+        "inspect-aseprite",
+        "mesh"
+      ],
+      "usage": "mossrail art-workflow [-h] {sprites,inspect-ora,inspect-aseprite,mesh} ..."
+    },
+    {
+      "help": "usage: mossrail art-workflow sprites [-h] --sheet SHEET --plan PLAN [--format FORMAT]\n\noptions:\n  -h, --help       show this help message and exit\n  --sheet SHEET\n  --plan PLAN\n  --format FORMAT",
+      "options": [
+        "-h",
+        "--help",
+        "--sheet",
+        "--plan",
+        "--format"
+      ],
+      "path": [
+        "art-workflow",
+        "sprites"
+      ],
+      "subcommands": [],
+      "usage": "mossrail art-workflow sprites [-h] --sheet SHEET --plan PLAN [--format FORMAT]"
+    },
+    {
+      "help": "usage: mossrail art-workflow inspect-ora [-h] --file FILE [--layer LAYER]\n\noptions:\n  -h, --help     show this help message and exit\n  --file FILE\n  --layer LAYER  Emit an unambiguous layer PNG by name",
+      "options": [
+        "-h",
+        "--help",
+        "--file",
+        "--layer"
+      ],
+      "path": [
+        "art-workflow",
+        "inspect-ora"
+      ],
+      "subcommands": [],
+      "usage": "mossrail art-workflow inspect-ora [-h] --file FILE [--layer LAYER]"
+    },
+    {
+      "help": "usage: mossrail art-workflow inspect-aseprite [-h] --file FILE --sheet SHEET\n\noptions:\n  -h, --help     show this help message and exit\n  --file FILE\n  --sheet SHEET",
+      "options": [
+        "-h",
+        "--help",
+        "--file",
+        "--sheet"
+      ],
+      "path": [
+        "art-workflow",
+        "inspect-aseprite"
+      ],
+      "subcommands": [],
+      "usage": "mossrail art-workflow inspect-aseprite [-h] --file FILE --sheet SHEET"
+    },
+    {
+      "help": "usage: mossrail art-workflow mesh [-h] --recipe RECIPE [--texture TEXTURE]\n                                  [--lightmap LIGHTMAP]\n\noptions:\n  -h, --help           show this help message and exit\n  --recipe RECIPE\n  --texture TEXTURE    Use existing PNG texels in the sample bake\n  --lightmap LIGHTMAP  Use existing numeric light probes in the sample bake",
+      "options": [
+        "-h",
+        "--help",
+        "--recipe",
+        "--texture",
+        "--lightmap"
+      ],
+      "path": [
+        "art-workflow",
+        "mesh"
+      ],
+      "subcommands": [],
+      "usage": "mossrail art-workflow mesh [-h] --recipe RECIPE [--texture TEXTURE]\n                                  [--lightmap LIGHTMAP]"
+    },
+    {
+      "help": "usage: mossrail lighting [-h] {bake} ...\n\npositional arguments:\n  {bake}\n    bake      Bake a bounded local lighting scene\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "lighting"
+      ],
+      "subcommands": [
+        "bake"
+      ],
+      "usage": "mossrail lighting [-h] {bake} ..."
+    },
+    {
+      "help": "usage: mossrail lighting bake [-h] --scene SCENE [--format FORMAT]\n\noptions:\n  -h, --help       show this help message and exit\n  --scene SCENE    Workspace-relative lighting scene\n  --format FORMAT",
+      "options": [
+        "-h",
+        "--help",
+        "--scene",
+        "--format"
+      ],
+      "path": [
+        "lighting",
+        "bake"
+      ],
+      "subcommands": [],
+      "usage": "mossrail lighting bake [-h] --scene SCENE [--format FORMAT]"
+    },
+    {
+      "help": "usage: mossrail animation3d [-h] {run,import-samples,stream-read} ...\n\npositional arguments:\n  {run,import-samples,stream-read}\n    run                 Sample blends, IK, native skinning and portable frames\n    import-samples      Import an authored motion-capture TRS take\n    stream-read         Verify and decode a frame range\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "animation3d"
+      ],
+      "subcommands": [
+        "run",
+        "import-samples",
+        "stream-read"
+      ],
+      "usage": "mossrail animation3d [-h] {run,import-samples,stream-read} ..."
+    },
+    {
+      "help": "usage: mossrail animation3d run [-h] --plan PLAN\n\noptions:\n  -h, --help   show this help message and exit\n  --plan PLAN  Workspace-relative animation plan",
+      "options": [
+        "-h",
+        "--help",
+        "--plan"
+      ],
+      "path": [
+        "animation3d",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail animation3d run [-h] --plan PLAN"
+    },
+    {
+      "help": "usage: mossrail animation3d import-samples [-h] --motion MOTION\n\noptions:\n  -h, --help       show this help message and exit\n  --motion MOTION  Workspace-relative sampled joint take",
+      "options": [
+        "-h",
+        "--help",
+        "--motion"
+      ],
+      "path": [
+        "animation3d",
+        "import-samples"
+      ],
+      "subcommands": [],
+      "usage": "mossrail animation3d import-samples [-h] --motion MOTION"
+    },
+    {
+      "help": "usage: mossrail animation3d stream-read [-h] --file FILE [--first FIRST] [--count COUNT]\n\noptions:\n  -h, --help     show this help message and exit\n  --file FILE    Workspace-relative stream or full animation report\n  --first FIRST\n  --count COUNT",
+      "options": [
+        "-h",
+        "--help",
+        "--file",
+        "--first",
+        "--count"
+      ],
+      "path": [
+        "animation3d",
+        "stream-read"
+      ],
+      "subcommands": [],
+      "usage": "mossrail animation3d stream-read [-h] --file FILE [--first FIRST] [--count COUNT]"
+    },
+    {
+      "help": "usage: mossrail ecs-flow [-h] {run} ...\n\npositional arguments:\n  {run}\n    run       Run a deterministic ECS system plan\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "ecs-flow"
+      ],
+      "subcommands": [
+        "run"
+      ],
+      "usage": "mossrail ecs-flow [-h] {run} ..."
+    },
+    {
+      "help": "usage: mossrail ecs-flow run [-h] --plan PLAN\n\noptions:\n  -h, --help   show this help message and exit\n  --plan PLAN  Workspace-relative ECS flow plan",
+      "options": [
+        "-h",
+        "--help",
+        "--plan"
+      ],
+      "path": [
+        "ecs-flow",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail ecs-flow run [-h] --plan PLAN"
+    },
+    {
+      "help": "usage: mossrail vfx [-h] {run,preset} ...\n\npositional arguments:\n  {run,preset}\n    run         Simulate particles, trail and light metadata\n    preset      Export editable emitter parameters\n\noptions:\n  -h, --help    show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "vfx"
+      ],
+      "subcommands": [
+        "run",
+        "preset"
+      ],
+      "usage": "mossrail vfx [-h] {run,preset} ..."
+    },
+    {
+      "help": "usage: mossrail vfx run [-h] --graph GRAPH [--track TRACK] [--gpu]\n\noptions:\n  -h, --help     show this help message and exit\n  --graph GRAPH  Workspace-relative particle graph\n  --track TRACK  Workspace-relative replay or arena feedback event track\n  --gpu          Compare eligible steps using Mesa software compute",
+      "options": [
+        "-h",
+        "--help",
+        "--graph",
+        "--track",
+        "--gpu"
+      ],
+      "path": [
+        "vfx",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail vfx run [-h] --graph GRAPH [--track TRACK] [--gpu]"
+    },
+    {
+      "help": "usage: mossrail vfx preset [-h] NAME\n\npositional arguments:\n  NAME\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "vfx",
+        "preset"
+      ],
+      "subcommands": [],
+      "usage": "mossrail vfx preset [-h] NAME"
+    },
+    {
+      "help": "usage: mossrail arena [-h] {run} ...\n\npositional arguments:\n  {run}\n    run       Simulate game rules and export verified combat receipts\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "arena"
+      ],
+      "subcommands": [
+        "run"
+      ],
+      "usage": "mossrail arena [-h] {run} ..."
+    },
+    {
+      "help": "usage: mossrail arena run [-h] --scenario SCENARIO [--format FORMAT]\n\noptions:\n  -h, --help           show this help message and exit\n  --scenario SCENARIO  Workspace-relative versioned arena scenario\n  --format FORMAT",
+      "options": [
+        "-h",
+        "--help",
+        "--scenario",
+        "--format"
+      ],
+      "path": [
+        "arena",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail arena run [-h] --scenario SCENARIO [--format FORMAT]"
+    },
+    {
+      "help": "usage: mossrail profiler [-h] {capture} ...\n\npositional arguments:\n  {capture}\n    capture   Measure frames and export trace or folded scopes\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "profiler"
+      ],
+      "subcommands": [
+        "capture"
+      ],
+      "usage": "mossrail profiler [-h] {capture} ..."
+    },
+    {
+      "help": "usage: mossrail profiler capture [-h] --project PROJECT --input INPUT [--frames FRAMES]\n                                 [--mode MODE] [--gpu] [--format FORMAT] [--baseline BASELINE]\n                                 [--max-p95-ns MAX_P95_NS]\n                                 [--max-regression-ppm MAX_REGRESSION_PPM]\n\noptions:\n  -h, --help            show this help message and exit\n  --project PROJECT     Workspace-relative sealed Project Kit directory\n  --input INPUT         Workspace-relative native input protocol file\n  --frames FRAMES\n  --mode MODE\n  --gpu                 Run an independent Mesa software timer probe\n  --format FORMAT\n  --baseline BASELINE   Comparable earlier profiler JSON report\n  --max-p95-ns MAX_P95_NS\n  --max-regression-ppm MAX_REGRESSION_PPM",
+      "options": [
+        "-h",
+        "--help",
+        "--project",
+        "--input",
+        "--frames",
+        "--mode",
+        "--gpu",
+        "--format",
+        "--baseline",
+        "--max-p95-ns",
+        "--max-regression-ppm"
+      ],
+      "path": [
+        "profiler",
+        "capture"
+      ],
+      "subcommands": [],
+      "usage": "mossrail profiler capture [-h] --project PROJECT --input INPUT [--frames FRAMES]\n                                 [--mode MODE] [--gpu] [--format FORMAT] [--baseline BASELINE]\n                                 [--max-p95-ns MAX_P95_NS]\n                                 [--max-regression-ppm MAX_REGRESSION_PPM]"
+    },
+    {
+      "help": "usage: mossrail simulate [-h] {gameplay} ...\n\npositional arguments:\n  {gameplay}\n    gameplay  Run replay lanes with virtual input and checkpoint verification\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "simulate"
+      ],
+      "subcommands": [
+        "gameplay"
+      ],
+      "usage": "mossrail simulate [-h] {gameplay} ..."
+    },
+    {
+      "help": "usage: mossrail simulate gameplay [-h] --plan PLAN --project PROJECT\n\noptions:\n  -h, --help         show this help message and exit\n  --plan PLAN        Workspace-relative simulation plan\n  --project PROJECT  Workspace-relative sealed Project Kit directory",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--project"
+      ],
+      "path": [
+        "simulate",
+        "gameplay"
+      ],
+      "subcommands": [],
+      "usage": "mossrail simulate gameplay [-h] --plan PLAN --project PROJECT"
+    },
+    {
+      "help": "usage: mossrail material [-h] {build} ...\n\npositional arguments:\n  {build}\n    build     Build GLES/desktop shader graphs and test source reload\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "material"
+      ],
+      "subcommands": [
+        "build"
+      ],
+      "usage": "mossrail material [-h] {build} ..."
+    },
+    {
+      "help": "usage: mossrail material build [-h] --recipe RECIPE [--reload RELOAD] [--source STAGE]\n\noptions:\n  -h, --help       show this help message and exit\n  --recipe RECIPE  Workspace-relative v1 graph material recipe\n  --reload RELOAD  Candidate recipe, applied in order\n  --source STAGE   Export one active GLSL source",
+      "options": [
+        "-h",
+        "--help",
+        "--recipe",
+        "--reload",
+        "--source"
+      ],
+      "path": [
+        "material",
+        "build"
+      ],
+      "subcommands": [],
+      "usage": "mossrail material build [-h] --recipe RECIPE [--reload RELOAD] [--source STAGE]"
+    },
+    {
+      "help": "usage: mossrail controller [-h] {run} ...\n\npositional arguments:\n  {run}\n    run       Simulate integer 2D/3D movement and export contacts\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "controller"
+      ],
+      "subcommands": [
+        "run"
+      ],
+      "usage": "mossrail controller [-h] {run} ..."
+    },
+    {
+      "help": "usage: mossrail controller run [-h] --course COURSE\n\noptions:\n  -h, --help       show this help message and exit\n  --course COURSE  Workspace-relative versioned controller course",
+      "options": [
+        "-h",
+        "--help",
+        "--course"
+      ],
+      "path": [
+        "controller",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail controller run [-h] --course COURSE"
+    },
+    {
+      "help": "usage: mossrail asset-build [-h] --plan PLAN --cache CACHE [--emit EMIT] [--artifact ARTIFACT]\n\noptions:\n  -h, --help           show this help message and exit\n  --plan PLAN          Workspace-relative JSON import plan\n  --cache CACHE        Workspace-relative private cache\n  --emit EMIT          Emit one declared asset derivative by ID\n  --artifact ARTIFACT  Derivative suffix, e.g. thumb.png",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--cache",
+        "--emit",
+        "--artifact"
+      ],
+      "path": [
+        "asset-build"
+      ],
+      "subcommands": [],
+      "usage": "mossrail asset-build [-h] --plan PLAN --cache CACHE [--emit EMIT] [--artifact ARTIFACT]"
+    },
+    {
+      "help": "usage: mossrail balance [-h] {run} ...\n\npositional arguments:\n  {run}\n    run       Compare combat, progression, loot, economy and craft\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "balance"
+      ],
+      "subcommands": [
+        "run"
+      ],
+      "usage": "mossrail balance [-h] {run} ..."
+    },
+    {
+      "help": "usage: mossrail balance run [-h] --spec SPEC [--candidate CANDIDATE] [--seed SEED]\n                            [--trials TRIALS] [--format FORMAT] [--require-pass]\n\noptions:\n  -h, --help            show this help message and exit\n  --spec SPEC           Workspace-relative baseline balance table\n  --candidate CANDIDATE\n                        Workspace-relative paired candidate balance table\n  --seed SEED           Shared RNG seed\n  --trials TRIALS       Trajectories per strategy\n  --format FORMAT\n  --require-pass        Exit 3 if the selected configuration fails a gate",
+      "options": [
+        "-h",
+        "--help",
+        "--spec",
+        "--candidate",
+        "--seed",
+        "--trials",
+        "--format",
+        "--require-pass"
+      ],
+      "path": [
+        "balance",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail balance run [-h] --spec SPEC [--candidate CANDIDATE] [--seed SEED]\n                            [--trials TRIALS] [--format FORMAT] [--require-pass]"
+    },
+    {
+      "help": "usage: mossrail api [-h] {describe,serve,session-fd} ...\n\npositional arguments:\n  {describe,serve,session-fd}\n    describe            Print versioned agent API contracts\n    serve               Serve scoped JSON-RPC over a private Linux UNIX socket\n    session-fd          Use one host-provided connected Linux UNIX stream\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "api"
+      ],
+      "subcommands": [
+        "describe",
+        "serve",
+        "session-fd"
+      ],
+      "usage": "mossrail api [-h] {describe,serve,session-fd} ..."
+    },
+    {
+      "help": "usage: mossrail api describe [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "api",
+        "describe"
+      ],
+      "subcommands": [],
+      "usage": "mossrail api describe [-h]"
+    },
+    {
+      "help": "usage: mossrail api serve [-h] --socket SOCKET [--method METHOD] [--actor ACTOR]\n                          [--allow-write]\n\noptions:\n  -h, --help       show this help message and exit\n  --socket SOCKET  Socket path inside a private existing directory\n  --method METHOD  Exact exposed method; repeat to build the allowlist\n  --actor ACTOR    Fixed author label, required to enable writes\n  --allow-write    Enable explicitly listed scene write methods",
+      "options": [
+        "-h",
+        "--help",
+        "--socket",
+        "--method",
+        "--actor",
+        "--allow-write"
+      ],
+      "path": [
+        "api",
+        "serve"
+      ],
+      "subcommands": [],
+      "usage": "mossrail api serve [-h] --socket SOCKET [--method METHOD] [--actor ACTOR]\n                          [--allow-write]"
+    },
+    {
+      "help": "usage: mossrail api session-fd [-h] --fd FD [--method METHOD] [--actor ACTOR] [--allow-write]\n\noptions:\n  -h, --help       show this help message and exit\n  --fd FD          Inherited connected socket descriptor numbered 3 or higher\n  --method METHOD  Exact exposed method; repeat to build the allowlist\n  --actor ACTOR    Fixed author label, required to enable writes\n  --allow-write    Enable explicitly listed scene write methods",
+      "options": [
+        "-h",
+        "--help",
+        "--fd",
+        "--method",
+        "--actor",
+        "--allow-write"
+      ],
+      "path": [
+        "api",
+        "session-fd"
+      ],
+      "subcommands": [],
+      "usage": "mossrail api session-fd [-h] --fd FD [--method METHOD] [--actor ACTOR] [--allow-write]"
+    },
+    {
+      "help": "usage: mossrail tool [-h] {list,schema,run} ...\n\npositional arguments:\n  {list,schema,run}\n    list             List available tools and delegated official entrypoints\n    schema           Show a tool input contract\n    run              Run a read-only tool with a typed JSON request\n\noptions:\n  -h, --help         show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "tool"
+      ],
+      "subcommands": [
+        "list",
+        "schema",
+        "run"
+      ],
+      "usage": "mossrail tool [-h] {list,schema,run} ..."
+    },
+    {
+      "help": "usage: mossrail tool list [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "tool",
+        "list"
+      ],
+      "subcommands": [],
+      "usage": "mossrail tool list [-h]"
+    },
+    {
+      "help": "usage: mossrail tool schema [-h] name\n\npositional arguments:\n  name\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "tool",
+        "schema"
+      ],
+      "subcommands": [],
+      "usage": "mossrail tool schema [-h] name"
+    },
+    {
+      "help": "usage: mossrail tool run [-h] --request REQUEST name\n\npositional arguments:\n  name\n\noptions:\n  -h, --help         show this help message and exit\n  --request REQUEST  Workspace-relative JSON input",
+      "options": [
+        "-h",
+        "--help",
+        "--request"
+      ],
+      "path": [
+        "tool",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail tool run [-h] --request REQUEST name"
+    },
+    {
+      "help": "usage: mossrail batch [-h] --plan PLAN [--dry-run | --apply] [--timeout-ms TIMEOUT_MS]\n                      [--cancel-file CANCEL_FILE] [--format {json,jsonl,text}]\n                      [--quiet | --verbose]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN           Workspace-relative JSON plan v1\n  --dry-run             Preview the proposed terminal transaction without writing\n  --apply               Allow one final revision-checked scene transaction\n  --timeout-ms TIMEOUT_MS\n                        Deadline checked between steps\n  --cancel-file CANCEL_FILE\n                        Workspace-relative stop marker checked between steps\n  --format {json,jsonl,text}\n  --quiet               Emit only a batch summary\n  --verbose             Include diagnostic codes in text output",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--dry-run",
+        "--apply",
+        "--timeout-ms",
+        "--cancel-file",
+        "--format",
+        "--quiet",
+        "--verbose"
+      ],
+      "path": [
+        "batch"
+      ],
+      "subcommands": [],
+      "usage": "mossrail batch [-h] --plan PLAN [--dry-run | --apply] [--timeout-ms TIMEOUT_MS]\n                      [--cancel-file CANCEL_FILE] [--format {json,jsonl,text}]\n                      [--quiet | --verbose]"
+    },
+    {
+      "help": "usage: mossrail completion [-h] SHELL\n\npositional arguments:\n  SHELL       Choose bash or zsh\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "completion"
+      ],
+      "subcommands": [],
+      "usage": "mossrail completion [-h] SHELL"
+    },
+    {
+      "help": "usage: mossrail collab [-h]\n                       {review,branch-create,branch-advance,approval,merge-plan,merge-verify,merge-promote,merge-reconcile,merge-rollback,native-check}\n                       ...\n\npositional arguments:\n  {review,branch-create,branch-advance,approval,merge-plan,merge-verify,merge-promote,merge-reconcile,merge-rollback,native-check}\n    review              Compare selected files to a pinned local Git commit\n    branch-create       Plan a new local Mossrail branch in a dedicated bare repository\n    branch-advance      Plan a fast-forward of a Mossrail branch from its exact current tip\n    approval            Review an exact managed destructive edit and optionally issue one\n                        local approval\n    merge-plan          Read-only three-way comparison of explicit paths in a local bare\n                        repository\n    merge-verify        Read-only verification of an existing merge candidate and explicit\n                        conflict choices\n    merge-promote       Trusted local review and conditional promotion of a fully verified\n                        merge candidate\n    merge-reconcile     Observe a managed merge intent and optionally record the outcome\n                        without moving the ref\n    merge-rollback      Review and optionally advance to a corrective commit restoring a\n                        journaled merge tree\n    native-check        Run a pinned read-only native check under Linux isolation\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "collab"
+      ],
+      "subcommands": [
+        "review",
+        "branch-create",
+        "branch-advance",
+        "approval",
+        "merge-plan",
+        "merge-verify",
+        "merge-promote",
+        "merge-reconcile",
+        "merge-rollback",
+        "native-check"
+      ],
+      "usage": "mossrail collab [-h]\n                       {review,branch-create,branch-advance,approval,merge-plan,merge-verify,merge-promote,merge-reconcile,merge-rollback,native-check}\n                       ..."
+    },
+    {
+      "help": "usage: mossrail collab review [-h] --commit COMMIT --path PATH [--branch BRANCH]\n\noptions:\n  -h, --help       show this help message and exit\n  --commit COMMIT\n  --path PATH\n  --branch BRANCH  Optional direct local branch tip to verify against --commit",
+      "options": [
+        "-h",
+        "--help",
+        "--commit",
+        "--path",
+        "--branch"
+      ],
+      "path": [
+        "collab",
+        "review"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab review [-h] --commit COMMIT --path PATH [--branch BRANCH]"
+    },
+    {
+      "help": "usage: mossrail collab branch-create [-h] --branch BRANCH --target TARGET --operator OPERATOR\n                                     [--commit]\n\noptions:\n  -h, --help           show this help message and exit\n  --branch BRANCH      Short name inside refs/heads/mossrail/\n  --target TARGET      Exact SHA-1 of the verified local target commit\n  --operator OPERATOR  Locally declared operator label; not authentication\n  --commit             Apply the reviewed update; default only previews",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--target",
+        "--operator",
+        "--commit"
+      ],
+      "path": [
+        "collab",
+        "branch-create"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab branch-create [-h] --branch BRANCH --target TARGET --operator OPERATOR\n                                     [--commit]"
+    },
+    {
+      "help": "usage: mossrail collab branch-advance [-h] --branch BRANCH --target TARGET --operator OPERATOR\n                                      [--commit] --expected EXPECTED\n\noptions:\n  -h, --help           show this help message and exit\n  --branch BRANCH      Short name inside refs/heads/mossrail/\n  --target TARGET      Exact SHA-1 of the verified local target commit\n  --operator OPERATOR  Locally declared operator label; not authentication\n  --commit             Apply the reviewed update; default only previews\n  --expected EXPECTED  Full SHA-1 of the branch tip expected at commit",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--target",
+        "--operator",
+        "--commit",
+        "--expected"
+      ],
+      "path": [
+        "collab",
+        "branch-advance"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab branch-advance [-h] --branch BRANCH --target TARGET --operator OPERATOR\n                                      [--commit] --expected EXPECTED"
+    },
+    {
+      "help": "usage: mossrail collab approval [-h] --policy POLICY --project-id APPROVAL_PROJECT --actor\n                                ACTOR --method {scene.apply,scene.revert} --request REQUEST\n                                [--pin PIN] [--inbox INBOX] [--key KEY]\n                                [--approve-review APPROVE_REVIEW] [--ttl TTL]\n\noptions:\n  -h, --help            show this help message and exit\n  --policy POLICY       Operator-owned access policy outside the project\n  --project-id APPROVAL_PROJECT\n                        Trusted project ID\n  --actor ACTOR         Host-selected actor matching the managed session\n  --method {scene.apply,scene.revert}\n  --request REQUEST     Local JSON parameters, without actor or authority\n  --pin PIN             Trusted static engine SHA-256 for isolated local validation\n  --inbox INBOX         Private external approval inbox\n  --key KEY             Private external key file; never pass the key bytes\n  --approve-review APPROVE_REVIEW\n                        Explicit exact review SHA-256 to issue the approval\n  --ttl TTL             Lifetime of issued approval, 1–300 seconds",
+      "options": [
+        "-h",
+        "--help",
+        "--policy",
+        "--project-id",
+        "--actor",
+        "--method",
+        "--request",
+        "--pin",
+        "--inbox",
+        "--key",
+        "--approve-review",
+        "--ttl"
+      ],
+      "path": [
+        "collab",
+        "approval"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab approval [-h] --policy POLICY --project-id APPROVAL_PROJECT --actor\n                                ACTOR --method {scene.apply,scene.revert} --request REQUEST\n                                [--pin PIN] [--inbox INBOX] [--key KEY]\n                                [--approve-review APPROVE_REVIEW] [--ttl TTL]"
+    },
+    {
+      "help": "usage: mossrail collab merge-plan [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                  INCOMING --path PATH\n\noptions:\n  -h, --help           show this help message and exit\n  --branch BRANCH      Mossrail short branch name\n  --base BASE          Exact loose SHA-1 of an explicitly selected common ancestor\n  --local LOCAL        Exact current Mossrail branch tip\n  --incoming INCOMING  Exact loose SHA-1 of incoming commit\n  --path PATH          One explicit project-relative path; repeat to compare",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--base",
+        "--local",
+        "--incoming",
+        "--path"
+      ],
+      "path": [
+        "collab",
+        "merge-plan"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab merge-plan [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                  INCOMING --path PATH"
+    },
+    {
+      "help": "usage: mossrail collab merge-verify [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                    INCOMING --path PATH --plan PLAN --candidate CANDIDATE\n                                    [--resolve RESOLVE] [--whole-tree]\n\noptions:\n  -h, --help            show this help message and exit\n  --branch BRANCH       Mossrail short branch name\n  --base BASE           Exact loose SHA-1 of an explicitly selected common ancestor\n  --local LOCAL         Exact current Mossrail branch tip\n  --incoming INCOMING   Exact loose SHA-1 of incoming commit\n  --path PATH           One explicit project-relative path; repeat to compare\n  --plan PLAN           Previously reviewed merge plan SHA-256\n  --candidate CANDIDATE\n                        Exact SHA-1 of the externally built merge candidate\n  --resolve RESOLVE     PATH=local or PATH=incoming for each conflict\n  --whole-tree          Require an exact result across the bounded, supported whole tree",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--base",
+        "--local",
+        "--incoming",
+        "--path",
+        "--plan",
+        "--candidate",
+        "--resolve",
+        "--whole-tree"
+      ],
+      "path": [
+        "collab",
+        "merge-verify"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab merge-verify [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                    INCOMING --path PATH --plan PLAN --candidate CANDIDATE\n                                    [--resolve RESOLVE] [--whole-tree]"
+    },
+    {
+      "help": "usage: mossrail collab merge-promote [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                     INCOMING --path PATH --plan PLAN --candidate CANDIDATE\n                                     [--resolve RESOLVE] --operator OPERATOR\n                                     [--approve-review APPROVE_REVIEW] [--authority AUTHORITY]\n                                     [--journal JOURNAL] [--approval-receipt APPROVAL_RECEIPT]\n\noptions:\n  -h, --help            show this help message and exit\n  --branch BRANCH       Mossrail short branch name\n  --base BASE           Exact loose SHA-1 of an explicitly selected common ancestor\n  --local LOCAL         Exact current Mossrail branch tip\n  --incoming INCOMING   Exact loose SHA-1 of incoming commit\n  --path PATH           One explicit project-relative path; repeat to compare\n  --plan PLAN           Previously reviewed merge plan SHA-256\n  --candidate CANDIDATE\n                        Exact SHA-1 of the externally built merge candidate\n  --resolve RESOLVE     PATH=local or PATH=incoming for each conflict\n  --operator OPERATOR   Operator label asserted by a trusted local terminal\n  --approve-review APPROVE_REVIEW\n                        Exact SHA-256 of the previously inspected whole-tree promotion review\n  --authority AUTHORITY\n                        External private host grant; requires --journal\n  --journal JOURNAL     External private transaction directory; requires --authority\n  --approval-receipt APPROVAL_RECEIPT\n                        Detached Ed25519 receipt required by a v2 grant on writes",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--base",
+        "--local",
+        "--incoming",
+        "--path",
+        "--plan",
+        "--candidate",
+        "--resolve",
+        "--operator",
+        "--approve-review",
+        "--authority",
+        "--journal",
+        "--approval-receipt"
+      ],
+      "path": [
+        "collab",
+        "merge-promote"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab merge-promote [-h] --branch BRANCH --base BASE --local LOCAL --incoming\n                                     INCOMING --path PATH --plan PLAN --candidate CANDIDATE\n                                     [--resolve RESOLVE] --operator OPERATOR\n                                     [--approve-review APPROVE_REVIEW] [--authority AUTHORITY]\n                                     [--journal JOURNAL] [--approval-receipt APPROVAL_RECEIPT]"
+    },
+    {
+      "help": "usage: mossrail collab merge-reconcile [-h] --branch BRANCH --authority AUTHORITY --journal\n                                       JOURNAL --transaction TRANSACTION [--record]\n\noptions:\n  -h, --help            show this help message and exit\n  --branch BRANCH       Exact Mossrail short branch name\n  --authority AUTHORITY\n                        External private host grant\n  --journal JOURNAL     External private transaction directory\n  --transaction TRANSACTION\n                        Full transaction SHA-256\n  --record              Record an unambiguous observation under lock",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--authority",
+        "--journal",
+        "--transaction",
+        "--record"
+      ],
+      "path": [
+        "collab",
+        "merge-reconcile"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab merge-reconcile [-h] --branch BRANCH --authority AUTHORITY --journal\n                                       JOURNAL --transaction TRANSACTION [--record]"
+    },
+    {
+      "help": "usage: mossrail collab merge-rollback [-h] --branch BRANCH --authority AUTHORITY --journal\n                                      JOURNAL --transaction TRANSACTION --corrective\n                                      CORRECTIVE [--approve-review APPROVE_REVIEW]\n                                      [--approval-receipt APPROVAL_RECEIPT]\n\noptions:\n  -h, --help            show this help message and exit\n  --branch BRANCH       Exact Mossrail short branch name\n  --authority AUTHORITY\n                        External private host grant with rollback permission\n  --journal JOURNAL     External private transaction directory\n  --transaction TRANSACTION\n                        SHA-256 of the earlier managed merge transaction\n  --corrective CORRECTIVE\n                        Exact SHA-1 of the prebuilt one-parent corrective commit\n  --approve-review APPROVE_REVIEW\n                        SHA-256 of the freshly inspected rollback review\n  --approval-receipt APPROVAL_RECEIPT\n                        Detached Ed25519 receipt required by a v2 grant on writes",
+      "options": [
+        "-h",
+        "--help",
+        "--branch",
+        "--authority",
+        "--journal",
+        "--transaction",
+        "--corrective",
+        "--approve-review",
+        "--approval-receipt"
+      ],
+      "path": [
+        "collab",
+        "merge-rollback"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab merge-rollback [-h] --branch BRANCH --authority AUTHORITY --journal\n                                      JOURNAL --transaction TRANSACTION --corrective\n                                      CORRECTIVE [--approve-review APPROVE_REVIEW]\n                                      [--approval-receipt APPROVAL_RECEIPT]"
+    },
+    {
+      "help": "usage: mossrail collab native-check [-h] --sha256 SHA256 --operation\n                                    {version,runtime-check,scene-graph-resolve}\n                                    [--scene SCENE]\n\noptions:\n  -h, --help            show this help message and exit\n  --sha256 SHA256       Expected hash of the trusted static engine\n  --operation {version,runtime-check,scene-graph-resolve}\n  --scene SCENE         Workspace-relative scene for scene-graph-resolve only",
+      "options": [
+        "-h",
+        "--help",
+        "--sha256",
+        "--operation",
+        "--scene"
+      ],
+      "path": [
+        "collab",
+        "native-check"
+      ],
+      "subcommands": [],
+      "usage": "mossrail collab native-check [-h] --sha256 SHA256 --operation\n                                    {version,runtime-check,scene-graph-resolve}\n                                    [--scene SCENE]"
+    },
+    {
+      "help": "usage: mossrail docs [-h] {index} ...\n\npositional arguments:\n  {index}\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "docs"
+      ],
+      "subcommands": [
+        "index"
+      ],
+      "usage": "mossrail docs [-h] {index} ..."
+    },
+    {
+      "help": "usage: mossrail docs index [-h] [--check]\n\noptions:\n  -h, --help  show this help message and exit\n  --check",
+      "options": [
+        "-h",
+        "--help",
+        "--check"
+      ],
+      "path": [
+        "docs",
+        "index"
+      ],
+      "subcommands": [],
+      "usage": "mossrail docs index [-h] [--check]"
+    },
+    {
+      "help": "usage: mossrail cinematic [-h] {render} ...\n\npositional arguments:\n  {render}\n    render    Render native scene, audio and captions into a new folder\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "cinematic"
+      ],
+      "subcommands": [
+        "render"
+      ],
+      "usage": "mossrail cinematic [-h] {render} ..."
+    },
+    {
+      "help": "usage: mossrail cinematic render [-h] --sequence SEQUENCE [--choices CHOICES] [--out OUT]\n                                 [--skip]\n\noptions:\n  -h, --help           show this help message and exit\n  --sequence SEQUENCE  Workspace-relative cinematic v1 JSON\n  --choices CHOICES    Workspace-relative explicit replay choices JSON\n  --out OUT            New output directory for native frames, WAV and SRT\n  --skip               Validate the branch timeline without creating media",
+      "options": [
+        "-h",
+        "--help",
+        "--sequence",
+        "--choices",
+        "--out",
+        "--skip"
+      ],
+      "path": [
+        "cinematic",
+        "render"
+      ],
+      "subcommands": [],
+      "usage": "mossrail cinematic render [-h] --sequence SEQUENCE [--choices CHOICES] [--out OUT]\n                                 [--skip]"
+    },
+    {
+      "help": "usage: mossrail feedback [-h] {capture,spatial} ...\n\npositional arguments:\n  {capture,spatial}\n    capture          Capture 2D game frames with metadata and overlays\n    spatial          Capture actual CPU 3D depth, normals and overdraw\n\noptions:\n  -h, --help         show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "feedback"
+      ],
+      "subcommands": [
+        "capture",
+        "spatial"
+      ],
+      "usage": "mossrail feedback [-h] {capture,spatial} ..."
+    },
+    {
+      "help": "usage: mossrail feedback capture [-h] --project PROJECT --input INPUT --frames FRAMES --out\n                                 OUT [--region X Y W H] [--route ROUTE]\n                                 [--reference REFERENCE] [--lighting]\n\noptions:\n  -h, --help            show this help message and exit\n  --project PROJECT     Trusted native project entry relative to the workspace\n  --input INPUT         Workspace-relative native input replay\n  --frames FRAMES       Comma-separated native tick indexes\n  --out OUT             New local feedback output directory\n  --region X Y W H\n  --route ROUTE         Workspace-relative route JSON with native world-pixel points\n  --reference REFERENCE\n                        Workspace-relative PNG compared to the last native frame\n  --lighting            Compare against the aligned native neutral-lighting render",
+      "options": [
+        "-h",
+        "--help",
+        "--project",
+        "--input",
+        "--frames",
+        "--out",
+        "--region",
+        "--route",
+        "--reference",
+        "--lighting"
+      ],
+      "path": [
+        "feedback",
+        "capture"
+      ],
+      "subcommands": [],
+      "usage": "mossrail feedback capture [-h] --project PROJECT --input INPUT --frames FRAMES --out\n                                 OUT [--region X Y W H] [--route ROUTE]\n                                 [--reference REFERENCE] [--lighting]"
+    },
+    {
+      "help": "usage: mossrail feedback spatial [-h] --scene SCENE --out OUT\n\noptions:\n  -h, --help     show this help message and exit\n  --scene SCENE  Trusted workspace-relative Space3D world\n  --out OUT      New local debug output directory",
+      "options": [
+        "-h",
+        "--help",
+        "--scene",
+        "--out"
+      ],
+      "path": [
+        "feedback",
+        "spatial"
+      ],
+      "subcommands": [],
+      "usage": "mossrail feedback spatial [-h] --scene SCENE --out OUT"
+    },
+    {
+      "help": "usage: mossrail diagnostics [-h] {report} ...\n\npositional arguments:\n  {report}\n    report    Read, group and compare typed diagnostics\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "diagnostics"
+      ],
+      "subcommands": [
+        "report"
+      ],
+      "usage": "mossrail diagnostics [-h] {report} ..."
+    },
+    {
+      "help": "usage: mossrail diagnostics report [-h] --manifest MANIFEST [--require-clean]\n\noptions:\n  -h, --help           show this help message and exit\n  --manifest MANIFEST  Workspace-relative diagnostic observation manifest\n  --require-clean      Return exit 3 if an error or warning is present",
+      "options": [
+        "-h",
+        "--help",
+        "--manifest",
+        "--require-clean"
+      ],
+      "path": [
+        "diagnostics",
+        "report"
+      ],
+      "subcommands": [],
+      "usage": "mossrail diagnostics report [-h] --manifest MANIFEST [--require-clean]"
+    },
+    {
+      "help": "usage: mossrail cycle [-h] {review,export} ...\n\npositional arguments:\n  {review,export}\n    review         Review a strict local production recipe\n    export         Review a strict local production recipe\n\noptions:\n  -h, --help       show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "cycle"
+      ],
+      "subcommands": [
+        "review",
+        "export"
+      ],
+      "usage": "mossrail cycle [-h] {review,export} ..."
+    },
+    {
+      "help": "usage: mossrail cycle review [-h] --recipe RECIPE\n\noptions:\n  -h, --help       show this help message and exit\n  --recipe RECIPE  Workspace-relative production-cycle v1 JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--recipe"
+      ],
+      "path": [
+        "cycle",
+        "review"
+      ],
+      "subcommands": [],
+      "usage": "mossrail cycle review [-h] --recipe RECIPE"
+    },
+    {
+      "help": "usage: mossrail cycle export [-h] --recipe RECIPE --out OUT --approve-sha APPROVE_SHA\n\noptions:\n  -h, --help            show this help message and exit\n  --recipe RECIPE       Workspace-relative production-cycle v1 JSON\n  --out OUT             New local archive path\n  --approve-sha APPROVE_SHA\n                        Exact reviewed package SHA-256",
+      "options": [
+        "-h",
+        "--help",
+        "--recipe",
+        "--out",
+        "--approve-sha"
+      ],
+      "path": [
+        "cycle",
+        "export"
+      ],
+      "subcommands": [],
+      "usage": "mossrail cycle export [-h] --recipe RECIPE --out OUT --approve-sha APPROVE_SHA"
+    },
+    {
+      "help": "usage: mossrail procedural [-h] {generate} ...\n\npositional arguments:\n  {generate}\n    generate  Create a read-only technical preview from a seeded plan\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "procedural"
+      ],
+      "subcommands": [
+        "generate"
+      ],
+      "usage": "mossrail procedural [-h] {generate} ..."
+    },
+    {
+      "help": "usage: mossrail procedural generate [-h] --plan PLAN [--region X Y W H] [--variant VARIANT]\n                                    [--require-pass]\n\noptions:\n  -h, --help         show this help message and exit\n  --plan PLAN        Workspace-relative procedural-world v1 JSON\n  --region X Y W H   Replace one rectangular region only\n  --variant VARIANT  Seed for cells within the selected region\n  --require-pass     Exit 3 on a violated generated-world constraint",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--region",
+        "--variant",
+        "--require-pass"
+      ],
+      "path": [
+        "procedural",
+        "generate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail procedural generate [-h] --plan PLAN [--region X Y W H] [--variant VARIANT]\n                                    [--require-pass]"
+    },
+    {
+      "help": "usage: mossrail monitor [-h] {create,status,mark,scene,cancel,run} ...\n\npositional arguments:\n  {create,status,mark,scene,cancel,run}\n    create              Create one local agent session\n    status              Read the same history in JSON or human text\n    mark                Record a bounded unverified observation\n    scene               Record a verified current scene-journal summary\n    cancel              Request cancellation of a running session\n    run                 Run one fixed native headless project sample locally\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "monitor"
+      ],
+      "subcommands": [
+        "create",
+        "status",
+        "mark",
+        "scene",
+        "cancel",
+        "run"
+      ],
+      "usage": "mossrail monitor [-h] {create,status,mark,scene,cancel,run} ..."
+    },
+    {
+      "help": "usage: mossrail monitor create [-h] --journal JOURNAL --session SESSION --agent AGENT\n\noptions:\n  -h, --help         show this help message and exit\n  --journal JOURNAL  Project-relative private single-directory name\n  --session SESSION  Safe local session identifier\n  --agent AGENT      Safe local agent identifier",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session",
+        "--agent"
+      ],
+      "path": [
+        "monitor",
+        "create"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor create [-h] --journal JOURNAL --session SESSION --agent AGENT"
+    },
+    {
+      "help": "usage: mossrail monitor status [-h] --journal JOURNAL [--session SESSION]\n                               [--format {json,text}]\n\noptions:\n  -h, --help            show this help message and exit\n  --journal JOURNAL     Project-relative private single-directory name\n  --session SESSION     Safe local session identifier\n  --format {json,text}",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session",
+        "--format"
+      ],
+      "path": [
+        "monitor",
+        "status"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor status [-h] --journal JOURNAL [--session SESSION]\n                               [--format {json,text}]"
+    },
+    {
+      "help": "usage: mossrail monitor mark [-h] --journal JOURNAL --session SESSION --observation\n                             OBSERVATION\n\noptions:\n  -h, --help            show this help message and exit\n  --journal JOURNAL     Project-relative private single-directory name\n  --session SESSION     Safe local session identifier\n  --observation OBSERVATION\n                        Workspace-relative redacted observation JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session",
+        "--observation"
+      ],
+      "path": [
+        "monitor",
+        "mark"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor mark [-h] --journal JOURNAL --session SESSION --observation\n                             OBSERVATION"
+    },
+    {
+      "help": "usage: mossrail monitor scene [-h] --journal JOURNAL --session SESSION --scene SCENE\n\noptions:\n  -h, --help         show this help message and exit\n  --journal JOURNAL  Project-relative private single-directory name\n  --session SESSION  Safe local session identifier\n  --scene SCENE      Workspace-relative scene to audit without modifying it",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session",
+        "--scene"
+      ],
+      "path": [
+        "monitor",
+        "scene"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor scene [-h] --journal JOURNAL --session SESSION --scene SCENE"
+    },
+    {
+      "help": "usage: mossrail monitor cancel [-h] --journal JOURNAL --session SESSION\n\noptions:\n  -h, --help         show this help message and exit\n  --journal JOURNAL  Project-relative private single-directory name\n  --session SESSION  Safe local session identifier",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session"
+      ],
+      "path": [
+        "monitor",
+        "cancel"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor cancel [-h] --journal JOURNAL --session SESSION"
+    },
+    {
+      "help": "usage: mossrail monitor run [-h] --journal JOURNAL --session SESSION --project PROJECT\n                            --frames FRAMES\n\noptions:\n  -h, --help         show this help message and exit\n  --journal JOURNAL  Project-relative private single-directory name\n  --session SESSION  Safe local session identifier\n  --project PROJECT  Trusted project file under the workspace\n  --frames FRAMES    Native headless frames, 1 through 3600",
+      "options": [
+        "-h",
+        "--help",
+        "--journal",
+        "--session",
+        "--project",
+        "--frames"
+      ],
+      "path": [
+        "monitor",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail monitor run [-h] --journal JOURNAL --session SESSION --project PROJECT\n                            --frames FRAMES"
+    },
+    {
+      "help": "usage: mossrail gameplay [-h] {validate} ...\n\npositional arguments:\n  {validate}\n    validate  Join native telemetry, game-specific checks and optional level/mission checks\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "gameplay"
+      ],
+      "subcommands": [
+        "validate"
+      ],
+      "usage": "mossrail gameplay [-h] {validate} ..."
+    },
+    {
+      "help": "usage: mossrail gameplay validate [-h] --suite SUITE [--require-pass]\n\noptions:\n  -h, --help      show this help message and exit\n  --suite SUITE   Workspace-relative gameplay-validation v1 JSON\n  --require-pass  Return exit 3 if any evaluated check fails",
+      "options": [
+        "-h",
+        "--help",
+        "--suite",
+        "--require-pass"
+      ],
+      "path": [
+        "gameplay",
+        "validate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail gameplay validate [-h] --suite SUITE [--require-pass]"
+    },
+    {
+      "help": "usage: mossrail art-direction [-h] {render} ...\n\npositional arguments:\n  {render}\n    render    Render a preset to a new folder and measure its native-resolution difference\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "art-direction"
+      ],
+      "subcommands": [
+        "render"
+      ],
+      "usage": "mossrail art-direction [-h] {render} ..."
+    },
+    {
+      "help": "usage: mossrail art-direction render [-h] --profile PROFILE --preset PRESET --out OUT\n                                     [--require-match]\n\noptions:\n  -h, --help         show this help message and exit\n  --profile PROFILE  Workspace-relative art-direction v1 JSON\n  --preset PRESET    Declared preset identifier\n  --out OUT          New output directory in an existing local parent\n  --require-match    Publish nothing and exit 3 if the reference gate fails",
+      "options": [
+        "-h",
+        "--help",
+        "--profile",
+        "--preset",
+        "--out",
+        "--require-match"
+      ],
+      "path": [
+        "art-direction",
+        "render"
+      ],
+      "subcommands": [],
+      "usage": "mossrail art-direction render [-h] --profile PROFILE --preset PRESET --out OUT\n                                     [--require-match]"
+    },
+    {
+      "help": "usage: mossrail design [-h] {analyze} ...\n\npositional arguments:\n  {analyze}\n    analyze   Simulate progression constraints, economy and combat without changing files\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "design"
+      ],
+      "subcommands": [
+        "analyze"
+      ],
+      "usage": "mossrail design [-h] {analyze} ..."
+    },
+    {
+      "help": "usage: mossrail design analyze [-h] --spec SPEC --seed SEED --trials TRIALS [--require-pass]\n\noptions:\n  -h, --help       show this help message and exit\n  --spec SPEC      Workspace-relative game-design v1 JSON\n  --seed SEED      Deterministic analysis seed 0..4294967295\n  --trials TRIALS  Trials per difficulty from 1 through 4096\n  --require-pass   Return exit 3 if an observed restriction fails",
+      "options": [
+        "-h",
+        "--help",
+        "--spec",
+        "--seed",
+        "--trials",
+        "--require-pass"
+      ],
+      "path": [
+        "design",
+        "analyze"
+      ],
+      "subcommands": [],
+      "usage": "mossrail design analyze [-h] --spec SPEC --seed SEED --trials TRIALS [--require-pass]"
+    },
+    {
+      "help": "usage: mossrail metrics [-h] {report} ...\n\npositional arguments:\n  {report}\n    report    Aggregate explicit observed events without changing the workspace\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "metrics"
+      ],
+      "subcommands": [
+        "report"
+      ],
+      "usage": "mossrail metrics [-h] {report} ..."
+    },
+    {
+      "help": "usage: mossrail metrics report [-h] --events EVENTS\n\noptions:\n  -h, --help       show this help message and exit\n  --events EVENTS  Workspace-relative metrics events JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--events"
+      ],
+      "path": [
+        "metrics",
+        "report"
+      ],
+      "subcommands": [],
+      "usage": "mossrail metrics report [-h] --events EVENTS"
+    },
+    {
+      "help": "usage: mossrail context [-h] {import-surfaces,gather,query,summary,delta,index,semantic} ...\n\npositional arguments:\n  {import-surfaces,gather,query,summary,delta,index,semantic}\n    import-surfaces     List audited import boundaries without loading project content\n    gather              Batch tools, document excerpts, diagnostics and inert import audit\n    index               Query the local project index; --cache explicitly opts into storing\n                        projections\n    semantic            Query source, documentation and scene symbols in one revision\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "context"
+      ],
+      "subcommands": [
+        "import-surfaces",
+        "gather",
+        "query",
+        "summary",
+        "delta",
+        "index",
+        "semantic"
+      ],
+      "usage": "mossrail context [-h] {import-surfaces,gather,query,summary,delta,index,semantic} ..."
+    },
+    {
+      "help": "usage: mossrail context import-surfaces [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "context",
+        "import-surfaces"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context import-surfaces [-h]"
+    },
+    {
+      "help": "usage: mossrail context gather [-h] --plan PLAN [--max-bytes MAX_BYTES]\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN\n  --max-bytes MAX_BYTES",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--max-bytes"
+      ],
+      "path": [
+        "context",
+        "gather"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context gather [-h] --plan PLAN [--max-bytes MAX_BYTES]"
+    },
+    {
+      "help": "usage: mossrail context query [-h] [--expected-revision EXPECTED_REVISION]\n                              [--contains CONTAINS] [--limit LIMIT] [--cursor CURSOR]\n                              [--parent PARENT] [--roots] [--has {sprite,motion,collider2d}]\n                              [--fields FIELDS] [--max-bytes MAX_BYTES]\n                              path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --contains CONTAINS\n  --limit LIMIT\n  --cursor CURSOR\n  --parent PARENT\n  --roots\n  --has {sprite,motion,collider2d}\n  --fields FIELDS\n  --max-bytes MAX_BYTES",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--contains",
+        "--limit",
+        "--cursor",
+        "--parent",
+        "--roots",
+        "--has",
+        "--fields",
+        "--max-bytes"
+      ],
+      "path": [
+        "context",
+        "query"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context query [-h] [--expected-revision EXPECTED_REVISION]\n                              [--contains CONTAINS] [--limit LIMIT] [--cursor CURSOR]\n                              [--parent PARENT] [--roots] [--has {sprite,motion,collider2d}]\n                              [--fields FIELDS] [--max-bytes MAX_BYTES]\n                              path"
+    },
+    {
+      "help": "usage: mossrail context summary [-h] --expected-revision EXPECTED_REVISION\n                                [--contains CONTAINS] [--limit LIMIT] [--cursor CURSOR]\n                                [--parent PARENT] [--depth DEPTH]\n                                path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --contains CONTAINS\n  --limit LIMIT\n  --cursor CURSOR\n  --parent PARENT\n  --depth DEPTH",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--contains",
+        "--limit",
+        "--cursor",
+        "--parent",
+        "--depth"
+      ],
+      "path": [
+        "context",
+        "summary"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context summary [-h] --expected-revision EXPECTED_REVISION\n                                [--contains CONTAINS] [--limit LIMIT] [--cursor CURSOR]\n                                [--parent PARENT] [--depth DEPTH]\n                                path"
+    },
+    {
+      "help": "usage: mossrail context delta [-h] --expected-revision EXPECTED_REVISION [--contains CONTAINS]\n                              [--limit LIMIT] [--cursor CURSOR] --base-revision BASE_REVISION\n                              [--kind {added,removed,changed}] [--fields FIELDS]\n                              path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --contains CONTAINS\n  --limit LIMIT\n  --cursor CURSOR\n  --base-revision BASE_REVISION\n  --kind {added,removed,changed}\n  --fields FIELDS",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--contains",
+        "--limit",
+        "--cursor",
+        "--base-revision",
+        "--kind",
+        "--fields"
+      ],
+      "path": [
+        "context",
+        "delta"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context delta [-h] --expected-revision EXPECTED_REVISION [--contains CONTAINS]\n                              [--limit LIMIT] [--cursor CURSOR] --base-revision BASE_REVISION\n                              [--kind {added,removed,changed}] [--fields FIELDS]\n                              path"
+    },
+    {
+      "help": "usage: mossrail context index [-h] --source SOURCE [--cache] [--kind KIND]\n                              [--contains CONTAINS] [--property PROPERTY] [--role ROLE]\n                              [--target TARGET] [--incoming INCOMING]\n                              [--expected-revision EXPECTED_REVISION] [--limit LIMIT]\n                              [--offset OFFSET] [--diagnostics]\n\noptions:\n  -h, --help            show this help message and exit\n  --source SOURCE\n  --cache\n  --kind KIND\n  --contains CONTAINS\n  --property PROPERTY\n  --role ROLE\n  --target TARGET\n  --incoming INCOMING\n  --expected-revision EXPECTED_REVISION\n  --limit LIMIT\n  --offset OFFSET\n  --diagnostics",
+      "options": [
+        "-h",
+        "--help",
+        "--source",
+        "--cache",
+        "--kind",
+        "--contains",
+        "--property",
+        "--role",
+        "--target",
+        "--incoming",
+        "--expected-revision",
+        "--limit",
+        "--offset",
+        "--diagnostics"
+      ],
+      "path": [
+        "context",
+        "index"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context index [-h] --source SOURCE [--cache] [--kind KIND]\n                              [--contains CONTAINS] [--property PROPERTY] [--role ROLE]\n                              [--target TARGET] [--incoming INCOMING]\n                              [--expected-revision EXPECTED_REVISION] [--limit LIMIT]\n                              [--offset OFFSET] [--diagnostics]"
+    },
+    {
+      "help": "usage: mossrail context semantic [-h] --source SOURCE [--asset ASSET] [--kind KIND]\n                                 [--purpose PURPOSE] [--role ROLE] [--target TARGET]\n                                 [--incoming INCOMING] [--expected-revision EXPECTED_REVISION]\n                                 [--contains CONTAINS] [--property PROPERTY_NAME]\n                                 [--usage {unused-within-scope}] [--diagnostics]\n                                 [--limit LIMIT] [--offset OFFSET] [--max-bytes MAX_BYTES]\n                                 [--wait-ms WAIT_MS] [--fingerprints] [--baseline BASELINE]\n\noptions:\n  -h, --help            show this help message and exit\n  --source SOURCE\n  --asset ASSET         Explicit asset scope; indexed metadata, not contents\n  --kind KIND\n  --purpose PURPOSE\n  --role ROLE\n  --target TARGET\n  --incoming INCOMING\n  --expected-revision EXPECTED_REVISION\n  --contains CONTAINS\n  --property PROPERTY_NAME\n  --usage {unused-within-scope}\n  --diagnostics\n  --limit LIMIT\n  --offset OFFSET\n  --max-bytes MAX_BYTES\n  --wait-ms WAIT_MS\n  --fingerprints\n  --baseline BASELINE   Compare with a previous semantic fingerprint JSON in the workspace",
+      "options": [
+        "-h",
+        "--help",
+        "--source",
+        "--asset",
+        "--kind",
+        "--purpose",
+        "--role",
+        "--target",
+        "--incoming",
+        "--expected-revision",
+        "--contains",
+        "--property",
+        "--usage",
+        "--diagnostics",
+        "--limit",
+        "--offset",
+        "--max-bytes",
+        "--wait-ms",
+        "--fingerprints",
+        "--baseline"
+      ],
+      "path": [
+        "context",
+        "semantic"
+      ],
+      "subcommands": [],
+      "usage": "mossrail context semantic [-h] --source SOURCE [--asset ASSET] [--kind KIND]\n                                 [--purpose PURPOSE] [--role ROLE] [--target TARGET]\n                                 [--incoming INCOMING] [--expected-revision EXPECTED_REVISION]\n                                 [--contains CONTAINS] [--property PROPERTY_NAME]\n                                 [--usage {unused-within-scope}] [--diagnostics]\n                                 [--limit LIMIT] [--offset OFFSET] [--max-bytes MAX_BYTES]\n                                 [--wait-ms WAIT_MS] [--fingerprints] [--baseline BASELINE]"
+    },
+    {
+      "help": "usage: mossrail inspect [-h] path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "inspect"
+      ],
+      "subcommands": [],
+      "usage": "mossrail inspect [-h] path"
+    },
+    {
+      "help": "usage: mossrail validate [-h] path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "validate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail validate [-h] path"
+    },
+    {
+      "help": "usage: mossrail query [-h] [--contains CONTAINS] [--parent PARENT] [--roots]\n                      [--has {sprite,motion,collider2d}] [--fields FIELDS] [--limit LIMIT]\n                      [--offset OFFSET] [--expected-revision EXPECTED_REVISION]\n                      path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --contains CONTAINS\n  --parent PARENT\n  --roots\n  --has {sprite,motion,collider2d}\n  --fields FIELDS       Comma-separated field names\n  --limit LIMIT\n  --offset OFFSET\n  --expected-revision EXPECTED_REVISION",
+      "options": [
+        "-h",
+        "--help",
+        "--contains",
+        "--parent",
+        "--roots",
+        "--has",
+        "--fields",
+        "--limit",
+        "--offset",
+        "--expected-revision"
+      ],
+      "path": [
+        "query"
+      ],
+      "subcommands": [],
+      "usage": "mossrail query [-h] [--contains CONTAINS] [--parent PARENT] [--roots]\n                      [--has {sprite,motion,collider2d}] [--fields FIELDS] [--limit LIMIT]\n                      [--offset OFFSET] [--expected-revision EXPECTED_REVISION]\n                      path"
+    },
+    {
+      "help": "usage: mossrail npc [-h] {plan,apply-action,simulate} ...\n\npositional arguments:\n  {plan,apply-action,simulate}\n    simulate            Run a bounded authored fictional gameplay scenario\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "npc"
+      ],
+      "subcommands": [
+        "plan",
+        "apply-action",
+        "simulate"
+      ],
+      "usage": "mossrail npc [-h] {plan,apply-action,simulate} ..."
+    },
+    {
+      "help": "usage: mossrail npc plan [-h] request\n\npositional arguments:\n  request     Workspace-relative GOAP request JSON\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "npc",
+        "plan"
+      ],
+      "subcommands": [],
+      "usage": "mossrail npc plan [-h] request"
+    },
+    {
+      "help": "usage: mossrail npc apply-action [-h] request\n\npositional arguments:\n  request     Workspace-relative GOAP request JSON\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "npc",
+        "apply-action"
+      ],
+      "subcommands": [],
+      "usage": "mossrail npc apply-action [-h] request"
+    },
+    {
+      "help": "usage: mossrail npc simulate [-h] --scenario SCENARIO [--require-goal]\n\noptions:\n  -h, --help           show this help message and exit\n  --scenario SCENARIO  Workspace-relative NPC simulation JSON\n  --require-goal       Return exit 3 if a declared goal is never reached",
+      "options": [
+        "-h",
+        "--help",
+        "--scenario",
+        "--require-goal"
+      ],
+      "path": [
+        "npc",
+        "simulate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail npc simulate [-h] --scenario SCENARIO [--require-goal]"
+    },
+    {
+      "help": "usage: mossrail project [-h] {migrate,init,seal,check} ...\n\npositional arguments:\n  {migrate,init,seal,check}\n    init                Initialize an empty directory from a verified local seed\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "project"
+      ],
+      "subcommands": [
+        "migrate",
+        "init",
+        "seal",
+        "check"
+      ],
+      "usage": "mossrail project [-h] {migrate,init,seal,check} ..."
+    },
+    {
+      "help": "usage: mossrail project migrate [-h] --id KIT_PROJECT_ID [--entry ENTRY]\n\noptions:\n  -h, --help           show this help message and exit\n  --id KIT_PROJECT_ID\n  --entry ENTRY",
+      "options": [
+        "-h",
+        "--help",
+        "--id",
+        "--entry"
+      ],
+      "path": [
+        "project",
+        "migrate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail project migrate [-h] --id KIT_PROJECT_ID [--entry ENTRY]"
+    },
+    {
+      "help": "usage: mossrail project init [-h] --id KIT_PROJECT_ID --source SOURCE\n\noptions:\n  -h, --help           show this help message and exit\n  --id KIT_PROJECT_ID\n  --source SOURCE",
+      "options": [
+        "-h",
+        "--help",
+        "--id",
+        "--source"
+      ],
+      "path": [
+        "project",
+        "init"
+      ],
+      "subcommands": [],
+      "usage": "mossrail project init [-h] --id KIT_PROJECT_ID --source SOURCE"
+    },
+    {
+      "help": "usage: mossrail project seal [-h]\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "project",
+        "seal"
+      ],
+      "subcommands": [],
+      "usage": "mossrail project seal [-h]"
+    },
+    {
+      "help": "usage: mossrail project check [-h] [--strict]\n\noptions:\n  -h, --help  show this help message and exit\n  --strict    Also require the normative layout documents",
+      "options": [
+        "-h",
+        "--help",
+        "--strict"
+      ],
+      "path": [
+        "project",
+        "check"
+      ],
+      "subcommands": [],
+      "usage": "mossrail project check [-h] [--strict]"
+    },
+    {
+      "help": "usage: mossrail level [-h] {check,blockout} ...\n\npositional arguments:\n  {check,blockout}\n    blockout        Assemble, inspect and replay a modular 2D greybox\n\noptions:\n  -h, --help        show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "level"
+      ],
+      "subcommands": [
+        "check",
+        "blockout"
+      ],
+      "usage": "mossrail level [-h] {check,blockout} ..."
+    },
+    {
+      "help": "usage: mossrail level check [-h] --project PROJECT [--rules RULES]\n\noptions:\n  -h, --help         show this help message and exit\n  --project PROJECT\n  --rules RULES",
+      "options": [
+        "-h",
+        "--help",
+        "--project",
+        "--rules"
+      ],
+      "path": [
+        "level",
+        "check"
+      ],
+      "subcommands": [],
+      "usage": "mossrail level check [-h] --project PROJECT [--rules RULES]"
+    },
+    {
+      "help": "usage: mossrail level blockout [-h] --spec SPEC [--require-pass]\n\noptions:\n  -h, --help      show this help message and exit\n  --spec SPEC     Workspace-relative level-blockout v1 specification\n  --require-pass  Return exit 3 if a goal or sight gate fails",
+      "options": [
+        "-h",
+        "--help",
+        "--spec",
+        "--require-pass"
+      ],
+      "path": [
+        "level",
+        "blockout"
+      ],
+      "subcommands": [],
+      "usage": "mossrail level blockout [-h] --spec SPEC [--require-pass]"
+    },
+    {
+      "help": "usage: mossrail visual-script [-h] {inspect,run,diff,profile,profile-diff,profile-edit} ...\n\npositional arguments:\n  {inspect,run,diff,profile,profile-diff,profile-edit}\n    profile             Evaluate a typed visual profile\n    profile-diff        Compare validated profile structures\n    profile-edit        Return a typed constant edit after exact-revision review\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "visual-script"
+      ],
+      "subcommands": [
+        "inspect",
+        "run",
+        "diff",
+        "profile",
+        "profile-diff",
+        "profile-edit"
+      ],
+      "usage": "mossrail visual-script [-h] {inspect,run,diff,profile,profile-diff,profile-edit} ..."
+    },
+    {
+      "help": "usage: mossrail visual-script inspect [-h] graph\n\npositional arguments:\n  graph\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "visual-script",
+        "inspect"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script inspect [-h] graph"
+    },
+    {
+      "help": "usage: mossrail visual-script run [-h] [--state STATE] [--max-steps MAX_STEPS] [--trace TRACE]\n                                  graph inputs\n\npositional arguments:\n  graph\n  inputs\n\noptions:\n  -h, --help            show this help message and exit\n  --state STATE\n  --max-steps MAX_STEPS\n  --trace TRACE",
+      "options": [
+        "-h",
+        "--help",
+        "--state",
+        "--max-steps",
+        "--trace"
+      ],
+      "path": [
+        "visual-script",
+        "run"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script run [-h] [--state STATE] [--max-steps MAX_STEPS] [--trace TRACE]\n                                  graph inputs"
+    },
+    {
+      "help": "usage: mossrail visual-script diff [-h] graph after\n\npositional arguments:\n  graph\n  after\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "visual-script",
+        "diff"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script diff [-h] graph after"
+    },
+    {
+      "help": "usage: mossrail visual-script profile [-h] --plan PLAN\n\noptions:\n  -h, --help   show this help message and exit\n  --plan PLAN",
+      "options": [
+        "-h",
+        "--help",
+        "--plan"
+      ],
+      "path": [
+        "visual-script",
+        "profile"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script profile [-h] --plan PLAN"
+    },
+    {
+      "help": "usage: mossrail visual-script profile-diff [-h] --before BEFORE --after AFTER\n\noptions:\n  -h, --help       show this help message and exit\n  --before BEFORE\n  --after AFTER",
+      "options": [
+        "-h",
+        "--help",
+        "--before",
+        "--after"
+      ],
+      "path": [
+        "visual-script",
+        "profile-diff"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script profile-diff [-h] --before BEFORE --after AFTER"
+    },
+    {
+      "help": "usage: mossrail visual-script profile-edit [-h] --plan PLAN --node NODE --value VALUE\n                                           --expected-sha EXPECTED_SHA\n\noptions:\n  -h, --help            show this help message and exit\n  --plan PLAN\n  --node NODE\n  --value VALUE\n  --expected-sha EXPECTED_SHA",
+      "options": [
+        "-h",
+        "--help",
+        "--plan",
+        "--node",
+        "--value",
+        "--expected-sha"
+      ],
+      "path": [
+        "visual-script",
+        "profile-edit"
+      ],
+      "subcommands": [],
+      "usage": "mossrail visual-script profile-edit [-h] --plan PLAN --node NODE --value VALUE\n                                           --expected-sha EXPECTED_SHA"
+    },
+    {
+      "help": "usage: mossrail replay [-h]\n                       {capture,reproduce,compare,travel,crash,reproduce-crash,share,verify-share,unpack-share,reproduce-share}\n                       ...\n\npositional arguments:\n  {capture,reproduce,compare,travel,crash,reproduce-crash,share,verify-share,unpack-share,reproduce-share}\n    share               Export a controls-only, privacy-minimized replay\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "replay"
+      ],
+      "subcommands": [
+        "capture",
+        "reproduce",
+        "compare",
+        "travel",
+        "crash",
+        "reproduce-crash",
+        "share",
+        "verify-share",
+        "unpack-share",
+        "reproduce-share"
+      ],
+      "usage": "mossrail replay [-h]\n                       {capture,reproduce,compare,travel,crash,reproduce-crash,share,verify-share,unpack-share,reproduce-share}\n                       ..."
+    },
+    {
+      "help": "usage: mossrail replay capture [-h] [--input INPUT] --frames FRAMES --out OUT\n\noptions:\n  -h, --help       show this help message and exit\n  --input INPUT\n  --frames FRAMES\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--input",
+        "--frames",
+        "--out"
+      ],
+      "path": [
+        "replay",
+        "capture"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay capture [-h] [--input INPUT] --frames FRAMES --out OUT"
+    },
+    {
+      "help": "usage: mossrail replay reproduce [-h] --capsule CAPSULE [--current-input CURRENT_INPUT]\n                                 [--allow-engine-change]\n\noptions:\n  -h, --help            show this help message and exit\n  --capsule CAPSULE\n  --current-input CURRENT_INPUT\n  --allow-engine-change",
+      "options": [
+        "-h",
+        "--help",
+        "--capsule",
+        "--current-input",
+        "--allow-engine-change"
+      ],
+      "path": [
+        "replay",
+        "reproduce"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay reproduce [-h] --capsule CAPSULE [--current-input CURRENT_INPUT]\n                                 [--allow-engine-change]"
+    },
+    {
+      "help": "usage: mossrail replay compare [-h] --baseline BASELINE --current CURRENT\n                               [--max-ticks MAX_TICKS] [--tolerance TOLERANCE]\n\noptions:\n  -h, --help            show this help message and exit\n  --baseline BASELINE\n  --current CURRENT\n  --max-ticks MAX_TICKS\n  --tolerance TOLERANCE",
+      "options": [
+        "-h",
+        "--help",
+        "--baseline",
+        "--current",
+        "--max-ticks",
+        "--tolerance"
+      ],
+      "path": [
+        "replay",
+        "compare"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay compare [-h] --baseline BASELINE --current CURRENT\n                               [--max-ticks MAX_TICKS] [--tolerance TOLERANCE]"
+    },
+    {
+      "help": "usage: mossrail replay travel [-h] --capsule CAPSULE --plan PLAN\n\noptions:\n  -h, --help         show this help message and exit\n  --capsule CAPSULE\n  --plan PLAN",
+      "options": [
+        "-h",
+        "--help",
+        "--capsule",
+        "--plan"
+      ],
+      "path": [
+        "replay",
+        "travel"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay travel [-h] --capsule CAPSULE --plan PLAN"
+    },
+    {
+      "help": "usage: mossrail replay crash [-h] [--input INPUT] --frames FRAMES [--timeout-ms TIMEOUT_MS]\n                             --out OUT\n\noptions:\n  -h, --help            show this help message and exit\n  --input INPUT\n  --frames FRAMES\n  --timeout-ms TIMEOUT_MS\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--input",
+        "--frames",
+        "--timeout-ms",
+        "--out"
+      ],
+      "path": [
+        "replay",
+        "crash"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay crash [-h] [--input INPUT] --frames FRAMES [--timeout-ms TIMEOUT_MS]\n                             --out OUT"
+    },
+    {
+      "help": "usage: mossrail replay reproduce-crash [-h] --receipt RECEIPT --out OUT\n\noptions:\n  -h, --help         show this help message and exit\n  --receipt RECEIPT\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--receipt",
+        "--out"
+      ],
+      "path": [
+        "replay",
+        "reproduce-crash"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay reproduce-crash [-h] --receipt RECEIPT --out OUT"
+    },
+    {
+      "help": "usage: mossrail replay share [-h] (--input INPUT | --capsule CAPSULE) [--frames FRAMES] --out\n                             OUT\n\noptions:\n  -h, --help         show this help message and exit\n  --input INPUT\n  --capsule CAPSULE\n  --frames FRAMES\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--input",
+        "--capsule",
+        "--frames",
+        "--out"
+      ],
+      "path": [
+        "replay",
+        "share"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay share [-h] (--input INPUT | --capsule CAPSULE) [--frames FRAMES] --out\n                             OUT"
+    },
+    {
+      "help": "usage: mossrail replay verify-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256]\n\noptions:\n  -h, --help            show this help message and exit\n  --share SHARE\n  --expect-sha256 EXPECT_SHA256",
+      "options": [
+        "-h",
+        "--help",
+        "--share",
+        "--expect-sha256"
+      ],
+      "path": [
+        "replay",
+        "verify-share"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay verify-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256]"
+    },
+    {
+      "help": "usage: mossrail replay unpack-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256] --out\n                                    OUT\n\noptions:\n  -h, --help            show this help message and exit\n  --share SHARE\n  --expect-sha256 EXPECT_SHA256\n  --out OUT",
+      "options": [
+        "-h",
+        "--help",
+        "--share",
+        "--expect-sha256",
+        "--out"
+      ],
+      "path": [
+        "replay",
+        "unpack-share"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay unpack-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256] --out\n                                    OUT"
+    },
+    {
+      "help": "usage: mossrail replay reproduce-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256]\n                                       --project PROJECT\n\noptions:\n  -h, --help            show this help message and exit\n  --share SHARE\n  --expect-sha256 EXPECT_SHA256\n  --project PROJECT",
+      "options": [
+        "-h",
+        "--help",
+        "--share",
+        "--expect-sha256",
+        "--project"
+      ],
+      "path": [
+        "replay",
+        "reproduce-share"
+      ],
+      "subcommands": [],
+      "usage": "mossrail replay reproduce-share [-h] --share SHARE [--expect-sha256 EXPECT_SHA256]\n                                       --project PROJECT"
+    },
+    {
+      "help": "usage: mossrail prefab [-h] {pin,validate,materialize,repin} ...\n\npositional arguments:\n  {pin,validate,materialize,repin}\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "prefab"
+      ],
+      "subcommands": [
+        "pin",
+        "validate",
+        "materialize",
+        "repin"
+      ],
+      "usage": "mossrail prefab [-h] {pin,validate,materialize,repin} ..."
+    },
+    {
+      "help": "usage: mossrail prefab pin [-h] path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "prefab",
+        "pin"
+      ],
+      "subcommands": [],
+      "usage": "mossrail prefab pin [-h] path"
+    },
+    {
+      "help": "usage: mossrail prefab validate [-h] manifest\n\npositional arguments:\n  manifest\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "prefab",
+        "validate"
+      ],
+      "subcommands": [],
+      "usage": "mossrail prefab validate [-h] manifest"
+    },
+    {
+      "help": "usage: mossrail prefab materialize [-h] manifest\n\npositional arguments:\n  manifest\n\noptions:\n  -h, --help  show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "prefab",
+        "materialize"
+      ],
+      "subcommands": [],
+      "usage": "mossrail prefab materialize [-h] manifest"
+    },
+    {
+      "help": "usage: mossrail prefab repin [-h] --path PATH --expect-old EXPECT_OLD manifest\n\npositional arguments:\n  manifest\n\noptions:\n  -h, --help            show this help message and exit\n  --path PATH\n  --expect-old EXPECT_OLD",
+      "options": [
+        "-h",
+        "--help",
+        "--path",
+        "--expect-old"
+      ],
+      "path": [
+        "prefab",
+        "repin"
+      ],
+      "subcommands": [],
+      "usage": "mossrail prefab repin [-h] --path PATH --expect-old EXPECT_OLD manifest"
+    },
+    {
+      "help": "usage: mossrail scene [-h]\n                      {apply,revert,history,ecs-plan,physics-preview,diff,audit,watch} ...\n\npositional arguments:\n  {apply,revert,history,ecs-plan,physics-preview,diff,audit,watch}\n\noptions:\n  -h, --help            show this help message and exit",
+      "options": [
+        "-h",
+        "--help"
+      ],
+      "path": [
+        "scene"
+      ],
+      "subcommands": [
+        "apply",
+        "revert",
+        "history",
+        "ecs-plan",
+        "physics-preview",
+        "diff",
+        "audit",
+        "watch"
+      ],
+      "usage": "mossrail scene [-h]\n                      {apply,revert,history,ecs-plan,physics-preview,diff,audit,watch} ..."
+    },
+    {
+      "help": "usage: mossrail scene apply [-h] --expected-revision EXPECTED_REVISION [--actor ACTOR] --ops\n                            OPS [--dry-run]\n                            path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --actor ACTOR\n  --ops OPS             Workspace-relative command JSON file\n  --dry-run",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--actor",
+        "--ops",
+        "--dry-run"
+      ],
+      "path": [
+        "scene",
+        "apply"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene apply [-h] --expected-revision EXPECTED_REVISION [--actor ACTOR] --ops\n                            OPS [--dry-run]\n                            path"
+    },
+    {
+      "help": "usage: mossrail scene revert [-h] --expected-revision EXPECTED_REVISION [--actor ACTOR]\n                             path transaction\n\npositional arguments:\n  path\n  transaction\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --actor ACTOR",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--actor"
+      ],
+      "path": [
+        "scene",
+        "revert"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene revert [-h] --expected-revision EXPECTED_REVISION [--actor ACTOR]\n                             path transaction"
+    },
+    {
+      "help": "usage: mossrail scene history [-h] [--limit LIMIT] [--offset OFFSET] path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help       show this help message and exit\n  --limit LIMIT\n  --offset OFFSET",
+      "options": [
+        "-h",
+        "--help",
+        "--limit",
+        "--offset"
+      ],
+      "path": [
+        "scene",
+        "history"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene history [-h] [--limit LIMIT] [--offset OFFSET] path"
+    },
+    {
+      "help": "usage: mossrail scene ecs-plan [-h] --expected-revision EXPECTED_REVISION --snapshot SNAPSHOT\n                               path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --snapshot SNAPSHOT   Workspace-relative authoring ECS snapshot",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--snapshot"
+      ],
+      "path": [
+        "scene",
+        "ecs-plan"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene ecs-plan [-h] --expected-revision EXPECTED_REVISION --snapshot SNAPSHOT\n                               path"
+    },
+    {
+      "help": "usage: mossrail scene physics-preview [-h] --expected-revision EXPECTED_REVISION --probe PROBE\n                                      path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --probe PROBE         Workspace-relative probe JSON",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--probe"
+      ],
+      "path": [
+        "scene",
+        "physics-preview"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene physics-preview [-h] --expected-revision EXPECTED_REVISION --probe PROBE\n                                      path"
+    },
+    {
+      "help": "usage: mossrail scene diff [-h] --expected-revision EXPECTED_REVISION --base-revision\n                           BASE_REVISION [--kind {added,removed,changed}]\n                           [--contains CONTAINS] [--fields FIELDS] [--limit LIMIT]\n                           [--offset OFFSET]\n                           path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --base-revision BASE_REVISION\n  --kind {added,removed,changed}\n  --contains CONTAINS\n  --fields FIELDS\n  --limit LIMIT\n  --offset OFFSET",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--base-revision",
+        "--kind",
+        "--contains",
+        "--fields",
+        "--limit",
+        "--offset"
+      ],
+      "path": [
+        "scene",
+        "diff"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene diff [-h] --expected-revision EXPECTED_REVISION --base-revision\n                           BASE_REVISION [--kind {added,removed,changed}]\n                           [--contains CONTAINS] [--fields FIELDS] [--limit LIMIT]\n                           [--offset OFFSET]\n                           path"
+    },
+    {
+      "help": "usage: mossrail scene audit [-h] --expected-revision EXPECTED_REVISION [--limit LIMIT]\n                            [--offset OFFSET]\n                            path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --expected-revision EXPECTED_REVISION\n  --limit LIMIT\n  --offset OFFSET",
+      "options": [
+        "-h",
+        "--help",
+        "--expected-revision",
+        "--limit",
+        "--offset"
+      ],
+      "path": [
+        "scene",
+        "audit"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene audit [-h] --expected-revision EXPECTED_REVISION [--limit LIMIT]\n                            [--offset OFFSET]\n                            path"
+    },
+    {
+      "help": "usage: mossrail scene watch [-h] --after-revision AFTER_REVISION [--timeout-ms TIMEOUT_MS]\n                            path\n\npositional arguments:\n  path\n\noptions:\n  -h, --help            show this help message and exit\n  --after-revision AFTER_REVISION\n  --timeout-ms TIMEOUT_MS",
+      "options": [
+        "-h",
+        "--help",
+        "--after-revision",
+        "--timeout-ms"
+      ],
+      "path": [
+        "scene",
+        "watch"
+      ],
+      "subcommands": [],
+      "usage": "mossrail scene watch [-h] --after-revision AFTER_REVISION [--timeout-ms TIMEOUT_MS]\n                            path"
+    },
+    {
+      "help": "usage: mossrail rpc [-h] [--allow-write]\n\noptions:\n  -h, --help     show this help message and exit\n  --allow-write",
+      "options": [
+        "-h",
+        "--help",
+        "--allow-write"
+      ],
+      "path": [
+        "rpc"
+      ],
+      "subcommands": [],
+      "usage": "mossrail rpc [-h] [--allow-write]"
+    },
+    {
+      "help": "usage: mossrail mcp [-h] [--allow-write]\n\noptions:\n  -h, --help     show this help message and exit\n  --allow-write",
+      "options": [
+        "-h",
+        "--help",
+        "--allow-write"
+      ],
+      "path": [
+        "mcp"
+      ],
+      "subcommands": [],
+      "usage": "mossrail mcp [-h] [--allow-write]"
+    }
+  ],
+  "modules": {
+    "acceptance_evidence": {
+      "docs": "docs/mossrail_acceptance_evidence.md",
+      "entrypoint": "python3 tools/mossrail_acceptance_evidence.py"
+    },
+    "agent_api": {
+      "docs": "docs/SDK-AGENTES-LOCAL.md",
+      "entrypoint": "./mossrail api describe"
+    },
+    "agent_benchmark": {
+      "docs": "docs/BENCHMARK-AGENTES.md",
+      "entrypoint": "./mossrail agent-benchmark cases"
+    },
+    "agent_docs": {
+      "docs": "docs/REFERENCIA-AGENTES.md",
+      "entrypoint": "./mossrail docs index"
+    },
+    "agent_monitor": {
+      "docs": "docs/MONITORAMENTO-AGENTES.md",
+      "entrypoint": "./mossrail monitor status --help"
+    },
+    "anchored_world": {
+      "docs": "docs/MUNDOS-ADITIVOS.md",
+      "entrypoint": "python3 tools/mossrail_anchored_world.py --help"
+    },
+    "animation3d_flow": {
+      "docs": "docs/ANIMACAO-3D-FLUXOS.md",
+      "entrypoint": "./mossrail animation3d run"
+    },
+    "animation_2d": {
+      "docs": "docs/ANIMACAO-2D-NATIVA.md",
+      "entrypoint": "build/engine animation-2d --help"
+    },
+    "architecture": {
+      "docs": "docs/ARQUITETURA-VERIFICAVEL.md",
+      "entrypoint": "./mossrail architecture verify"
+    },
+    "arena_gameplay": {
+      "docs": "docs/ARENA-COMBATE.md",
+      "entrypoint": "./mossrail arena run"
+    },
+    "art_check": {
+      "docs": "docs/ART-CONSISTENCY.md",
+      "entrypoint": "python3 tools/mossrail_art_check.py --root PROJECT --manifest MANIFEST"
+    },
+    "art_direction": {
+      "docs": "docs/DIRECAO-ARTISTICA.md",
+      "entrypoint": "./mossrail art-direction render --help"
+    },
+    "art_workflow": {
+      "docs": "docs/OFICINA-ARTE-INTEROP.md",
+      "entrypoint": "./mossrail art-workflow sprites"
+    },
+    "asset_build": {
+      "docs": "docs/PIPELINE-ASSETS.md",
+      "entrypoint": "./mossrail asset-build"
+    },
+    "asset_inventory": {
+      "docs": "docs/MOSSRAIL-ASSET-INVENTORY.md",
+      "entrypoint": "python3 tools/asset_inventory.py"
+    },
+    "balance_lab": {
+      "docs": "docs/LAB-BALANCEAMENTO.md",
+      "entrypoint": "./mossrail balance run"
+    },
+    "build_system": {
+      "docs": "docs/SISTEMA-DE-BUILD.md",
+      "entrypoint": "./mossrail build-system run"
+    },
+    "camera_director": {
+      "docs": "docs/CAMERAS-DE-GAMEPLAY.md",
+      "entrypoint": "python3 tools/mossrail_camera.py --help"
+    },
+    "cinematic": {
+      "docs": "docs/SEQUENCIADOR-CINEMATICO.md",
+      "entrypoint": "./mossrail cinematic render --help"
+    },
+    "cli_operations": {
+      "docs": "docs/CLI-OPERACOES.md",
+      "entrypoint": "./mossrail tool list"
+    },
+    "combat_rules": {
+      "docs": "docs/COMBAT-RULES.md",
+      "entrypoint": "python3 tools/combat_rules.py"
+    },
+    "components": {
+      "docs": "docs/COMPONENTES-REUTILIZAVEIS.md",
+      "entrypoint": "./mossrail components run"
+    },
+    "context": {
+      "docs": "docs/CONTEXTO-AGENTES.md",
+      "entrypoint": "./mossrail context --help"
+    },
+    "controller_course": {
+      "docs": "docs/CONTROLADORES.md",
+      "entrypoint": "./mossrail controller run"
+    },
+    "diagnostics": {
+      "docs": "docs/DIAGNOSTICO-ESTRUTURADO.md",
+      "entrypoint": "./mossrail diagnostics report --help"
+    },
+    "ecs": {
+      "docs": "docs/ECS.md",
+      "entrypoint": "build/engine ecs apply"
+    },
+    "ecs_flow": {
+      "docs": "docs/ECS-FLUXOS.md",
+      "entrypoint": "./mossrail ecs-flow run"
+    },
+    "editor_workbench": {
+      "docs": "docs/EDITOR-INTERFACE.md",
+      "entrypoint": "make test-editor-workbench PORTABLE_BUILD=DIR"
+    },
+    "engine_layout": {
+      "docs": "docs/ENGINE-LAYOUT.md",
+      "entrypoint": "./scripts/check-engine-layout --namespace runtime"
+    },
+    "foundation": {
+      "docs": "docs/FUNDACAO-AI-NATIVE.md",
+      "entrypoint": "./mossrail foundation verify"
+    },
+    "game_design": {
+      "docs": "docs/GAME-DESIGN.md",
+      "entrypoint": "./mossrail design analyze --spec FILE --seed SEED --trials N"
+    },
+    "game_inventory": {
+      "docs": "docs/GAME-INVENTORY.md",
+      "entrypoint": "node tools/game-inventory-cli.cjs"
+    },
+    "game_ui": {
+      "docs": "docs/INTERFACE-JOGOS.md",
+      "entrypoint": "./mossrail game-ui render"
+    },
+    "gameplay_check": {
+      "docs": "docs/GAMEPLAY-CHECK.md",
+      "entrypoint": "python3 tools/gameplay_check.py"
+    },
+    "gameplay_framework": {
+      "docs": "docs/GAMEPLAY-FRAMEWORK-NATIVO.md",
+      "entrypoint": "build/engine gameplay-framework --help"
+    },
+    "gameplay_simulation": {
+      "docs": "docs/SIMULACAO-GAMEPLAY.md",
+      "entrypoint": "./mossrail simulate gameplay"
+    },
+    "gameplay_validation": {
+      "docs": "docs/VALIDACAO-GAMEPLAY.md",
+      "entrypoint": "./mossrail gameplay validate --help"
+    },
+    "genre_starters": {
+      "docs": "docs/TEMPLATES-GENEROS.md",
+      "entrypoint": "./mossrail genres catalog"
+    },
+    "governance": {
+      "docs": "docs/GOVERNANCA-LOCAL.md",
+      "entrypoint": "./mossrail governance verify"
+    },
+    "level_blockout": {
+      "docs": "docs/LEVEL-BLOCKOUT.md",
+      "entrypoint": "./mossrail level blockout --help"
+    },
+    "level_check": {
+      "docs": "docs/LEVEL-DESIGN-CHECK.md",
+      "entrypoint": "./mossrail level check --project PATH"
+    },
+    "lighting_bake": {
+      "docs": "docs/ILUMINACAO-3D.md",
+      "entrypoint": "./mossrail lighting bake"
+    },
+    "loot_balance": {
+      "docs": "docs/LOOT-BALANCE.md",
+      "entrypoint": "python3 tools/loot_balance.py"
+    },
+    "material_pipeline": {
+      "docs": "docs/SHADERS-MATERIAIS.md",
+      "entrypoint": "./mossrail material build"
+    },
+    "mission_softlock_search": {
+      "docs": "docs/LEVEL-DESIGN-CHECK.md",
+      "entrypoint": "./mossrail level check --project PATH --rules RULES"
+    },
+    "native_benchmark": {
+      "docs": "docs/NATIVE-BENCHMARK.md",
+      "entrypoint": "python3 tools/native_benchmark.py --engine build/engine"
+    },
+    "native_checkpoints": {
+      "docs": "docs/PERSISTENCIA-NATIVA.md",
+      "entrypoint": "build/engine --project PROJECT --headless 1 --save-root DIR --save-slot NAME"
+    },
+    "native_kernel": {
+      "docs": "docs/NUCLEO-NATIVO.md",
+      "entrypoint": "./mossrail kernel replay"
+    },
+    "native_localization": {
+      "docs": "docs/localization_native.md",
+      "entrypoint": "build/engine localization --help"
+    },
+    "native_visual_graph": {
+      "docs": "docs/VISUAL-GRAPH-NATIVE.md",
+      "entrypoint": "build/engine --project PROJECT --visual-graph GRAPH"
+    },
+    "npc_goap": {
+      "docs": "docs/GAME-GOAP.md",
+      "entrypoint": "./mossrail npc plan"
+    },
+    "npc_simulation": {
+      "docs": "docs/IA-GAMEPLAY.md",
+      "entrypoint": "./mossrail npc simulate --help"
+    },
+    "open_world": {
+      "docs": "docs/MUNDOS-ABERTOS.md",
+      "entrypoint": "./mossrail world-stream run"
+    },
+    "optimization": {
+      "docs": "docs/OTIMIZACAO-LOCAL.md",
+      "entrypoint": "./mossrail optimize compare"
+    },
+    "physics_2d_extensions": {
+      "docs": "docs/FISICA-2D-EXTENSOES.md",
+      "entrypoint": "build/engine rigid-shape-2d --help"
+    },
+    "pixelorama": {
+      "docs": "docs/PIXELORAMA.md",
+      "entrypoint": "./mossrail pixelorama import"
+    },
+    "platform_routes": {
+      "docs": "docs/PLATAFORMAS.md",
+      "entrypoint": "./mossrail platforms catalog"
+    },
+    "playtest_metrics": {
+      "docs": "docs/PLAYTEST-METRICS.md",
+      "entrypoint": "python3 tools/playtest_metrics.py"
+    },
+    "portable_accessibility": {
+      "docs": "docs/ACESSIBILIDADE-PORTATIL.md",
+      "entrypoint": "python3 tools/portable_runtime/package_accessibility.py --help"
+    },
+    "portable_localization": {
+      "docs": "docs/LOCALIZACAO-PORTATIL.md",
+      "entrypoint": "python3 tools/portable_runtime/package_localization.py --help"
+    },
+    "portable_narrative": {
+      "docs": "docs/MISSOES-NARRATIVA-PORTATIL.md",
+      "entrypoint": "python3 tools/portable_runtime/package_narrative.py --help"
+    },
+    "portable_playtest": {
+      "docs": "docs/PLAYTEST-PORTATIL.md",
+      "entrypoint": "python3 tools/portable_runtime/package_playtest.py --help"
+    },
+    "procedural_world": {
+      "docs": "docs/GERACAO-PROCEDURAL.md",
+      "entrypoint": "./mossrail procedural generate --help"
+    },
+    "production": {
+      "docs": "docs/PRODUCTION.md",
+      "entrypoint": "python3 tools/mossrail_production.py --plan PLAN status"
+    },
+    "production_cycle": {
+      "docs": "docs/CICLO-DE-PRODUCAO.md",
+      "entrypoint": "./mossrail cycle review --help"
+    },
+    "production_metrics": {
+      "docs": "docs/METRICAS-DE-PRODUCAO.md",
+      "entrypoint": "./mossrail metrics report --events FILE"
+    },
+    "project_index": {
+      "docs": "docs/mossrail_project_index.md",
+      "entrypoint": "python3 tools/mossrail_project_index.py"
+    },
+    "project_kit": {
+      "docs": "docs/PROJECT-KIT.md",
+      "entrypoint": "./mossrail --workspace PROJECT project check --strict"
+    },
+    "quest_graph": {
+      "docs": "docs/QUEST-GRAPH.md",
+      "entrypoint": "node tools/quest-run.cjs"
+    },
+    "quest_inventory_bridge": {
+      "docs": "docs/GAMEPLAY-QUEST-INVENTORY.md",
+      "entrypoint": "tools/gameplay-quest-inventory.js"
+    },
+    "quest_inventory_portable": {
+      "docs": "docs/PORTABLE-GAMEPLAY-BRIDGE.md",
+      "entrypoint": "python3 tools/mossrail_gameplay_portable.py"
+    },
+    "release_readiness": {
+      "docs": "docs/RELEASE-READINESS.md",
+      "entrypoint": "python3 tools/mossrail_release_readiness.py --require-complete"
+    },
+    "render2d": {
+      "docs": "docs/RENDERIZACAO-2D.md",
+      "entrypoint": "./mossrail render2d render"
+    },
+    "render3d_visibility": {
+      "docs": "docs/RENDERIZACAO-3D.md",
+      "entrypoint": "./mossrail render3d visibility"
+    },
+    "replay_capsule": {
+      "docs": "docs/REPLAY-CAPSULE.md",
+      "entrypoint": "./mossrail replay capture --help"
+    },
+    "replay_compare": {
+      "docs": "docs/REPLAY-COMPARE.md",
+      "entrypoint": "python3 tools/replay_compare.py"
+    },
+    "replay_tools": {
+      "docs": "docs/REPLAY-WORKFLOW.md",
+      "entrypoint": "./mossrail replay --help"
+    },
+    "runtime_inspection": {
+      "docs": "docs/ECS.md",
+      "entrypoint": "build/engine --project PROJECT --headless 1 --ecs 1"
+    },
+    "runtime_profiler": {
+      "docs": "docs/PROFILER-RUNTIME.md",
+      "entrypoint": "./mossrail profiler capture"
+    },
+    "scene_bundle": {
+      "docs": "docs/SCENE-BUNDLE.md",
+      "entrypoint": "python3 tools/scene_bundle.py"
+    },
+    "scene_bundle_verify": {
+      "docs": "docs/SCENE-BUNDLE-VERIFY.md",
+      "entrypoint": "python3 tools/scene_bundle_verify.py"
+    },
+    "scene_capture": {
+      "docs": "SCENE-VISUAL.md",
+      "entrypoint": "build/engine scene-visual render"
+    },
+    "scene_dependencies": {
+      "docs": "docs/SCENE-DEPENDENCIES.md",
+      "entrypoint": "python3 tools/scene_dependencies.py"
+    },
+    "semantic_index": {
+      "docs": "docs/CONTEXTO-SEMANTICO.md",
+      "entrypoint": "./mossrail context semantic --help"
+    },
+    "spatial_audio_mix": {
+      "docs": "docs/MIXAGEM-ESPACIAL.md",
+      "entrypoint": "python3 tools/mossrail_audio_mix.py --help"
+    },
+    "specialized_tools": {
+      "docs": "docs/FERRAMENTAS-ESPECIALIZADAS.md",
+      "entrypoint": "./mossrail specialized catalog"
+    },
+    "test_framework": {
+      "docs": "docs/FRAMEWORK-TESTES.md",
+      "entrypoint": "./mossrail test-framework run"
+    },
+    "versioned_persistence": {
+      "docs": "docs/PERSISTENCIA-VERSIONADA.md",
+      "entrypoint": "python3 tools/mossrail_save.py --help"
+    },
+    "vfx_particle_graph": {
+      "docs": "docs/PARTICULAS-VFX.md",
+      "entrypoint": "./mossrail vfx run"
+    },
+    "visual_diff": {
+      "docs": "docs/VISUAL-DIFF.md",
+      "entrypoint": "python3 tools/mossrail_visual_diff.py --help"
+    },
+    "visual_feedback": {
+      "docs": "docs/FEEDBACK-VISUAL.md",
+      "entrypoint": "./mossrail feedback --help"
+    },
+    "visual_probe": {
+      "docs": "docs/VISUAL-PROBE.md",
+      "entrypoint": "build/engine --project PROJECT --frames COUNT --visual-frame INDEX --out OUTPUT"
+    },
+    "visual_profiles": {
+      "docs": "docs/PERFIS-VISUAIS.md",
+      "entrypoint": "./mossrail visual-script profile --help"
+    },
+    "visual_quality": {
+      "docs": "docs/VISUAL-QUALITY.md",
+      "entrypoint": "make test-visual-quality PORTABLE_BUILD=DIR"
+    },
+    "visual_script": {
+      "docs": "docs/VISUAL-SCRIPT.md",
+      "entrypoint": "./mossrail visual-script inspect GRAPH"
+    },
+    "visual_script_web": {
+      "docs": "docs/VISUAL-SCRIPT-WEB.md",
+      "entrypoint": "python3 tools/portable_runtime/package_visual_script.py"
+    },
+    "world_navigation": {
+      "docs": "docs/NAVEGACAO-MUNDOS.md",
+      "entrypoint": "python3 tools/mossrail_navigation_world.py --help"
+    }
+  },
+  "native": [
+    {
+      "help": "pixel-engine 1.0.3\nUsage:\n  engine --new DIR --template platformer|topdown-rpg|roguelike\n  engine --validate PROJECT [--input INPUT] [--visual-graph GRAPH.json]\n  engine --project PROJECT [--frames 120] [--input INPUT] [--out renders]\n      [--scale 3] [--capture 60] [--screenshots EVERY_N_FRAMES] [--ecs 0|1] [--ecs-frame FRAME] [--visual-frame FRAME] [--headless 0|1] [--neutral-lighting 0|1] [--profile 0|1]\n      [--save-root DIR --save-slot NAME [--resume 0|1] [--autosave EVERY_N_FRAMES]] (Linux, headless only)\n      [--visual-graph GRAPH.json] (observer; not combined with checkpoints)\n  engine --sfx EFFECT.json --out EFFECT.wav [--seed 1]\n  engine asset --help | scene --help | trailer --help | review --help | schema\n  engine workshop --help\n  engine navigation path GRID.json\n  engine physics-query SCENE.json\n  engine rigid-2d SCENE.json\n  engine rigid-shape-2d SCENE.json\n  engine mesh import --in MODEL --out MAQUETTE.json\n  engine timeline --help\n  engine pose3d sample --in CLIP.json --time SECONDS\n  engine pose3d skin --help\n  engine scene-graph resolve SCENE.json\n  engine ecs apply INPUT.json [--summary] | import-scene SCENE.json\n  engine scene-visual render SCENE.json --out NEW_DIR [--time-ms 0]\n  engine localization --help\n  engine gameplay-framework --help\n  engine animation-2d --help\n  engine runtime-check\n  engine kernel replay PROJECT SCHEDULE.json INPUT.json\n  engine --help | --version\n\nPROJECT is a directory, mossrail.toml, project.json, or project.toml.",
+      "path": []
+    },
+    {
+      "help": "Authoring commands (schema v1):\n  engine schema [--json]\n  engine workshop --help\n  engine capabilities [--json]\n  engine grid compile --in BOARD.json --out TABLE.json\n  engine atelier plan --in PIPELINE [--json]\n  engine atelier run --in PIPELINE --out BUNDLE [--cache VERIFIED_BUNDLE] [--json]\n  engine art check --in DIRECTION [--json]\n  engine ui inspect --in INTERFACE --view ID --size \"[320,180]\" [--tokens JSON] [--json]\n  engine ui preview --in INTERFACE --view ID --size \"[320,180]\" --out PNG [--tokens JSON] [--input ACTION] [--at \"[X,Y]\"]\n  engine ui brand --in BRAND --out DIRECTORY\n  engine review choices --in CHOICES --out DIRECTORY\n  engine review character --in CHARACTER --out DIRECTORY\n  engine build explain --in GRAPH [--cache FILE] [--json]\n  engine asset inspect --in ASSET [--json]\n  engine asset import --in PNG --spec IMPORT --out ASSET [--preview | --faithful] [--json]\n  engine asset composite --in ASSET --background PNG --out DIRECTORY [--at \"[0,0]\"] [--frame ID] [--json]\n  engine asset patch --in ASSET --patch PATCH [--out VARIANT | --dry-run] [--json]\n  engine asset render --in ASSET --out DIRECTORY [--reduced-motion] [--json]\n  engine asset diff --before ASSET --after VARIANT [--out DIRECTORY] [--json]\n  engine scene paint --in PAINT_SCENE --out DIRECTORY [--tick N] [--json]\n  engine scene session --in SCENE [--out LOG_DIRECTORY] [--saves SAVE_DIRECTORY]\n  engine scene render --in SCENE --out DIRECTORY [--tick N] [--debug] [--json]\n  engine trailer render --in EDL --out DIRECTORY [--mp4] [--json]\n  engine review verify --in LEGACY_RENDER_BUNDLE [--json]\n  engine review style --in STYLE --out DIRECTORY [--json]\n  engine review report --in ASSET --out DIRECTORY [--json]",
+      "path": [
+        "asset"
+      ]
+    },
+    {
+      "help": "Authoring commands (schema v1):\n  engine schema [--json]\n  engine workshop --help\n  engine capabilities [--json]\n  engine grid compile --in BOARD.json --out TABLE.json\n  engine atelier plan --in PIPELINE [--json]\n  engine atelier run --in PIPELINE --out BUNDLE [--cache VERIFIED_BUNDLE] [--json]\n  engine art check --in DIRECTION [--json]\n  engine ui inspect --in INTERFACE --view ID --size \"[320,180]\" [--tokens JSON] [--json]\n  engine ui preview --in INTERFACE --view ID --size \"[320,180]\" --out PNG [--tokens JSON] [--input ACTION] [--at \"[X,Y]\"]\n  engine ui brand --in BRAND --out DIRECTORY\n  engine review choices --in CHOICES --out DIRECTORY\n  engine review character --in CHARACTER --out DIRECTORY\n  engine build explain --in GRAPH [--cache FILE] [--json]\n  engine asset inspect --in ASSET [--json]\n  engine asset import --in PNG --spec IMPORT --out ASSET [--preview | --faithful] [--json]\n  engine asset composite --in ASSET --background PNG --out DIRECTORY [--at \"[0,0]\"] [--frame ID] [--json]\n  engine asset patch --in ASSET --patch PATCH [--out VARIANT | --dry-run] [--json]\n  engine asset render --in ASSET --out DIRECTORY [--reduced-motion] [--json]\n  engine asset diff --before ASSET --after VARIANT [--out DIRECTORY] [--json]\n  engine scene paint --in PAINT_SCENE --out DIRECTORY [--tick N] [--json]\n  engine scene session --in SCENE [--out LOG_DIRECTORY] [--saves SAVE_DIRECTORY]\n  engine scene render --in SCENE --out DIRECTORY [--tick N] [--debug] [--json]\n  engine trailer render --in EDL --out DIRECTORY [--mp4] [--json]\n  engine review verify --in LEGACY_RENDER_BUNDLE [--json]\n  engine review style --in STYLE --out DIRECTORY [--json]\n  engine review report --in ASSET --out DIRECTORY [--json]",
+      "path": [
+        "scene"
+      ]
+    },
+    {
+      "help": "Authoring commands (schema v1):\n  engine schema [--json]\n  engine workshop --help\n  engine capabilities [--json]\n  engine grid compile --in BOARD.json --out TABLE.json\n  engine atelier plan --in PIPELINE [--json]\n  engine atelier run --in PIPELINE --out BUNDLE [--cache VERIFIED_BUNDLE] [--json]\n  engine art check --in DIRECTION [--json]\n  engine ui inspect --in INTERFACE --view ID --size \"[320,180]\" [--tokens JSON] [--json]\n  engine ui preview --in INTERFACE --view ID --size \"[320,180]\" --out PNG [--tokens JSON] [--input ACTION] [--at \"[X,Y]\"]\n  engine ui brand --in BRAND --out DIRECTORY\n  engine review choices --in CHOICES --out DIRECTORY\n  engine review character --in CHARACTER --out DIRECTORY\n  engine build explain --in GRAPH [--cache FILE] [--json]\n  engine asset inspect --in ASSET [--json]\n  engine asset import --in PNG --spec IMPORT --out ASSET [--preview | --faithful] [--json]\n  engine asset composite --in ASSET --background PNG --out DIRECTORY [--at \"[0,0]\"] [--frame ID] [--json]\n  engine asset patch --in ASSET --patch PATCH [--out VARIANT | --dry-run] [--json]\n  engine asset render --in ASSET --out DIRECTORY [--reduced-motion] [--json]\n  engine asset diff --before ASSET --after VARIANT [--out DIRECTORY] [--json]\n  engine scene paint --in PAINT_SCENE --out DIRECTORY [--tick N] [--json]\n  engine scene session --in SCENE [--out LOG_DIRECTORY] [--saves SAVE_DIRECTORY]\n  engine scene render --in SCENE --out DIRECTORY [--tick N] [--debug] [--json]\n  engine trailer render --in EDL --out DIRECTORY [--mp4] [--json]\n  engine review verify --in LEGACY_RENDER_BUNDLE [--json]\n  engine review style --in STYLE --out DIRECTORY [--json]\n  engine review report --in ASSET --out DIRECTORY [--json]",
+      "path": [
+        "trailer"
+      ]
+    },
+    {
+      "help": "Authoring commands (schema v1):\n  engine schema [--json]\n  engine workshop --help\n  engine capabilities [--json]\n  engine grid compile --in BOARD.json --out TABLE.json\n  engine atelier plan --in PIPELINE [--json]\n  engine atelier run --in PIPELINE --out BUNDLE [--cache VERIFIED_BUNDLE] [--json]\n  engine art check --in DIRECTION [--json]\n  engine ui inspect --in INTERFACE --view ID --size \"[320,180]\" [--tokens JSON] [--json]\n  engine ui preview --in INTERFACE --view ID --size \"[320,180]\" --out PNG [--tokens JSON] [--input ACTION] [--at \"[X,Y]\"]\n  engine ui brand --in BRAND --out DIRECTORY\n  engine review choices --in CHOICES --out DIRECTORY\n  engine review character --in CHARACTER --out DIRECTORY\n  engine build explain --in GRAPH [--cache FILE] [--json]\n  engine asset inspect --in ASSET [--json]\n  engine asset import --in PNG --spec IMPORT --out ASSET [--preview | --faithful] [--json]\n  engine asset composite --in ASSET --background PNG --out DIRECTORY [--at \"[0,0]\"] [--frame ID] [--json]\n  engine asset patch --in ASSET --patch PATCH [--out VARIANT | --dry-run] [--json]\n  engine asset render --in ASSET --out DIRECTORY [--reduced-motion] [--json]\n  engine asset diff --before ASSET --after VARIANT [--out DIRECTORY] [--json]\n  engine scene paint --in PAINT_SCENE --out DIRECTORY [--tick N] [--json]\n  engine scene session --in SCENE [--out LOG_DIRECTORY] [--saves SAVE_DIRECTORY]\n  engine scene render --in SCENE --out DIRECTORY [--tick N] [--debug] [--json]\n  engine trailer render --in EDL --out DIRECTORY [--mp4] [--json]\n  engine review verify --in LEGACY_RENDER_BUNDLE [--json]\n  engine review style --in STYLE --out DIRECTORY [--json]\n  engine review report --in ASSET --out DIRECTORY [--json]",
+      "path": [
+        "review"
+      ]
+    },
+    {
+      "help": "engine workshop inspect --in WORLD.json\nengine workshop poses|session|maquette|nd-view --in WORLD.json --out NEW_DIRECTORY\nengine workshop session3d --in WORLD3D.json [--out LOG_DIRECTORY]\nengine workshop path --in WORLD.json --input TARGET.json --out NEW_DIRECTORY\nengine workshop replay --in WORLD.json --input REPLAY.json --out NEW_DIRECTORY\nengine workshop compare --before WORLD.json --in WORLD.json --input REPLAY.json --out NEW_DIRECTORY",
+      "path": [
+        "workshop"
+      ]
+    },
+    {
+      "help": "engine navigation path GRID.json",
+      "path": [
+        "navigation"
+      ]
+    },
+    {
+      "help": "engine physics-query SCENE.json",
+      "path": [
+        "physics-query"
+      ]
+    },
+    {
+      "help": "engine mesh import --in MODEL --out MAQUETTE.json",
+      "path": [
+        "mesh"
+      ]
+    },
+    {
+      "help": "Usage:\n  engine timeline validate TIMELINE.json\n  engine timeline sample TIMELINE.json TIME [FROM]\nTIME and FROM are seconds. With FROM, includes markers crossed in (FROM,TIME].",
+      "path": [
+        "timeline"
+      ]
+    },
+    {
+      "help": "Usage: engine pose3d sample --in CLIP.json --time SECONDS [--time SECONDS ...] [--json]\n       engine pose3d skin --in SKIN.json --time SECONDS [--time SECONDS ...] [--json]",
+      "path": [
+        "pose3d"
+      ]
+    },
+    {
+      "help": "Usage: engine scene-graph resolve FILE.json\nOutputs each node's world matrix [a,b,c,d,tx,ty] in source order.",
+      "path": [
+        "scene-graph"
+      ]
+    },
+    {
+      "help": "Usage: engine ecs apply BATCH.json [--summary] or engine ecs import-scene SCENE.json",
+      "path": [
+        "ecs"
+      ]
+    },
+    {
+      "help": "Usage: engine scene-visual render SCENE.json --out NEW_DIR [--time-ms 0..86400000]",
+      "path": [
+        "scene-visual"
+      ]
+    },
+    {
+      "help": "engine localization validate CATALOG.json\nengine localization audit CATALOG.json LOCALE\nengine localization resolve CATALOG.json LOCALE KEY [ARGS.json]\nengine localization asset CATALOG.json LOCALE KEY",
+      "path": [
+        "localization"
+      ]
+    },
+    {
+      "help": "engine runtime-check  # deterministic native stack trace in JSON",
+      "path": [
+        "runtime-check"
+      ]
+    },
+    {
+      "help": "engine kernel replay PROJECT SCHEDULE.json INPUT.json",
+      "path": [
+        "kernel"
+      ]
+    },
+    {
+      "help": "engine game inspect --in GAME\nengine game audio --in GAME\nengine game session --in GAME --out DIRECTORY\nengine game scaffold --in GAME --out DIRECTORY --id ID\nengine game capture --in GAME --replay INPUT --out DIRECTORY [--portrait]",
+      "path": [
+        "game"
+      ]
+    },
+    {
+      "help": "Usage: engine gameplay-framework run PROFILE.json --project PROJECT --frames N [--input INPUT]\nRun an opt-in, deterministic local 2D Scene with native gameplay rules.\nWrites a versioned JSON report to stdout. Does not modify the project.",
+      "path": [
+        "gameplay-framework"
+      ]
+    },
+    {
+      "help": "Usage: engine animation-2d sample PROFILE.json --rig RIG.json [--target-rig RIG.json]\n       [--palette SCENE.json --out NEW_DIR]\nSample native 2D animation clips, transitions, layers, retarget and IK.",
+      "path": [
+        "animation-2d"
+      ]
+    }
+  ],
+  "native_invocations": [
+    "engine --new DIR --template platformer|topdown-rpg|roguelike",
+    "engine --validate PROJECT [--input INPUT] [--visual-graph GRAPH.json]",
+    "engine --project PROJECT [--frames 120] [--input INPUT] [--out renders]",
+    "engine --sfx EFFECT.json --out EFFECT.wav [--seed 1]",
+    "engine asset --help | scene --help | trailer --help | review --help | schema",
+    "engine workshop --help",
+    "engine navigation path GRID.json",
+    "engine physics-query SCENE.json",
+    "engine rigid-2d SCENE.json",
+    "engine rigid-shape-2d SCENE.json",
+    "engine mesh import --in MODEL --out MAQUETTE.json",
+    "engine timeline --help",
+    "engine pose3d sample --in CLIP.json --time SECONDS",
+    "engine pose3d skin --help",
+    "engine scene-graph resolve SCENE.json",
+    "engine ecs apply INPUT.json [--summary] | import-scene SCENE.json",
+    "engine scene-visual render SCENE.json --out NEW_DIR [--time-ms 0]",
+    "engine localization --help",
+    "engine gameplay-framework --help",
+    "engine animation-2d --help",
+    "engine runtime-check",
+    "engine kernel replay PROJECT SCHEDULE.json INPUT.json",
+    "engine --help | --version",
+    "engine schema [--json]",
+    "engine capabilities [--json]",
+    "engine grid compile --in BOARD.json --out TABLE.json",
+    "engine atelier plan --in PIPELINE [--json]",
+    "engine atelier run --in PIPELINE --out BUNDLE [--cache VERIFIED_BUNDLE] [--json]",
+    "engine art check --in DIRECTION [--json]",
+    "engine ui inspect --in INTERFACE --view ID --size \"[320,180]\" [--tokens JSON] [--json]",
+    "engine ui preview --in INTERFACE --view ID --size \"[320,180]\" --out PNG [--tokens JSON] [--input ACTION] [--at \"[X,Y]\"]",
+    "engine ui brand --in BRAND --out DIRECTORY",
+    "engine review choices --in CHOICES --out DIRECTORY",
+    "engine review character --in CHARACTER --out DIRECTORY",
+    "engine build explain --in GRAPH [--cache FILE] [--json]",
+    "engine asset inspect --in ASSET [--json]",
+    "engine asset import --in PNG --spec IMPORT --out ASSET [--preview | --faithful] [--json]",
+    "engine asset composite --in ASSET --background PNG --out DIRECTORY [--at \"[0,0]\"] [--frame ID] [--json]",
+    "engine asset patch --in ASSET --patch PATCH [--out VARIANT | --dry-run] [--json]",
+    "engine asset render --in ASSET --out DIRECTORY [--reduced-motion] [--json]",
+    "engine asset diff --before ASSET --after VARIANT [--out DIRECTORY] [--json]",
+    "engine scene paint --in PAINT_SCENE --out DIRECTORY [--tick N] [--json]",
+    "engine scene session --in SCENE [--out LOG_DIRECTORY] [--saves SAVE_DIRECTORY]",
+    "engine scene render --in SCENE --out DIRECTORY [--tick N] [--debug] [--json]",
+    "engine trailer render --in EDL --out DIRECTORY [--mp4] [--json]",
+    "engine review verify --in LEGACY_RENDER_BUNDLE [--json]",
+    "engine review style --in STYLE --out DIRECTORY [--json]",
+    "engine review report --in ASSET --out DIRECTORY [--json]",
+    "engine workshop inspect --in WORLD.json",
+    "engine workshop poses|session|maquette|nd-view --in WORLD.json --out NEW_DIRECTORY",
+    "engine workshop session3d --in WORLD3D.json [--out LOG_DIRECTORY]",
+    "engine workshop path --in WORLD.json --input TARGET.json --out NEW_DIRECTORY",
+    "engine workshop replay --in WORLD.json --input REPLAY.json --out NEW_DIRECTORY",
+    "engine workshop compare --before WORLD.json --in WORLD.json --input REPLAY.json --out NEW_DIRECTORY",
+    "engine timeline validate TIMELINE.json",
+    "engine timeline sample TIMELINE.json TIME [FROM]",
+    "engine localization validate CATALOG.json",
+    "engine localization audit CATALOG.json LOCALE",
+    "engine localization resolve CATALOG.json LOCALE KEY [ARGS.json]",
+    "engine localization asset CATALOG.json LOCALE KEY",
+    "engine runtime-check  # deterministic native stack trace in JSON",
+    "engine game inspect --in GAME",
+    "engine game audio --in GAME",
+    "engine game session --in GAME --out DIRECTORY",
+    "engine game scaffold --in GAME --out DIRECTORY --id ID",
+    "engine game capture --in GAME --replay INPUT --out DIRECTORY [--portrait]"
+  ],
+  "schema": "mossrail.agent-cli-reference/v1",
+  "scope": "implemented-and-discovered"
+}

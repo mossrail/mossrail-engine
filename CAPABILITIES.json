@@ -1,0 +1,231 @@
+{
+  "product_name": "Mossrail",
+  "positioning": "AI-native game engine built for agents",
+  "asset_versions": [
+    1,
+    2
+  ],
+  "campaign": {
+    "landscape": [
+      320,
+      180
+    ],
+    "portrait": [
+      240,
+      320
+    ],
+    "save_versions": [
+      1,
+      2
+    ],
+    "web_adapter": "optional"
+  },
+  "engine": "1.0.3",
+  "headless": true,
+  "navigation": {
+    "grid_2d": true,
+    "diagonal_no_corner_cut": true,
+    "navmesh": false,
+    "optional_prefer_goal_tie_break": true
+  },
+  "media": {
+    "ffmpeg_in_path": true,
+    "ffprobe_in_path": true
+  },
+  "png": {
+    "color_management": "no implicit profile conversion",
+    "samples": "RGBA8 / supported indexed and grayscale depths",
+    "source_archive": true
+  },
+  "production": {
+    "atelier_artifact_cache": true,
+    "audio_zones": true,
+    "blind_review": true,
+    "brand_kit": true,
+    "character_contact_review": true,
+    "gameplay_trailer_gate": true,
+    "native_ui_interaction": true,
+    "stage_composition": true,
+    "workshop_world_replay": true,
+    "workshop_pixel_tools": true,
+    "workshop_rig_driving": true,
+    "workshop_gameplay_capture": true,
+    "workshop_maquette": true,
+    "workshop_atlas_tiles": true,
+    "workshop_stage": true,
+    "workshop_polygon_geometry": true,
+    "workshop_material_steps": true,
+    "workshop_route_replay": true,
+    "workshop_dialogue_choices": true,
+    "workshop_live_stage": true,
+    "workshop_loopback_player": true,
+    "workshop_animated_tiles": true,
+    "workshop_nd_wireframe": true,
+    "workshop_space3d_session": true,
+    "workshop_space3d_billboards": true,
+    "workshop_scene_checkpoints": true,
+    "compiled_grid_3x3": true,
+    "migration_trace_gate": true
+  },
+  "production_status": "candidate",
+  "edition": "mossrail-foundation.1",
+  "runtime_2d": {
+    "scene_graph_affine_hierarchy": true,
+    "timeline_numeric_tracks": true,
+    "timeline_loop_markers": true,
+    "aabb_queries_masks_rays_overlaps": true,
+    "aabb_area_events": true,
+    "rigid_body_solver": "bounded axis-aligned static/dynamic",
+    "feature_parity": "tested subfeatures only",
+    "editor": "offline dark dock layout, local transforms, asset thumbnails, tile painting, camera, pose timeline, console, reusable branches, PNG replacement",
+    "rotational_shape_solver": "circle and oriented box, discrete, distance joints; swept-axis candidate broadphase, not CCD",
+    "native_scene_visual_rgba": "PNG, tiles, camera and pose timeline to image"
+  },
+  "mesh_import": {
+    "static_gltf_2_glb": true,
+    "triangle_limit": 384,
+    "textures": "opaque PNG base color on supported static mesh",
+    "skinning": false,
+    "lighting": "face directional"
+  },
+  "scene_export": {
+    "web_snapshot": true,
+    "linux_x64_native_bundle": true,
+    "android_native": false,
+    "general_game_export": false
+  },
+  "pose_3d": {
+    "hierarchy": true,
+    "quaternion_sampling": true,
+    "deform_skin": "CPU linear blend; authored JSON; per-sample headless export",
+    "gpu_render_runtime": false,
+    "gltf_skin_import": false
+  },
+  "game_export": {
+    "offline_web_packaging": true,
+    "android_studio_source": true,
+    "android_apk_verified": false,
+    "cpp_wasm_compiler": "supported 2D Project and pixel::Scene only",
+    "android_apk_signature_verified": true,
+    "android_device_tested": false,
+    "linux_sdl_host": true,
+    "android_test_wasm_host": "verified APK package; physical run not tested"
+  },
+  "performance": {
+    "synchronous_tick_sampler": true,
+    "median_p95_budgets": true,
+    "full_game_device_comparison": false,
+    "equivalent_astar_suite": true
+  },
+  "game_systems_web": {
+    "versioned_migrating_saves": true,
+    "keyboard_touch_gamepad_actions": true,
+    "locale_catalog": true,
+    "native_integration": false
+  },
+  "distribution": {
+    "deterministic_source_bundle": true,
+    "sha256_manifest": true,
+    "hosted_ci_recipe": true
+  },
+  "byoa": {
+    "offline": true,
+    "model_required": false,
+    "entrypoint": "./mossrail",
+    "transports": [
+      "cli",
+      "jsonrpc-stdio",
+      "mcp-stdio-2025-11-25"
+    ],
+    "scene_revision": "sha256",
+    "sandbox": "descriptor-anchored workspace; not OS process sandbox",
+    "schema": "schemas/agent-scene-operations.schema.json",
+    "scoped_scene_transactions": true,
+    "scope": "version-1 2D scene graph and node-keyed references"
+  },
+  "ecs": {
+    "native_reflected_snapshot": true,
+    "replaces_live_runtime": false,
+    "derived_transform_2d_system": true,
+    "authoring_revision_plan": true,
+    "native_final_tick_snapshot": true,
+    "typed_2d_player_ownership": true,
+    "native_selected_tick_snapshot": true,
+    "typed_2d_npc_and_platform_ownership": true,
+    "runtime_handles_in_native_capture": true
+  },
+  "asset_inventory": {
+    "checksums_and_provenance_records": true,
+    "automatic_reimport": false,
+    "authored_scene_dependency_audit": true,
+    "audited_scene_bundle_export": true,
+    "verified_scene_bundle_extraction": true
+  },
+  "gameplay_qa": {
+    "native_telemetry_invariants": true,
+    "universal_detection": false,
+    "native_headless": true,
+    "native_replay_comparison": true,
+    "opt_in_offline_cohort_aggregation": true,
+    "native_pixel_visibility_probe": true,
+    "deterministic_loot_balance": true,
+    "native_golden_benchmark": true
+  },
+  "web_localization": {
+    "version": 1,
+    "programmatic_api": "tools/game-systems-web-runtime.js",
+    "documentation": "docs/LOCALIZATION.md",
+    "intl_formatters_and_plurals": true,
+    "pseudo_and_dom_overflow": true,
+    "native_runtime": false,
+    "native_catalog": true
+  },
+  "scene_physics_preview": {
+    "scene_graph_schema": 1,
+    "authored_static_aabb": true,
+    "native_revision_pinned_solver": true,
+    "cli_rpc_mcp": true,
+    "editor_transform_import_export": true,
+    "dedicated_collider_inspector": true,
+    "documentation": "docs/SCENE-PHYSICS-PREVIEW.md"
+  },
+  "runtime_scene_colliders": {
+    "project_key": "collision_scene",
+    "genres": [
+      "platformer",
+      "topdown-rpg"
+    ],
+    "static_ecs_aabbs": true,
+    "player_layer_mask_filter": true,
+    "native_and_portable_snapshot": true,
+    "roguelike": false,
+    "documentation": "docs/RUNTIME-SCENE-COLLIDERS.md"
+  },
+  "parallel_modules": {
+    "scene_revision_diff_audit_watch": "docs/SCENE-DIFF-AUDIT.md",
+    "semantic_index": "docs/mossrail_project_index.md",
+    "combat_rules": "docs/COMBAT-RULES.md",
+    "npc_goap": "docs/GAME-GOAP.md",
+    "game_inventory": "docs/GAME-INVENTORY.md",
+    "quest_graph": "docs/QUEST-GRAPH.md",
+    "quest_inventory_bridge": "docs/GAMEPLAY-QUEST-INVENTORY.md",
+    "native_localization": "docs/localization_native.md",
+    "acceptance_evidence": "docs/mossrail_acceptance_evidence.md",
+    "native_checkpoints_linux_headless": "docs/PERSISTENCIA-NATIVA.md",
+    "visual_script_offline": "docs/VISUAL-SCRIPT.md",
+    "static_topdown_level_check": "docs/LEVEL-DESIGN-CHECK.md",
+    "png_art_check": "docs/ART-CONSISTENCY.md",
+    "project_kit_v1": "docs/PROJECT-KIT.md",
+    "project_manifest_native": "docs/PROJETO-MANIFESTO-NATIVO.md",
+    "visual_script_web_portable": "docs/VISUAL-SCRIPT-WEB.md",
+    "quest_inventory_portable_events": "docs/PORTABLE-GAMEPLAY-BRIDGE.md",
+    "native_visual_graph": "docs/VISUAL-GRAPH-NATIVE.md",
+    "mission_softlock_search": "docs/LEVEL-DESIGN-CHECK.md",
+    "replay_capsule": "docs/REPLAY-CAPSULE.md",
+    "release_readiness": "docs/RELEASE-READINESS.md",
+    "engine_layout": "docs/ENGINE-LAYOUT.md",
+    "production": "docs/PRODUCTION.md",
+    "visual_quality_workflow": "docs/VISUAL-QUALITY.md",
+    "editor_workbench": "docs/EDITOR-INTERFACE.md"
+  }
+}

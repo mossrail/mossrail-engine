@@ -1,0 +1,56 @@
+{
+  "factions": [
+    {"id":"vigia","goal":"Manter o portão leste aberto; só registrar nomes quando forem necessários."},
+    {"id":"barqueiros","goal":"Preservar a travessia noturna e proteger quem mantém as lanternas acesas."}
+  ],
+  "characters": [
+    {"id":"guardiao","faction":"vigia","motivation":"Avisar a próxima ronda sobre os riscos sem transformar o livro do portão em lista de suspeitos."},
+    {"id":"viajante","faction":"barqueiros","motivation":"Cruzar a rua e decidir quanto contar sobre a trilha sem expor sua informante."},
+    {"id":"zeladora","faction":"barqueiros","motivation":"Manter as luzes funcionando. Escreveu um aviso para viajantes, não para o arquivo do portão."}
+  ],
+  "relations": [
+    {"from":"viajante","to":"zeladora","kind":"promessa-de-discricao"},
+    {"from":"guardiao","to":"viajante","kind":"confianca-em-negociacao"},
+    {"from":"guardiao","to":"zeladora","kind":"cooperacao-sem-registro-de-nomes"}
+  ],
+  "rules": [
+    {"id":"luz-guia","text":"As lanternas marcam o caminho para a saída leste; não abrem trancas."},
+    {"id":"observacao-antes-relato","text":"Só relate a inundação depois de ler o aviso da zeladora."},
+    {"id":"registro-discreto","text":"A vigia pode alertar a próxima ronda sem registrar quem escreveu o aviso."}
+  ],
+  "timeline": [
+    {"id":"chuva","tick":0,"after":[],"text":"A chuva cobre os degraus baixos; as lanternas seguem acesas."},
+    {"id":"aviso","tick":19,"after":["chuva"],"text":"Perto do guardião, a viajante encontra um aviso da zeladora."},
+    {"id":"decisao","tick":20,"after":["aviso"],"text":"A viajante decide como responder antes de seguir para leste."}
+  ],
+  "start":"entrada",
+  "initial_flags":{"inspected":false,"shared":false,"kept_private":false},
+  "flag_invariants":[{"id":"registro-ou-sigilo","forbid":{"shared":true,"kept_private":true}},{"id":"relato-apos-leitura","forbid":{"shared":true,"inspected":false}}],
+  "initial_knowledge":[],
+  "nodes":{
+    "entrada":{
+      "after":"chuva","speaker":"guardiao","needs":[],
+      "lines":{"pt-BR":"O portão leste está aberto. Veja o bilhete dobrado junto à lanterna.","en":"The east gate is open. Look at the folded note by the lantern."},
+      "choices":[{"id":"inspect","labels":{"pt-BR":"Ler o bilhete","en":"Read the note"},"to":"bilhete","guard":{"inspected":false},"set":{"inspected":true},"learn":["degraus-alagados"]}]
+    },
+    "bilhete":{
+      "after":"aviso","speaker":"viajante","needs":["degraus-alagados"],
+      "lines":{"pt-BR":"A zeladora avisou: a água já cobriu os degraus baixos. Posso contar à vigia sem citar seu nome.","en":"The lamplighter warned that the low steps are already under water. I can tell the watch without naming her."},
+      "choices":[
+        {"id":"tell","labels":{"pt-BR":"Avisar sobre os degraus, sem citar a fonte","en":"Warn about the steps without naming the source"},"to":"relato","guard":{"inspected":true,"shared":false,"kept_private":false},"set":{"shared":true},"learn":[]},
+        {"id":"withhold","labels":{"pt-BR":"Guardar o bilhete e conferir o caminho","en":"Keep the note private and check the route"},"to":"silencio","guard":{"inspected":true,"shared":false,"kept_private":false},"set":{"kept_private":true},"learn":[]}
+      ]
+    },
+    "relato":{
+      "after":"decisao","speaker":"guardiao","needs":["degraus-alagados"],
+      "lines":{"pt-BR":"Vou avisar a próxima ronda sobre os degraus. No livro, não vou registrar nenhum nome.","en":"I'll warn the next patrol about the steps. I won't put any names in the log."},
+      "choices":[]
+    },
+    "silencio":{
+      "after":"decisao","speaker":"viajante","needs":["degraus-alagados"],
+      "lines":{"pt-BR":"Vou conferir a passagem pela rua alta. Até lá, a próxima ronda ainda não sabe dos degraus.","en":"I'll check the upper street. Until then, the next patrol still doesn't know about the steps."},
+      "choices":[]
+    }
+  },
+  "arcs":{"alerta-discreto":["entrada","bilhete","relato"],"confianca-cautelosa":["entrada","bilhete","silencio"]}
+}

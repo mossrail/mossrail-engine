@@ -1,0 +1,48 @@
+{
+  "namespace": "engine",
+  "maturity": "partial",
+  "paths": [
+    "Makefile",
+    "cli/main.cpp",
+    "core/ecs.cpp",
+    "core/ecs_entity.hpp",
+    "core/project.hpp",
+    "core/runtime_ecs.hpp",
+    "core/types.hpp",
+    "parsers/data.cpp",
+    "parsers/project.cpp",
+    "parsers/project_manifest.cpp",
+    "parsers/toml.cpp"
+  ],
+  "entrypoints": [
+    {
+      "path": "core/project.hpp",
+      "kind": "source",
+      "usage": "Modelo nativo C++ de projetos e carregamento dos três templates."
+    },
+    {
+      "path": "core/runtime_ecs.hpp",
+      "kind": "source",
+      "usage": "Componentes tipados e armazenamento por slot e geração."
+    },
+    {
+      "path": "core/ecs.cpp",
+      "kind": "source",
+      "usage": "World refletido, serialização de snapshots e consultas ECS."
+    },
+    {
+      "path": "parsers/project_manifest.cpp",
+      "kind": "source",
+      "usage": "Resolução nativa do manifesto de projeto ou das entradas legadas."
+    },
+    {
+      "path": "cli/main.cpp",
+      "kind": "command",
+      "usage": "./build/engine ecs apply BATCH.json"
+    }
+  ],
+  "limits": [
+    "A reflexão cobre os tipos do ECS declarativo, não qualquer classe C++.",
+    "Não há os módulos de jobs, alocador dedicado e abstração geral de plataforma descritos como metas."
+  ]
+}

@@ -1,0 +1,1 @@
+{"schema":"mossrail.sprite-workflow/v1","sha256":"3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967","origin":"existing","author":"Não identificado na fixture","license":"NOASSERTION","columns":2,"slices":[{"id":"front","x":0,"y":0,"w":36,"h":36,"duration":100},{"id":"body","x":7,"y":4,"w":23,"h":30,"duration":100}]}

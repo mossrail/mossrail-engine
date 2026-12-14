@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "nodes": [
+    {"id":"actor","parent":"stage","local":{"position":[4,0]}},
+    {"id":"stage","local":{"position":[20,10],"rotation_degrees":90}}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "mossrail.visual-profile/v1",
+  "domain": "animation",
+  "graph": {
+    "inputs": {"stride": "number"},
+    "nodes": [
+      {"id": "origin", "op": "const", "value": 137},
+      {"id": "stride_input", "op": "input", "name": "stride"},
+      {"id": "position_x", "op": "call", "name": "two_steps", "args": ["origin", "stride_input"]},
+      {"id": "position_y", "op": "const", "value": 180},
+      {"id": "heading", "op": "const", "value": 0},
+      {"id": "unit", "op": "const", "value": 1}
+    ],
+    "outputs": {"x": "position_x", "y": "position_y", "rotation": "heading", "scale_x": "unit", "scale_y": "unit"},
+    "subgraphs": {
+      "two_steps": {
+        "params": ["start", "step"],
+        "nodes": [
+          {"id": "base_x", "op": "input", "name": "start"},
+          {"id": "delta_x", "op": "input", "name": "step"},
+          {"id": "moved_x", "op": "repeat-add", "args": ["base_x", "delta_x"], "count": 2}
+        ],
+        "result": "moved_x"
+      }
+    }
+  },
+  "samples": [
+    {"time_ms": 0, "bindings": {"stride": 0}},
+    {"time_ms": 2400, "bindings": {"stride": 12}}
+  ],
+  "scene": "demos/scene-visual/clareira.json",
+  "target": "Onça"
+}

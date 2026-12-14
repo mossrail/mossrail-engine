@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "logo": "proposal-1.json",
+  "small": "mark-24.json",
+  "icons": {
+    "house": "mark-24.json"
+  },
+  "light": "#f3d397",
+  "dark": "#1e2824",
+  "cover": {
+    "image": "kiln-ground.json",
+    "at": [
+      99,
+      15
+    ]
+  }
+}

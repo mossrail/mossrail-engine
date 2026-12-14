@@ -1,0 +1,49 @@
+{
+  "schema": "mossrail.studio-qa/v1",
+  "engine_sha256": "75bb46b1b545555386840d6e268f5734455ca8d36e4751e7f144d45012fa39b1",
+  "gates": [
+    {
+      "id": "soak",
+      "severity": "critical",
+      "status": "fail",
+      "detail": {
+        "passed": false,
+        "invariants_failed": [
+          "goal-must-occur-exactly-once"
+        ],
+        "frames": 2400,
+        "goal_ticks": [],
+        "telemetry_sha256": "e7cf957adc138d378e8b616e2a40521ed0570235d563fd4f4408cf031c864702",
+        "network": null
+      },
+      "argv_label": "native deterministic replay"
+    }
+  ],
+  "approved": false,
+  "issues": [
+    {
+      "case": "soak",
+      "severity": "critical",
+      "status": "fail",
+      "blocks_approval": true,
+      "exception": {
+        "case": "soak",
+        "reviewer": "QA reviewer",
+        "reason": "Trial only; approved exception not allowed for critical.",
+        "expires": "2026-12-14",
+        "active": true
+      },
+      "exception_applied": false
+    }
+  ],
+  "exception_register": [
+    {
+      "case": "soak",
+      "reviewer": "QA reviewer",
+      "reason": "Trial only; approved exception not allowed for critical.",
+      "expires": "2026-12-14",
+      "active": true
+    }
+  ],
+  "case_scope": "probe"
+}

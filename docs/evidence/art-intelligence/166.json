@@ -1,0 +1,11 @@
+{
+  "section": 166,
+  "independent_known_projections": [
+    "top-down",
+    "isometric",
+    "hybrid-orthographic",
+    "hybrid-perspective"
+  ],
+  "foot_plane_violation_detected": true,
+  "edge_angular_violation_detected": true
+}

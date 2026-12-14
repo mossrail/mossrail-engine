@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:workshop:workshop-replay:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "steps"
+  ],
+  "properties": {
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "move",
+          "ticks"
+        ],
+        "properties": {
+          "move": {
+            "enum": [
+              "s",
+              "sw",
+              "w",
+              "nw",
+              "n",
+              "ne",
+              "e",
+              "se",
+              "idle",
+              "interact",
+              "dialogue_next",
+              "dialogue_skip",
+              "choice_1",
+              "choice_2",
+              "choice_3",
+              "choice_4"
+            ]
+          },
+          "ticks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 600
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 600
+    },
+    "capture_every": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "assert": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tick",
+          "equals"
+        ],
+        "properties": {
+          "tick": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1199
+          },
+          "equals": {
+            "type": "object",
+            "minProperties": 1
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 1024
+    },
+    "contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "anchor",
+          "from",
+          "through",
+          "target",
+          "max_error"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "anchor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "from": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1199
+          },
+          "through": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1199
+          },
+          "target": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "max_error": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 64
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 128
+    },
+    "capture_edl": {
+      "type": "boolean"
+    },
+    "cues": {
+      "type": "object",
+      "maxProperties": 64,
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

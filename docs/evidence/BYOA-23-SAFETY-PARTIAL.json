@@ -1,0 +1,63 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "31fef4c5f2a24695f8967a7642f267b048f1cff76be216a2f6dacfff94bae6df"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_collab_review.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "3ef6b1c8b785a31e6919fb6e1ffc7dd8d55ad36656dbbf22e1688335c3a5d1cf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_agent_workflow.py"
+      ],
+      "exit": 0,
+      "log_sha256": "60e9e0674e5642dc85c20303703d816ebbed043467fe6dcbbcf9a54ac449d0e7"
+    }
+  ],
+  "implemented": [
+    "host-only durable approval for managed RPC/MCP",
+    "selective lock and revision before one-time approval consumption",
+    "write attribution and separately approved restoration",
+    "native local Git branch tip pinned by commit",
+    "integrated editor read-only receipt inspection and hash checks"
+  ],
+  "not_accepted": [
+    "engine-wide isolation",
+    "operator approval delivery",
+    "approval archive capacity management",
+    "editor collaborative writes and managed branch merging"
+  ]
+}

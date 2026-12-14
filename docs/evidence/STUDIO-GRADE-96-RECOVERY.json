@@ -1,0 +1,563 @@
+{
+  "schema": "mossrail.studio-ui-proof/v1",
+  "imagegen_mock_sha256": "fcd783f71e1076c43086ea4259b63df24a908aa4f4b80d186407f1f83610aef6",
+  "desktop_mock_comparison": {
+    "schema": "mossrail.studio-ui-audit/v1",
+    "ok": true,
+    "contrast_pairs": [
+      {
+        "id": "title",
+        "foreground": "text",
+        "background": "base",
+        "foreground_rgb": "#F1EAD7",
+        "background_rgb": "#101820",
+        "ratio": 14.904057,
+        "min_ratio": 4.5,
+        "ok": true
+      },
+      {
+        "id": "panel-copy",
+        "foreground": "muted",
+        "background": "panel",
+        "foreground_rgb": "#ABBCC3",
+        "background_rgb": "#18252F",
+        "ratio": 7.96787,
+        "min_ratio": 4.5,
+        "ok": true
+      },
+      {
+        "id": "primary",
+        "foreground": "dark",
+        "background": "cyan",
+        "foreground_rgb": "#0B2024",
+        "background_rgb": "#74E1D6",
+        "ratio": 10.8189,
+        "min_ratio": 4.5,
+        "ok": true
+      },
+      {
+        "id": "focus",
+        "foreground": "warn",
+        "background": "panel",
+        "foreground_rgb": "#FFD391",
+        "background_rgb": "#18252F",
+        "ratio": 11.140525,
+        "min_ratio": 3.0,
+        "ok": true
+      },
+      {
+        "id": "warning",
+        "foreground": "warn",
+        "background": "warn-bg",
+        "foreground_rgb": "#FFD391",
+        "background_rgb": "#332722",
+        "ratio": 10.301152,
+        "min_ratio": 4.5,
+        "ok": true
+      },
+      {
+        "id": "secondary",
+        "foreground": "cyan",
+        "background": "base",
+        "foreground_rgb": "#74E1D6",
+        "background_rgb": "#101820",
+        "ratio": 11.489739,
+        "min_ratio": 4.5,
+        "ok": true
+      }
+    ],
+    "layout": {
+      "schema": "mossrail.studio-ui-layout-audit/v1",
+      "viewport_css_px": [
+        1280.0,
+        800.0
+      ],
+      "ok": true,
+      "rows": [
+        {
+          "id": "title",
+          "issues": [],
+          "expected": {
+            "id": "title",
+            "role": "heading",
+            "name": "Posto Leste",
+            "rect": [
+              69.0,
+              95.0,
+              343.0,
+              48.0
+            ],
+            "tolerance_px": 95.0,
+            "focusable": false
+          },
+          "observed": {
+            "id": "title",
+            "role": "heading",
+            "name": "Posto Leste",
+            "rect": [
+              42.0,
+              109.15625,
+              355.578125,
+              65.09375
+            ],
+            "focusable": false
+          },
+          "ok": true,
+          "edge_delta_observed_minus_expected_px": [
+            -27.0,
+            14.15625,
+            -14.421875,
+            31.25
+          ],
+          "max_abs_edge_delta_px": 31.25,
+          "bounds_iou_ppm": 390328,
+          "observed_viewport_coverage_ppm": 1000000
+        },
+        {
+          "id": "mission",
+          "issues": [],
+          "expected": {
+            "id": "mission",
+            "role": "region",
+            "name": "Missão atual",
+            "rect": [
+              27.0,
+              228.0,
+              726.0,
+              472.0
+            ],
+            "tolerance_px": 145.0,
+            "focusable": false
+          },
+          "observed": {
+            "id": "mission",
+            "role": "region",
+            "name": "Missão atual",
+            "rect": [
+              42.0,
+              264.078125,
+              670.453125,
+              410.0
+            ],
+            "focusable": false
+          },
+          "ok": true,
+          "edge_delta_observed_minus_expected_px": [
+            15.0,
+            36.078125,
+            -40.546875,
+            -25.921875
+          ],
+          "max_abs_edge_delta_px": 40.546875,
+          "bounds_iou_ppm": 802183,
+          "observed_viewport_coverage_ppm": 1000000
+        },
+        {
+          "id": "notes",
+          "issues": [],
+          "expected": {
+            "id": "notes",
+            "role": "complementary",
+            "name": "Notas do posto",
+            "rect": [
+              773.0,
+              228.0,
+              481.0,
+              472.0
+            ],
+            "tolerance_px": 145.0,
+            "focusable": false
+          },
+          "observed": {
+            "id": "notes",
+            "role": "complementary",
+            "name": "Notas do posto",
+            "rect": [
+              728.453125,
+              264.078125,
+              509.546875,
+              410.0
+            ],
+            "focusable": false
+          },
+          "ok": true,
+          "edge_delta_observed_minus_expected_px": [
+            -44.546875,
+            36.078125,
+            -16.0,
+            -25.921875
+          ],
+          "max_abs_edge_delta_px": 44.546875,
+          "bounds_iou_ppm": 777223,
+          "observed_viewport_coverage_ppm": 1000000
+        },
+        {
+          "id": "continue",
+          "issues": [],
+          "expected": {
+            "id": "continue",
+            "role": "button",
+            "name": "Continuar",
+            "rect": [
+              50.0,
+              617.0,
+              341.0,
+              60.0
+            ],
+            "tolerance_px": 130.0,
+            "focusable": true
+          },
+          "observed": {
+            "id": "continue",
+            "role": "button",
+            "name": "Continuar",
+            "rect": [
+              62.0,
+              574.078125,
+              310.21875,
+              46.0
+            ],
+            "focusable": true
+          },
+          "ok": true,
+          "edge_delta_observed_minus_expected_px": [
+            12.0,
+            -42.921875,
+            -18.78125,
+            -56.921875
+          ],
+          "max_abs_edge_delta_px": 56.921875,
+          "bounds_iou_ppm": 28272,
+          "observed_viewport_coverage_ppm": 1000000
+        },
+        {
+          "id": "route",
+          "issues": [],
+          "expected": {
+            "id": "route",
+            "role": "button",
+            "name": "Rever rota",
+            "rect": [
+              412.0,
+              617.0,
+              322.0,
+              60.0
+            ],
+            "tolerance_px": 140.0,
+            "focusable": true
+          },
+          "observed": {
+            "id": "route",
+            "role": "button",
+            "name": "Rever rota",
+            "rect": [
+              382.21875,
+              574.078125,
+              310.234375,
+              46.0
+            ],
+            "focusable": true
+          },
+          "ok": true,
+          "edge_delta_observed_minus_expected_px": [
+            -29.78125,
+            -42.921875,
+            -41.546875,
+            -56.921875
+          ],
+          "max_abs_edge_delta_px": 56.921875,
+          "bounds_iou_ppm": 26377,
+          "observed_viewport_coverage_ppm": 1000000
+        }
+      ],
+      "extra_observed_ids": [],
+      "scope": "authored mock geometry vs observed bounds and semantic fields, not image similarity"
+    },
+    "scope": "declared opaque token contrast and observed CSS/AX fields only; no compliance claim"
+  },
+  "browser": {
+    "schema": "mossrail.studio-ui-browser/v1",
+    "evidence": [
+      {
+        "name": "desk",
+        "viewport": [
+          1280,
+          800
+        ],
+        "observed": [
+          {
+            "id": "title",
+            "role": "heading",
+            "name": "Posto Leste",
+            "rect": [
+              42,
+              109.15625,
+              355.578125,
+              65.09375
+            ],
+            "focusable": false
+          },
+          {
+            "id": "mission",
+            "role": "region",
+            "name": "Missão atual",
+            "rect": [
+              42,
+              264.078125,
+              670.453125,
+              410
+            ],
+            "focusable": false
+          },
+          {
+            "id": "notes",
+            "role": "complementary",
+            "name": "Notas do posto",
+            "rect": [
+              728.453125,
+              264.078125,
+              509.546875,
+              410
+            ],
+            "focusable": false
+          },
+          {
+            "id": "continue",
+            "role": "button",
+            "name": "Continuar",
+            "rect": [
+              62,
+              574.078125,
+              310.21875,
+              46
+            ],
+            "focusable": true
+          },
+          {
+            "id": "route",
+            "role": "button",
+            "name": "Rever rota",
+            "rect": [
+              382.21875,
+              574.078125,
+              310.234375,
+              46
+            ],
+            "focusable": true
+          }
+        ],
+        "layout": {
+          "width": 1280,
+          "scroll": 1280,
+          "safeBottom": 16,
+          "safeLeft": 22,
+          "motion": "0.13s, 0.13s, 0.13s",
+          "cut": [],
+          "smallestVisibleButton": 46
+        },
+        "gamepad": "injected snapshot",
+        "touch": "not used",
+        "controls": [
+          "focus",
+          "arrows",
+          "enter",
+          "escape",
+          "disabled",
+          "loading",
+          "error",
+          "retry",
+          "success",
+          "gamepad-cancel",
+          "hover-and-press"
+        ]
+      },
+      {
+        "name": "portrait",
+        "viewport": [
+          390,
+          844
+        ],
+        "observed": [
+          {
+            "id": "title",
+            "role": "heading",
+            "name": "Posto Leste",
+            "rect": [
+              30,
+              84.46875,
+              206.46875,
+              37.796875
+            ],
+            "focusable": false
+          },
+          {
+            "id": "mission",
+            "role": "region",
+            "name": "Missão atual",
+            "rect": [
+              30,
+              247.78125,
+              330,
+              335.375
+            ],
+            "focusable": false
+          },
+          {
+            "id": "notes",
+            "role": "complementary",
+            "name": "Notas do posto",
+            "rect": [
+              30,
+              599.15625,
+              330,
+              279
+            ],
+            "focusable": false
+          },
+          {
+            "id": "continue",
+            "role": "button",
+            "name": "Continuar",
+            "rect": [
+              46,
+              487.15625,
+              145,
+              46
+            ],
+            "focusable": true
+          },
+          {
+            "id": "route",
+            "role": "button",
+            "name": "Rever rota",
+            "rect": [
+              199,
+              487.15625,
+              145,
+              46
+            ],
+            "focusable": true
+          }
+        ],
+        "layout": {
+          "width": 390,
+          "scroll": 390,
+          "safeBottom": 24,
+          "safeLeft": 30,
+          "motion": "0s",
+          "cut": [],
+          "smallestVisibleButton": 46
+        },
+        "gamepad": "injected snapshot",
+        "touch": "simulated",
+        "controls": [
+          "focus",
+          "arrows",
+          "enter",
+          "escape",
+          "disabled",
+          "loading",
+          "error",
+          "retry",
+          "success",
+          "gamepad-cancel",
+          "tap"
+        ]
+      },
+      {
+        "name": "landscape",
+        "viewport": [
+          844,
+          390
+        ],
+        "observed": [
+          {
+            "id": "title",
+            "role": "heading",
+            "name": "Posto Leste",
+            "rect": [
+              30,
+              107.109375,
+              290.34375,
+              53.171875
+            ],
+            "focusable": false
+          },
+          {
+            "id": "mission",
+            "role": "region",
+            "name": "Missão atual",
+            "rect": [
+              30,
+              246.484375,
+              436.359375,
+              365.71875
+            ],
+            "focusable": false
+          },
+          {
+            "id": "notes",
+            "role": "complementary",
+            "name": "Notas do posto",
+            "rect": [
+              482.359375,
+              246.484375,
+              331.640625,
+              365.71875
+            ],
+            "focusable": false
+          },
+          {
+            "id": "continue",
+            "role": "button",
+            "name": "Continuar",
+            "rect": [
+              50,
+              512.203125,
+              193.171875,
+              46
+            ],
+            "focusable": true
+          },
+          {
+            "id": "route",
+            "role": "button",
+            "name": "Rever rota",
+            "rect": [
+              253.171875,
+              512.203125,
+              193.1875,
+              46
+            ],
+            "focusable": true
+          }
+        ],
+        "layout": {
+          "width": 844,
+          "scroll": 844,
+          "safeBottom": 24,
+          "safeLeft": 30,
+          "motion": "0s",
+          "cut": [],
+          "smallestVisibleButton": 46
+        },
+        "gamepad": "injected snapshot",
+        "touch": "simulated",
+        "controls": [
+          "focus",
+          "arrows",
+          "enter",
+          "escape",
+          "disabled",
+          "loading",
+          "error",
+          "retry",
+          "success",
+          "gamepad-cancel",
+          "tap"
+        ]
+      }
+    ]
+  },
+  "scope": "Geometry comparison to image-derived visual target; no pixel identity or physical phone/controller proof."
+}

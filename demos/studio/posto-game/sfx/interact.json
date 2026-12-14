@@ -1,0 +1,7 @@
+{
+  "decay": 0.08,
+  "freq_end": 510,
+  "freq_start": 330,
+  "gain": 0.22,
+  "wave": "square"
+}

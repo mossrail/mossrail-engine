@@ -1,0 +1,52 @@
+{
+  "frames": [
+    {
+      "frame_duration": 8,
+      "pixels": [
+        "....DDD.....",
+        "...D888D....",
+        "..D8999AD...",
+        "..D89ABBD...",
+        "..D8ADDDD...",
+        "..D8DCCD.D..",
+        "...DD88DD...",
+        "...D89DLD...",
+        "..D89DMLLD..",
+        "..D8DMMDLD..",
+        ".D7DMLDD....",
+        ".DDDLLD.....",
+        "...DLDLD....",
+        "...DD.DD...."
+      ]
+    },
+    {
+      "frame_duration": 8,
+      "pixels": [
+        "....DDD.....",
+        "...D888D....",
+        "..D8999AD...",
+        "..D89ABBD...",
+        "..D8ADDDD...",
+        "..D8DCCD....",
+        "...DD88DD...",
+        "...D89DLD...",
+        "..D89DMLLD..",
+        "..D8DMMDLD..",
+        "...DMLDD....",
+        "...DLLD.....",
+        "..DLD.DLD...",
+        "..DD...DD..."
+      ]
+    }
+  ],
+  "hitbox": [
+    -4,
+    -7,
+    8,
+    7
+  ],
+  "pivot_point": [
+    6,
+    13
+  ]
+}

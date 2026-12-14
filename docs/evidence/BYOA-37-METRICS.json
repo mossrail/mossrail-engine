@@ -1,0 +1,130 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 73,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-metrics"
+      ],
+      "exit": 0,
+      "log_sha256": "1922ae09c06c7fff57b3c6b50d0995481c7967d735388ef6a0a4ca871784cffd"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "4a9146e790960d3c98d02e8eb07fab21bb18a622c49c220c37d6276c952ff13d"
+    },
+    {
+      "argv": [
+        "tests/test_mossrail_managed_session.py",
+        "tests/test_mossrail_context_gather.py"
+      ],
+      "exit": 0,
+      "log_sha256": "72e7b06647b358e385c20a80046374a6176381c68e72399dc781afc44e28e588"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Tokens por tarefa; chamadas, erros, sucesso, correções e intervenções humanas",
+      "verification": "CLI e agregador de uso validados com tipos exatos, ausência explícita e tarefas intercaladas. Dados de provedor são fornecidos pelo operador.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tempo até primeiro jogo e tempo de implementação",
+      "verification": "Cronologia por tarefa e marcos validados pelo CLI; tempo até jogável também observado em replay real até o objetivo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Regressões, requisitos atendidos, consistência visual e bugs",
+      "verification": "Contagem por chave e tarefa e média de avaliações em ppm, verificadas pelo CLI; não há avaliação visual inventada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tempo de build, FPS, memória e tamanho do executável",
+      "verification": "Make executado, duração e pico RSS pelo Linux, tamanho real, telemetria headless contígua. FPS de simulação não é renderização GPU.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Custo total",
+      "verification": "Soma exata em unidades inteiras milionésimas por moeda, testada com moedas distintas. Sem estimativas ou conversão.",
+      "result": "pass"
+    }
+  ],
+  "observed_example": {
+    "environment": "Linux headless; incremental build; 200 targeted replay and separate 240-frame sample",
+    "schema": "mossrail.metrics-report/v1",
+    "source_sha256": "77d0b5253bc1beb782a0548c95747c3efbb41599af68a5b7f48013ef8a6c7673",
+    "summary": {
+      "tokens_input": null,
+      "tokens_output": null,
+      "tokens_total": null,
+      "api_calls": 0,
+      "api_errors": 0,
+      "correction_attempts": 0,
+      "human_interventions": 0,
+      "tasks_succeeded": 1,
+      "tasks_failed": 0,
+      "costs_micros_by_currency": {},
+      "time_to_first_game_ms": 117,
+      "implementation_time_ms": null,
+      "build_time_ms": 23,
+      "runtime_fps_milli": 26666666,
+      "peak_memory_bytes": 11272192,
+      "executable_size_bytes": 7914488,
+      "regressions": 0,
+      "requirements_met": 0,
+      "visual_consistency_ppm": null,
+      "bugs_found": 0
+    },
+    "tasks": [
+      {
+        "task": "BYOA37-ronda-neon",
+        "summary": {
+          "tokens_input": null,
+          "tokens_output": null,
+          "tokens_total": null,
+          "api_calls": 0,
+          "api_errors": 0,
+          "correction_attempts": 0,
+          "human_interventions": 0,
+          "tasks_succeeded": 1,
+          "tasks_failed": 0,
+          "costs_micros_by_currency": {},
+          "time_to_first_game_ms": 117,
+          "implementation_time_ms": null,
+          "build_time_ms": 23,
+          "runtime_fps_milli": 26666666,
+          "peak_memory_bytes": 11272192,
+          "executable_size_bytes": 7914488,
+          "regressions": 0,
+          "requirements_met": 0,
+          "visual_consistency_ppm": null,
+          "bugs_found": 0
+        }
+      }
+    ]
+  },
+  "observed_input_exact_text": "{\"schema\": \"mossrail.metrics-events/v1\", \"events\": [{\"task\": \"BYOA37-ronda-neon\", \"kind\": \"task_started\", \"at_ms\": 1797165589458}, {\"at_ms\": 1797165589509, \"duration_ms\": 23, \"executable_bytes\": 7914488, \"kind\": \"build\", \"memory_bytes\": 11272192, \"task\": \"BYOA37-ronda-neon\"}, {\"task\": \"BYOA37-ronda-neon\", \"kind\": \"first_playable\", \"at_ms\": 1797165589575}, {\"at_ms\": 1797165589641, \"duration_ms\": 9, \"frames\": 240, \"kind\": \"runtime\", \"memory_bytes\": 11272192, \"task\": \"BYOA37-ronda-neon\"}, {\"task\": \"BYOA37-ronda-neon\", \"kind\": \"task_finished\", \"at_ms\": 1797165589712, \"success\": true}]}",
+  "limits": [
+    "explicit trusted input, not billing or provider integration",
+    "Linux native build and headless simulation; no rendered FPS/GPU claim"
+  ]
+}

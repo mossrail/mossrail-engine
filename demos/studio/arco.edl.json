@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "title": "Arco",
+  "story": "Ficha após dois empates, trinca, impacto na arena, salto e marca final.",
+  "shots": [
+    {
+      "id": "ficha",
+      "source": "trinca",
+      "in": 112,
+      "out": 187,
+      "wide": [
+        0,
+        0,
+        320,
+        180
+      ],
+      "vertical": [
+        16,
+        37,
+        120,
+        103
+      ],
+      "vertical_fit": true,
+      "title": "TRINCA EM 3X3",
+      "caption": "Dois empates dão uma ficha.",
+      "hook": "Tabuleiro e ficha visíveis no primeiro plano."
+    },
+    {
+      "id": "impacto",
+      "source": "trinca",
+      "in": 176,
+      "out": 274,
+      "wide": [
+        0,
+        0,
+        320,
+        180
+      ],
+      "vertical": [
+        169,
+        41,
+        123,
+        100
+      ],
+      "vertical_fit": true,
+      "transition": "dissolve",
+      "fade_ticks": 4,
+      "caption": "A trinca causa dano na arena.",
+      "hook": "Golpe e queda da barra de vida."
+    },
+    {
+      "id": "travessia",
+      "source": "farol",
+      "in": 24,
+      "out": 101,
+      "wide": [
+        0,
+        0,
+        320,
+        180
+      ],
+      "vertical": [
+        68,
+        11,
+        90,
+        160
+      ],
+      "title": "FAROL DAS BRUMAS",
+      "caption": "Salte e atravesse o vão.",
+      "hook": "Salto demonstrado pelo replay."
+    },
+    {
+      "id": "marca",
+      "source": "coracao",
+      "in": 23,
+      "out": 95,
+      "wide": [
+        0,
+        0,
+        320,
+        180
+      ],
+      "vertical": [
+        98,
+        35,
+        130,
+        100
+      ],
+      "vertical_fit": true,
+      "transition": "dissolve",
+      "fade_ticks": 6,
+      "caption": "Arco · Pixel Engine",
+      "hook": "Assinatura em pixel art.",
+      "audio": [
+        {
+          "tick": 39,
+          "gain": 1,
+          "curve": "ease"
+        },
+        {
+          "tick": 71,
+          "gain": 0
+        }
+      ]
+    }
+  ]
+}

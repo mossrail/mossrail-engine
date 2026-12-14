@@ -1,0 +1,550 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 10,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-feedback"
+      ],
+      "exit": 0,
+      "log_sha256": "4c84bed44c3bba459eeba719f7c3904640bd2db5c5833fd317cf2717465dda10"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-feedback-ui"
+      ],
+      "exit": 0,
+      "log_sha256": "1ecf3844e40ca73c018befcf8dddf6eb18af885f00158a48375b32f05a9bffb4"
+    },
+    {
+      "argv": [
+        "tests/legacy.py",
+        "tests/space3d.py",
+        "tests/runtime_scene_effects.py"
+      ],
+      "exit": 0,
+      "log_sha256": "34fb9bdde146e3cdb8128f9f8f33cfbe7eb02958b7c28c92c2b2ba70f7e6d0ad"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "feedback",
+        "capture/spatial",
+        "native"
+      ],
+      "exit": 0,
+      "log_sha256": "95bad0a4fff4dbdefef28cc208b0b7be029c15a1bdd9d52becef806d25aaad7a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "39e32cb97b2896c282aba2c28d15fde81091e7a5cedfa9b5092740151ebb280e"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Screenshots, regiões, cenas, câmeras, UI, gravação e offscreen",
+      "verification": "Captura nativa 2D sem janela, gravador GIF real, recorte RGBA sem resize, câmera registrada, cena CPU 3D e screenshots de UI desktop/retrato Chromium offline.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Comparação visual, regressão e resoluções",
+      "verification": "Frame independente prova o mesmo conteúdo RGBA e recorte, referência alinhada indica zero pixels alterados e teste legado preserva séries e visualizações; UI em duas proporções medidas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Colisores, caixas de cobertura, luz, profundidade, normais, navegação, overdraw e limites",
+      "verification": "Overlays de telemetria/limites, rota declarada e iluminação nativa neutra alinhada; PNGs idênticos aos buffers internos CPU com depth, normais e contagem de fragmentos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Metadados visíveis, coordenadas, elementos ocultos e árvore de UI",
+      "verification": "Footprints e pivôs câmera/tela de entidades, flags e bounds nativos; DOM captura hierarquia aproximada e suas caixas, preserva ocultos em ambos os viewports.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "captured": {
+      "schema": "mossrail.feedback-capture/v1",
+      "source": {
+        "project_sha256": "b8292e6a716244ed7d27c680f16d411070cab70b27e399ae07415417f485e9a2",
+        "input_sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8"
+      },
+      "offscreen": true,
+      "recording": "animation.gif",
+      "samples": [
+        {
+          "frame": 10,
+          "resolution": [
+            320,
+            180
+          ],
+          "camera_offset": [
+            0,
+            30
+          ],
+          "source_sha256": "30ee65485a8b704a74d77e61aa801905f530daef425f97c70a15ac24c5082c4c",
+          "legend": {
+            "telemetry_aabb": "#25D9FF",
+            "sprite_topmost_bounds": "#69F770",
+            "clipped_silhouette": "#FFC857",
+            "covered_sprite": "#FF68CF",
+            "fog_filtered_sprite": "#FF6961",
+            "navigation_route": "#C89EFF"
+          },
+          "geometry": {
+            "colliders": [
+              {
+                "id": "player",
+                "world_aabb": [
+                  93.05000000000013,
+                  113.0,
+                  8.0,
+                  7.0
+                ],
+                "screen_aabb": [
+                  93.05000000000013,
+                  83.0,
+                  8.0,
+                  7.0
+                ],
+                "viewport_relation": "inside"
+              },
+              {
+                "id": "keeper",
+                "world_aabb": [
+                  127.0,
+                  115.0,
+                  8.0,
+                  5.0
+                ],
+                "screen_aabb": [
+                  127.0,
+                  85.0,
+                  8.0,
+                  5.0
+                ],
+                "viewport_relation": "inside"
+              }
+            ],
+            "coverage": [
+              {
+                "id": "player",
+                "world_pivot": [
+                  97,
+                  120
+                ],
+                "screen_pivot": [
+                  97,
+                  90
+                ],
+                "drawn_pixels_in_canvas": 82,
+                "topmost_sprite_pixels": 82,
+                "covered_by_other_sprites": 0,
+                "clipped_pixels": 0,
+                "filtered_by_fog_of_war": false,
+                "topmost_rect": [
+                  93,
+                  77,
+                  101,
+                  91
+                ]
+              },
+              {
+                "id": "keeper",
+                "world_pivot": [
+                  131,
+                  120
+                ],
+                "screen_pivot": [
+                  131,
+                  90
+                ],
+                "drawn_pixels_in_canvas": 78,
+                "topmost_sprite_pixels": 78,
+                "covered_by_other_sprites": 0,
+                "clipped_pixels": 0,
+                "filtered_by_fog_of_war": false,
+                "topmost_rect": [
+                  127,
+                  78,
+                  135,
+                  91
+                ]
+              }
+            ],
+            "navigation": null
+          },
+          "files": {
+            "image": "frame-10/full.png",
+            "colliders": "frame-10/colliders.png",
+            "coverage": "frame-10/coverage.png",
+            "region": "frame-10/region.png",
+            "lighting": "frame-10/lighting.png"
+          },
+          "probe": {
+            "camera_offset": [
+              0,
+              30
+            ],
+            "entities": [
+              {
+                "clipped_pixels": 0,
+                "covered_by_other_sprites": 0,
+                "drawn_pixels_in_canvas": 82,
+                "filtered_by_fog_of_war": false,
+                "id": "player",
+                "screen_pivot": [
+                  97,
+                  90
+                ],
+                "topmost_rect": [
+                  93,
+                  77,
+                  101,
+                  91
+                ],
+                "topmost_sprite_pixels": 82,
+                "world_pivot": [
+                  97,
+                  120
+                ]
+              },
+              {
+                "clipped_pixels": 0,
+                "covered_by_other_sprites": 0,
+                "drawn_pixels_in_canvas": 78,
+                "filtered_by_fog_of_war": false,
+                "id": "keeper",
+                "screen_pivot": [
+                  131,
+                  90
+                ],
+                "topmost_rect": [
+                  127,
+                  78,
+                  135,
+                  91
+                ],
+                "topmost_sprite_pixels": 78,
+                "world_pivot": [
+                  131,
+                  120
+                ]
+              }
+            ],
+            "frame": 10,
+            "resolution": [
+              320,
+              180
+            ],
+            "version": 1
+          },
+          "comparison": null,
+          "lighting": {
+            "resolution": [
+              320,
+              180
+            ],
+            "changed_pixels": 32286,
+            "max_abs_delta": 200,
+            "bounds": [
+              0,
+              0,
+              320,
+              180
+            ],
+            "source_sha256": "30ee65485a8b704a74d77e61aa801905f530daef425f97c70a15ac24c5082c4c",
+            "neutral_sha256": "3fe2cd139c4e7940d9f884aec4a559ff9218bde3be20220c9ec724f53db55ea3",
+            "file": "lighting.png"
+          }
+        },
+        {
+          "frame": 60,
+          "resolution": [
+            320,
+            180
+          ],
+          "camera_offset": [
+            0,
+            30
+          ],
+          "source_sha256": "36d56fa489c66747e0204d55e579366e73eac25df9a811fcb1c426a1633b5430",
+          "legend": {
+            "telemetry_aabb": "#25D9FF",
+            "sprite_topmost_bounds": "#69F770",
+            "clipped_silhouette": "#FFC857",
+            "covered_sprite": "#FF68CF",
+            "fog_filtered_sprite": "#FF6961",
+            "navigation_route": "#C89EFF"
+          },
+          "geometry": {
+            "colliders": [
+              {
+                "id": "player",
+                "world_aabb": [
+                  105.45000000000022,
+                  113.0,
+                  8.0,
+                  7.0
+                ],
+                "screen_aabb": [
+                  105.45000000000022,
+                  83.0,
+                  8.0,
+                  7.0
+                ],
+                "viewport_relation": "inside"
+              },
+              {
+                "id": "keeper",
+                "world_aabb": [
+                  127.0,
+                  115.0,
+                  8.0,
+                  5.0
+                ],
+                "screen_aabb": [
+                  127.0,
+                  85.0,
+                  8.0,
+                  5.0
+                ],
+                "viewport_relation": "inside"
+              }
+            ],
+            "coverage": [
+              {
+                "id": "player",
+                "world_pivot": [
+                  109,
+                  120
+                ],
+                "screen_pivot": [
+                  109,
+                  90
+                ],
+                "drawn_pixels_in_canvas": 82,
+                "topmost_sprite_pixels": 82,
+                "covered_by_other_sprites": 0,
+                "clipped_pixels": 0,
+                "filtered_by_fog_of_war": false,
+                "topmost_rect": [
+                  105,
+                  77,
+                  113,
+                  91
+                ]
+              },
+              {
+                "id": "keeper",
+                "world_pivot": [
+                  131,
+                  120
+                ],
+                "screen_pivot": [
+                  131,
+                  90
+                ],
+                "drawn_pixels_in_canvas": 78,
+                "topmost_sprite_pixels": 78,
+                "covered_by_other_sprites": 0,
+                "clipped_pixels": 0,
+                "filtered_by_fog_of_war": false,
+                "topmost_rect": [
+                  127,
+                  78,
+                  135,
+                  91
+                ]
+              }
+            ],
+            "navigation": null
+          },
+          "files": {
+            "image": "frame-60/full.png",
+            "colliders": "frame-60/colliders.png",
+            "coverage": "frame-60/coverage.png",
+            "region": "frame-60/region.png",
+            "lighting": "frame-60/lighting.png"
+          },
+          "probe": {
+            "camera_offset": [
+              0,
+              30
+            ],
+            "entities": [
+              {
+                "clipped_pixels": 0,
+                "covered_by_other_sprites": 0,
+                "drawn_pixels_in_canvas": 82,
+                "filtered_by_fog_of_war": false,
+                "id": "player",
+                "screen_pivot": [
+                  109,
+                  90
+                ],
+                "topmost_rect": [
+                  105,
+                  77,
+                  113,
+                  91
+                ],
+                "topmost_sprite_pixels": 82,
+                "world_pivot": [
+                  109,
+                  120
+                ]
+              },
+              {
+                "clipped_pixels": 0,
+                "covered_by_other_sprites": 0,
+                "drawn_pixels_in_canvas": 78,
+                "filtered_by_fog_of_war": false,
+                "id": "keeper",
+                "screen_pivot": [
+                  131,
+                  90
+                ],
+                "topmost_rect": [
+                  127,
+                  78,
+                  135,
+                  91
+                ],
+                "topmost_sprite_pixels": 78,
+                "world_pivot": [
+                  131,
+                  120
+                ]
+              }
+            ],
+            "frame": 60,
+            "resolution": [
+              320,
+              180
+            ],
+            "version": 1
+          },
+          "comparison": null,
+          "lighting": {
+            "resolution": [
+              320,
+              180
+            ],
+            "changed_pixels": 25003,
+            "max_abs_delta": 188,
+            "bounds": [
+              0,
+              0,
+              320,
+              180
+            ],
+            "source_sha256": "36d56fa489c66747e0204d55e579366e73eac25df9a811fcb1c426a1633b5430",
+            "neutral_sha256": "366372e1c081cc942b9dffec7d9d3b678fd3381c29312c206ede2da5a768843c",
+            "file": "lighting.png"
+          }
+        }
+      ]
+    },
+    "spatial": {
+      "schema": "mossrail.feedback-spatial/v1",
+      "size": [
+        320,
+        180
+      ],
+      "scene_sha256": "17a99e13aaefd7fb2c82c09721e42f0ce1846641a671f2ffe14de65098730bf6",
+      "renderer": "native_cpu_raster",
+      "state": {
+        "grounded": true,
+        "hits": [
+          {
+            "axis": 1,
+            "box": "Piso"
+          }
+        ],
+        "outside_world": false,
+        "position": [
+          0.0,
+          -8.477105034722222e-09,
+          0.0
+        ],
+        "tick": 0,
+        "velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      "files": {
+        "color.png": {
+          "path": "color.png",
+          "sha256": "b5cae5446847b6d166e988e61ea6941f23361f421dd689bf582a28c13d2db987"
+        },
+        "depth.png": {
+          "path": "depth.png",
+          "sha256": "74c35db351ea4bd289d190a24f4ed0ea6416fbb234be121bffda07f1b855d7a6"
+        },
+        "normals.png": {
+          "path": "normals.png",
+          "sha256": "656527a6feabc3a87cadf3396fd8fe3dc082390aa1eb2fa35bf32fb3bcd38bb6"
+        },
+        "overdraw.png": {
+          "path": "overdraw.png",
+          "sha256": "e143b8926991b61c12f5655c57ed9c4acdb49e96e8181758106a01105b2e93ba"
+        }
+      },
+      "depth_min": 4.0009653443775415,
+      "depth_max": 11.261470396660712,
+      "occupied_pixels": 37740,
+      "overdraw_max": 4
+    },
+    "ui": {
+      "ok": true,
+      "source": {
+        "path": "tools/scene-editor.html",
+        "sha256": "9721ae9fc02e26f2cbb74fcba807cd54561f5a989feaff0a314aa2760332ed0b",
+        "bytes": 260532
+      },
+      "viewports": [
+        {
+          "profile": "desktop",
+          "nodes": 454,
+          "width": 1280,
+          "height": 850
+        },
+        {
+          "profile": "portrait",
+          "nodes": 454,
+          "width": 390,
+          "height": 844
+        }
+      ]
+    }
+  },
+  "limits": [
+    "3D technical CPU buffers are not GPU profiling; UI Chromium mobile is emulated.",
+    "Coverage bounds are visible sprite bounds, not combat hitboxes; those come from available native colliders.",
+    "Tool does not judge art, create new assets, or replace the visual editor."
+  ]
+}

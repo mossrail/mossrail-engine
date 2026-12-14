@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "initial_coins": 3,
+  "start_quests": ["delivery"],
+  "rules": [
+    {
+      "id": "keeper-gives-seal", "match": {"type": "interact", "actor": "keeper"},
+      "action": {"kind": "inventory", "grant": [{"item": "seal", "count": 1}]}
+    },
+    {
+      "id": "cross-east-gate", "match": {"type": "goal"},
+      "action": {"kind": "quest", "event": "session.arrived", "target": "east-gate"}
+    }
+  ],
+  "gameplay": {
+    "version": 1, "id": "ronda.delivery", "revision": 1,
+    "inventory": {
+      "version": 1, "id": "ronda-items", "slots": 2, "maxWeight": 10,
+      "equipment": [],
+      "items": [
+        {"id": "seal", "kind": "material", "maxStack": 1, "weight": 1},
+        {"id": "medal", "kind": "material", "maxStack": 1, "weight": 1}
+      ]
+    },
+    "quests": {
+      "version": 1, "id": "ronda-quests", "revision": 1,
+      "variables": [], "dialogues": [],
+      "quests": [
+        {
+          "id": "delivery", "title": "quest.delivery", "kind": "main",
+          "start": "route", "stages": [
+            {
+              "id": "route", "title": "stage.route", "objectives": [
+                {"id": "collect", "text": "objective.collect", "event": "inventory.added", "target": "seal"},
+                {"id": "arrive", "text": "objective.arrive", "event": "session.arrived", "target": "east-gate"}
+              ],
+              "next": [{"to": null}]
+            }
+          ]
+        }
+      ]
+    },
+    "rewards": {"delivery": [{"op": "add", "item": "medal", "count": 1}, {"op": "coins", "delta": 5}]}
+  }
+}

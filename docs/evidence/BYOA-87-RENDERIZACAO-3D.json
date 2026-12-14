@@ -1,0 +1,96 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 15,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "python3 tests/acceptance_render3d.py",
+    "source": "Extração limpa da fonte BYOA 86 com delta §15 aplicado e binário nativo BYOA 86 fixado; nenhum fonte C++ mudou.",
+    "receipt_sha256": "f09396befe7cc71db9f0ee1fcccb64bddb7120501ce10c1f113ea377d385b801"
+  },
+  "result": {
+    "ok": true,
+    "scenario": "mossrail-render3d-headless-studio",
+    "backend": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "forward_deferred_same_sha": "9a81170216337db1494b4f981566eec3619296a4948e1ff21da6f19cb78ccd5b",
+    "cluster_assignments": {
+      "clusters": 96,
+      "lights": 2,
+      "tested_pairs": 192,
+      "assigned_pairs": 53,
+      "culled_pairs": 139
+    },
+    "meshlet_records": {
+      "records": 20,
+      "visible_records": 8,
+      "shared_vertices": 4
+    },
+    "virtual_geometry_indices": [
+      48,
+      12
+    ],
+    "virtual_texture_residents": [
+      2,
+      1
+    ],
+    "actual_occluded_ids": [
+      1
+    ],
+    "surface_lobes": {
+      "standard": "6ee0921ab2fb1f0c9c3d6e9f5c4cc8401a71fea7dc7472bfcb54e094dc78ac0f",
+      "clearcoat": "1f8d9f98f54cdd54364cb8dbe7bfb37aeef0d4bc6175ccd7832509dcbcd855d7",
+      "anisotropic": "05ce29bccf76d11a0623103e20bde0e92b83b49f98ba8d30556027feebcc8fb7",
+      "hair": "04cc41c314f4618e91a5c2a51a2ccc04b5a68a05dd0771e351b90cd23ae35082",
+      "cloth": "6619cedc0e15477d3356d11fb2638369d27049252dbbd5959f9694b3adfb7241",
+      "skin": "7c3647fe5b47d77e56282ea64cedde4dd07b98b6c8814363abc10846306c4f2a"
+    },
+    "subsurface_pixels": 149,
+    "volumetric_pixels": 3888,
+    "decal_pixels": 51,
+    "optical": {
+      "blend": 123,
+      "glass": 296,
+      "water": 100
+    },
+    "terrain_triangles": 32,
+    "skin_morph_ppm": 300000,
+    "display_p3_sha": "d4f06ab493ea07c9f6e3b529153aa74dda0db03b44e2d5304ff09e5157f6e1d5",
+    "sdl_driver": "dummy",
+    "sdl_windows": 2,
+    "native_engine_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d"
+  },
+  "requirements": [
+    {
+      "criterion": "PBR, forward, forward+, deferred, grafo e compute",
+      "verification": "Forward e deferred com G-buffer GLSL geraram o mesmo RGBA16F. Forward+ usou duas luzes, 96 clusters e compute validado, com 53 atribuições consumidas no desenho.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Desenho indireto, instanciamento e seleção por frustum, oclusão e distância",
+      "verification": "Compute Mesa criou 20 registros de meshlet, oito usados no multi-draw real. Hi-Z conservador retirou um objeto com profundidade opaca atual sem alterar os pixels.",
+      "result": "pass"
+    },
+    {
+      "criterion": "LOD/HLOD, streaming de malhas/texturas e geometria/texturas virtuais com meshlets",
+      "verification": "Corte por erro e ocupação trocou 48 por 12 índices no desenho; pin de malha voltou após evicção, e uma ou duas páginas de textura sRGB foram resolvidas pela tabela virtual no shader.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Materiais opacos/ópticos, emissivo, lobos especiais, subsurface e vegetação",
+      "verification": "Seis lobos produziram resultados distintos, o resolve difuso subsuperficial alterou 149 pixels e o alfa mascarou páginas. Pós incluiu transparência, vidro e água com profundidade, sem traçar raios.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Decal, terreno, skin/morph, volumes, estéreo/HDR, cores e monitores",
+      "verification": "Decal em 51 pixels, terreno de 32 triângulos, skin nativo com morph 30%, volume em 3.888 pixels, PNG P3 com duas vistas distintas e duas janelas SDL em modo dummy.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Rota opt-in headless, não substitui Space3D nativo nem prova desempenho em jogo 3D.",
+    "Mesa llvmpipe e janelas SDL dummy, sem GPU, headset ou monitor físico verificado.",
+    "Comunicação entre contextos Mesa passa pela CPU; residência tem limites explícitos e não garante ganho de desempenho.",
+    "Pele subsuperficial, vidro, água e volume são modelos bounded descritos no guia.",
+    "Ray/path tracing opcionais não implementados neste caminho; nenhuma publicação ou arte final nova."
+  ]
+}

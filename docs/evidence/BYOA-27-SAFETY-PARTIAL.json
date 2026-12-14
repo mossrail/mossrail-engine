@@ -1,0 +1,64 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; actual managed stdio and static isolated engine; offline Chromium editor, touch emulated when specified",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "3bef615ea5116e6c74efecc4b73e9b9d015d8404f79b35c93296a53f4f9fb665"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-approval-review"
+      ],
+      "exit": 0,
+      "log_sha256": "ff295e977c906cc89081e518a74c7489bc3e1dab5b49cc51c8ed1821a11d8013"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_collab_review.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "3ef6b1c8b785a31e6919fb6e1ffc7dd8d55ad36656dbbf22e1688335c3a5d1cf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    }
+  ],
+  "implemented": [
+    "trusted local approval preview and explicit exact review digest confirmation",
+    "separate HMAC issuance and downstream managed RPC/MCP single-use commit",
+    "private new approval epoch preparation, never auto-activation",
+    "read-only editor report viewer with canonical digest check and no signing secrets"
+  ],
+  "not_accepted": [
+    "live editor transport or authenticated imported receipts",
+    "managed divergent Git merge",
+    "remote approval delivery and automatic session cutover",
+    "full engine host isolation"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "capture_every": 12,
+  "steps": [
+    {
+      "move": "e",
+      "ticks": 104
+    },
+    {
+      "move": "w",
+      "ticks": 104
+    }
+  ],
+  "assert": [
+    {
+      "tick": 21,
+      "equals": {
+        "at": [
+          46,
+          46
+        ],
+        "level": 1,
+        "link": "up-west"
+      }
+    },
+    {
+      "tick": 71,
+      "equals": {
+        "level": 1
+      }
+    },
+    {
+      "tick": 96,
+      "equals": {
+        "at": [
+          121,
+          46
+        ],
+        "level": 0,
+        "link": "down-east"
+      }
+    },
+    {
+      "tick": 207,
+      "equals": {
+        "at": [
+          24,
+          46
+        ],
+        "level": 0
+      }
+    }
+  ]
+}

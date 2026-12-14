@@ -1,0 +1,13 @@
+{
+  "section": 158,
+  "corrected_pixels": 1,
+  "protected_pixels": 3,
+  "intentional_examples": [
+    "eye",
+    "highlight",
+    "particle"
+  ],
+  "dry_run_separate": true,
+  "exact_rgba_undo": true,
+  "source_unmodified": true
+}

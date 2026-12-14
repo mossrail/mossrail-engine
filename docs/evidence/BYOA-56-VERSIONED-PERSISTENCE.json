@@ -1,0 +1,92 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 44,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "3763a09220754edb979bcb843ffaf15f9b34e63c2827a964c3da48757fd1c946",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-versioned-save"
+      ],
+      "exit": 0,
+      "log_sha256": "19a1e2ec8583adf07d7539d2d0bbbae9c1257af69026ed56e343eb9ca7e87bc2"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/native_checkpoints.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "8cb1c77dffd57ad04cd179cdf40eb07100898aaf93245febd3310ac2f727bc21"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_save_cli.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "56fdffc33b36d21634daf78edcfadb9a4a8d882046ee7abebc0c444737d01135"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_save.py",
+        "--db",
+        "<private>",
+        "capture-native",
+        "--checkpoint",
+        "<native-save>",
+        "--ecs",
+        "<typed-world>"
+      ],
+      "exit": 0,
+      "log_sha256": "db618b83c0f7cfeb9c9956139fd71a0a2b367598998dc72d4aca20c915ef0647"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_save.py",
+        "--db",
+        "<private>",
+        "extract-native",
+        "--out",
+        "<new-native-save>"
+      ],
+      "exit": 0,
+      "log_sha256": "db618b83c0f7cfeb9c9956139fd71a0a2b367598998dc72d4aca20c915ef0647"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Save/load, autosave, slots, checkpoints, escrita incremental e assíncrona",
+      "verification": "Checkpoints e autosaves do motor em três gêneros; persistência SQLite com reutilização de chunks e fila real FIFO validada, recebimento de commits e erros observável.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Serialização de entidades, componentes, mundos; migração, versões e integridade",
+      "verification": "O CLI preserva bytes do envelope nativo e ECS, migra preferências v1→v2, autentica integridade de estado/chunks e reproduz 100+100 ticks idênticos aos 200 contínuos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Recuperação, backups, configurações, preferências e perfis",
+      "verification": "Recuperação anterior de SHA verificado só por opção, não altera cabeça, export privado; cópia para banco independente e preferências preservadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Bancos, cloud save opcional, proteção e separação local/servidor para dados multiplayer",
+      "verification": "SQLite privado com CAS e dois escopos disjuntos, autenticação e compare de identidade antes de sync; transporte opcional por loopback e HTTPS com CA explícita testado em TLS local.",
+      "result": "pass"
+    }
+  ],
+  "stored_model_sha256": "5614c742a57fcf8641a789aa98b2b7ef99a5aae6c5a8f67911bc9ca74c5f1a94",
+  "limits": [
+    "Native headless Linux checkpoints; SQLite stores opted-in profiles/world data rather than auto-saving every GUI or Web application.",
+    "Cloud-capable optional client against authorized HTTPS; only local TLS server tested. No cloud provider deployed or account used.",
+    "Multiplayer storage namespace separation, not network game/server logic or account provisioning.",
+    "Historical recovery is read-only and disk-level backups are separate. No hardware crash/electrical durability guarantee."
+  ]
+}

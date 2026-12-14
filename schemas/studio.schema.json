@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:studio:studio:1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "size": {
+      "type": "array",
+      "minItems": 2
+    },
+    "base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_rect": {
+      "type": "array",
+      "minItems": 4
+    },
+    "materials": {
+      "type": "array",
+      "minItems": 1
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 0
+    },
+    "lights": {
+      "type": "array",
+      "minItems": 0
+    },
+    "reflections": {
+      "type": "array",
+      "minItems": 0
+    },
+    "studies": {
+      "type": "array",
+      "minItems": 0
+    },
+    "interface": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "size",
+    "base",
+    "materials"
+  ]
+}

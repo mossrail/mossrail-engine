@@ -1,0 +1,147 @@
+{
+  "schema": "mossrail.anim3d-flow/v1",
+  "fps": 8,
+  "ticks": 12,
+  "clips": {
+    "rest": "fixtures/anim3d-flow/rest.json",
+    "move": "fixtures/anim3d-flow/move.json"
+  },
+  "segments": [
+    {
+      "at": 0,
+      "clip": "rest",
+      "blend": 0
+    },
+    {
+      "at": 3,
+      "clip": "move",
+      "blend": 3
+    }
+  ],
+  "layers": [],
+  "events": [
+    {
+      "clip": "move",
+      "tick": 3,
+      "intent": "step"
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "look-at",
+      "joint": "head",
+      "target": [
+        8,
+        4,
+        6
+      ]
+    }
+  ],
+  "ragdoll": {
+    "root": "root",
+    "mid": "mid",
+    "end": "tip",
+    "ground_y": 0,
+    "gravity": 0.3,
+    "weight_ppm": 1000000
+  },
+  "root_joint": "root",
+  "mesh": {
+    "vertices": [
+      {
+        "position": [
+          0,
+          3,
+          0
+        ],
+        "weights": [
+          [
+            "root",
+            1
+          ]
+        ]
+      },
+      {
+        "position": [
+          2,
+          3,
+          0
+        ],
+        "weights": [
+          [
+            "mid",
+            1
+          ]
+        ]
+      },
+      {
+        "position": [
+          4,
+          3,
+          1
+        ],
+        "weights": [
+          [
+            "tip",
+            1
+          ]
+        ]
+      }
+    ],
+    "triangles": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "morphs": [
+      {
+        "id": "visemeA",
+        "deltas": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "weights": [
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "speech": [
+    {
+      "morph": "visemeA",
+      "at": 5,
+      "peak": 7,
+      "end": 9,
+      "weight_ppm": 600000
+    }
+  ],
+  "crowd": [
+    {
+      "id": "runner",
+      "origin": [
+        10,
+        0,
+        0
+      ],
+      "phase": 2
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "blockout": "fixtures/level-blockout/courtyard.json",
+  "routes": [
+    {
+      "id": "direct",
+      "input": "demos/portable/ronda-neon-gerador/input.json",
+      "duration": 192,
+      "captures": [
+        9,
+        108,
+        171
+      ]
+    },
+    {
+      "id": "detour",
+      "input": "fixtures/studio-grade/pacing/ronda-optional-input.json",
+      "duration": 220,
+      "captures": [
+        9,
+        126,
+        198
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "arrival",
+      "kind": "start",
+      "rect": [
+        74,
+        113,
+        17,
+        15
+      ],
+      "intensity": 50,
+      "min_ticks": 1
+    },
+    {
+      "id": "west-cache",
+      "kind": "secret",
+      "rect": [
+        61,
+        112,
+        10,
+        16
+      ],
+      "intensity": 120,
+      "min_ticks": 1
+    },
+    {
+      "id": "path-sign",
+      "kind": "tutorial",
+      "rect": [
+        99,
+        115,
+        7,
+        13
+      ],
+      "intensity": 240,
+      "min_ticks": 1
+    },
+    {
+      "id": "keeper",
+      "kind": "encounter",
+      "rect": [
+        106,
+        109,
+        23,
+        19
+      ],
+      "intensity": 650,
+      "min_ticks": 1
+    },
+    {
+      "id": "quiet-street",
+      "kind": "rest",
+      "rect": [
+        121,
+        94,
+        25,
+        14
+      ],
+      "intensity": 90,
+      "min_ticks": 1
+    },
+    {
+      "id": "neon-alley",
+      "kind": "landmark",
+      "rect": [
+        152,
+        83,
+        27,
+        12
+      ],
+      "intensity": 320,
+      "min_ticks": 1
+    },
+    {
+      "id": "east-exit",
+      "kind": "exit",
+      "rect": [
+        229,
+        82,
+        17,
+        12
+      ],
+      "intensity": 130,
+      "min_ticks": 1
+    }
+  ],
+  "main": [
+    "arrival",
+    "path-sign",
+    "keeper",
+    "quiet-street",
+    "neon-alley",
+    "east-exit"
+  ],
+  "optional": [
+    "west-cache"
+  ],
+  "tutorial": {
+    "zone": "path-sign",
+    "landmark": [
+      131,
+      120
+    ],
+    "min_visible_ticks": 5
+  }
+}

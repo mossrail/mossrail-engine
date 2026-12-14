@@ -1,0 +1,20 @@
+{
+  "schema": "mossrail.ci-dependencies/v1",
+  "components": [
+    {"id":"mossrail","name":"Mossrail Native","role":"source","license":"MIT","notice":"LICENSE","source":"cli/main.cpp","package":null,"required":true,"asset_paths":[]},
+    {"id":"nlohmann-json","name":"nlohmann/json","role":"vendored","license":"MIT","notice":"third_party/nlohmann/LICENSE.MIT","source":"third_party/nlohmann/json.hpp","package":null,"required":true,"asset_paths":[]},
+    {"id":"tomlplusplus","name":"toml++","role":"vendored","license":"MIT","notice":"third_party/tomlplusplus/LICENSE","source":"third_party/tomlplusplus/toml.hpp","package":null,"required":true,"asset_paths":[]},
+    {"id":"zlib","name":"zlib static link input","role":"runtime-link","license":"Zlib","notice":"third_party/zlib.LICENSE","source":null,"package":"zlib1g-dev","required":true,"asset_paths":[]},
+    {"id":"glibc","name":"Debian libc development link input","role":"runtime-link","license":null,"notice":null,"source":null,"package":"libc6-dev","required":true,"asset_paths":[]},
+    {"id":"libstdcxx","name":"GNU C++ runtime link input","role":"runtime-link","license":null,"notice":null,"source":null,"package":"libstdc++-14-dev","required":true,"asset_paths":[]},
+    {"id":"cpp-compiler","name":"GNU C++ tool","role":"build-tool","license":null,"notice":null,"source":null,"package":"g++","required":true,"asset_paths":[]},
+    {"id":"make","name":"GNU Make tool","role":"build-tool","license":null,"notice":null,"source":null,"package":"make","required":true,"asset_paths":[]},
+    {"id":"python","name":"Python workbench runtime","role":"tool-runtime","license":null,"notice":null,"source":null,"package":"python3","required":false,"asset_paths":[]},
+    {"id":"pillow","name":"Pillow image workbench","role":"tool-runtime","license":null,"notice":null,"source":null,"package":"python3-pil","required":false,"asset_paths":[]},
+    {"id":"mesa-egl","name":"EGL loader for optional software display and render tests","role":"optional-host","license":null,"notice":null,"source":null,"package":"libegl1","required":false,"asset_paths":[]},
+    {"id":"mesa-gl","name":"OpenGL loader for optional software display and render tests","role":"optional-host","license":null,"notice":null,"source":null,"package":"libgl1","required":false,"asset_paths":[]},
+    {"id":"sdl2","name":"SDL2 optional desktop","role":"optional-host","license":null,"notice":null,"source":null,"package":"libsdl2-2.0-0","required":false,"asset_paths":[]},
+    {"id":"original-demo-art","name":"Original, generated and authored demo assets","role":"asset","license":null,"notice":"ASSET_PROVENANCE.md","source":null,"package":null,"required":false,"asset_paths":["demos","fixtures/art-studio","fixtures/workshop","games/lume"]}
+  ],
+  "excluded_reference_roots": ["reference-corpus","references/external","research/source-references"]
+}

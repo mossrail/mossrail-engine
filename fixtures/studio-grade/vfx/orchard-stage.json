@@ -1,0 +1,194 @@
+{
+  "schema": "mossrail.arena/v1",
+  "ticks": 32,
+  "seed": 19,
+  "friendly_fire": false,
+  "actors": [
+    {
+      "id": "willow",
+      "team": "orchard",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3,
+      "life": 100,
+      "shield": 0,
+      "energy": 20,
+      "mana": 20,
+      "stamina": 24,
+      "armor": 0,
+      "resist": {}
+    },
+    {
+      "id": "pine",
+      "team": "orchard",
+      "pos": [
+        25,
+        0,
+        0
+      ],
+      "radius": 3,
+      "life": 100,
+      "shield": 0,
+      "energy": 20,
+      "mana": 20,
+      "stamina": 24,
+      "armor": 0,
+      "resist": {}
+    },
+    {
+      "id": "ash",
+      "team": "mist",
+      "pos": [
+        48,
+        0,
+        0
+      ],
+      "radius": 3,
+      "life": 100,
+      "shield": 4,
+      "energy": 20,
+      "mana": 20,
+      "stamina": 24,
+      "armor": 0,
+      "resist": {}
+    },
+    {
+      "id": "moss",
+      "team": "mist",
+      "pos": [
+        53,
+        0,
+        8
+      ],
+      "radius": 3,
+      "life": 100,
+      "shield": 0,
+      "energy": 20,
+      "mana": 20,
+      "stamina": 24,
+      "armor": 0,
+      "resist": {}
+    }
+  ],
+  "abilities": [
+    {
+      "id": "flash",
+      "style": "beam",
+      "kind": "arcane",
+      "damage": 20,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 2,
+      "windup": 0,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 1000000,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 3,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "orb",
+      "style": "orb",
+      "kind": "arcane",
+      "damage": 13,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 2,
+      "windup": 12,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 0,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "mist",
+      "style": "area",
+      "kind": "arcane",
+      "damage": 10,
+      "range": 100,
+      "radius": 12,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 2,
+      "windup": 0,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 0,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "renew",
+      "style": "heal",
+      "kind": "arcane",
+      "damage": 8,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 2,
+      "windup": 0,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 0,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    }
+  ],
+  "commands": [
+    {
+      "tick": 0,
+      "actor": "ash",
+      "kind": "guard",
+      "value": "block"
+    },
+    {
+      "tick": 2,
+      "actor": "willow",
+      "kind": "cast",
+      "value": "flash",
+      "target": "ash"
+    },
+    {
+      "tick": 6,
+      "actor": "willow",
+      "kind": "cast",
+      "value": "orb",
+      "target": "ash"
+    },
+    {
+      "tick": 13,
+      "actor": "moss",
+      "kind": "cast",
+      "value": "renew",
+      "target": "ash"
+    },
+    {
+      "tick": 23,
+      "actor": "willow",
+      "kind": "cast",
+      "value": "mist",
+      "target": "ash"
+    }
+  ]
+}

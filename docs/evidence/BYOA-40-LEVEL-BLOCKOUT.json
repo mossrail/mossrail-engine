@@ -1,0 +1,1040 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 64,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-level-blockout"
+      ],
+      "exit": 0,
+      "log_sha256": "84ebebab55b857bf40437dca686d5f60661cbee82dc3fd587a0d33d6ba47c294"
+    },
+    {
+      "argv": [
+        "tests/test_mossrail_level_check.py",
+        "tests/test_mossrail_level_mission.py",
+        "tests/native_checkpoints.py"
+      ],
+      "exit": 0,
+      "log_sha256": "9a1ca1c14cdcf9b8191a71e0eb96d78b7ba3082b91aaffb92df83fe32e31dacd"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "level",
+        "blockout",
+        "--spec",
+        "fixtures/level-blockout/courtyard.json",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "cc525dc4d4fbb415d14a171d40155180095c7f360cda67d3624aa9f43802507a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "fb9bec60ee29ba3ed1d38bed927f213f9454e478afaca9c234b84245993f08d4"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Blockout, greyboxing, módulos, grids, prefabs e templates",
+      "verification": "Template versionado de composição, módulos reutilizáveis instanciados por grade; cena técnica v1 renderizada no engine nativo 272×144.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Volumes, triggers, spawn, encontros, áreas seguras, checkpoints, segredos, portais e objetivos",
+      "verification": "Geometria, transições explícitas e replay abstrato verificaram entrada de volumes, retorno ao checkpoint, portal e objetivo; volumes não instalam mecânicas no projeto.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Navegação, medidas, alcançabilidade e rotas",
+      "verification": "BFS cardinal por pegada com portais direcionais, rota explícita, passos e distância sem teleporte; colisão e caminho desconectado testados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Visibilidade, linhas de visão e heatmaps",
+      "verification": "Regra de visibilidade estática com célula/quina que bloqueia; mapa de distâncias em passos e caso de comprovada oclusão.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Distribuição de inimigos/recursos e simulação",
+      "verification": "Contagem global e por volume, eventos de contato, coleta única no replay, verificação de meta em roteiro; sem confundir contato com combate.",
+      "result": "pass"
+    }
+  ],
+  "observed_blockout": {
+    "schema": "mossrail.level-blockout-report/v1",
+    "title": "Pátios de navegação · dois módulos e uma passagem dirigida",
+    "source_sha256": "a1a85bc41c0615ba94a7f028fc8b4d491eb245ef2cf106d17b26967fcaef4ac3",
+    "passed": true,
+    "grid": {
+      "width": 17,
+      "height": 9,
+      "tile_px": 16,
+      "rows": [
+        "#################",
+        "#......###......#",
+        "#.##...###.##...#",
+        "#......###......#",
+        "#..##..###..##..#",
+        "#......###......#",
+        "#.#....###.#....#",
+        "#......###......#",
+        "#################"
+      ],
+      "placements": [
+        {
+          "module": "courtyard-room",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "module": "courtyard-room",
+          "x": 9,
+          "y": 0
+        }
+      ],
+      "walkable_cells": 74,
+      "uncovered_cells": 9
+    },
+    "features": {
+      "spawn": [
+        1,
+        3
+      ],
+      "goals": [
+        {
+          "id": "exit",
+          "at": [
+            15,
+            3
+          ]
+        }
+      ],
+      "volumes": [
+        {
+          "id": "arrival-safe",
+          "kind": "safe",
+          "rect": [
+            1,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "id": "walkthrough-trigger",
+          "kind": "trigger",
+          "rect": [
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "return-pad",
+          "kind": "checkpoint",
+          "rect": [
+            4,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "east-alcove",
+          "kind": "secret",
+          "rect": [
+            11,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "east-encounter",
+          "kind": "encounter",
+          "rect": [
+            12,
+            3,
+            2,
+            1
+          ]
+        }
+      ],
+      "portals": [
+        {
+          "id": "east-rune",
+          "from": [
+            6,
+            3
+          ],
+          "to": [
+            10,
+            3
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "id": "supply",
+          "kind": "resource",
+          "at": [
+            5,
+            3
+          ]
+        },
+        {
+          "id": "lookout",
+          "kind": "enemy",
+          "at": [
+            12,
+            3
+          ]
+        }
+      ]
+    },
+    "routes": {
+      "tile_clearance": 1,
+      "goals": [
+        {
+          "id": "exit",
+          "at": [
+            15,
+            3
+          ],
+          "reachable": true,
+          "route": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          "steps": 11,
+          "distance_px": 160,
+          "portal_transitions": [
+            {
+              "id": "east-rune",
+              "from": [
+                6,
+                3
+              ],
+              "to": [
+                10,
+                3
+              ],
+              "step": 6
+            }
+          ]
+        }
+      ],
+      "visited_cells": 74,
+      "heatmap": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          null,
+          null,
+          null,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          null
+        ],
+        [
+          null,
+          1,
+          null,
+          null,
+          4,
+          5,
+          6,
+          null,
+          null,
+          null,
+          7,
+          null,
+          null,
+          10,
+          11,
+          12,
+          null
+        ],
+        [
+          null,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          null,
+          null,
+          null,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          null
+        ],
+        [
+          null,
+          1,
+          2,
+          null,
+          null,
+          5,
+          6,
+          null,
+          null,
+          null,
+          7,
+          8,
+          null,
+          null,
+          11,
+          12,
+          null
+        ],
+        [
+          null,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          null,
+          null,
+          null,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          null
+        ],
+        [
+          null,
+          3,
+          null,
+          5,
+          6,
+          7,
+          8,
+          null,
+          null,
+          null,
+          9,
+          null,
+          11,
+          12,
+          13,
+          14,
+          null
+        ],
+        [
+          null,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          null,
+          null,
+          null,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "sight": [
+      {
+        "id": "same-courtyard",
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          6,
+          3
+        ],
+        "visible": true,
+        "expected": true,
+        "blocker": null,
+        "passed": true
+      },
+      {
+        "id": "across-wall",
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          15,
+          3
+        ],
+        "visible": false,
+        "expected": false,
+        "blocker": {
+          "kind": "solid",
+          "cells": [
+            [
+              7,
+              3
+            ]
+          ]
+        },
+        "passed": true
+      }
+    ],
+    "replay": {
+      "spawn": [
+        1,
+        3
+      ],
+      "final_position": [
+        15,
+        3
+      ],
+      "respawn_position": [
+        4,
+        3
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "action": "right",
+          "before": [
+            1,
+            3
+          ],
+          "after": [
+            2,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 2,
+          "action": "right",
+          "before": [
+            2,
+            3
+          ],
+          "after": [
+            3,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 3,
+          "action": "right",
+          "before": [
+            3,
+            3
+          ],
+          "after": [
+            4,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 4,
+          "action": "right",
+          "before": [
+            4,
+            3
+          ],
+          "after": [
+            5,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 5,
+          "action": "respawn",
+          "before": [
+            5,
+            3
+          ],
+          "after": [
+            4,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 6,
+          "action": "right",
+          "before": [
+            4,
+            3
+          ],
+          "after": [
+            5,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 7,
+          "action": "right",
+          "before": [
+            5,
+            3
+          ],
+          "after": [
+            6,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 8,
+          "action": "portal:east-rune",
+          "before": [
+            6,
+            3
+          ],
+          "after": [
+            10,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 9,
+          "action": "right",
+          "before": [
+            10,
+            3
+          ],
+          "after": [
+            11,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 10,
+          "action": "right",
+          "before": [
+            11,
+            3
+          ],
+          "after": [
+            12,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 11,
+          "action": "right",
+          "before": [
+            12,
+            3
+          ],
+          "after": [
+            13,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 12,
+          "action": "right",
+          "before": [
+            13,
+            3
+          ],
+          "after": [
+            14,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 13,
+          "action": "right",
+          "before": [
+            14,
+            3
+          ],
+          "after": [
+            15,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        }
+      ],
+      "events": [
+        {
+          "step": 0,
+          "kind": "safe",
+          "id": "arrival-safe",
+          "at": [
+            1,
+            3
+          ]
+        },
+        {
+          "step": 2,
+          "kind": "trigger",
+          "id": "walkthrough-trigger",
+          "at": [
+            3,
+            3
+          ]
+        },
+        {
+          "step": 3,
+          "kind": "checkpoint",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 4,
+          "kind": "resource",
+          "id": "supply",
+          "at": [
+            5,
+            3
+          ]
+        },
+        {
+          "step": 5,
+          "kind": "respawn",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 5,
+          "kind": "checkpoint",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 8,
+          "kind": "portal",
+          "id": "east-rune",
+          "at": [
+            10,
+            3
+          ]
+        },
+        {
+          "step": 9,
+          "kind": "secret",
+          "id": "east-alcove",
+          "at": [
+            11,
+            3
+          ]
+        },
+        {
+          "step": 10,
+          "kind": "encounter",
+          "id": "east-encounter",
+          "at": [
+            12,
+            3
+          ]
+        },
+        {
+          "step": 10,
+          "kind": "enemy",
+          "id": "lookout",
+          "at": [
+            12,
+            3
+          ]
+        },
+        {
+          "step": 13,
+          "kind": "goal",
+          "id": "exit",
+          "at": [
+            15,
+            3
+          ]
+        }
+      ],
+      "goals_reached": [
+        "exit"
+      ],
+      "resources_collected": [
+        "supply"
+      ],
+      "blocked_attempts": 0
+    },
+    "replay_goal_gate": true,
+    "distribution": {
+      "enemies": 1,
+      "resources": 1,
+      "volumes": [
+        {
+          "id": "arrival-safe",
+          "kind": "safe",
+          "area_cells": 2,
+          "walkable_cells": 2,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "walkthrough-trigger",
+          "kind": "trigger",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "return-pad",
+          "kind": "checkpoint",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "east-alcove",
+          "kind": "secret",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "east-encounter",
+          "kind": "encounter",
+          "area_cells": 2,
+          "walkable_cells": 2,
+          "enemies": 1,
+          "resources": 0
+        }
+      ]
+    },
+    "scene": {
+      "version": 1,
+      "nodes": [
+        {
+          "id": "module:0:courtyard-room",
+          "parent": null,
+          "local": {
+            "position": [
+              8.0,
+              8.0
+            ]
+          }
+        },
+        {
+          "id": "module:1:courtyard-room",
+          "parent": null,
+          "local": {
+            "position": [
+              152.0,
+              8.0
+            ]
+          }
+        },
+        {
+          "id": "volume:arrival-safe",
+          "parent": null,
+          "local": {
+            "position": [
+              24.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "volume:walkthrough-trigger",
+          "parent": null,
+          "local": {
+            "position": [
+              56.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "volume:east-encounter",
+          "parent": null,
+          "local": {
+            "position": [
+              200.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "volume:east-alcove",
+          "parent": null,
+          "local": {
+            "position": [
+              184.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "volume:return-pad",
+          "parent": null,
+          "local": {
+            "position": [
+              72.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "actor:supply",
+          "parent": null,
+          "local": {
+            "position": [
+              88.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "actor:lookout",
+          "parent": null,
+          "local": {
+            "position": [
+              200.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "portal-from:east-rune",
+          "parent": null,
+          "local": {
+            "position": [
+              104.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "portal-to:east-rune",
+          "parent": null,
+          "local": {
+            "position": [
+              168.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "spawn",
+          "parent": null,
+          "local": {
+            "position": [
+              24.0,
+              56.0
+            ]
+          }
+        },
+        {
+          "id": "goal:exit",
+          "parent": null,
+          "local": {
+            "position": [
+              248.0,
+              56.0
+            ]
+          }
+        }
+      ],
+      "visual": {
+        "camera": {
+          "x": 136.0,
+          "y": 72.0,
+          "width": 272,
+          "height": 144
+        },
+        "map": {
+          "tile": 16,
+          "rows": [
+            "#################",
+            "#......###......#",
+            "#.##...###.##...#",
+            "#@STCrP###a?xE.G#",
+            "#..##..###..##..#",
+            "#......###......#",
+            "#.#....###.#....#",
+            "#......###......#",
+            "#################"
+          ],
+          "palette": {
+            ".": "#686E78",
+            "#": "#30343C",
+            "T": "#A1B0D6",
+            "S": "#7AA487",
+            "E": "#BC826E",
+            "?": "#AA86B3",
+            "C": "#DBAF71",
+            "a": "#6DBBCD",
+            "P": "#6DBBCD",
+            "x": "#C86E72",
+            "r": "#D1C185",
+            "@": "#DAE9FF",
+            "G": "#F5C76D"
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "2D square-cell footprint and directed graph: no continuous 3D navmesh or runtime NPC behavior.",
+    "Greybox scene only shows geometry and markers; replay is design-level and does not install gameplay triggers, saves or combat."
+  ]
+}

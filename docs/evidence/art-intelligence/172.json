@@ -1,0 +1,10 @@
+{
+  "section": 172,
+  "edge_density_before": 0.07258064516129033,
+  "edge_density_after": 0.0020161290322580645,
+  "luma_entropy_before": 0.2196248780687649,
+  "luma_entropy_after": 0.011173818721219527,
+  "hf_measured_both_variants": true,
+  "simplified_pixels": 35,
+  "focus_mark_preserved": true
+}

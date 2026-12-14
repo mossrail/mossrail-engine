@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "gate",
+      "kind": "2d",
+      "at": [
+        6e-06,
+        0,
+        7e-06
+      ],
+      "parent": "base.harbor",
+      "persistent": true,
+      "layer": "gameplay",
+      "groups": [
+        "route",
+        "persistent"
+      ]
+    },
+    {
+      "id": "beacon",
+      "kind": "3d",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "parent": "base.lookout",
+      "persistent": false,
+      "layer": "space",
+      "groups": [
+        "landmarks"
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "id": "column",
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        1,
+        2,
+        1
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "id": "passage",
+      "min": [
+        0,
+        0,
+        -1
+      ],
+      "max": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

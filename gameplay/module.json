@@ -1,0 +1,47 @@
+{
+  "namespace": "gameplay",
+  "maturity": "partial",
+  "paths": [
+    "cli/main.cpp",
+    "demos/game-systems/index.html",
+    "docs/GAMEPLAY-QUEST-INVENTORY.md",
+    "docs/VISUAL-GRAPH-NATIVE.md",
+    "game/campaign.cpp",
+    "game/session.cpp",
+    "templates/platformer.cpp",
+    "templates/roguelike.cpp",
+    "templates/topdown.cpp",
+    "tools/combat_rules.py",
+    "tools/game-inventory-cli.cjs",
+    "tools/game-inventory-runtime.js",
+    "tools/game_goap.py",
+    "tools/gameplay-quest-inventory.js",
+    "tools/quest-web-runtime.js"
+  ],
+  "entrypoints": [
+    {
+      "path": "cli/main.cpp",
+      "kind": "command",
+      "usage": "./build/engine --new JOGO --template topdown-rpg"
+    },
+    {
+      "path": "tools/game-inventory-cli.cjs",
+      "kind": "source",
+      "usage": "Aplicação declarativa de transações de inventário por Node."
+    },
+    {
+      "path": "docs/GAMEPLAY-QUEST-INVENTORY.md",
+      "kind": "document",
+      "usage": "Eventos, objetivos, equipamentos e recompensas nos módulos Web."
+    },
+    {
+      "path": "docs/VISUAL-GRAPH-NATIVE.md",
+      "kind": "document",
+      "usage": "Integração declarativa no loop nativo e limites da versão."
+    }
+  ],
+  "limits": [
+    "Os módulos Web de combate, quests e inventário não implicam paridade completa no C++.",
+    "As receitas e os templates existentes não são uma biblioteca de todos os gêneros."
+  ]
+}

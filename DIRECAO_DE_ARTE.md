@@ -1,0 +1,33 @@
+# Direção de arte executável
+
+A Pixel Engine prepara a produção e a revisão do visual. Um agente pode usar ferramentas de desenho ou geração para produzir uma fonte, importar sem perda, dividir a cena, marcar o significado de seus pixels, iterar em variantes e publicar um pacote revisável. O runtime local não depende de um modelo remoto. Os papéis em [agents](agents/) orientam o agente que chama a CLI. Eles não simulam pareceres nem executam código vindo de Markdown.
+
+## O que mudou após a crítica
+
+As primeiras capturas de Lume tinham um gradeado flutuante e a mesma família púrpura no cenário e no chrome da página. A leitura dos exemplos do usuário mostrou problemas concretos em composição e identidade. O redesign da fixture ganhou caixilharia clara, placas de papel em 9 fatias, um campo contínuo sob o terreno, um pomar ocre, um rio de margens frias e uma noite azul com luz de cobre. A campanha fica como fixture jogável. O ateliê independente é a prova principal.
+
+As duas placas de estudo novas foram geradas para este repositório via ImageGen, com direções separadas. O rio usa uma passarela diagonal, madeira molhada, vegetação que obstrui luz e uma lanterna quente. O pomar usa a varanda de uma oficina, luz seca, telhas de cobre, utensílios, pomar e madeira trabalhada. São pinturas autorais geradas como fontes de estudo, sem assets de jogos incorporados. As poses das raposas nas placas são estáticas. O rig articulado é conferido em outra fixture.
+
+## O que foi observado nas quatro imagens fornecidas
+
+| Referência do usuário | Decisão para a ferramenta |
+| --- | --- |
+| Clareira escura e portal | A arquitetura é ponto de interesse. Vegetação enquadra e bloqueia parte da luz. A água preserva grandes áreas de valor e recebe reflexos quebrados. Use camadas de matéria, bloqueio de luz local e reflexão recortada na superfície. |
+| Vila com casa e jardim | Telha, madeira, pedra, flores e caminho têm rampas, bordas e massas diferentes. A varanda mostra como se vive ali. Declare papel de cada material e ao menos um objeto que conte história antes de encher a tela de textura. |
+| Taverna e elenco | O cenário tem áreas de pausa e os personagens se distinguem por proporção, postura, roupa e acessórios. Revise a leitura em silhueta antes da cor. Preserve os cels e teste peças e máscaras separadamente. |
+| Vilarejo de praia | Contorno da margem, altura do barranco, espuma, trilhas e escala dos edifícios tornam a geografia compreensível. Repetição útil serve à função, como madeira do cais, enquanto as bordas da terra têm variação. |
+
+## Pesquisa e consequências adotadas
+
+- Derek Yu explica como a separação entre áreas claras e escuras deve continuar legível ao semicerrar os olhos e como contorno seletivo e clusters sustentam o volume. No fluxo, a prancha 1× precede o detalhe 4× e cada margem tem direção de luz desenhada. [Pixel Art Tutorial: Basics](https://www.derekyu.com/makegames/pixelart.html)
+- Nos screenshots oficiais de **Garden Story**, a caixa de diálogo tem papel e margem próprios, enquanto os planos terrosos deixam espaço para ação e objetos. **Littlewood** mantém materiais contrastados, informação de inventário em células e arquitetura com funções claras. **Eastward** oferece um contraste de cena e de história por luz localizada, com o resto do lugar ainda legível. **Celeste** deixa plataforma, perigo e personagem distintos na imagem antes que o efeito visual apareça. As capturas foram comparadas localmente, sem incluí-las nos assets. [Garden Story](https://store.steampowered.com/app/1062140/Garden_Story/) · [Littlewood](https://store.steampowered.com/app/894940/Littlewood/) · [Eastward](https://store.steampowered.com/app/977880/Eastward/) · [Celeste](https://www.celestegame.com/)
+- As definições de `Control` e `NinePatchRect` no upstream do Godot informam a separação de âncoras, offsets e bordas fixas. O artigo do Unity UI Toolkit descreve uso de posicionamento relativo e absoluto conforme a função. O efeito na engine é um documento de interface que resolve posições em viewport nativo independente do raster do mundo, com inspeção por elemento. [Control](https://raw.githubusercontent.com/godotengine/godot-docs/master/classes/class_control.rst) · [NinePatchRect](https://raw.githubusercontent.com/godotengine/godot-docs/master/classes/class_ninepatchrect.rst) · [USS Layout](https://docs.unity.com/en-us/engine/6000.7/manual/uitoolkits/uielements/uie-uss/properties/uie-layout-engine)
+- A comparação com Pokémon e Mario é uma referência de clareza e identidade. O projeto não usa personagens, composição, fases ou elementos dessas marcas. O Reddit restringiu a leitura do conteúdo e o fórum PixelJoint retornou HTTP 403. Essas páginas não foram usadas como fontes de comentários.
+
+- Pedro Medeiros separa os estudos de animação e materiais em exemplos pequenos e comparáveis. O procedimento adotado é julgar passada, asa e água como recortes independentes antes de montá-los no cenário. Para opções de árvores modulares e ciclos de caminhada, o índice comunitário Lospec serviu como rota de pesquisa. O depoimento oficial da equipe de *Super Mario Bros. Wonder* trata transformação como tema de design. Na produção, a troca visual tem uma causa na mecânica. [Pedro Medeiros](https://saint11.art/blog/pixel-art-tutorials/) · [Lospec](https://lospec.com/pixel-art-tutorials) · [Nintendo Ask the Developer](https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-11-super-mario-bros-wonder-part-1/)
+
+## Gate técnico e aprovação editorial
+
+`art check` exige um foco declarado, quatro papéis distintos de cor por cena, landmarks independentes, áreas de descanso examinadas por taxa de bordas, controle de repetição literal de blocos detalhados, contraste da tinta e orçamento de uma faixa de matiz quando o briefing a restringe. Cada limite é um parâmetro do projeto. Zero duplicação literal não prova que a cena é original ou que deixou de repetir motivos. Uma área de descanso pode conter milhares de amostras RGBA suaves e ainda ter poucas bordas perceptíveis. A CLI retorna `ready_for_review` ao passar os checks objetivos. A aprovação do ritmo, beleza, expressão e comparação editorial depende da revisão da obra.
+
+No estudo do rio, a lanterna e o reflexo já existem em parte na fonte. A composição nativa acrescenta uma contribuição quantizada e móvel, limitada pela máscara, com água preservada sob rochas e a jangada. A oclusão desenhada bloqueia um feixe da copa. O material map é uma anotação de regiões, com alguns recortes aproximados. Ele ainda não é um modelo de geometria do mundo nem uma segmentação anatômica aprovada. Um teste importante é desativar o passe e confirmar que a fonte volta intacta.

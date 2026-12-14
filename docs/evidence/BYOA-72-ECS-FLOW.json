@@ -1,0 +1,267 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 3,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5806ee85f32d8d3880586f966471047e51bdd13726832b4553113778fb917aec",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-ecs-flows"
+      ],
+      "exit": 0,
+      "log_sha256": "b928df76411a800eb56e5dfb17f9573a9b5a9eab1635d1a67949885a1742e7c3"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "ecs-flow",
+        "run",
+        "--plan",
+        "fixtures/ecs-flow/workshop.json"
+      ],
+      "exit": 0,
+      "log_sha256": "e1f68153a8111c35c7df8c59df9e4cc14c2da95fc2ba902af6e941fb16273efd"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Entidades, componentes tipados, sistemas, processamento paralelo e consultas",
+      "verification": "Consultas executadas por processos ECS independentes a partir do mesmo snapshot em ondas que separam leituras/escritas conflitantes. Plugins arbitrários não entram no DAG.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Arquétipos, filtros, hierarquia, tags, valores compartilhados e observadores",
+      "verification": "Índice de assinaturas e tags efetivas; relação Parent inspecionada por geração e resolvida no World nativo. Recursos imutáveis são compartilhados entre ações; observer produzido após aceitar suas alterações.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Persistência/temporárias, command buffers, snapshots, serialização seletiva e replicação",
+      "verification": "Destruição e reuso validam geração nativa. Um batch por onda publica só estado validado; snapshot seletivo é reimportado. Delta local por hash reconstrói réplica validada pelo próprio motor.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Inspeção semântica do estado, validação e dependências",
+      "verification": "Relatório de consultas, ondas, mudanças, assinaturas e dependências; rejeita ciclos, handles envelhecidos e mudanças no hash de delta. Regressões nativas de 100 consultas, ECS vivo e estados verificados.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "waves": [
+      [
+        "advance",
+        "recharge"
+      ],
+      [
+        "observe"
+      ],
+      [
+        "cleanup"
+      ]
+    ],
+    "world": {
+      "slots": [
+        [
+          1,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          false
+        ]
+      ],
+      "types": {
+        "Charge": {
+          "fields": {
+            "value": "integer"
+          },
+          "rows": [
+            [
+              1,
+              {
+                "value": 8
+              }
+            ]
+          ]
+        },
+        "Position": {
+          "fields": {
+            "x": "integer"
+          },
+          "rows": [
+            [
+              0,
+              {
+                "x": 19
+              }
+            ]
+          ]
+        },
+        "Temporary": {
+          "fields": {},
+          "rows": []
+        }
+      },
+      "version": 1
+    },
+    "events": [
+      {
+        "tick": 0,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 0,
+          "generation": 1
+        },
+        "component": "Position",
+        "fields": [
+          "x"
+        ]
+      },
+      {
+        "tick": 0,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 1,
+          "generation": 1
+        },
+        "component": "Charge",
+        "fields": [
+          "value"
+        ]
+      },
+      {
+        "tick": 0,
+        "wave": 2,
+        "kind": "destroy",
+        "entity": {
+          "slot": 2,
+          "generation": 1
+        },
+        "components": [
+          "Position",
+          "Temporary"
+        ]
+      },
+      {
+        "tick": 1,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 0,
+          "generation": 1
+        },
+        "component": "Position",
+        "fields": [
+          "x"
+        ]
+      },
+      {
+        "tick": 1,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 1,
+          "generation": 1
+        },
+        "component": "Charge",
+        "fields": [
+          "value"
+        ]
+      },
+      {
+        "tick": 2,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 0,
+          "generation": 1
+        },
+        "component": "Position",
+        "fields": [
+          "x"
+        ]
+      },
+      {
+        "tick": 2,
+        "wave": 0,
+        "kind": "fields_changed",
+        "entity": {
+          "slot": 1,
+          "generation": 1
+        },
+        "component": "Charge",
+        "fields": [
+          "value"
+        ]
+      }
+    ],
+    "replication": {
+      "delta": {
+        "schema": "mossrail.ecs-delta/v1",
+        "base_sha256": "f3f33a097d9b864064a411178312e1be6980227ca4e6be45b1db8491cc15d50c",
+        "result_sha256": "af41ca95be28a5ac6546f7f0b3191156887d5674c587bbc729769a7763476a60",
+        "slots": [
+          [
+            2,
+            2,
+            false
+          ]
+        ],
+        "types": {
+          "Charge": {
+            "deletes": [],
+            "upserts": [
+              [
+                1,
+                1,
+                {
+                  "value": 8
+                }
+              ]
+            ]
+          },
+          "Position": {
+            "deletes": [
+              [
+                2,
+                1
+              ]
+            ],
+            "upserts": [
+              [
+                0,
+                1,
+                {
+                  "x": 19
+                }
+              ]
+            ]
+          },
+          "Temporary": {
+            "deletes": [
+              [
+                2,
+                1
+              ]
+            ],
+            "upserts": []
+          }
+        }
+      },
+      "verified": true,
+      "before_sha256": "f3f33a097d9b864064a411178312e1be6980227ca4e6be45b1db8491cc15d50c",
+      "after_sha256": "af41ca95be28a5ac6546f7f0b3191156887d5674c587bbc729769a7763476a60"
+    }
+  },
+  "limits": [
+    "Archetype index for actual reflected snapshot, not a new storage layout inside the typed 2D gameplay ECS.",
+    "Parallel work independent on local snapshots. Replication is validated data delta, no network transport or broader shared trust."
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "schema": "mossrail.studio-perf/v1",
+  "pass": true,
+  "hardware": {
+    "cpu_model_as_exposed": "AMD EPYC 9V74 80-Core Processor",
+    "machine": "x86_64",
+    "kernel": "6.18.64",
+    "pinned_logical_cpu": 0,
+    "host_mem_bytes_as_exposed": 10451402752,
+    "gpu_device_visible": false,
+    "shared_virtual_environment": true
+  },
+  "reference_build_sha256": "58868d3910a5be8229c53fdd379068ef70ddc2520d31edd34fe32c3b25cd54d2",
+  "candidate_build_sha256": "75bb46b1b545555386840d6e268f5734455ca8d36e4751e7f144d45012fa39b1",
+  "reference": {
+    "scale": 1,
+    "frame_count": 240,
+    "measured_frames": 228,
+    "frame": {
+      "p50_ns": 313977,
+      "p95_ns": 999846,
+      "p99_ns": 3363569
+    },
+    "frame_pacing": {
+      "p50_ns": 314007,
+      "p95_ns": 998483,
+      "p99_ns": 3232484
+    },
+    "frame_budget_exceedances": 4,
+    "profile_by_phase": {
+      "audio_events": {
+        "p50_ns": 30,
+        "p95_ns": 101,
+        "p99_ns": 190
+      },
+      "audio_mix": {
+        "p50_ns": 31968,
+        "p95_ns": 73479,
+        "p99_ns": 218075
+      },
+      "effects_camera": {
+        "p50_ns": 50,
+        "p95_ns": 161,
+        "p99_ns": 230
+      },
+      "encode_visual": {
+        "p50_ns": 30,
+        "p95_ns": 60,
+        "p99_ns": 200
+      },
+      "events": {
+        "p50_ns": 5027,
+        "p95_ns": 70495,
+        "p99_ns": 128281
+      },
+      "frame": {
+        "p50_ns": 313977,
+        "p95_ns": 999846,
+        "p99_ns": 3363569
+      },
+      "interactions": {
+        "p50_ns": 30,
+        "p95_ns": 100,
+        "p99_ns": 1182
+      },
+      "physics_input": {
+        "p50_ns": 170,
+        "p95_ns": 721,
+        "p99_ns": 1652
+      },
+      "raster_actors_and_overlays": {
+        "p50_ns": 243272,
+        "p95_ns": 672599,
+        "p99_ns": 1230288
+      },
+      "raster_background": {
+        "p50_ns": 2552143,
+        "p95_ns": 2758991,
+        "p99_ns": 2758991
+      },
+      "render": {
+        "p50_ns": 248780,
+        "p95_ns": 725538,
+        "p99_ns": 2904507
+      },
+      "step": {
+        "p50_ns": 561,
+        "p95_ns": 2644,
+        "p99_ns": 66779
+      },
+      "telemetry": {
+        "p50_ns": 1973,
+        "p95_ns": 17416,
+        "p99_ns": 106779
+      }
+    },
+    "process": {
+      "wall_ns": 151826594,
+      "cpu_user_ns": 132818000,
+      "cpu_system_ns": 6258000,
+      "max_rss_bytes": 16232448,
+      "observed_rss_max_bytes": 8372224,
+      "observed_threads_max": 1,
+      "samples": 25,
+      "sample_period_ms": 5,
+      "hardware_counters": null,
+      "allocation_counters": null,
+      "network_counters": null
+    },
+    "disk_output_bytes": 800701,
+    "simulation_sha256": "8e13c5570132c48177d3312f738620105dbee64289a14d6891ee5301e7eeafa0",
+    "resolution": [
+      320,
+      180
+    ],
+    "screenshot_sha256": "610a1fafc6175ce39ffb884f3077059269033433aa41e1f6e231502bce271c97",
+    "stress_note": null
+  },
+  "candidate": {
+    "scale": 1,
+    "frame_count": 240,
+    "measured_frames": 228,
+    "frame": {
+      "p50_ns": 62973,
+      "p95_ns": 307567,
+      "p99_ns": 2170485
+    },
+    "frame_pacing": {
+      "p50_ns": 63003,
+      "p95_ns": 292675,
+      "p99_ns": 1110260
+    },
+    "frame_budget_exceedances": 2,
+    "profile_by_phase": {
+      "audio_events": {
+        "p50_ns": 30,
+        "p95_ns": 80,
+        "p99_ns": 150
+      },
+      "audio_mix": {
+        "p50_ns": 31928,
+        "p95_ns": 146638,
+        "p99_ns": 921690
+      },
+      "effects_camera": {
+        "p50_ns": 50,
+        "p95_ns": 141,
+        "p99_ns": 320
+      },
+      "encode_visual": {
+        "p50_ns": 30,
+        "p95_ns": 41,
+        "p99_ns": 60
+      },
+      "events": {
+        "p50_ns": 3805,
+        "p95_ns": 7781,
+        "p99_ns": 16124
+      },
+      "frame": {
+        "p50_ns": 62973,
+        "p95_ns": 307567,
+        "p99_ns": 2170485
+      },
+      "interactions": {
+        "p50_ns": 30,
+        "p95_ns": 80,
+        "p99_ns": 971
+      },
+      "physics_input": {
+        "p50_ns": 141,
+        "p95_ns": 811,
+        "p99_ns": 1472
+      },
+      "raster_actors_and_overlays": {
+        "p50_ns": 20841,
+        "p95_ns": 134329,
+        "p99_ns": 262540
+      },
+      "raster_background": {
+        "p50_ns": 785027,
+        "p95_ns": 873368,
+        "p99_ns": 873368
+      },
+      "render": {
+        "p50_ns": 22353,
+        "p95_ns": 148110,
+        "p99_ns": 313676
+      },
+      "step": {
+        "p50_ns": 501,
+        "p95_ns": 2083,
+        "p99_ns": 4748
+      },
+      "telemetry": {
+        "p50_ns": 1582,
+        "p95_ns": 8873,
+        "p99_ns": 98286
+      }
+    },
+    "process": {
+      "wall_ns": 77139499,
+      "cpu_user_ns": 63820000,
+      "cpu_system_ns": 4582000,
+      "max_rss_bytes": 17457152,
+      "observed_rss_max_bytes": 7565312,
+      "observed_threads_max": 1,
+      "samples": 13,
+      "sample_period_ms": 5,
+      "hardware_counters": null,
+      "allocation_counters": null,
+      "network_counters": null
+    },
+    "disk_output_bytes": 799728,
+    "simulation_sha256": "8e13c5570132c48177d3312f738620105dbee64289a14d6891ee5301e7eeafa0",
+    "resolution": [
+      320,
+      180
+    ],
+    "screenshot_sha256": "610a1fafc6175ce39ffb884f3077059269033433aa41e1f6e231502bce271c97",
+    "stress_note": null
+  },
+  "stress": {
+    "scale": 3,
+    "frame_count": 240,
+    "measured_frames": 228,
+    "frame": {
+      "p50_ns": 6128919,
+      "p95_ns": 8287116,
+      "p99_ns": 15326449
+    },
+    "frame_pacing": {
+      "p50_ns": 6129080,
+      "p95_ns": 8283641,
+      "p99_ns": 10245216
+    },
+    "frame_budget_exceedances": 228,
+    "profile_by_phase": {
+      "audio_events": {
+        "p50_ns": 211,
+        "p95_ns": 451,
+        "p99_ns": 581
+      },
+      "audio_mix": {
+        "p50_ns": 34451,
+        "p95_ns": 151855,
+        "p99_ns": 298653
+      },
+      "effects_camera": {
+        "p50_ns": 280,
+        "p95_ns": 501,
+        "p99_ns": 871
+      },
+      "encode_visual": {
+        "p50_ns": 4904219,
+        "p95_ns": 6823680,
+        "p99_ns": 14226654
+      },
+      "events": {
+        "p50_ns": 17476,
+        "p95_ns": 172837,
+        "p99_ns": 405293
+      },
+      "frame": {
+        "p50_ns": 6128919,
+        "p95_ns": 8287116,
+        "p99_ns": 15326449
+      },
+      "interactions": {
+        "p50_ns": 160,
+        "p95_ns": 321,
+        "p99_ns": 1612
+      },
+      "physics_input": {
+        "p50_ns": 1362,
+        "p95_ns": 3856,
+        "p99_ns": 114651
+      },
+      "raster_actors_and_overlays": {
+        "p50_ns": 209391,
+        "p95_ns": 684217,
+        "p99_ns": 1176329
+      },
+      "raster_background": {
+        "p50_ns": 654322,
+        "p95_ns": 1361323,
+        "p99_ns": 1864100
+      },
+      "render": {
+        "p50_ns": 922001,
+        "p95_ns": 1873614,
+        "p99_ns": 2379036
+      },
+      "step": {
+        "p50_ns": 2644,
+        "p95_ns": 7501,
+        "p99_ns": 116974
+      },
+      "telemetry": {
+        "p50_ns": 7100,
+        "p95_ns": 104255,
+        "p99_ns": 182141
+      }
+    },
+    "process": {
+      "wall_ns": 1587047394,
+      "cpu_user_ns": 1202012000,
+      "cpu_system_ns": 254892000,
+      "max_rss_bytes": 18112512,
+      "observed_rss_max_bytes": 8032256,
+      "observed_threads_max": 1,
+      "samples": 266,
+      "sample_period_ms": 5,
+      "hardware_counters": null,
+      "allocation_counters": null,
+      "network_counters": null
+    },
+    "disk_output_bytes": 11152180,
+    "simulation_sha256": "8e13c5570132c48177d3312f738620105dbee64289a14d6891ee5301e7eeafa0",
+    "resolution": [
+      320,
+      180
+    ],
+    "screenshot_sha256": "edcbdf3750ff9bd04627579ffb788c731689d654423dd18d3bacad9806c997f2",
+    "stress_note": "PNG on every tick; 3x presentation export"
+  },
+  "same_simulation": true,
+  "same_native_screenshot": true,
+  "p95_change_ppm": -692386,
+  "p95_max_relative_change_ppm": 1200000,
+  "budgets": [
+    {
+      "metric": "cpu_p95_ns",
+      "value": 307567,
+      "budget": 2800000,
+      "status": "pass"
+    },
+    {
+      "metric": "cpu_p99_ns",
+      "value": 2170485,
+      "budget": 12000000,
+      "status": "pass"
+    },
+    {
+      "metric": "disk_output_bytes",
+      "value": 799728,
+      "budget": 12582912,
+      "status": "pass"
+    },
+    {
+      "metric": "framebuffer_rgba_bytes",
+      "value": 230400,
+      "budget": 230400,
+      "status": "pass"
+    },
+    {
+      "metric": "hardware_gpu_ns",
+      "value": null,
+      "budget": null,
+      "status": "not_required"
+    },
+    {
+      "metric": "hardware_vram_bytes",
+      "value": null,
+      "budget": null,
+      "status": "not_required"
+    },
+    {
+      "metric": "network_payload_bytes",
+      "value": 624,
+      "budget": 4096,
+      "status": "pass"
+    },
+    {
+      "metric": "ram_bytes",
+      "value": 17457152,
+      "budget": 100663296,
+      "status": "pass"
+    },
+    {
+      "metric": "software_gl_ns",
+      "value": 636611,
+      "budget": 1000000000,
+      "status": "pass"
+    },
+    {
+      "metric": "stream_bytes_read",
+      "value": 138302,
+      "budget": 200000,
+      "status": "pass"
+    }
+  ],
+  "software_gl": {
+    "backend": {
+      "kind": "egl-opengl",
+      "egl_version": "1.5",
+      "vendor": "Mesa",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "shading_language_version": "4.50"
+    },
+    "clock": "GL_TIME_ELAPSED",
+    "counter_bits": 64,
+    "elapsed_ns": [
+      610413,
+      440820,
+      335198,
+      470113,
+      636611,
+      321678,
+      310146
+    ],
+    "host_submit_and_wait_ns": [
+      1038333,
+      663996,
+      444872,
+      594394,
+      763645,
+      468616,
+      426313
+    ],
+    "dispatches_per_sample": 8,
+    "words_per_dispatch": 2048,
+    "workload_verified": true,
+    "hardware_gpu_ns": null,
+    "vram_bytes": null,
+    "draw_triangles": null
+  },
+  "streaming": {
+    "schema": "mossrail.optimize-stream/v1",
+    "equivalent": true,
+    "trace_sha256": "08664937014ba0598ed44ebd35390c3ead2f840670da48488961d4d4688c151c",
+    "deliveries": 32,
+    "baseline": {
+      "reads": 32,
+      "bytes_read": 1106416
+    },
+    "optimized": {
+      "reads": 4,
+      "bytes_read": 138302,
+      "hits": 28,
+      "evictions": 0,
+      "prefetch_jobs": 3,
+      "prefetch_used": 3,
+      "peak_cache_bytes": 138302,
+      "peak_pending": 2
+    },
+    "budget_bytes": 160000,
+    "prefetch": 2,
+    "max_prefetch_bytes": 16777216,
+    "saved_bytes": 968114
+  },
+  "network_payload": {
+    "transport": "AF_UNIX socketpair (local payload only)",
+    "payload_bytes": 624,
+    "sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8"
+  },
+  "adaptive": {
+    "transitions": [
+      {
+        "observed_at": 1,
+        "applies_at": 2,
+        "from": "high",
+        "to": "native",
+        "cause": "over_budget"
+      },
+      {
+        "observed_at": 69,
+        "applies_at": 70,
+        "from": "native",
+        "to": "high",
+        "cause": "headroom"
+      }
+    ],
+    "totals": {
+      "baseline": {
+        "pixels": 66355200,
+        "particles": 0,
+        "ui_updates": 128
+      },
+      "adaptive": {
+        "pixels": 35020800,
+        "particles": 0,
+        "ui_updates": 94
+      }
+    },
+    "saved": {
+      "pixels": 31334400,
+      "particles": 0,
+      "ui_updates": 34
+    },
+    "scope": "Timing observations are supplied, not measured FPS. Pixel evidence states whether raster work was performed directly at reduced resolution or resampled afterward."
+  },
+  "limits": "Native CPU wall times, software EGL timer, file/payload byte counts. No physical GPU, VRAM or network device measurement."
+}

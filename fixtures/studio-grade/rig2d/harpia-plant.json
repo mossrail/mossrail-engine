@@ -1,0 +1,132 @@
+{
+  "rig": {
+    "path": "demos/studio/harpia-mesh.rig.json",
+    "sha256": "4350994708e1903cb09f306fd641e2816da75e737e28285efe7ed324fc023a26"
+  },
+  "palette": {
+    "path": "demos/studio/ponte-mesh.scene.json",
+    "sha256": "d889eb85cb44988e2e9a64b621b0cfa41aab55c164944c3e59cd02772ee63c19"
+  },
+  "parts": {
+    "harpia-corpo": {
+      "path": "demos/studio/art/harpia-corpo.json",
+      "sha256": "765b3b4f7c687fe541e2f0b34b159bfb881d0e947fd4fbfd35f6947a476b4a34"
+    },
+    "harpia-asa": {
+      "path": "demos/studio/art/harpia-asa.json",
+      "sha256": "48b11361c9f8001d393e872cd30a239c0629eda1564fbbb6268ae093da904fe8"
+    },
+    "coxa": {
+      "path": "demos/studio/art/coxa.json",
+      "sha256": "4c2f00b50aa3bb369c51a9b87973659e5617a2d8cd30196d084c86d8ccf3d91b"
+    },
+    "garra": {
+      "path": "demos/studio/art/garra.json",
+      "sha256": "39db3be89fe98374fda592be81955ea78cd33a23b87d8c047d105a1ee97cf6d5"
+    }
+  },
+  "poses": [
+    {
+      "tick": 0,
+      "angle": -8,
+      "sprite": "aberta",
+      "curve": "ease",
+      "expression": "alerta"
+    },
+    {
+      "tick": 5,
+      "angle": 13,
+      "sprite": "aberta",
+      "curve": "ease",
+      "expression": "atenção"
+    },
+    {
+      "tick": 9,
+      "angle": 8,
+      "sprite": "aberta",
+      "curve": "ease",
+      "expression": "freio"
+    },
+    {
+      "tick": 10,
+      "angle": 6,
+      "sprite": "fechada",
+      "curve": "ease",
+      "expression": "recolhida"
+    }
+  ],
+  "origins": [
+    [
+      155.0,
+      110
+    ],
+    [
+      155.55,
+      110
+    ],
+    [
+      156.1,
+      110
+    ],
+    [
+      156.65,
+      110
+    ],
+    [
+      157.2,
+      110
+    ],
+    [
+      157.75,
+      110
+    ],
+    [
+      158.3,
+      110
+    ],
+    [
+      158.85,
+      110
+    ],
+    [
+      159.4,
+      110
+    ],
+    [
+      159.95,
+      110
+    ],
+    [
+      160.5,
+      110
+    ],
+    [
+      161.05,
+      110
+    ]
+  ],
+  "chain": [
+    "right-hip",
+    "right-knee",
+    "right-toe"
+  ],
+  "foot_target": [
+    163,
+    129
+  ],
+  "constraints": {
+    "wing_degrees": [
+      -30,
+      30
+    ],
+    "foot_error_px": 2e-05,
+    "limb_delta_px": 2e-05,
+    "vertex_step_px": 12
+  },
+  "previews": [
+    0,
+    5,
+    9,
+    11
+  ]
+}

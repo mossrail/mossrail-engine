@@ -1,0 +1,155 @@
+{
+  "schema": "mossrail.ecs-flow/v1",
+  "initial": [
+    {
+      "op": "define",
+      "type": "Position",
+      "fields": {
+        "x": "integer"
+      }
+    },
+    {
+      "op": "define",
+      "type": "Charge",
+      "fields": {
+        "value": "integer"
+      }
+    },
+    {
+      "op": "define",
+      "type": "Temporary",
+      "fields": {}
+    },
+    {
+      "op": "spawn",
+      "as": "mover"
+    },
+    {
+      "op": "set",
+      "entity": "mover",
+      "type": "Position",
+      "data": {
+        "x": 10
+      }
+    },
+    {
+      "op": "spawn",
+      "as": "cell"
+    },
+    {
+      "op": "set",
+      "entity": "cell",
+      "type": "Charge",
+      "data": {
+        "value": 2
+      }
+    },
+    {
+      "op": "spawn",
+      "as": "fleeting"
+    },
+    {
+      "op": "set",
+      "entity": "fleeting",
+      "type": "Temporary",
+      "data": {}
+    },
+    {
+      "op": "set",
+      "entity": "fleeting",
+      "type": "Position",
+      "data": {
+        "x": 123
+      }
+    }
+  ],
+  "systems": [
+    {
+      "id": "advance",
+      "after": [],
+      "query": {
+        "all": [
+          "Position"
+        ],
+        "none": [
+          "Temporary"
+        ],
+        "select": [
+          "Position"
+        ]
+      },
+      "action": {
+        "kind": "add",
+        "type": "Position",
+        "field": "x",
+        "amount": {
+          "resource": "rate"
+        }
+      }
+    },
+    {
+      "id": "recharge",
+      "after": [],
+      "query": {
+        "all": [
+          "Charge"
+        ],
+        "none": [],
+        "select": [
+          "Charge"
+        ]
+      },
+      "action": {
+        "kind": "add",
+        "type": "Charge",
+        "field": "value",
+        "amount": 2
+      }
+    },
+    {
+      "id": "observe",
+      "after": [
+        "advance",
+        "recharge"
+      ],
+      "query": {
+        "all": [],
+        "none": [],
+        "select": [
+          "Position",
+          "Charge",
+          "Temporary"
+        ]
+      },
+      "action": {
+        "kind": "inspect"
+      }
+    },
+    {
+      "id": "cleanup",
+      "after": [
+        "observe"
+      ],
+      "query": {
+        "all": [
+          "Temporary"
+        ],
+        "none": [],
+        "select": [
+          "Temporary"
+        ]
+      },
+      "action": {
+        "kind": "destroy"
+      }
+    }
+  ],
+  "resources": {
+    "rate": 3
+  },
+  "ticks": 3,
+  "select": [
+    "Position",
+    "Charge"
+  ]
+}

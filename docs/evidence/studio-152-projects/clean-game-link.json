@@ -1,0 +1,12 @@
+{
+  "section": 149,
+  "rebuilt_ids": [
+    "wanderer"
+  ],
+  "reload_tick": 8,
+  "changed_screen_pixels": 40,
+  "gameplay_telemetry_equal": true,
+  "save_restored_at": 8,
+  "collision_and_ids_stable": true,
+  "binary_shader_not_reloaded": true
+}

@@ -1,0 +1,12 @@
+{
+  "colliders": [
+    {"id": 1, "box": [20, 13, 1, 1], "layer": 1, "mask": 2},
+    {"id": 2, "box": [19, 13, 4, 4], "layer": 2, "mask": 1, "area": true},
+    {"id": 3, "box": [30, 9, 2, 8], "layer": 4, "mask": 1}
+  ],
+  "queries": [
+    {"type": "areas"},
+    {"type": "overlap", "box": [20, 13, 1, 1], "mask": 2, "bodies": false, "areas": true},
+    {"type": "raycast", "from": [20, 13.5], "to": [35, 13.5], "mask": 5, "exclude": [1]}
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "quest": {
+    "version": 1,
+    "id": "ronda-story",
+    "revision": 1,
+    "variables": [
+      {
+        "id": "follow",
+        "type": "flag"
+      },
+      {
+        "id": "reputation",
+        "type": "reputation"
+      },
+      {
+        "id": "trust",
+        "type": "relationship"
+      },
+      {
+        "id": "marks",
+        "type": "integer"
+      }
+    ],
+    "quests": [
+      {
+        "id": "patrol",
+        "title": "quest.patrol",
+        "kind": "main",
+        "start": "briefing",
+        "stages": [
+          {
+            "id": "briefing",
+            "title": "stage.briefing",
+            "objectives": [
+              {
+                "id": "brief",
+                "text": "objective.brief",
+                "event": "briefed",
+                "target": "keeper"
+              }
+            ],
+            "next": [
+              {
+                "to": "exit"
+              }
+            ]
+          },
+          {
+            "id": "exit",
+            "title": "stage.exit",
+            "objectives": [
+              {
+                "id": "arrive",
+                "text": "objective.exit",
+                "event": "exit-reached"
+              }
+            ],
+            "next": [
+              {
+                "to": null,
+                "when": [
+                  {
+                    "op": "eq",
+                    "var": "follow",
+                    "value": true
+                  }
+                ]
+              },
+              {
+                "to": "return"
+              }
+            ]
+          },
+          {
+            "id": "return",
+            "title": "stage.return",
+            "objectives": [
+              {
+                "id": "report",
+                "text": "objective.return",
+                "event": "briefed",
+                "target": "keeper"
+              }
+            ],
+            "next": [
+              {
+                "to": null
+              }
+            ]
+          }
+        ],
+        "rewards": [
+          {
+            "op": "add",
+            "var": "marks",
+            "value": 10
+          },
+          {
+            "op": "add",
+            "var": "reputation",
+            "value": 3
+          }
+        ],
+        "codex": "codex.exit"
+      },
+      {
+        "id": "watch",
+        "title": "quest.watch",
+        "kind": "side",
+        "start": "escort",
+        "when": [
+          {
+            "op": "gte",
+            "var": "trust",
+            "value": 2
+          }
+        ],
+        "stages": [
+          {
+            "id": "escort",
+            "title": "stage.escort",
+            "objectives": [
+              {
+                "id": "watch-exit",
+                "text": "objective.watch",
+                "event": "exit-reached"
+              }
+            ],
+            "next": [
+              {
+                "to": null
+              }
+            ]
+          }
+        ],
+        "rewards": [
+          {
+            "op": "add",
+            "var": "trust",
+            "value": 1
+          }
+        ],
+        "codex": "codex.watch"
+      },
+      {
+        "id": "archive",
+        "title": "quest.archive",
+        "kind": "optional",
+        "start": "records",
+        "requires": [
+          "patrol"
+        ],
+        "stages": [
+          {
+            "id": "records",
+            "title": "stage.records",
+            "objectives": [],
+            "next": [
+              {
+                "to": null
+              }
+            ]
+          }
+        ],
+        "rewards": [
+          {
+            "op": "add",
+            "var": "marks",
+            "value": 2
+          }
+        ],
+        "codex": "codex.archive"
+      }
+    ],
+    "dialogues": [
+      {
+        "id": "keeper-talk",
+        "start": "brief",
+        "nodes": [
+          {
+            "id": "brief",
+            "text": "dialogue.brief",
+            "speaker": "character.keeper",
+            "subtitle": "subtitle.brief",
+            "voice": "voice.keeper",
+            "choices": [
+              {
+                "id": "follow-lights",
+                "text": "choice.follow",
+                "to": "agreed",
+                "effects": [
+                  {
+                    "op": "set",
+                    "var": "follow",
+                    "value": true
+                  },
+                  {
+                    "op": "add",
+                    "var": "trust",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "id": "decline",
+                "text": "choice.decline",
+                "to": "declined",
+                "effects": [
+                  {
+                    "op": "add",
+                    "var": "trust",
+                    "value": -1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "agreed",
+            "text": "dialogue.agreed",
+            "speaker": "character.keeper",
+            "choices": []
+          },
+          {
+            "id": "declined",
+            "text": "dialogue.declined",
+            "speaker": "character.keeper",
+            "choices": []
+          }
+        ]
+      }
+    ]
+  },
+  "starts": [
+    "patrol"
+  ],
+  "hooks": [
+    {
+      "id": "briefing",
+      "match": {
+        "type": "interact",
+        "actor": "keeper"
+      },
+      "action": {
+        "type": "event",
+        "name": "briefed",
+        "target": "keeper"
+      },
+      "once": false
+    },
+    {
+      "id": "keeper-opens",
+      "match": {
+        "type": "interact",
+        "actor": "keeper"
+      },
+      "action": {
+        "type": "open_dialogue",
+        "dialogue": "keeper-talk"
+      },
+      "once": true
+    },
+    {
+      "id": "exit",
+      "match": {
+        "type": "goal"
+      },
+      "action": {
+        "type": "event",
+        "name": "exit-reached"
+      },
+      "once": true
+    }
+  ],
+  "catalog": {
+    "version": 1,
+    "fallback": "pt-BR",
+    "locales": {
+      "pt-BR": {
+        "quest.patrol": "Ronda do Portão",
+        "quest.watch": "Vigia da Travessia",
+        "quest.archive": "Arquivo da Ronda",
+        "stage.briefing": "Orientação",
+        "stage.exit": "Saída leste",
+        "stage.escort": "Chegada da patrulha",
+        "stage.records": "Registros",
+        "objective.brief": "Converse com a guarda.",
+        "objective.exit": "Siga as luzes até a saída.",
+        "objective.watch": "Chegue ao portão com a vigia ativa.",
+        "codex.exit": "A saída leste aparece no mapa da ronda.",
+        "codex.watch": "A vigia protege a travessia.",
+        "codex.archive": "A guarda arquivou o relato da ronda.",
+        "character.keeper": "Guarda",
+        "dialogue.brief": "O portão leste está aberto. Siga as luzes.",
+        "subtitle.brief": "Siga as luzes.",
+        "choice.follow": "Seguir as luzes",
+        "choice.decline": "Recusar a orientação",
+        "dialogue.agreed": "Boa ronda.",
+        "dialogue.declined": "Volte se precisar de orientação.",
+        "stage.return": "Voltar à guarda",
+        "objective.return": "Retorne à guarda e relate a chegada."
+      },
+      "en": {
+        "quest.patrol": "Gate Patrol",
+        "quest.watch": "Crossing Watch",
+        "quest.archive": "Patrol Archive",
+        "stage.briefing": "Briefing",
+        "stage.exit": "East exit",
+        "stage.escort": "Patrol arrival",
+        "stage.records": "Records",
+        "objective.brief": "Speak with the keeper.",
+        "objective.exit": "Follow the lights to the exit.",
+        "objective.watch": "Reach the gate with the watch active.",
+        "codex.exit": "The east exit is on the patrol map.",
+        "codex.watch": "The watch protects the crossing.",
+        "character.keeper": "Keeper",
+        "dialogue.brief": "The east gate is open. Follow the lights.",
+        "subtitle.brief": "Follow the lights.",
+        "choice.follow": "Follow the lights",
+        "choice.decline": "Decline the guidance",
+        "dialogue.agreed": "Good patrol.",
+        "dialogue.declined": "Come back if you need guidance.",
+        "stage.return": "Return to the keeper",
+        "objective.return": "Return to the keeper and report the arrival."
+      }
+    },
+    "assets": {
+      "en": {
+        "voice.keeper": "keeper-voice.wav"
+      }
+    }
+  },
+  "initial_locale": "pt-BR"
+}

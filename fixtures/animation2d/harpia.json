@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "motion": {
+    "version": 1,
+    "initial": "idle",
+    "states": {
+      "idle": {"clip": "rest"},
+      "move": {"blend": {"parameter": "speed", "points": [{"at": 0, "clip": "flight"}, {"at": 1, "clip": "brake"}]}}
+    },
+    "transitions": [
+      {"from": "idle", "to": "move", "when": {"parameter": "speed", "op": "ge", "value": 0.25}, "ticks": 4}
+    ]
+  },
+  "frames": [
+    {"parameters": {"speed": 0.1}, "origin": [159, 110]},
+    {"parameters": {"speed": 0.5}, "origin": [159, 110]},
+    {"parameters": {"speed": 0.5}, "origin": [159, 110]},
+    {"parameters": {"speed": 0.5}, "origin": [159, 110]},
+    {
+      "parameters": {"speed": 0.5}, "origin": [159, 110],
+      "layers": [{"clip": "flight", "tick": 6, "weight": 0.5, "mask": ["wing", "wingtip"], "additive": true}],
+      "ik": [{"id": "manual-foot", "bones": ["right-hip", "right-knee", "right-toe"], "target": [164, 126], "bend": 1}]
+    },
+    {"parameters": {"speed": 0.8}, "origin": [161, 110]}
+  ],
+  "retarget": null,
+  "preview": [1, 4],
+  "onion": true
+}

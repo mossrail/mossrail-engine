@@ -1,0 +1,237 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 31,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-world-navigation"
+      ],
+      "exit": 0,
+      "log_sha256": "0c5a52cdc5a778264b5b33ea66ba069ae12439b25c67d1b0e6ac29a1937c1b4e"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/navigation.py",
+        "build/engine",
+        "--godot"
+      ],
+      "exit": 0,
+      "log_sha256": "2b43254b114b3bc76ee66728128dac7feb264f2284a230cfd4ef9607654f63ab"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_navigation_world.py",
+        "--manifest",
+        "fixtures/nav-world/world.json",
+        "--plan",
+        "fixtures/nav-world/route-plan.json"
+      ],
+      "exit": 0,
+      "log_sha256": "43b169c5acc0b7e243e71abfcf7bcc4d90a4d71e167069897853271b0afd8fe7"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "A*, navmesh, grids, graphs, links/off-mesh, 2D/3D e múltiplos níveis",
+      "verification": "A* nativo na grade 2D, e malha 3D autorada com portais XYZ e ligação de um sentido entre Y=0 e Y=3. A rota real custa 10000.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Dinâmica incremental, obstáculos, avoidance, multidões e mundos abertos",
+      "verification": "Tiles verificados só quando ativados; máscara de obstáculo bloqueia/reabre sem reconstruir grafo, resolução discreta da multidão previne ocupação ou troca de nós.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Flow fields, smoothing, custos, voo, água, veículos e alcance",
+      "verification": "Fluxo reverso tem custo compatível, suavização retira portais colineares sem apagar travessias. Modos e permissões dessas superfícies são verificados separadamente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Validação e debug",
+      "verification": "Oráculo independente compara 1080 pares da malha/fluxo; 250 casos de grade compatíveis com Godot local; relatório de trajetórias, custo, expansões, impasses, hashes e ativação traz evidência.",
+      "result": "pass"
+    }
+  ],
+  "route": {
+    "cost": 10000,
+    "edges": [
+      {
+        "cost": 1000,
+        "dst": "ground.hub",
+        "id": "portal:ground.entry:ground.hub",
+        "kind": "portal",
+        "modes": [
+          "walk"
+        ],
+        "point": [
+          1.0,
+          0.0,
+          0.5
+        ],
+        "src": "ground.entry"
+      },
+      {
+        "cost": 1000,
+        "dst": "ground.exit",
+        "id": "portal:ground.hub:ground.exit",
+        "kind": "portal",
+        "modes": [
+          "walk"
+        ],
+        "point": [
+          2.0,
+          0.0,
+          0.5
+        ],
+        "src": "ground.hub"
+      },
+      {
+        "cost": 7000,
+        "dst": "tower.landing",
+        "id": "stairs",
+        "kind": "off_mesh",
+        "modes": [
+          "walk"
+        ],
+        "point": null,
+        "src": "ground.exit"
+      },
+      {
+        "cost": 1000,
+        "dst": "tower.roof",
+        "id": "portal:tower.landing:tower.roof",
+        "kind": "portal",
+        "modes": [
+          "walk"
+        ],
+        "point": [
+          4.0,
+          3.0,
+          0.5
+        ],
+        "src": "tower.landing"
+      }
+    ],
+    "expanded": 5,
+    "generation": 0,
+    "nodes": [
+      "ground.entry",
+      "ground.hub",
+      "ground.exit",
+      "tower.landing",
+      "tower.roof"
+    ],
+    "reachable": true,
+    "reason": null,
+    "smoothed_waypoints": [
+      {
+        "kind": "start",
+        "point": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "stairs",
+        "kind": "off_mesh_start",
+        "point": [
+          2.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "stairs",
+        "kind": "off_mesh_end",
+        "point": [
+          3.5,
+          3.0,
+          0.5
+        ]
+      },
+      {
+        "kind": "goal",
+        "point": [
+          4.5,
+          3.0,
+          0.5
+        ]
+      }
+    ],
+    "waypoints": [
+      {
+        "kind": "start",
+        "point": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "portal:ground.entry:ground.hub",
+        "kind": "portal",
+        "point": [
+          1.0,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "portal:ground.hub:ground.exit",
+        "kind": "portal",
+        "point": [
+          2.0,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "stairs",
+        "kind": "off_mesh_start",
+        "point": [
+          2.5,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "stairs",
+        "kind": "off_mesh_end",
+        "point": [
+          3.5,
+          3.0,
+          0.5
+        ]
+      },
+      {
+        "edge": "portal:tower.landing:tower.roof",
+        "kind": "portal",
+        "point": [
+          4.0,
+          3.0,
+          0.5
+        ]
+      },
+      {
+        "kind": "goal",
+        "point": [
+          4.5,
+          3.0,
+          0.5
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "Bounded offline authored convex navigation and explicit tile activation; no automatic live-world streaming or physics/controller deployment.",
+    "Modes constrain graph traversal and are not aircraft/hydrodynamics/vehicle simulation.",
+    "Discrete node/edge reservations are not continuous model avoidance; only shared 2D grid query behavior was compared with Godot."
+  ]
+}

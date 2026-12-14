@@ -1,0 +1,507 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 55,
+  "status": "complete",
+  "engine_sha256": "5806ee85f32d8d3880586f966471047e51bdd13726832b4553113778fb917aec",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-runtime-profiler"
+      ],
+      "exit": 0,
+      "log_sha256": "5580755e8f320c3f52329a5c31fe4792b1914bd5e6d2f204caeaa0eeadbdb231"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/legacy.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "10c2d99e3c2151bb937fe899c20674409e44186162d9720c741b283b1b7a0768"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "profiler",
+        "capture",
+        "--project",
+        "ronda",
+        "--input",
+        "ronda/input.json",
+        "--frames",
+        "200",
+        "--gpu"
+      ],
+      "exit": 0,
+      "log_sha256": "70a8b559a94a8397d0246ca00fbffe91e1a2e9e24d57a492dd5aa2ef40a42871"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "profiler",
+        "capture",
+        "--project",
+        "ronda",
+        "--input",
+        "ronda/input.json",
+        "--frames",
+        "24",
+        "--mode",
+        "offscreen",
+        "--gpu"
+      ],
+      "exit": 0,
+      "log_sha256": "e659de28cebcb9241e8327d8d748c58469d94695aea6d81c7108f9036cd257ce"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "CPU, memória, frame timing, FPS interno, pacing e tempos de subsistemas",
+      "verification": "Captura opt-in mede fases nativas reais com relógio monotônico, relatórios de frame e pacing, CPU de processo via wait4, pico de RSS e amostras de RSS/threads via /proc. Informa sem confundir throughput com FPS de tela.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Render, áudio, física/input, carregamento, scripts e trabalho fora do tick",
+      "verification": "Headless e offscreen confirmam presença/ausência efetiva dos spans. Render software traz sobreposição por pares de sprites observada. Os contadores de hardware ou jobs que não existem no backend são explicitamente indisponíveis.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Timer backend gráfico e escopo de medição verificável",
+      "verification": "7 consultas GL_TIME_ELAPSED por rodada Mesa software, separadas do tempo de submit, com verificação de todos os 2048 valores. Não presume VRAM ou temporização de placa física.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Threads, flame graph, timeline, comparação, orçamento e alertas",
+      "verification": "Chrome Trace exporta escopos e IDs; folded calcula tempo exclusivo. Comparação exige carga idêntica e rejeita modo/número de ticks distintos. Testes de orçamento absoluto e relativo verificam código 3 e recibo; habilitar profiler preserva bytes de ECS/telemetria.",
+      "result": "pass"
+    }
+  ],
+  "headless": {
+    "workload": {
+      "project": {
+        "id": "ronda-prof",
+        "entry": "project.json",
+        "lock_sha256": "99caac60efdd3edbd6648d73489d94b45f04cedfc7a521fe13897ed442fc62b8"
+      },
+      "input_sha256": "da16afc90d579330ec0e09bf4c851f794f2f1df074a2370d6c187146576a4601",
+      "frames": 200,
+      "mode": "headless",
+      "offscreen_capture": null,
+      "os": "Linux",
+      "arch": "x86_64",
+      "cpu_count": 9
+    },
+    "process": {
+      "wall_ns": 16477043,
+      "cpu_user_ns": 2453000,
+      "cpu_system_ns": 9443000,
+      "max_rss_bytes": 27713536,
+      "observed_rss_max_bytes": 5640192,
+      "observed_threads_max": 1,
+      "samples": 3,
+      "sample_period_ms": 5,
+      "hardware_counters": null,
+      "allocation_counters": null,
+      "network_counters": null
+    },
+    "gpu": {
+      "backend": {
+        "kind": "egl-opengl",
+        "egl_version": "1.5",
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+        "shading_language_version": "4.50"
+      },
+      "clock": "GL_TIME_ELAPSED",
+      "counter_bits": 64,
+      "elapsed_ns": [
+        1970492,
+        761560,
+        2185160,
+        1006973,
+        1377092,
+        988015,
+        1601465
+      ],
+      "host_submit_and_wait_ns": [
+        2920641,
+        1288045,
+        2474164,
+        1434807,
+        2063911,
+        1356862,
+        1958835
+      ],
+      "dispatches_per_sample": 8,
+      "words_per_dispatch": 2048,
+      "workload_verified": true,
+      "hardware_gpu_ns": null,
+      "vram_bytes": null,
+      "draw_triangles": null
+    },
+    "software_raster": null,
+    "unavailable": {
+      "display_fps": null,
+      "hardware_gpu_ns": null,
+      "vram_bytes": null,
+      "input_to_display_ns": null,
+      "network_latency_ns": null,
+      "gc_ns": null,
+      "draw_calls": null,
+      "triangles": null,
+      "overdraw": null
+    },
+    "phases": {
+      "ecs_snapshot": {
+        "count": 1,
+        "p50_ns": 106007,
+        "p95_ns": 106007,
+        "max_ns": 106007,
+        "inclusive_ns": 106007,
+        "self_ns": 106007
+      },
+      "effects_camera": {
+        "count": 200,
+        "p50_ns": 40,
+        "p95_ns": 80,
+        "max_ns": 230,
+        "inclusive_ns": 8717,
+        "self_ns": 8717
+      },
+      "events": {
+        "count": 200,
+        "p50_ns": 2113,
+        "p95_ns": 3085,
+        "max_ns": 22704,
+        "inclusive_ns": 473807,
+        "self_ns": 473807
+      },
+      "frame": {
+        "count": 200,
+        "p50_ns": 4427,
+        "p95_ns": 8522,
+        "max_ns": 110594,
+        "inclusive_ns": 1191589,
+        "self_ns": 157847
+      },
+      "interactions": {
+        "count": 200,
+        "p50_ns": 30,
+        "p95_ns": 40,
+        "max_ns": 2083,
+        "inclusive_ns": 10048,
+        "self_ns": 10048
+      },
+      "load_input": {
+        "count": 1,
+        "p50_ns": 18818,
+        "p95_ns": 18818,
+        "max_ns": 18818,
+        "inclusive_ns": 18818,
+        "self_ns": 18818
+      },
+      "load_project": {
+        "count": 1,
+        "p50_ns": 526581,
+        "p95_ns": 526581,
+        "max_ns": 526581,
+        "inclusive_ns": 526581,
+        "self_ns": 526581
+      },
+      "physics_input": {
+        "count": 200,
+        "p50_ns": 110,
+        "p95_ns": 260,
+        "max_ns": 17356,
+        "inclusive_ns": 40509,
+        "self_ns": 40509
+      },
+      "scene_init": {
+        "count": 1,
+        "p50_ns": 2837167,
+        "p95_ns": 2837167,
+        "max_ns": 2837167,
+        "inclusive_ns": 2837167,
+        "self_ns": 2837167
+      },
+      "step": {
+        "count": 200,
+        "p50_ns": 330,
+        "p95_ns": 721,
+        "max_ns": 44957,
+        "inclusive_ns": 142058,
+        "self_ns": 82784
+      },
+      "telemetry": {
+        "count": 200,
+        "p50_ns": 1161,
+        "p95_ns": 2053,
+        "max_ns": 25278,
+        "inclusive_ns": 311870,
+        "self_ns": 311870
+      }
+    },
+    "frames": {
+      "count": 200,
+      "p50_ns": 4427,
+      "p95_ns": 8522,
+      "max_ns": 110594,
+      "wall_ns": 1198898,
+      "rate_milli": 166819862,
+      "pacing": {
+        "count": 199,
+        "p50_ns": 4456,
+        "p95_ns": 8552,
+        "max_ns": 49213
+      }
+    }
+  },
+  "offscreen": {
+    "workload": {
+      "project": {
+        "id": "ronda-prof",
+        "entry": "project.json",
+        "lock_sha256": "99caac60efdd3edbd6648d73489d94b45f04cedfc7a521fe13897ed442fc62b8"
+      },
+      "input_sha256": "58e27876aa83bb00211dbcdfca2af1d6c78623fb49b02d82131a23d9ae931f56",
+      "frames": 24,
+      "mode": "offscreen",
+      "offscreen_capture": 24,
+      "os": "Linux",
+      "arch": "x86_64",
+      "cpu_count": 9
+    },
+    "process": {
+      "wall_ns": 262569808,
+      "cpu_user_ns": 190333000,
+      "cpu_system_ns": 45521000,
+      "max_rss_bytes": 27721728,
+      "observed_rss_max_bytes": 5910528,
+      "observed_threads_max": 1,
+      "samples": 27,
+      "sample_period_ms": 5,
+      "hardware_counters": null,
+      "allocation_counters": null,
+      "network_counters": null
+    },
+    "gpu": {
+      "backend": {
+        "kind": "egl-opengl",
+        "egl_version": "1.5",
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+        "shading_language_version": "4.50"
+      },
+      "clock": "GL_TIME_ELAPSED",
+      "counter_bits": 64,
+      "elapsed_ns": [
+        471559,
+        424750,
+        555569,
+        498909,
+        556746,
+        619528,
+        385532
+      ],
+      "host_submit_and_wait_ns": [
+        725806,
+        566720,
+        719787,
+        666409,
+        739557,
+        796752,
+        544398
+      ],
+      "dispatches_per_sample": 8,
+      "words_per_dispatch": 2048,
+      "workload_verified": true,
+      "hardware_gpu_ns": null,
+      "vram_bytes": null,
+      "draw_triangles": null
+    },
+    "software_raster": {
+      "sprite_pair_overlap_pixels": 0,
+      "frames_with_sprite_overlap": 0
+    },
+    "unavailable": {
+      "display_fps": null,
+      "hardware_gpu_ns": null,
+      "vram_bytes": null,
+      "input_to_display_ns": null,
+      "network_latency_ns": null,
+      "gc_ns": null,
+      "draw_calls": null,
+      "triangles": null,
+      "overdraw": null
+    },
+    "phases": {
+      "audio_events": {
+        "count": 24,
+        "p50_ns": 351,
+        "p95_ns": 1032,
+        "max_ns": 80930,
+        "inclusive_ns": 89742,
+        "self_ns": 89742
+      },
+      "audio_mix": {
+        "count": 24,
+        "p50_ns": 62332,
+        "p95_ns": 189811,
+        "max_ns": 341696,
+        "inclusive_ns": 2357906,
+        "self_ns": 2357906
+      },
+      "ecs_snapshot": {
+        "count": 1,
+        "p50_ns": 1361199,
+        "p95_ns": 1361199,
+        "max_ns": 1361199,
+        "inclusive_ns": 1361199,
+        "self_ns": 1361199
+      },
+      "effects_camera": {
+        "count": 24,
+        "p50_ns": 441,
+        "p95_ns": 571,
+        "max_ns": 601,
+        "inclusive_ns": 9066,
+        "self_ns": 9066
+      },
+      "encode_visual": {
+        "count": 24,
+        "p50_ns": 1411883,
+        "p95_ns": 13927110,
+        "max_ns": 74938083,
+        "inclusive_ns": 139488277,
+        "self_ns": 139488277
+      },
+      "events": {
+        "count": 24,
+        "p50_ns": 19950,
+        "p95_ns": 197503,
+        "max_ns": 6432909,
+        "inclusive_ns": 7158027,
+        "self_ns": 7158027
+      },
+      "finish_media": {
+        "count": 1,
+        "p50_ns": 392062,
+        "p95_ns": 392062,
+        "max_ns": 392062,
+        "inclusive_ns": 392062,
+        "self_ns": 392062
+      },
+      "frame": {
+        "count": 24,
+        "p50_ns": 2825459,
+        "p95_ns": 33389189,
+        "max_ns": 86699954,
+        "inclusive_ns": 216636229,
+        "self_ns": 491912
+      },
+      "interactions": {
+        "count": 24,
+        "p50_ns": 270,
+        "p95_ns": 1092,
+        "max_ns": 3255,
+        "inclusive_ns": 10824,
+        "self_ns": 10824
+      },
+      "load_input": {
+        "count": 1,
+        "p50_ns": 17445,
+        "p95_ns": 17445,
+        "max_ns": 17445,
+        "inclusive_ns": 17445,
+        "self_ns": 17445
+      },
+      "load_project": {
+        "count": 1,
+        "p50_ns": 1119430,
+        "p95_ns": 1119430,
+        "max_ns": 1119430,
+        "inclusive_ns": 1119430,
+        "self_ns": 1119430
+      },
+      "physics_input": {
+        "count": 24,
+        "p50_ns": 1983,
+        "p95_ns": 84866,
+        "max_ns": 1892406,
+        "inclusive_ns": 2090791,
+        "self_ns": 2090791
+      },
+      "raster_animated_actors": {
+        "count": 24,
+        "p50_ns": 98897,
+        "p95_ns": 387114,
+        "max_ns": 21376687,
+        "inclusive_ns": 24028930,
+        "self_ns": 24028930
+      },
+      "raster_background": {
+        "count": 24,
+        "p50_ns": 902808,
+        "p95_ns": 4308218,
+        "max_ns": 5153352,
+        "inclusive_ns": 32296920,
+        "self_ns": 32296920
+      },
+      "render": {
+        "count": 24,
+        "p50_ns": 1064188,
+        "p95_ns": 4397091,
+        "max_ns": 29532622,
+        "inclusive_ns": 59723160,
+        "self_ns": 3397310
+      },
+      "scene_init": {
+        "count": 1,
+        "p50_ns": 12757136,
+        "p95_ns": 12757136,
+        "max_ns": 12757136,
+        "inclusive_ns": 12757136,
+        "self_ns": 12757136
+      },
+      "step": {
+        "count": 24,
+        "p50_ns": 3996,
+        "p95_ns": 159687,
+        "max_ns": 1895420,
+        "inclusive_ns": 2221741,
+        "self_ns": 21318
+      },
+      "telemetry": {
+        "count": 24,
+        "p50_ns": 10255,
+        "p95_ns": 117885,
+        "max_ns": 3488973,
+        "inclusive_ns": 3834007,
+        "self_ns": 3834007
+      }
+    },
+    "frames": {
+      "count": 24,
+      "p50_ns": 2825459,
+      "p95_ns": 33389189,
+      "max_ns": 86699954,
+      "wall_ns": 216639297,
+      "rate_milli": 110783,
+      "pacing": {
+        "count": 23,
+        "p50_ns": 2825620,
+        "p95_ns": 33389370,
+        "max_ns": 86700164
+      }
+    }
+  },
+  "limits": [
+    "Local instrumented 2D runtime plus a separate software OpenGL probe. No hardware GPU, VRAM, triangle or full-frame overdraw claim.",
+    "Native process main-thread spans and sampled process thread count; no sampled stack/GC/alloc or display/network/input device latency."
+  ]
+}

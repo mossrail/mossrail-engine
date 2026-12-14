@@ -1,0 +1,88 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 14,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "native_engine_sha256": "43a9e3a85ee30183097b0e89506be4a18bd45320f32101fba46311707a8f2834",
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_render2d_*.py"
+      ],
+      "exit": 0,
+      "log_sha256": "421fc4250d95aa9faf216f222687cfb75229443b9a7d4cff867293d7e063ed0b"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_render2d.py"
+      ],
+      "exit": 0,
+      "log_sha256": "2c85fd847d05319f3f07d2f51b31d2eb9aa436038eadfc68dca22056eec5f5d8"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Sprites, atlas, batching, sheets, slicing, pixel perfect/snapping",
+      "verification": "Recorte RGBA do entregador existente idêntico à referência; shader GLES desenhou 29 instâncias em uma chamada; CPU e GLES idênticos em cada byte, com escala inteira, recorte pelo viewport e três materiais.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tilemaps animados, ortogonais, isométricos, hexagonais, autotiling e regras de terreno",
+      "verification": "Três layouts; coordenadas e vizinhos verificadas, animação usa o tick e muda a imagem da oficina sem reamostragem.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Parallax, camadas, profundidade/Y, máscaras, clipping e blends",
+      "verification": "Provas por pixel e oráculo independente de alfa reto para normal/add/multiply/screen, profundidade/elevação/ponto de contato, cobertura da máscara e recorte.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Luzes, sombras, normal maps, materiais e shaders",
+      "verification": "Oclusor e normal oposta reduzem ao ambiente; iluminação preserva alfa. GLES executa tint, monocromático e invertido; equivalência com CPU.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Partículas, trails, linhas, decals, render textures, câmeras e pós",
+      "verification": "Tempo de vida por tick, trilha e polígono verificados; decal usa sprite real. Encadeamento conserva RGBA nativo da Clareira; zoom nearest, paleta e grade de cor testados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Geometria vetorial, alta resolução, pixel art e 2.5D",
+      "verification": "Raster de polígono, teste Full HD nativo sem alterar o recorte de pixel art e prova de altura independente da ordenação pelo plano de chão.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "gles_backend": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "gpu_draw_calls": 1,
+    "gpu_instances": 29,
+    "cpu_gles_rgba_sha256": "735f839cfd720b6d877885df111a9101d3e9cb1aec79ec5c4cc6e275f569f86c",
+    "workshop_size": [
+      224,
+      128
+    ],
+    "changed_pixels_tick1_to_4": 848,
+    "workshop_rgba_sha256": "2b3651dfb9643eb6ca3330a9587cd491ef13feb8b9563d07a2f82566a4c605d3",
+    "native_unchanged_pixels": 129600,
+    "native_rgba_sha256": "09ec30035010f58c4ec29e53b838694835bf0b486f28f0602dd54ea9a1d55d44",
+    "fullhd_size": [
+      1920,
+      1080
+    ],
+    "fullhd_rgba_sha256": "d9fb10ed7ae6f04877fd43c6f3449540090e1ceef67ebb7de8e152d349962885"
+  },
+  "limits": [
+    "Headless CLI graph. The native runtime hands off a PNG; this does not replace the native C++ game loop.",
+    "Mesa software GLES was tested, not hardware GPU, Web or Android. Cutout batching is restricted; general compositing runs on CPU.",
+    "Screen-space normals and shadows; vector geometry is simple polygons and lines, not SVG. Byte-space rendering and retained textures within stated bounds.",
+    "No new art, network, production or publication."
+  ]
+}

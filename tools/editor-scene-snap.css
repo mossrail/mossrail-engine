@@ -1,0 +1,8 @@
+#mossrail-snap-tools{display:flex;flex-wrap:wrap;align-items:center;column-gap:6px;row-gap:3px;max-width:100%}
+#mossrail-snap-tools label{display:flex;gap:4px;align-items:center;font-size:.76rem;color:var(--muted)}
+#mossrail-snap-tools label[hidden],#mossrail-snap-hint[hidden]{display:none}
+#mossrail-snap-mode,#mossrail-snap-step{min-height:28px;font:inherit}
+#mossrail-snap-step{width:4.6em;padding-inline:5px}
+#mossrail-snap-hint{position:absolute;z-index:1;pointer-events:none;top:100%;right:3px;max-width:240px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;background:#261f40;border:1px solid #78b4a7;border-radius:3px;padding:2px 6px;color:#f7f0df;font-size:.7rem}
+#mossrail-snap-tools{position:relative}
+@media(max-width:820px){#mossrail-snap-mode,#mossrail-snap-step{min-height:36px}#mossrail-snap-hint{max-width:180px}}

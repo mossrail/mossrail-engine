@@ -1,0 +1,54 @@
+{
+  "schema": "mossrail.level-blockout/v1",
+  "title": "Pátios de navegação · dois módulos e uma passagem dirigida",
+  "grid": {
+    "width": 17,
+    "height": 9,
+    "tile_px": 16,
+    "modules": [
+      {
+        "id": "courtyard-room",
+        "rows": [
+          "########",
+          "#......#",
+          "#.##...#",
+          "#......#",
+          "#..##..#",
+          "#......#",
+          "#.#....#",
+          "#......#",
+          "########"
+        ]
+      }
+    ],
+    "placements": [
+      {"module": "courtyard-room", "x": 0, "y": 0},
+      {"module": "courtyard-room", "x": 9, "y": 0}
+    ]
+  },
+  "features": {
+    "spawn": [1, 3],
+    "goals": [{"id": "exit", "at": [15, 3]}],
+    "volumes": [
+      {"id": "arrival-safe", "kind": "safe", "rect": [1, 3, 2, 1]},
+      {"id": "walkthrough-trigger", "kind": "trigger", "rect": [3, 3, 1, 1]},
+      {"id": "return-pad", "kind": "checkpoint", "rect": [4, 3, 1, 1]},
+      {"id": "east-alcove", "kind": "secret", "rect": [11, 3, 1, 1]},
+      {"id": "east-encounter", "kind": "encounter", "rect": [12, 3, 2, 1]}
+    ],
+    "portals": [{"id": "east-rune", "from": [6, 3], "to": [10, 3]}],
+    "actors": [
+      {"id": "supply", "kind": "resource", "at": [5, 3]},
+      {"id": "lookout", "kind": "enemy", "at": [12, 3]}
+    ]
+  },
+  "clearance": 1,
+  "sight": [
+    {"id": "same-courtyard", "from": [1, 3], "to": [6, 3], "visible": true},
+    {"id": "across-wall", "from": [1, 3], "to": [15, 3], "visible": false}
+  ],
+  "actions": [
+    "right", "right", "right", "right", "respawn", "right", "right",
+    "portal:east-rune", "right", "right", "right", "right", "right"
+  ]
+}

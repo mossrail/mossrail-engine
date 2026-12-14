@@ -1,0 +1,14 @@
+{
+  "section": 155,
+  "clean_off_grid": 0,
+  "valid_fixture_edges": 7592,
+  "phase_shift_px": 1,
+  "phase_violation_pixels": 760,
+  "size_change": [
+    4,
+    5
+  ],
+  "size_violation_pixels": 806,
+  "detected_regions": 14,
+  "scope": "strong RGBA edges; phase windows are diagnostics"
+}

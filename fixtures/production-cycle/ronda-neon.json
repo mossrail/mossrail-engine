@@ -1,0 +1,18 @@
+{
+  "schema": "mossrail.production-cycle/v1",
+  "title": "Ronda Neon: do aviso à saída",
+  "brief": "Dar ao jogador uma rota curta, jogável e verificável do encontro com a guarda até a saída leste.",
+  "architecture": "Preservar o projeto 2D nativo, seus recursos locais e o input gravado. Alterar apenas o destino e a fala da guarda na cópia de produção.",
+  "design": "A guarda confirma a abertura do portão; o trajeto existente deve chegar ao novo destino leste sem alterar as regras de movimento.",
+  "source": "demos/portable/ronda-neon",
+  "before_goal": [24, 216],
+  "after_goal": [245, 90],
+  "dialogue": {
+    "actor": "keeper",
+    "text": "THE EAST EXIT IS CLEAR. FOLLOW THE NEON LIGHTS TO THE GATE."
+  },
+  "frames": 200,
+  "visual_frame": 60,
+  "expected_before_goal": false,
+  "expected_after_goal": true
+}

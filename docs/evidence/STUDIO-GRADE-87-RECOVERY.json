@@ -1,0 +1,582 @@
+{
+  "schema": "mossrail.studio-secondary/v1",
+  "fps": 60,
+  "ticks": 34,
+  "profiles": {
+    "high": {
+      "frames": [
+        {
+          "tick": 0,
+          "max_penetration": 0.0,
+          "max_constraint_error": 7.964213740146997e-05,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 1,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00046929350987531815,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 2,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0004670071524636443,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 3,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00025191597780921393,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 4,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00026486364942363005,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 5,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00021154936436054705,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 6,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00025055508993110376,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 7,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00026724121116980526,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 8,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00026890945303681413,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 9,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0009087108240347641,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 10,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0012584069601896952,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 11,
+          "max_penetration": 2.7755575615628914e-17,
+          "max_constraint_error": 0.0014955003107360587,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 12,
+          "max_penetration": 2.7755575615628914e-17,
+          "max_constraint_error": 0.0018347737848069534,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 13,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0020662010056733127,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 14,
+          "max_penetration": 2.7755575615628914e-17,
+          "max_constraint_error": 0.0021757009256850313,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 15,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0021499459562622225,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 16,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.001678813088479808,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 17,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0012016276551596872,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 18,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0008987113553402537,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 19,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.001360660831237176,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 20,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0013509720320860619,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 21,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0012884769233056925,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 22,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0017489851427117398,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 23,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0020310914179073325,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 24,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0018094795666712682,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 25,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0020003073229987733,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 26,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00197454748612258,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 27,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0011491467108974973,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 28,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0006534340169956632,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 29,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00047977297260837215,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 30,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00041846875242346204,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 31,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00029160769366717854,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 32,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0001878518045107802,
+          "finite": true,
+          "operations": 10620
+        },
+        {
+          "tick": 33,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00022852854646021603,
+          "finite": true,
+          "operations": 10620
+        }
+      ],
+      "max_penetration_m": 2.7755575615628914e-17,
+      "max_constraint_error_m": 0.0021757009256850313,
+      "ops_per_character": 361080,
+      "host_elapsed_ms_per_character": 307.47,
+      "max_per_tick_travel_m": 0.051589106443049156,
+      "pins_exact": true
+    },
+    "low": {
+      "frames": [
+        {
+          "tick": 0,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00026650733553179595,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 1,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0016675016884911686,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 2,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00095665519334176,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 3,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0008715258011064431,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 4,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00044703648447388944,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 5,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0007542524074055645,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 6,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0008190132254138338,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 7,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0006949820742300494,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 8,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0005363937598946433,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 9,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.004039898560868449,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 10,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0024605644064516485,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 11,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.002927375256962461,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 12,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.003722458440622245,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 13,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0037912545665996222,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 14,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0038092508498324684,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 15,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0037457318248785287,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 16,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0028775903319133156,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 17,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0024185399391284945,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 18,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.004487829767211904,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 19,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.004017259370892923,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 20,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.005612649336646847,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 21,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.005914890783386972,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 22,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.004535183908091989,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 23,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0023989637346661374,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 24,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.00277910695140704,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 25,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0036440489160691203,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 26,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0037118269817095206,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 27,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.003660699625696484,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 28,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0016601979864163674,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 29,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.001531169032076507,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 30,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0014447944513745203,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 31,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0012477512934251922,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 32,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.001080176352632245,
+          "finite": true,
+          "operations": 1093
+        },
+        {
+          "tick": 33,
+          "max_penetration": 0.0,
+          "max_constraint_error": 0.0008704965190556857,
+          "finite": true,
+          "operations": 1093
+        }
+      ],
+      "max_penetration_m": 0.0,
+      "max_constraint_error_m": 0.005914890783386972,
+      "ops_per_character": 37162,
+      "host_elapsed_ms_per_character": 26.092,
+      "max_per_tick_travel_m": 0.051568183391110675,
+      "pins_exact": true
+    },
+    "mobile": {
+      "mode": "rigid-bind-follow",
+      "ops_per_character": 0,
+      "pins_exact": true,
+      "collision_claim": false
+    }
+  },
+  "chains": {
+    "hair": {
+      "max_length_error": 2.828929198353536e-05,
+      "saturation_frames": 0,
+      "max_penetration": 0.0,
+      "mode": "dynamic"
+    },
+    "accessory": {
+      "max_length_error": 1.1814894364803319e-06,
+      "saturation_frames": 0,
+      "max_penetration": 0.0,
+      "mode": "dynamic"
+    }
+  },
+  "bakes": {
+    "high": {
+      "sha256": "cb086963f6aea935adf7790408502a85a977f4d0b5f0ef935a72fc6ceab2512b",
+      "frame_count": 34,
+      "points_per_frame": 48,
+      "max_component_error_m": 0.000499961836583851,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "low": {
+      "sha256": "5d531448fd66e0264e38fc63d34d3ba4d6c2235c2b7293467e194860f01ba4eb",
+      "frame_count": 34,
+      "points_per_frame": 20,
+      "max_component_error_m": 0.0004999999999999866,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "mobile": {
+      "sha256": "e1efaea03a2c39f53aa180086348bb78570d635fd266250d2894bf65cd70e8dd",
+      "frame_count": 34,
+      "points_per_frame": 20,
+      "max_component_error_m": 0.0004999999999999866,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "hair": {
+      "sha256": "7136659a2ef10ba59a8290d14fdbebbe6d51a3652ebd55849e59c3cc88f15b71",
+      "frame_count": 34,
+      "points_per_frame": 4,
+      "max_component_error_m": 0.0004996354773576517,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "hair-mobile": {
+      "sha256": "0209e97ca0c64cde59d9e19f87001467d88b1e2799d21b76c9d9bb696bf8b0ba",
+      "frame_count": 34,
+      "points_per_frame": 4,
+      "max_component_error_m": 0.0004969164312980112,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "accessory": {
+      "sha256": "723101f84e41ddd974249c4d12616b0b3bf1e2ae84c0e7678b0788462d5777a5",
+      "frame_count": 34,
+      "points_per_frame": 3,
+      "max_component_error_m": 0.0004963153809371366,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    },
+    "accessory-mobile": {
+      "sha256": "85238d50d200537c56292c2e3f0c4869ebf59cebc9ec981651d9d3a69aa41d3e",
+      "frame_count": 34,
+      "points_per_frame": 3,
+      "max_component_error_m": 0.0004889123435121712,
+      "encoding": "MSB1 Q-mm i32 little-endian"
+    }
+  },
+  "pose_sha256": "b87fc3ff51776059e202d79886a2fff4bd4d337ea0aa246d12e0c54313509f37",
+  "comparison_notes": "Cloth uses torso/head spheres, not garment self-collision; mobile is rigid socket-follow, not device QA.",
+  "captures_verified": [
+    "frame-08-high.png",
+    "frame-17-high.png",
+    "frame-17-mobile.png"
+  ],
+  "scope": "Fixed-step point constraints, sphere clipping checks; not self-collision, swept cape or device benchmarking."
+}

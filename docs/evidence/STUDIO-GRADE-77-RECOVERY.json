@@ -1,0 +1,428 @@
+{
+  "schema": "mossrail.sg77-evidence/v1",
+  "validated": {
+    "valid": true,
+    "style_version": 1,
+    "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+    "profiles": [
+      "guardiao",
+      "rua-noturna",
+      "viajante"
+    ]
+  },
+  "reviewed_game_export": {
+    "schema": "mossrail.art-bible-review/v1",
+    "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+    "style_version": 1,
+    "profile": "viajante",
+    "candidate": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+      "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+      "width": 14,
+      "height": 30,
+      "visible_pixels": 232,
+      "fill_ppm": 552380,
+      "contrast": 125,
+      "palette_ppm": 913793,
+      "edge_ppm": 373134
+    },
+    "findings": {},
+    "references": {
+      "positive": [
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+            "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+            "width": 1672,
+            "height": 941,
+            "visible_pixels": 1573352,
+            "fill_ppm": 1000000,
+            "contrast": 123,
+            "palette_ppm": 143233,
+            "edge_ppm": 10355
+          },
+          "comparison_delta": {
+            "width": -1658,
+            "height": -911,
+            "fill_ppm": -447620,
+            "contrast": 2,
+            "palette_ppm": 770560,
+            "edge_ppm": 362779
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Folha original ImageGen, referência de formas e cor; não é a dimensão de entrega do sprite."
+        },
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+            "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+            "width": 14,
+            "height": 30,
+            "visible_pixels": 232,
+            "fill_ppm": 552380,
+            "contrast": 125,
+            "palette_ppm": 913793,
+            "edge_ppm": 373134
+          },
+          "comparison_delta": {
+            "width": 0,
+            "height": 0,
+            "fill_ppm": 0,
+            "contrast": 0,
+            "palette_ppm": 0,
+            "edge_ppm": 0
+          },
+          "native_rgba_diff_ppm": 0,
+          "note": "Baseline de leitura do personagem no jogo."
+        }
+      ],
+      "negative": [
+        {
+          "metrics": {
+            "path": "fixtures/workshop/courier-front.png",
+            "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+            "width": 36,
+            "height": 36,
+            "visible_pixels": 469,
+            "fill_ppm": 361882,
+            "contrast": 130,
+            "palette_ppm": 518123,
+            "edge_ppm": 170675
+          },
+          "comparison_delta": {
+            "width": -22,
+            "height": -6,
+            "fill_ppm": 190498,
+            "contrast": -5,
+            "palette_ppm": 395670,
+            "edge_ppm": 202459
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Contraexemplo desta função: fixture de outro contexto de proporção e folha 36×36; não é um defeito desse asset."
+        }
+      ]
+    },
+    "signoff": {
+      "candidate_sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+      "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+      "profile": "viajante",
+      "reviewer": "Dot — revisão visual Mossrail",
+      "observations": {
+        "forms": {
+          "pass": true,
+          "note": "A bolsa diagonal marca a esquerda do desenho; pernas em passos alternados preservam a direção da folha."
+        },
+        "proportions": {
+          "pass": true,
+          "note": "Cabeça e ombros são proporcionais ao tronco da referência; a pose não adota a cabeça caricatural do negativo."
+        },
+        "density": {
+          "pass": true,
+          "note": "A redução preserva o cachecol e a bolsa, sem transportar o excesso de costuras da folha."
+        },
+        "materials": {
+          "pass": true,
+          "note": "O couro fica quente e escuro, marcado pela alça; o cachecol claro continua leitura separada."
+        },
+        "lighting": {
+          "pass": true,
+          "note": "Os poucos pontos claros acompanham o volume do rosto e o alto da alça, sem fundo ou brilho solto."
+        },
+        "contrast": {
+          "pass": true,
+          "note": "Rosto e cachecol destacam-se da roupa escura e favorecem a leitura sobre a rua azul-escura."
+        },
+        "silhouette": {
+          "pass": false,
+          "note": "Na escala nativa a mão e a ponta da bolsa misturam-se ao corpo na lateral."
+        },
+        "scale": {
+          "pass": true,
+          "note": "Os 30 px de altura compatibilizam viajante e guardião, sem alterar escala do jogo."
+        },
+        "composition": {
+          "pass": true,
+          "note": "Acento claro concentrado na metade superior; fundo transparente e botas inteiras."
+        }
+      },
+      "exceptions": {
+        "visual:silhouette": "Aceitar só neste idle: a alça diagonal separa o volume pelo interior e compensa o contorno na lateral. Nas poses de ação a mão precisa aparecer separada."
+      }
+    },
+    "status": "approved_with_exceptions"
+  },
+  "negative_control": {
+    "schema": "mossrail.art-bible-review/v1",
+    "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+    "style_version": 1,
+    "profile": "viajante",
+    "candidate": {
+      "path": "fixtures/workshop/courier-front.png",
+      "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+      "width": 36,
+      "height": 36,
+      "visible_pixels": 469,
+      "fill_ppm": 361882,
+      "contrast": 130,
+      "palette_ppm": 518123,
+      "edge_ppm": 170675
+    },
+    "findings": {
+      "max_height": {
+        "observed": 36,
+        "limit": 30
+      },
+      "max_width": {
+        "observed": 36,
+        "limit": 14
+      },
+      "min_fill_ppm": {
+        "observed": 361882,
+        "limit": 480000
+      },
+      "min_palette_ppm": {
+        "observed": 518123,
+        "limit": 900000
+      }
+    },
+    "references": {
+      "positive": [
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+            "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+            "width": 1672,
+            "height": 941,
+            "visible_pixels": 1573352,
+            "fill_ppm": 1000000,
+            "contrast": 123,
+            "palette_ppm": 143233,
+            "edge_ppm": 10355
+          },
+          "comparison_delta": {
+            "width": -1636,
+            "height": -905,
+            "fill_ppm": -638118,
+            "contrast": 7,
+            "palette_ppm": 374890,
+            "edge_ppm": 160320
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Folha original ImageGen, referência de formas e cor; não é a dimensão de entrega do sprite."
+        },
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+            "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+            "width": 14,
+            "height": 30,
+            "visible_pixels": 232,
+            "fill_ppm": 552380,
+            "contrast": 125,
+            "palette_ppm": 913793,
+            "edge_ppm": 373134
+          },
+          "comparison_delta": {
+            "width": 22,
+            "height": 6,
+            "fill_ppm": -190498,
+            "contrast": 5,
+            "palette_ppm": -395670,
+            "edge_ppm": -202459
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Baseline de leitura do personagem no jogo."
+        }
+      ],
+      "negative": [
+        {
+          "metrics": {
+            "path": "fixtures/workshop/courier-front.png",
+            "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+            "width": 36,
+            "height": 36,
+            "visible_pixels": 469,
+            "fill_ppm": 361882,
+            "contrast": 130,
+            "palette_ppm": 518123,
+            "edge_ppm": 170675
+          },
+          "comparison_delta": {
+            "width": 0,
+            "height": 0,
+            "fill_ppm": 0,
+            "contrast": 0,
+            "palette_ppm": 0,
+            "edge_ppm": 0
+          },
+          "native_rgba_diff_ppm": 0,
+          "note": "Contraexemplo desta função: fixture de outro contexto de proporção e folha 36×36; não é um defeito desse asset."
+        }
+      ]
+    },
+    "signoff": null,
+    "status": "outside_limits"
+  },
+  "fresh_concept": {
+    "schema": "mossrail.art-bible-review/v1",
+    "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+    "style_version": 1,
+    "profile": "viajante",
+    "candidate": {
+      "path": "fixtures/studio-grade/art-bible-viajante-concept-imagegen.png",
+      "sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af",
+      "width": 1199,
+      "height": 1312,
+      "visible_pixels": 401725,
+      "fill_ppm": 255373,
+      "contrast": 119,
+      "palette_ppm": 358797,
+      "edge_ppm": 8281
+    },
+    "findings": {
+      "max_height": {
+        "observed": 1312,
+        "limit": 30
+      },
+      "max_width": {
+        "observed": 1199,
+        "limit": 14
+      },
+      "min_fill_ppm": {
+        "observed": 255373,
+        "limit": 480000
+      },
+      "min_palette_ppm": {
+        "observed": 358797,
+        "limit": 900000
+      }
+    },
+    "references": {
+      "positive": [
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+            "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+            "width": 1672,
+            "height": 941,
+            "visible_pixels": 1573352,
+            "fill_ppm": 1000000,
+            "contrast": 123,
+            "palette_ppm": 143233,
+            "edge_ppm": 10355
+          },
+          "comparison_delta": {
+            "width": -473,
+            "height": 371,
+            "fill_ppm": -744627,
+            "contrast": -4,
+            "palette_ppm": 215564,
+            "edge_ppm": -2074
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Folha original ImageGen, referência de formas e cor; não é a dimensão de entrega do sprite."
+        },
+        {
+          "metrics": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+            "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+            "width": 14,
+            "height": 30,
+            "visible_pixels": 232,
+            "fill_ppm": 552380,
+            "contrast": 125,
+            "palette_ppm": 913793,
+            "edge_ppm": 373134
+          },
+          "comparison_delta": {
+            "width": 1185,
+            "height": 1282,
+            "fill_ppm": -297007,
+            "contrast": -6,
+            "palette_ppm": -554996,
+            "edge_ppm": -364853
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Baseline de leitura do personagem no jogo."
+        }
+      ],
+      "negative": [
+        {
+          "metrics": {
+            "path": "fixtures/workshop/courier-front.png",
+            "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+            "width": 36,
+            "height": 36,
+            "visible_pixels": 469,
+            "fill_ppm": 361882,
+            "contrast": 130,
+            "palette_ppm": 518123,
+            "edge_ppm": 170675
+          },
+          "comparison_delta": {
+            "width": 1163,
+            "height": 1276,
+            "fill_ppm": -106509,
+            "contrast": -11,
+            "palette_ppm": -159326,
+            "edge_ppm": -162394
+          },
+          "native_rgba_diff_ppm": null,
+          "note": "Contraexemplo desta função: fixture de outro contexto de proporção e folha 36×36; não é um defeito desse asset."
+        }
+      ]
+    },
+    "signoff": {
+      "candidate_sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af",
+      "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+      "profile": "viajante",
+      "reviewer": "Dot — revisão visual Mossrail",
+      "observations": {
+        "forms": {
+          "pass": false,
+          "note": "O capuz redondo e a pose frontal perdem o corte diagonal dos ombros da referência; a alça e a bolsa são os elementos que valem reaproveitar."
+        },
+        "proportions": {
+          "pass": false,
+          "note": "O capuz ocupa quase metade da altura aparente e encurta as pernas, mais próximo do exemplar caricatural negativo."
+        },
+        "density": {
+          "pass": true,
+          "note": "A expressão, a bolsa e as mãos são legíveis sem costuras ou brilhos dispersos."
+        },
+        "materials": {
+          "pass": false,
+          "note": "Casaco e botas compartilham o mesmo bloco de cinza; falta separar o couro da bolsa e as zonas de tecido."
+        },
+        "lighting": {
+          "pass": false,
+          "note": "A faixa ciano comprida parece um contorno luminoso sobre a silhueta, não reflexos intermitentes de uma rua molhada."
+        },
+        "contrast": {
+          "pass": false,
+          "note": "Faixa ciano e cachecol coral chamam mais atenção que o rosto e disputam dois focos bem diferentes."
+        },
+        "silhouette": {
+          "pass": true,
+          "note": "Mão, bolsa e botas estão separadas com recortes grandes e legíveis."
+        },
+        "scale": {
+          "pass": false,
+          "note": "O desenho é uma imagem conceitual grande, não um raster nativo de 14 por 30 pixels pronto para o jogo."
+        },
+        "composition": {
+          "pass": false,
+          "note": "A pose está simétrica demais para comunicar o passo inclinado; há margem vertical aproveitável e nenhuma sobra de fundo opaco."
+        }
+      },
+      "exceptions": {}
+    },
+    "status": "rejected"
+  },
+  "v2_parent": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+  "stale_signoff": {
+    "code": "MR_ART_BIBLE_INVALID",
+    "severity": "error",
+    "message": "Visual review is not tied to this candidate, art-bible version and profile."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "frames": 200,
+  "states_exact": 200,
+  "rgba_exact": 200,
+  "pcm_blocks_exact": 200,
+  "pcm_samples": 160000,
+  "offline_browser": true,
+  "keyboard": true,
+  "touch_portrait_landscape": true,
+  "goal": true,
+  "events": ["dialogue_end", "goal", "interact", "step"],
+  "index_sha256": "4e153b1cc57b66e3c1071c6f5085107d4743e9a006817bf4fdcf8521ea380af0"
+}

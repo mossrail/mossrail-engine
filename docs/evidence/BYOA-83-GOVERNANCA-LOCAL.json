@@ -1,0 +1,91 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 13,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_governance.py"
+      ],
+      "exit": 0,
+      "log_sha256": "941204728e442ef8ebe755ee045aaf5c01c839474b27ce729c247a89b0cb015f"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*governance*.py"
+      ],
+      "exit": 0,
+      "log_sha256": "6cb915eed40a3429bf977f12ffdbe2eaf354ce603eaf29c8439cefb640963e10"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_managed_native.py",
+        "<native-engine>"
+      ],
+      "exit": 0,
+      "log_sha256": "456239d982c5ad7888edb235e1044bab0c8f1c9324aa8d0ad58ff44be0bcd9d3"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_managed_approvals.py"
+      ],
+      "exit": 0,
+      "log_sha256": "249da7198aa9e02cae58573b99b1e198956cbef470676f91620dc10f2d72a695"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_collab_rollback_cli.py"
+      ],
+      "exit": 0,
+      "log_sha256": "eb3bdc5eb405fc9638b3f21fecb0e58961484e349b16c1316bec001ab6c7718b"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Permissões por projeto/ferramenta/diretório/operação e segurança de imports",
+      "verification": "Política real em 7 casos; nativo pinado RPC/MCP sem fallback; importador opaco sem execução, conteúdo privado ou links externos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "CPU, memória, armazenamento e execução",
+      "verification": "RLIMITs confirmados pelo kernel para sonda fixa; espaço de endereçamento e RSS são distintos. Staging temporário de 92 bytes permitido por inventário pinado, caso acima da cota não escreve nada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Aprovação, auditoria, transações, snapshots e rollback",
+      "verification": "Cinco provas da aprovação gerenciada e sete de rollback Git local; revisão de restauração detecta revisão obsoleta e mantém fonte, operação autorizada separadamente restaura bytes exatos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Concorrência, atribuição e Git local",
+      "verification": "Duas rodadas, um commit por rodada e revisor sem escrita, revisão obsoleta retorna conflito. Assinatura, ator local, árvore e resultado CAS de promoção Git confirmados por via independente.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "policy_cases": 7,
+    "quarantine_files": 2,
+    "staged_bytes": 92,
+    "isolated_native_samples": 9,
+    "concurrent_sessions_per_round": 2,
+    "concurrent_rounds": 2,
+    "journal_commits_per_round": 1
+  },
+  "limits": [
+    "Dados importados ficam inertes; não é scanner de código nem autenticação humana.",
+    "Cotas Linux são locais por processo/arquivo, e a cota aditiva é de staging controlado, não filesystem global.",
+    "Nenhuma mudança em produção; Git apenas temporário e sem acesso externo."
+  ]
+}

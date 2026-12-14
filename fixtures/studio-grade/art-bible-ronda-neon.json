@@ -1,0 +1,171 @@
+{
+  "id": "ronda-neon",
+  "version": 1,
+  "parent": null,
+  "profiles": {
+    "rua-noturna": {
+      "palette": [
+        "#171E2B",
+        "#222A39",
+        "#313D48",
+        "#46354D",
+        "#497A83",
+        "#BA704F",
+        "#F6BF82"
+      ],
+      "forms": "Massas baixas e horizontais definem o caminho; fachadas ficam nas margens.",
+      "proportions": "A rua ocupa o quadro; deixe a faixa de passagem mais larga que cada suporte lateral.",
+      "density": "Textura fina em pequenos grupos; não espalhe contornos claros por toda a faixa caminhável.",
+      "materials": "Distinguir piso úmido, metal e alvenaria pelo padrão de reflexos, não apenas por matiz.",
+      "lighting": "Base fria escura; referências quentes aparecem como luz local contida.",
+      "contrast": "Piso quieto no p90–p10, sem apagar o contraste com os atores.",
+      "silhouette": "Vãos e bordas longas devem ler como faixa contínua; não simular figuras no caminho.",
+      "scale": "Fundo nativo 384×240 px, sem perdas adicionais para a revisão.",
+      "composition": "Conduzir o olhar da esquerda até o ponto de saída a leste; manter a faixa de caminhada desobstruída.",
+      "limits": {
+        "min_width": 384,
+        "max_width": 384,
+        "min_height": 240,
+        "max_height": 240,
+        "min_fill_ppm": 1000000,
+        "max_fill_ppm": 1000000,
+        "min_contrast": 8,
+        "max_contrast": 30,
+        "min_palette_ppm": 900000,
+        "max_edge_ppm": 55000
+      },
+      "references": {
+        "positive": [
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/original/rua-imagegen.png",
+            "sha256": "ed08c3e7e475daa2ea56d08c8507fbb6807baa8882beb6fbd2cd07c495bd5b56",
+            "note": "Original ImageGen para leitura de profundidade e disposição da rua."
+          },
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+            "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+            "note": "Baseline de fundo na resolução de jogo."
+          }
+        ],
+        "negative": [
+          {
+            "path": "fixtures/workshop/paper.png",
+            "sha256": "d59be52fa17ea841686a6d8fbbe971d5d440dfbfce2bac230f81c887ad890be1",
+            "note": "Contraexemplo intencional de material claro de interface, não de fundo noturno."
+          }
+        ]
+      }
+    },
+    "viajante": {
+      "palette": [
+        "#DCA06A",
+        "#8D5846",
+        "#763A30",
+        "#50312D",
+        "#691F33",
+        "#461D26",
+        "#2D161F",
+        "#1D0E17"
+      ],
+      "forms": "Cabeça e tronco em massas compactas; pés separados só onde ajudam a leitura.",
+      "proportions": "Silhueta estreita, sem alargar a cabeça até ocupar a largura inteira.",
+      "density": "Preservar grupos grandes no tronco; concentrar brilhos onde distinguem rosto e roupa.",
+      "materials": "Tecido em rampas de vinho e terra; pele em tom quente separado.",
+      "lighting": "Luz âmbar no topo; sombras fechadas e quentes na base.",
+      "contrast": "O contorno deve destacar a viajante do fundo escuro sem halo.",
+      "silhouette": "Os pés e a cabeça precisam continuar identificáveis na grade nativa.",
+      "scale": "Sprite de 14×30 px nesta versão; manter o pé de apoio no mesmo plano dos demais atores.",
+      "composition": "A viajante deve ser reconhecível à esquerda antes de chegar ao guardião.",
+      "limits": {
+        "min_width": 14,
+        "max_width": 14,
+        "min_height": 30,
+        "max_height": 30,
+        "min_fill_ppm": 480000,
+        "max_fill_ppm": 630000,
+        "min_contrast": 95,
+        "max_contrast": 155,
+        "min_palette_ppm": 900000,
+        "max_edge_ppm": 440000
+      },
+      "references": {
+        "positive": [
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+            "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+            "note": "Folha original ImageGen, referência de formas e cor; não é a dimensão de entrega do sprite."
+          },
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+            "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+            "note": "Baseline de leitura do personagem no jogo."
+          }
+        ],
+        "negative": [
+          {
+            "path": "fixtures/workshop/courier-front.png",
+            "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+            "note": "Contraexemplo desta função: fixture de outro contexto de proporção e folha 36×36; não é um defeito desse asset."
+          }
+        ]
+      }
+    },
+    "guardiao": {
+      "palette": [
+        "#AFA27D",
+        "#B5AEA8",
+        "#DFCFC5",
+        "#5C6860",
+        "#4A4D50",
+        "#3C474B",
+        "#42393E",
+        "#323641",
+        "#292F3E",
+        "#1F1F2C",
+        "#13111A"
+      ],
+      "forms": "Figura ereta com massa de roupa mais larga que a da viajante.",
+      "proportions": "Altura de 30 px, com ombros mais largos que os da viajante sem parecer gigante.",
+      "density": "Detalhes pequenos no rosto e roupa, sem estampas de um pixel por toda a massa.",
+      "materials": "Roupa em cinza esverdeado; tom de pele mais claro e seco.",
+      "lighting": "Topo em cinza quente; preservar sombras de roupa frias.",
+      "contrast": "Separar o rosto do fundo sem disputar o foco reservado à viajante.",
+      "silhouette": "Manter o recorte dos ombros e a postura ereta nas zonas mais escuras.",
+      "scale": "Sprite de 15×30 px nesta versão; pés alinhados ao corredor caminhável.",
+      "composition": "Colocar o NPC perto da entrada do percurso para a pista vir antes da saída.",
+      "limits": {
+        "min_width": 15,
+        "max_width": 15,
+        "min_height": 30,
+        "max_height": 30,
+        "min_fill_ppm": 570000,
+        "max_fill_ppm": 750000,
+        "min_contrast": 70,
+        "max_contrast": 120,
+        "min_palette_ppm": 900000,
+        "max_edge_ppm": 420000
+      },
+      "references": {
+        "positive": [
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+            "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+            "note": "Folha original ImageGen, referência de formas e cor; não é a dimensão de entrega do sprite."
+          },
+          {
+            "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+            "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962",
+            "note": "Baseline de enquadramento e recorte no jogo."
+          }
+        ],
+        "negative": [
+          {
+            "path": "fixtures/workshop/courier-front.png",
+            "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+            "note": "Contraexemplo desta função: fixture de outro contexto de proporção e folha 36×36; não é um defeito desse asset."
+          }
+        ]
+      }
+    }
+  }
+}

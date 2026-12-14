@@ -1,0 +1,73 @@
+{
+  "cels": {},
+  "dependencies": [
+    {
+      "path": "9d93716f8744d6865182a81c167e0220048778430f225a1d34149c142ce6092f.png",
+      "sha256": "9d93716f8744d6865182a81c167e0220048778430f225a1d34149c142ce6092f"
+    }
+  ],
+  "frames": [
+    {
+      "cels": {
+        "source": "source:0"
+      },
+      "duration": 1,
+      "id": "idle",
+      "pivot": [
+        0,
+        0
+      ],
+      "source_rect": [
+        0,
+        0,
+        9,
+        9
+      ]
+    }
+  ],
+  "id": "lume-charm",
+  "kind": "sprite",
+  "layers": [
+    {
+      "id": "source",
+      "representation": "rgba"
+    },
+    {
+      "id": "accessory"
+    }
+  ],
+  "palette": [
+    "#ffe8a3",
+    "#95dabc"
+  ],
+  "provenance": {
+    "author": "Original Pixel Engine fixture",
+    "decoded_color": {
+      "alpha": "straight",
+      "policy": "sRGB assumed for display",
+      "preview_space": "sRGB",
+      "source_chunks": []
+    },
+    "license": "MIT",
+    "logical_scale": 1,
+    "source_name": "charm-source.png"
+  },
+  "rgba_cels": {
+    "source:0": [
+      "000000000000000000000000f39f5b32f49f5b57f59f5b32000000000000000000000000",
+      "0000000000000000f2a36032f3a36057f4a3607cf5a36057f6a360320000000000000000",
+      "00000000f1a76532f2a76557f3a7657cf4a765fff5a7657cf6a76557f7a7653200000000",
+      "f0ab6a32f1ab6a57f2ab6a7cf3ab6afffff4b9fff5ab6afff6ab6a7cf7ab6a57f8ab6a32",
+      "f0af6f57f1af6f7cf2af6ffff3af6ffff4af6ffff5af6ffff6af6ffff7af6f7cf8af6f57",
+      "f0b37432f1b37457f2b3747cf3b374fff4b374fff5b374fff6b3747cf7b37457f8b37432",
+      "00000000f1b77932f2b77957f3b7797cf4b779fff5b7797cf6b77957f7b7793200000000",
+      "0000000000000000f2bb7e32f3bb7e57f4bb7e7cf5bb7e57f6bb7e320000000000000000",
+      "000000000000000000000000f3bf8332f4bf8357f5bf8332000000000000000000000000"
+    ]
+  },
+  "size": [
+    9,
+    9
+  ],
+  "version": 2
+}

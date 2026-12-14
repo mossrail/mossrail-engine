@@ -1,0 +1,738 @@
+{
+  "schema": "mossrail.sg78-evidence/v1",
+  "selection": {
+    "schema": "mossrail.concept-review/v1",
+    "selection": {
+      "id": "sheet-a",
+      "reviewer": "Dot — revisão de concept art",
+      "reason": "Cachecol creme, satchel e casaco se mantêm legíveis nas três vistas; as nove figuras permanecem separadas e o perfil apoia o pé na altura das demais vistas. Na opção B, o chão e partículas aderem aos figurinos de chuva e inverno; A deixa a silhueta mais isolada para recorte."
+    },
+    "candidates": {
+      "sheet-a": {
+        "job": {
+          "schema": "mossrail.concept-job/v1",
+          "job": {
+            "id": "ronda-neon-concept-sheet",
+            "provider": "imagegen",
+            "operation": "generate",
+            "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+            "reference": null,
+            "deliverable": "sheet-3x3"
+          },
+          "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+          "adapter": {
+            "invocation": "external-tool-handoff",
+            "mode": "generate",
+            "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+            "reference": null,
+            "expected": [
+              "front",
+              "profile",
+              "back",
+              "neutral",
+              "happy",
+              "worried",
+              "rain",
+              "winter",
+              "environment"
+            ]
+          }
+        },
+        "response": {
+          "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+          "id": "sheet-a",
+          "artifact": {
+            "path": "fixtures/studio-grade/concept/sheet-a-imagegen.png",
+            "sha256": "993a621b0c4cef49f0105058583cefd488f106fd7110afe09d5e94dbdc430707"
+          },
+          "receipt": "ImageGen, execução independente A; prompt integral no trabalho."
+        },
+        "image": {
+          "schema": "mossrail.studio-concept-sheet-report/v1",
+          "source_size": [
+            1254,
+            1254
+          ],
+          "source_sha256": "993a621b0c4cef49f0105058583cefd488f106fd7110afe09d5e94dbdc430707",
+          "cell_size": [
+            418,
+            418
+          ],
+          "border_px": 0,
+          "outer_trim_ltrb": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "resampled": false,
+          "panels": {
+            "front": {
+              "row": 0,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                0,
+                418,
+                418
+              ],
+              "sha256": "2c28b7de73351c6a77526209c8532a55438194e0486f99460c86618406b44d3b",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                145,
+                23,
+                282,
+                386
+              ],
+              "visible_pixels": 32680,
+              "visible_fill_ppm": 187037
+            },
+            "profile": {
+              "row": 0,
+              "column": 1,
+              "roi_xyxy": [
+                418,
+                0,
+                836,
+                418
+              ],
+              "sha256": "9c9d5be207ae5f4b3b0fc25e56f3b505fc316bf174fd41b4528f14eb280f2f89",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                152,
+                23,
+                251,
+                385
+              ],
+              "visible_pixels": 24888,
+              "visible_fill_ppm": 142441
+            },
+            "back": {
+              "row": 0,
+              "column": 2,
+              "roi_xyxy": [
+                836,
+                0,
+                1254,
+                418
+              ],
+              "sha256": "b776b509f663b19d108ff6da9ee8664628a28a33f79c295cd11cf315ef5cab73",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                137,
+                23,
+                274,
+                386
+              ],
+              "visible_pixels": 32911,
+              "visible_fill_ppm": 188359
+            },
+            "neutral": {
+              "row": 1,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                418,
+                418,
+                836
+              ],
+              "sha256": "5cada6d23822b88c2741c2aba815fd97b633ff4a3b0da205de3dbdaa3b0aeccd",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                83,
+                50,
+                341,
+                418
+              ],
+              "visible_pixels": 52765,
+              "visible_fill_ppm": 301990
+            },
+            "happy": {
+              "row": 1,
+              "column": 1,
+              "roi_xyxy": [
+                418,
+                418,
+                836,
+                836
+              ],
+              "sha256": "b6af660ddff57fb87550b15a5a7e6e90bae86e6cddf9be31ec0b430d4caeacb6",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                82,
+                50,
+                343,
+                418
+              ],
+              "visible_pixels": 53133,
+              "visible_fill_ppm": 304096
+            },
+            "worried": {
+              "row": 1,
+              "column": 2,
+              "roi_xyxy": [
+                836,
+                418,
+                1254,
+                836
+              ],
+              "sha256": "9c48b23b0a86c8386e5947d07df09100fc2fcaa0b6de157fefb6420272b41cf7",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                83,
+                50,
+                343,
+                329
+              ],
+              "visible_pixels": 52232,
+              "visible_fill_ppm": 298940
+            },
+            "rain": {
+              "row": 2,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                836,
+                418,
+                1254
+              ],
+              "sha256": "37b9fa1ea5c5b9589b7639585ae69fa4f4a08510a6c3d34a1cd253d1b22e21dc",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                128,
+                0,
+                297,
+                377
+              ],
+              "visible_pixels": 44974,
+              "visible_fill_ppm": 257400
+            },
+            "winter": {
+              "row": 2,
+              "column": 1,
+              "roi_xyxy": [
+                418,
+                836,
+                836,
+                1254
+              ],
+              "sha256": "23147ce6f59452675b1e178a574488fd941ff5ba983a3d1a0a388106906e88d0",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                129,
+                0,
+                290,
+                376
+              ],
+              "visible_pixels": 40420,
+              "visible_fill_ppm": 231336
+            },
+            "environment": {
+              "row": 2,
+              "column": 2,
+              "roi_xyxy": [
+                836,
+                836,
+                1254,
+                1254
+              ],
+              "sha256": "2dd1b06fbd1fb5a9e7d0987a9d5bcb2fd633b44043d0a707340009b335fcc441",
+              "size": [
+                418,
+                418
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                20,
+                14,
+                393,
+                343
+              ],
+              "visible_pixels": 122542,
+              "visible_fill_ppm": 701346
+            }
+          },
+          "view_triplet": {
+            "roles": [
+              "front",
+              "profile",
+              "back"
+            ],
+            "measurable": true,
+            "mask_modes": [
+              "alpha>=128",
+              "alpha>=128",
+              "alpha>=128"
+            ],
+            "dimensions_equal": true,
+            "semantic_pose_validated": false,
+            "bbox_width_px": [
+              137,
+              99,
+              137
+            ],
+            "bbox_height_px": [
+              363,
+              362,
+              363
+            ],
+            "height_spread_ppm": 2754,
+            "width_spread_ppm": 277372,
+            "baseline_spread_ppm": 2392,
+            "fill_spread_ppm": 45918,
+            "scale_consistent": true,
+            "scale_thresholds_ppm": {
+              "height": 250000,
+              "baseline": 200000
+            }
+          }
+        }
+      },
+      "sheet-b": {
+        "job": {
+          "schema": "mossrail.concept-job/v1",
+          "job": {
+            "id": "ronda-neon-concept-sheet",
+            "provider": "imagegen",
+            "operation": "generate",
+            "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+            "reference": null,
+            "deliverable": "sheet-3x3"
+          },
+          "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+          "adapter": {
+            "invocation": "external-tool-handoff",
+            "mode": "generate",
+            "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+            "reference": null,
+            "expected": [
+              "front",
+              "profile",
+              "back",
+              "neutral",
+              "happy",
+              "worried",
+              "rain",
+              "winter",
+              "environment"
+            ]
+          }
+        },
+        "response": {
+          "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+          "id": "sheet-b",
+          "artifact": {
+            "path": "fixtures/studio-grade/concept/sheet-b-imagegen.png",
+            "sha256": "049c034ba23b8236867e9d8004647e3cc9ae2820cfdaf530c3afcc2aa4e29389"
+          },
+          "receipt": "ImageGen, execução independente B; prompt integral no trabalho."
+        },
+        "image": {
+          "schema": "mossrail.studio-concept-sheet-report/v1",
+          "source_size": [
+            1270,
+            1239
+          ],
+          "source_sha256": "049c034ba23b8236867e9d8004647e3cc9ae2820cfdaf530c3afcc2aa4e29389",
+          "cell_size": [
+            423,
+            413
+          ],
+          "border_px": 0,
+          "outer_trim_ltrb": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "resampled": false,
+          "panels": {
+            "front": {
+              "row": 0,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                0,
+                423,
+                413
+              ],
+              "sha256": "9e20cd0a6e62c3adfababbd6d58a6f090658d53221eb11db6ef9099bef6cd162",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                146,
+                25,
+                299,
+                380
+              ],
+              "visible_pixels": 33491,
+              "visible_fill_ppm": 191706
+            },
+            "profile": {
+              "row": 0,
+              "column": 1,
+              "roi_xyxy": [
+                423,
+                0,
+                846,
+                413
+              ],
+              "sha256": "f3f4254d8c42a57c4a0411895d8d36ddb31ae76498b78a438db10b42481a958d",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                157,
+                25,
+                259,
+                380
+              ],
+              "visible_pixels": 23213,
+              "visible_fill_ppm": 132874
+            },
+            "back": {
+              "row": 0,
+              "column": 2,
+              "roi_xyxy": [
+                846,
+                0,
+                1269,
+                413
+              ],
+              "sha256": "83c101dcc43112f7d6f53f66f8d2606e635a0c2b2d996eadfc53615eafffedd9",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                132,
+                25,
+                278,
+                380
+              ],
+              "visible_pixels": 33115,
+              "visible_fill_ppm": 189554
+            },
+            "neutral": {
+              "row": 1,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                413,
+                423,
+                826
+              ],
+              "sha256": "76d6e544cca48fe59b35e6ce1e30e1bb60b78a3974cf151b04718730b8f3cacd",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                89,
+                63,
+                352,
+                320
+              ],
+              "visible_pixels": 45334,
+              "visible_fill_ppm": 259497
+            },
+            "happy": {
+              "row": 1,
+              "column": 1,
+              "roi_xyxy": [
+                423,
+                413,
+                846,
+                826
+              ],
+              "sha256": "bce2cfae0d52d033f27a235ac37bea5fefb09fc871f4af54b4c72e4b826cb9e5",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                84,
+                63,
+                344,
+                320
+              ],
+              "visible_pixels": 45278,
+              "visible_fill_ppm": 259177
+            },
+            "worried": {
+              "row": 1,
+              "column": 2,
+              "roi_xyxy": [
+                846,
+                413,
+                1269,
+                826
+              ],
+              "sha256": "2cdc72976f737564e7dbf3278ff4664bb1d0550000368eb5c451f520f7509770",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                79,
+                68,
+                340,
+                320
+              ],
+              "visible_pixels": 44773,
+              "visible_fill_ppm": 256286
+            },
+            "rain": {
+              "row": 2,
+              "column": 0,
+              "roi_xyxy": [
+                0,
+                826,
+                423,
+                1239
+              ],
+              "sha256": "71b1abacae0a673f64303e9f8d549a9ec12e71d291e57b706f92514e5ad8e7e5",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                87,
+                5,
+                338,
+                387
+              ],
+              "visible_pixels": 43506,
+              "visible_fill_ppm": 249034
+            },
+            "winter": {
+              "row": 2,
+              "column": 1,
+              "roi_xyxy": [
+                423,
+                826,
+                846,
+                1239
+              ],
+              "sha256": "a8cecf019427c71f20d3631c545bb983c3c20d13e2f0f4506dbc05eeb8cc8057",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                78,
+                7,
+                336,
+                384
+              ],
+              "visible_pixels": 43788,
+              "visible_fill_ppm": 250648
+            },
+            "environment": {
+              "row": 2,
+              "column": 2,
+              "roi_xyxy": [
+                846,
+                826,
+                1269,
+                1239
+              ],
+              "sha256": "2b28c227a6e509144714f7b1847da02fe78128ce55fec62b8dc47f7dcb07b8e0",
+              "size": [
+                423,
+                413
+              ],
+              "mask": "alpha>=128",
+              "backdrop": null,
+              "visible_bbox_xyxy": [
+                20,
+                47,
+                395,
+                346
+              ],
+              "visible_pixels": 111770,
+              "visible_fill_ppm": 639786
+            }
+          },
+          "view_triplet": {
+            "roles": [
+              "front",
+              "profile",
+              "back"
+            ],
+            "measurable": true,
+            "mask_modes": [
+              "alpha>=128",
+              "alpha>=128",
+              "alpha>=128"
+            ],
+            "dimensions_equal": true,
+            "semantic_pose_validated": false,
+            "bbox_width_px": [
+              153,
+              102,
+              146
+            ],
+            "bbox_height_px": [
+              355,
+              355,
+              355
+            ],
+            "height_spread_ppm": 0,
+            "width_spread_ppm": 333333,
+            "baseline_spread_ppm": 0,
+            "fill_spread_ppm": 58832,
+            "scale_consistent": true,
+            "scale_thresholds_ppm": {
+              "height": 250000,
+              "baseline": 200000
+            }
+          }
+        }
+      }
+    }
+  },
+  "region": {
+    "schema": "mossrail.concept-region/v1",
+    "candidate": {
+      "job": {
+        "schema": "mossrail.concept-job/v1",
+        "job": {
+          "id": "ronda-neon-scarf-edit",
+          "provider": "imagegen",
+          "operation": "edit",
+          "prompt": "Edit the supplied original courier concept. Keep the identical centered framing, transparency, character face, blue hood, clothing silhouette, bag and pose. Change ONLY the coral scarf at the neck to muted ochre gold. Preserve the large crisp pixel art steps and every other design element. Output the entire edited image, transparent background.",
+          "reference": {
+            "path": "fixtures/studio-grade/art-bible-viajante-concept-imagegen.png",
+            "sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af"
+          },
+          "deliverable": "transparent-png"
+        },
+        "job_sha256": "e07fca14d752aed01ca21300a3c4dd3e5da2e1a55334725814d89b4f580d3461",
+        "adapter": {
+          "invocation": "external-tool-handoff",
+          "mode": "edit",
+          "prompt": "Edit the supplied original courier concept. Keep the identical centered framing, transparency, character face, blue hood, clothing silhouette, bag and pose. Change ONLY the coral scarf at the neck to muted ochre gold. Preserve the large crisp pixel art steps and every other design element. Output the entire edited image, transparent background.",
+          "reference": {
+            "path": "fixtures/studio-grade/art-bible-viajante-concept-imagegen.png",
+            "sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af"
+          },
+          "expected": [
+            "transparent-png"
+          ]
+        }
+      },
+      "response": {
+        "job_sha256": "e07fca14d752aed01ca21300a3c4dd3e5da2e1a55334725814d89b4f580d3461",
+        "id": "ochre-scarf",
+        "artifact": {
+          "path": "fixtures/studio-grade/concept/scarf-edit-imagegen.png",
+          "sha256": "d52a234a132e39dcbcfbafa573ef2a0d0622d1389d062a7e9d5dd697fcfa985c"
+        },
+        "receipt": "ImageGen: edição sobre PNG original pinado."
+      },
+      "image": {
+        "schema": "mossrail.studio-concept-transparent/v1",
+        "size": [
+          1199,
+          1312
+        ],
+        "png_sha256": "d52a234a132e39dcbcfbafa573ef2a0d0622d1389d062a7e9d5dd697fcfa985c",
+        "rgba_sha256": "cd107b3729f2b70895570438ded07ed087461c0b2423fb170ea2d4a84a17e38c",
+        "transparent_pixels": 1152129,
+        "translucent_pixels": 420254,
+        "opaque_pixels": 705,
+        "original_bytes_preserved": true
+      }
+    },
+    "region": {
+      "schema": "mossrail.studio-concept-regions/v1",
+      "size": [
+        1199,
+        1312
+      ],
+      "input_sha256": {
+        "base": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af",
+        "edit": "d52a234a132e39dcbcfbafa573ef2a0d0622d1389d062a7e9d5dd697fcfa985c",
+        "mask": "1c778bfe9106a8c0d51288403b034833a80ff39d4f7db62e76944a6246fb738e"
+      },
+      "png_sha256": "a37de68d39b2f3f39e8ffbda7ef5ca23bb5ee2489b0be6a3475a882b2772e47f",
+      "rgba_sha256": "1a8a0bc43d33852e216d1bb099ccf52d3d7c4355b27419760f75f66cdf0472bd",
+      "masked_pixels": 18065,
+      "unmasked_pixels": 1555023,
+      "changed_pixels": 18065,
+      "unmasked_changed_pixels": 0,
+      "masked_mismatched_pixels": 0,
+      "unmasked_rgba_preserved": true,
+      "masked_rgba_exact": true
+    }
+  },
+  "panel_rgba_exact": true,
+  "native_sprite_readiness": false,
+  "visual_review": {
+    "poses": "Frente, perfil direito e costas. Cachecol creme, casaco castanho e bolsa diagonal persistem; o perfil estreita a silhueta sem alterar a altura.",
+    "expressions": "Sobrancelhas, olhos e boca distinguem neutralidade, sorriso e preocupação.",
+    "costumes": "Capuz bordô para chuva e gorro/casaco azul para inverno.",
+    "regional_edit": "Variante dourada de outro conceito do mesmo projeto, não o sprite final de jogo."
+  }
+}

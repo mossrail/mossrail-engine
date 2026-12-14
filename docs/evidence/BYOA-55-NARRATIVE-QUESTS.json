@@ -1,0 +1,141 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 28,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "3763a09220754edb979bcb843ffaf15f9b34e63c2827a964c3da48757fd1c946",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-portable-narrative",
+        "PORTABLE_BUILD=../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "ce96c5c7e50081512d0dcb1d90ed6ba23361b2141dbd95aa96352dcd44a15286"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_mossrail_narrative_view.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "fd2656fea17b404265dac47dd8f469ee1687489a2d32c122571e749b9ac37bd6"
+    },
+    {
+      "argv": [
+        "node",
+        "tools/mossrail_narrative_native.cjs",
+        "replay",
+        "fixtures/narrative-portable/ronda.json",
+        "<native-200-frame-trace>",
+        "fixtures/narrative-portable/actions.json"
+      ],
+      "exit": 0,
+      "log_sha256": "c524a262be5e66a2b001e7cf2f9bd25498ceee4a6834cf7142a00e155e68f0f9"
+    },
+    {
+      "argv": [
+        "node",
+        "tools/mossrail_narrative_native.cjs",
+        "replay",
+        "fixtures/narrative-portable/ronda.json",
+        "<native-300-frame-detour>",
+        "fixtures/narrative-portable/actions-decline.json"
+      ],
+      "exit": 0,
+      "log_sha256": "fac815ea0eef7b60f1ed0fc9dbba15f6579d4d16f3317db4d591272289e56cda"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/portable_runtime/package_narrative.py",
+        "../runtime06-web",
+        "--profile",
+        "fixtures/narrative-portable/ronda.json",
+        "--media-root",
+        "<reviewed-fixture>",
+        "--out",
+        "<new-html>"
+      ],
+      "exit": 0,
+      "log_sha256": "b71875a75fe59c4507f373280abff1badc3fcee66cbb2321a9a21b5ed48f923f"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Missões principais, secundárias, opcionais, encadeadas e ramificadas",
+      "verification": "Ronda Neon real completa três tipos; recusar a proposta exige retornar ao Keeper e o segundo encontro é confirmado no tick 280.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Objetivos, pré-requisitos, recompensas, condições e gatilhos",
+      "verification": "A interação real abre missão e diálogo; a saída física só libera a rota autorizada; confiança destrava a missão paralela e conclusão habilita o arquivo opcional.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Árvore de diálogos, escolhas, consequências, flags, relações, reputação, codex e diário",
+      "verification": "O mesmo redutor audita as duas escolhas e efeitos em variáveis, confiança, reputação, recompensas e páginas do codex; controles reais acessam diário e fala.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Legendas, narração, localização e validação de caminhos, referências e acessibilidade",
+      "verification": "Browser offline decodifica WAV local com controle explícito e sem autoplay, troca pt-BR/en, preserva legibilidade e semântica; validação estrutural e replay C++ real conferem ramos testados.",
+      "result": "pass"
+    }
+  ],
+  "follow": [
+    {
+      "id": "patrol",
+      "title": "quest.patrol",
+      "kind": "main",
+      "status": "complete"
+    },
+    {
+      "id": "watch",
+      "title": "quest.watch",
+      "kind": "side",
+      "status": "complete"
+    },
+    {
+      "id": "archive",
+      "title": "quest.archive",
+      "kind": "optional",
+      "status": "complete"
+    }
+  ],
+  "detour": [
+    {
+      "id": "patrol",
+      "title": "quest.patrol",
+      "kind": "main",
+      "status": "complete"
+    },
+    {
+      "id": "watch",
+      "title": "quest.watch",
+      "kind": "side",
+      "status": "locked"
+    },
+    {
+      "id": "archive",
+      "title": "quest.archive",
+      "kind": "optional",
+      "status": "available"
+    }
+  ],
+  "package": {
+    "index_sha256": "80b367a3359687513bc666e4613cfba81953a0fcbb7db01fe830c398905e4636",
+    "media": {
+      "keeper-voice.wav": "960dc3dd15e5881609e756bb60e1d8b1095478f2c8c003d11e681c447de1cf6b"
+    },
+    "media_count": 1,
+    "ok": true,
+    "profile_sha256": "238bfbecdebc6a26c1651ef51f863f1fd61d922fc697d5fc62382c3349bc0148",
+    "wasm_sha256": "929311cff54cccce4481d618089abc8a5d840790f6437ca240a9353dc41db5c8"
+  },
+  "limits": [
+    "One local native scene replay and one portable browser player. No remote autosaving, editor redesign, physical device or external services.",
+    "Structural reachability and reproducible scenario branches, not a universal winning-path theorem."
+  ]
+}

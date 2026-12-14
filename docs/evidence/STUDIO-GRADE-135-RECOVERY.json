@@ -1,0 +1,14 @@
+{
+  "section": 135,
+  "ik_residual": {
+    "ccd": 2.522452053916563e-07,
+    "fabrik": 1.3183284571097247e-08
+  },
+  "limited_reach_residual": 1.4975005207899326,
+  "native_linear_error": 0.0,
+  "twist_radius_linear": 6.123233995736766e-17,
+  "twist_radius_dq": 1.0000000000000002,
+  "lossless_authoring_roundtrip": true,
+  "retarget_and_brush": true,
+  "scope": "rigid CPU, own JSON exchange"
+}

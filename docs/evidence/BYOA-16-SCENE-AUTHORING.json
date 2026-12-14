@@ -1,0 +1,66 @@
+{
+  "schema": "mossrail.editor-scene-authoring-split-proof/v1",
+  "section": 49,
+  "fully_accepted": false,
+  "fixed_target_complete": 5,
+  "fixed_target_total": 65,
+  "html_sha256": "c94d533c2dc99c981b4c2e748b2d81a4d5b8a4d619330f4c03d013626241b7e0",
+  "art_regenerated": false,
+  "physical_device": false,
+  "integrated_workbench_regressions_passed": 6,
+  "aggregate_run": {
+    "passed": false,
+    "blocked_on": "Chromium process in geometry timed out; standalone geometry rerun passed",
+    "resume": "Rerun the full authoring target with the non-GPU cached Chromium wrapper if available."
+  },
+  "checks": [
+    {
+      "check": "embed",
+      "program": "tools/embed_editor_workbench.py --check",
+      "pass_in_split_checks": true,
+      "observed": "main integrated run passed embed, gizmos/pivots, snapping, arrange and selection before reaching geometry"
+    },
+    {
+      "check": "gizmos_and_pivots",
+      "program": "tests/test_editor_scene_gizmos.cjs",
+      "pass_in_split_checks": true,
+      "observed": "integrated run proceeded past pivot export; native graph, undo and shear rejection"
+    },
+    {
+      "check": "snapping",
+      "program": "tests/scene_editor_snap.cjs",
+      "pass_in_split_checks": true,
+      "observed": "integrated offline Chromium and native JSON verification, mouse and emulated touch"
+    },
+    {
+      "check": "alignment_group_prefab",
+      "program": "tests/test_editor_scene_arrange.cjs",
+      "pass_in_split_checks": true,
+      "observed": "integrated Chromium, grouping, subtree copies and materialized prefabs, native scene resolver"
+    },
+    {
+      "check": "selection_and_locking",
+      "program": "tests/editor_scene_selection.cjs",
+      "pass_in_split_checks": true,
+      "observed": "integrated Chromium desktop and emulated touch; pixel differences, branch-lock and export byte identity"
+    },
+    {
+      "check": "geometry",
+      "program": "tests/test_mossrail_editor_scene_geometry.cjs",
+      "pass_in_split_checks": true,
+      "observed": "Scene geometry Chromium: ruler + pointer/coordinates + spline + volume + export/reload/import/undo PASS"
+    },
+    {
+      "check": "terrain2d",
+      "program": "tests/test_mossrail_editor_scene_terrain.cjs --require-integrated",
+      "pass_in_split_checks": true,
+      "observed": "integrated Chromium verified by delegated test, blank map, crop guard, fill, paint, import, undo and reload"
+    },
+    {
+      "check": "colliders_and_effects",
+      "program": "tests/test_editor_scene_effects.cjs",
+      "pass_in_split_checks": true,
+      "observed": "root standalone Chromium passed overlay, deterministic timeline particles, light, Web Audio interaction, native export and reload"
+    }
+  ]
+}

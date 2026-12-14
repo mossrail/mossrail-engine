@@ -1,0 +1,19 @@
+{
+  "section": 174,
+  "real_capture_sources": {
+    "threat": {
+      "sha256": "d4808621dc34cc34c4051d4d7e88bc16c9ae8906fdb66e9e83037785ad57a0ea",
+      "score_margin": 0.1964786463354528
+    },
+    "hud": {
+      "sha256": "0bcee80c7c5bcbf12fb99045651439531d48617b2f71a504e29e158abcad5518",
+      "score_margin": 0.43978893093806687
+    },
+    "objective": {
+      "sha256": "c9147e194593d348df0f08d6ed7dbdbdcb9f7ecd45b3fd5e5087c2da85383941",
+      "score_margin": 0.20968840669115665
+    }
+  },
+  "priority_inversion_control_detected": true,
+  "scope": "measured roles on real captures, not an eye-tracking or human playtest"
+}

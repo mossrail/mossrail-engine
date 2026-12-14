@@ -1,0 +1,32 @@
+{
+  "namespace": "examples",
+  "maturity": "partial",
+  "paths": [
+    "demos/README.md",
+    "demos/portable/README.md",
+    "demos/portable/ronda-neon/input.json",
+    "demos/portable/ronda-neon/project.json",
+    "demos/scene-visual/moon-garden/build_demo.py",
+    "fixtures/native-benchmark-v1.json"
+  ],
+  "entrypoints": [
+    {
+      "path": "demos/README.md",
+      "kind": "document",
+      "usage": "Índice dos pilotos e exemplos de referência."
+    },
+    {
+      "path": "demos/portable/ronda-neon/project.json",
+      "kind": "data",
+      "usage": "Projeto Ronda Neon que executa na engine nativa."
+    },
+    {
+      "path": "demos/scene-visual/moon-garden/build_demo.py",
+      "kind": "command",
+      "usage": "python3 demos/scene-visual/moon-garden/build_demo.py --out /tmp/mossrail-editor.html"
+    }
+  ],
+  "limits": [
+    "Os exemplos demonstram recortes; não certificam todos os templates, plataformas ou gêneros."
+  ]
+}

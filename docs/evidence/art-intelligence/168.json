@@ -1,0 +1,8 @@
+{
+  "section": 168,
+  "existing_imagegen_source_sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+  "pose_specific_reference": true,
+  "translated_valid_pose_iou": 1.0,
+  "changed_accessory_detected_with_identical_silhouette": true,
+  "marker_pixels_in_reference": 8
+}

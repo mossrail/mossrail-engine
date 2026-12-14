@@ -1,0 +1,121 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 29,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "c0c3448b52a6fd63a76e792d7b32ae705087020dc072c10f7756282c08903842",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-camera-director"
+      ],
+      "exit": 0,
+      "log_sha256": "3c5570cf3035febf658a152901158d94f3188acc6e8cc935bab76badf4ae294d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_camera.py",
+        "--engine",
+        "build/engine",
+        "--world",
+        "fixtures/camera-director/terrace.json",
+        "--profile",
+        "fixtures/camera-director/profile.json",
+        "--out",
+        "<new-directory>"
+      ],
+      "exit": 0,
+      "log_sha256": "f22e1b2d3b6c2da653daae611659a0d46af62e0d5e3d8d11117d8d9dbe013c66"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "2D, 3D, ortográfica, perspectiva, primeira/terceira pessoa, isométrica e top-down",
+      "verification": "2D nativo muda pixels com o tempo fixo; Space3D captura os cinco modos com projeções reais e mantém o tick da simulação.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Follow, smoothing, damping, bounds, dead zones, shake, zoom, colisão, tracking e framing",
+      "verification": "Diretor determinístico tem seguimento amortecido, limites e zona morta, âncoras e zoom; obstáculo real recua a câmera sem deslocar o jogador.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Prioridades, blending, câmeras cinematográficas/virtuais e transições",
+      "verification": "Quatro cortes/consultas no corredor selecionam os cues por prioridade; trilho de cinema e mistura de pose são verificados com recibos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Split screen e picture-in-picture",
+      "verification": "Imagem RGB composta bate pixel a pixel com duas vistas nativas independentes de um mesmo tick; bordas, ordem e nearest são testados.",
+      "result": "pass"
+    }
+  ],
+  "captures": [
+    {
+      "composite": "capture-0000.png",
+      "frame": 0,
+      "sha256": "ecd2d80e76615e0f535f220fbee927805ffd927b21e044fdbcc93e3fe743d7f6",
+      "views": {
+        "main": {
+          "file": "capture-0000-main.png",
+          "sha256": "ca8d095c5d6b4177660f3b90956b93612033887a3ea526475a5a7439d3ce95d8"
+        },
+        "mini": {
+          "file": "capture-0000-mini.png",
+          "sha256": "49603f446b44b4ecd2a076dcef5d7989cb06ee74c703bd62666ef64d33d4bfa2"
+        }
+      }
+    },
+    {
+      "composite": "capture-0004.png",
+      "frame": 4,
+      "sha256": "0fbf3f56e600b68a9524582c832ef9e8e2e7d32ee043eb71ee90da797702a34e",
+      "views": {
+        "main": {
+          "file": "capture-0004-main.png",
+          "sha256": "cdec2f5298d27e778717b3d81460cff3b6320ab062847a9c1257f196114eae4d"
+        },
+        "mini": {
+          "file": "capture-0004-mini.png",
+          "sha256": "009663f9a612b5edc398ef47dabafed4b0505a37dff221e9df481a23356f193a"
+        }
+      }
+    },
+    {
+      "composite": "capture-0007.png",
+      "frame": 7,
+      "sha256": "8f057a86a02ca7856ebc03aa57009e145b8a91e8e2f0d5551748a188b7601c82",
+      "views": {
+        "main": {
+          "file": "capture-0007-main.png",
+          "sha256": "d58503c5aba7c971cfc7e0a66da291b1172d9459da6bc2849a2c1166c84a60a2"
+        },
+        "mini": {
+          "file": "capture-0007-mini.png",
+          "sha256": "7987fdf4a9296ce39f41750ec5c998bb90157c8ea60fd8fe668479ea8769307c"
+        }
+      }
+    },
+    {
+      "composite": "capture-0010.png",
+      "frame": 10,
+      "sha256": "980640f8ec823714c1e2f1de68dd14bc6de4cd7410d8410cb7414f36c2783f93",
+      "views": {
+        "main": {
+          "file": "capture-0010-main.png",
+          "sha256": "1e7a02f3f41a775c04b7a56f9ab74fb41255e11a7278f3b57ff9cd2d8b2354b1"
+        },
+        "mini": {
+          "file": "capture-0010-mini.png",
+          "sha256": "21ee2ef46676acb2da076af745744dc8348e9da17595af42e13fa89a12fc2f26"
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Opt-in native headless 3D and existing 2D authored cinema; not automatic gameplay in all runtimes.",
+    "Split/PiP are two views of one scene, not a multiplayer feature; AABB camera occlusion, not concave mesh support."
+  ]
+}

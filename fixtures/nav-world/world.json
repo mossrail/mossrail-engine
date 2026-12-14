@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "tiles": [
+    {
+      "id": "ground",
+      "path": "ground.json",
+      "sha256": "07ccd00f4ee153d75fb2cb4af53831a1d50398c69930e49ad9107a60eb3bae84"
+    },
+    {
+      "id": "tower",
+      "path": "tower.json",
+      "sha256": "24e7d6be860a9120595d129f6566781bf4505347441f9f642039622aacb3bdcf"
+    },
+    {
+      "id": "annex",
+      "path": "annex.json",
+      "sha256": "0f73f7ed925bfe9707ed428aef94ce57303383708f84b32451697050a51c64a4"
+    }
+  ],
+  "links": [
+    {
+      "id": "stairs",
+      "src": "ground.exit",
+      "dst": "tower.landing",
+      "modes": [
+        "walk"
+      ],
+      "cost": 7000,
+      "bidirectional": true
+    }
+  ]
+}

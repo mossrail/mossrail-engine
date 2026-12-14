@@ -1,0 +1,57 @@
+{
+  "schema": "mossrail.semantic-acceptance/v1",
+  "section": 7,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Grafos de entidades, componentes, sistemas e referências com ECS nativo, rig e cenas reais.",
+    "Índices coordenados de símbolos C/C++, funções, classes, eventos, cenas, assets e documentação com posições rastreáveis.",
+    "Busca combinável por nome, tipo, propriedade, relacionamento e finalidade, com projeções estruturadas e paginação por revisão.",
+    "Detecção de referência quebrada, ciclo, incompatibilidade verificável e recurso sem referência no recorte declarado.",
+    "Consulta incremental com projeções reutilizáveis, delta entre execuções e atualização automática durante a observação limitada."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "make",
+        "test-agent-semantic"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "make",
+        "test-agent-context"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "make",
+        "test-agent-docs"
+      ],
+      "exit": 0
+    }
+  ],
+  "test_log_sha256": {
+    "semantic": "46c65c01545491e0f17ed73455f774fbff8ae7b9255ea11449c6fed912e26b7d",
+    "context": "19d7dfc987428b919649e81d80f57f5bd3aa03c775f5d5c4706c9e2d39c62b11",
+    "documentation": "274c1fcb131776fded5606737b64b1de88eac872046516686e5f3103e084d5e8"
+  },
+  "real_checkout": {
+    "sources": 3,
+    "symbols": 40,
+    "relationships": 203,
+    "diagnostics": 0,
+    "scene_query_kinds": [
+      "asset",
+      "node",
+      "sprite"
+    ]
+  },
+  "limitations": [
+    "Análise C/C++ lexical, não resolução completa de tipos, pré-processamento ou comportamento dinâmico.",
+    "Uso/incompatibilidade somente no recorte de declarações e inventário de mídias examinados.",
+    "Reutilização em sessão; o baseline/delta funciona entre processos, mas não persiste tokens ou textos-fonte.",
+    "Arte e HTML do editor inalterados."
+  ]
+}

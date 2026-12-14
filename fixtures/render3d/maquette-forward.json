@@ -1,0 +1,89 @@
+{
+  "schema": "mossrail.render3d.visibility/v1",
+  "maquette": "fixtures/workshop/scene-space-maquette.json",
+  "mesh": 0,
+  "size": [
+    120,
+    90
+  ],
+  "camera": [
+    0.75,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    -1.105263157894737,
+    -1,
+    0,
+    0,
+    -2.105263157894737,
+    0
+  ],
+  "eye": [
+    0,
+    0,
+    0
+  ],
+  "max_distance": 15,
+  "instances": [
+    [
+      -3,
+      0,
+      -6,
+      2
+    ],
+    [
+      2,
+      -1,
+      -8,
+      2
+    ],
+    [
+      17,
+      0,
+      -5,
+      2
+    ],
+    [
+      0,
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      0,
+      -19,
+      2
+    ]
+  ],
+  "material": {
+    "base": [
+      0.65,
+      0.41,
+      0.24
+    ],
+    "emissive": [
+      1.25,
+      0,
+      0
+    ],
+    "light_dir": [
+      -0.35,
+      0.85,
+      0.4
+    ],
+    "radiance": [
+      4,
+      3,
+      2
+    ],
+    "roughness": 0.45,
+    "metalness": 0.2
+  }
+}

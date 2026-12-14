@@ -1,0 +1,81 @@
+{
+  "milestone": "BYOA native workflow 02",
+  "scope": {
+    "official_topics": 75,
+    "partial": 65,
+    "pending": 10,
+    "complete": 0,
+    "advanced_topics": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      36,
+      49,
+      52,
+      53,
+      57
+    ]
+  },
+  "native_acceptance": {
+    "mode": "Linux native",
+    "tested_templates": [
+      "platformer",
+      "topdown-rpg",
+      "roguelike"
+    ],
+    "ecs_final_snapshot_project": "demos/portable/ronda-neon",
+    "ecs_validation": "Two normal runs (with and without snapshot) have byte-identical PNG, GIF, PCM and telemetry; without render only visual warnings are omitted. The 200-tick headless and rendered runs yield an identical final snapshot.",
+    "asset_fixtures": [
+      {
+        "scene": "fixtures/workshop/kiln.scene.json",
+        "nodes": 20,
+        "edges": 19
+      },
+      {
+        "scene": "fixtures/workshop/mill.scene.json",
+        "nodes": 12,
+        "edges": 11
+      }
+    ],
+    "preexisting_missing_asset": "cover.scene.json /base -> fixtures/art-studio/orchard.original.png (not replaced)",
+    "replay": "Four real native captures, divergent input, length, JSON numeric policy and ordered event regressions.",
+    "authoring": "Native scene import, ECS transform edits, review via CLI/JSON-RPC/MCP, revision-checked commit and PNG capture with preserved visual metadata."
+  },
+  "rebuilt_native_web_parity": {
+    "frames": 200,
+    "states_exact": 200,
+    "rgba_exact": 200,
+    "pcm_blocks_exact": 200,
+    "offline_browser": true,
+    "keyboard": true,
+    "touch_portrait_landscape": true,
+    "goal": true,
+    "events": [
+      "dialogue_end",
+      "goal",
+      "interact",
+      "step"
+    ],
+    "index_sha256": "1236bd9fe78b3a5ba69e4c0138f9758aec7295512d32ed3456c11f2dbd2c7ada"
+  },
+  "reproduction": [
+    "make test",
+    "make test-tools",
+    "make test-parity",
+    "tests/portable_runtime.py (with Clang/WASI and Chromium)"
+  ],
+  "not_claimed": [
+    "Live ECS authority or persisted gameplay restore",
+    "Universal roadmap items complete",
+    "Remote CI run",
+    "Physical mobile tests",
+    "Full 3D or Godot parity",
+    "New artwork or UI"
+  ]
+}

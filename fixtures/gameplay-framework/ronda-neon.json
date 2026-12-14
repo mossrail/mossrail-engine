@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "ronda-neon-framework",
+  "controller": {"id": "keyboard", "pawn": "player"},
+  "rules": {
+    "mode": "objective",
+    "timer_ticks": null,
+    "lives": 3,
+    "respawn_delay_ticks": 2,
+    "score_rules": [{"match": {"type": "coin"}, "points": 100, "once": true}],
+    "objectives": [{"id": "exit", "match": {"type": "goal"}, "count": 1, "once": true}],
+    "checkpoints": [{"match": {"type": "interact", "actor": "keeper"}, "once": true}]
+  },
+  "effects": {
+    "attributes": {"max_health": 100, "mana": 20, "armor": 10, "movement": 100},
+    "statuses": [{"id": "guarded", "duration_frames": 3, "modifiers": {"armor": 5}}],
+    "abilities": [
+      {"id": "guard", "cooldown_frames": 10, "cost": {"attribute": "mana", "amount": 3},
+       "required_tags": [], "status": "guarded", "heal": 0}
+    ]
+  },
+  "progression": {
+    "thresholds": [0, 10, 30, 50],
+    "faction": "neutral",
+    "team": "solo",
+    "reputation": {"watch": 0},
+    "relationships": {"keeper": 0},
+    "skills": [{"id": "focus", "cost": 1, "requires": [], "perk": "bright-light"}],
+    "grants": [
+      {"id": "briefing", "event": "interact", "actor": "keeper", "xp": 10, "once": true,
+       "reputation": {"watch": 5}, "relationships": {"keeper": 3}, "faction": "watch", "team": "east-watch"},
+      {"id": "collect", "event": "coin", "xp": 5, "once": true},
+      {"id": "arrival", "event": "goal", "xp": 20, "once": true, "perk": "night-patrol"}
+    ]
+  },
+  "commands": [
+    {"frame": 0, "action": {"type": "ability", "id": "guard"}},
+    {"frame": 1, "action": {"type": "ability", "id": "guard"}},
+    {"frame": 20, "action": {"type": "unlock_skill", "skill": "focus"}}
+  ]
+}

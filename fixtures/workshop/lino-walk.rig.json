@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "family": "biped",
+  "assets": {
+    "body": "lino-walk-body.json",
+    "leg": "lino-leg.json",
+    "shoe": "lino-shoe.json"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "near-hip",
+      "parent": "root",
+      "offset": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "near-knee",
+      "parent": "near-hip",
+      "offset": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "near-toe",
+      "parent": "near-knee",
+      "offset": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "far-hip",
+      "parent": "root",
+      "offset": [
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "far-knee",
+      "parent": "far-hip",
+      "offset": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "far-toe",
+      "parent": "far-knee",
+      "offset": [
+        0,
+        5
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "asset": "body",
+      "bone": "root",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 5
+    },
+    {
+      "id": "near-hip",
+      "bone": "near-hip",
+      "asset": "leg",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 2
+    },
+    {
+      "id": "near-knee",
+      "bone": "near-knee",
+      "asset": "leg",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 2
+    },
+    {
+      "id": "near-toe",
+      "bone": "near-toe",
+      "asset": "shoe",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 2
+    },
+    {
+      "id": "far-hip",
+      "bone": "far-hip",
+      "asset": "leg",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 0
+    },
+    {
+      "id": "far-knee",
+      "bone": "far-knee",
+      "asset": "leg",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 0
+    },
+    {
+      "id": "far-toe",
+      "bone": "far-toe",
+      "asset": "shoe",
+      "offset": [
+        0,
+        0
+      ],
+      "order": 0
+    }
+  ],
+  "anchors": {
+    "near": {
+      "bone": "near-toe",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "far": {
+      "bone": "far-toe",
+      "offset": [
+        0,
+        0
+      ]
+    }
+  },
+  "clips": {
+    "walk": {
+      "ticks": 24,
+      "loop": true,
+      "parts": {
+        "near-toe": [
+          {
+            "tick": 0,
+            "order": 2
+          },
+          {
+            "tick": 12,
+            "order": 0
+          }
+        ],
+        "far-toe": [
+          {
+            "tick": 0,
+            "order": 0
+          },
+          {
+            "tick": 12,
+            "order": 2
+          }
+        ]
+      },
+      "bones": {
+        "root": [
+          {
+            "tick": 0,
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "tick": 6,
+            "offset": [
+              0,
+              -1
+            ]
+          },
+          {
+            "tick": 11,
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "tick": 17,
+            "offset": [
+              0,
+              -1
+            ]
+          },
+          {
+            "tick": 23,
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ],
+        "near-hip": [
+          {
+            "tick": 12,
+            "angle": 35
+          },
+          {
+            "tick": 17,
+            "angle": 4
+          },
+          {
+            "tick": 23,
+            "angle": -37
+          }
+        ],
+        "near-knee": [
+          {
+            "tick": 12,
+            "angle": -36
+          },
+          {
+            "tick": 18,
+            "angle": -72
+          },
+          {
+            "tick": 23,
+            "angle": -18
+          }
+        ],
+        "far-hip": [
+          {
+            "tick": 0,
+            "angle": 35
+          },
+          {
+            "tick": 5,
+            "angle": 4
+          },
+          {
+            "tick": 11,
+            "angle": -37
+          }
+        ],
+        "far-knee": [
+          {
+            "tick": 0,
+            "angle": -36
+          },
+          {
+            "tick": 6,
+            "angle": -72
+          },
+          {
+            "tick": 11,
+            "angle": -18
+          }
+        ]
+      },
+      "contacts": [
+        {
+          "id": "near",
+          "bones": [
+            "near-hip",
+            "near-knee",
+            "near-toe"
+          ],
+          "from": 0,
+          "until": 11,
+          "target": [
+            161,
+            127
+          ],
+          "space": "world",
+          "bend": -1
+        },
+        {
+          "id": "far",
+          "bones": [
+            "far-hip",
+            "far-knee",
+            "far-toe"
+          ],
+          "from": 12,
+          "until": 23,
+          "target": [
+            170,
+            127
+          ],
+          "space": "world",
+          "bend": -1
+        }
+      ]
+    }
+  }
+}

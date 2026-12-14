@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "family": "quadruped",
+  "assets": {
+    "jaguar": "art/jaguar.json",
+    "coxa": "art/coxa.json",
+    "garra": "art/garra.json"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "front-hip",
+      "offset": [
+        10,
+        -5
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "front-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "front-hip"
+    },
+    {
+      "id": "front-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "front-knee"
+    },
+    {
+      "id": "rear-hip",
+      "offset": [
+        -9,
+        -5
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "rear-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "rear-hip"
+    },
+    {
+      "id": "rear-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "rear-knee"
+    }
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "asset": "jaguar",
+      "bone": "root",
+      "order": 1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "front-hip",
+      "asset": "coxa",
+      "bone": "front-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "front-knee",
+      "asset": "coxa",
+      "bone": "front-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "front-toe",
+      "asset": "garra",
+      "bone": "front-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rear-hip",
+      "asset": "coxa",
+      "bone": "rear-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rear-knee",
+      "asset": "coxa",
+      "bone": "rear-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rear-toe",
+      "asset": "garra",
+      "bone": "rear-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "clips": {
+    "watch": {
+      "ticks": 150,
+      "contacts": [
+        {
+          "id": "front",
+          "bones": [
+            "front-hip",
+            "front-knee",
+            "front-toe"
+          ],
+          "from": 0,
+          "until": 149,
+          "target": [
+            10,
+            8
+          ],
+          "bend": 1,
+          "space": "root"
+        },
+        {
+          "id": "rear",
+          "bones": [
+            "rear-hip",
+            "rear-knee",
+            "rear-toe"
+          ],
+          "from": 0,
+          "until": 149,
+          "target": [
+            -9,
+            8
+          ],
+          "bend": 1,
+          "space": "root"
+        }
+      ],
+      "parts": {
+        "body": [
+          {
+            "tick": 0,
+            "frame": "idle"
+          },
+          {
+            "tick": 45,
+            "frame": "watch"
+          },
+          {
+            "tick": 90,
+            "frame": "idle"
+          }
+        ]
+      }
+    }
+  },
+  "anchors": {},
+  "boxes": []
+}

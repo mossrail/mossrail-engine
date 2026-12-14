@@ -1,0 +1,78 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 59,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "python3 tests/acceptance_platforms.py",
+    "receipt_sha256": "64cca3b8ed6688d226f8002ad26e090f486adc7914d6f71b5bab3d154c5694dc"
+  },
+  "result": {
+    "ok": true,
+    "scenario": "mossrail-platform-delivery",
+    "local_linux_elf_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+    "web": {
+      "backend": "canvas2d",
+      "width": 320,
+      "height": 180,
+      "kind": "canvas-bitmap-rgba",
+      "length": 230400,
+      "canvas_writes": 6,
+      "hardware_verified": false,
+      "outbound": 0
+    },
+    "web_wasm_sha256": "782394156f87e66ad9ea02000beabe1361b156510ff0c32539418543bce6f79b",
+    "vulkan_transfer": {
+      "bytes": 64,
+      "distinct_patterns": 2,
+      "operation": "vkCmdFillBuffer",
+      "readback_sha256": "700e75e14f651af447194308a82e7d13d4694df48e7b248e42cd5bb1641b1ac5",
+      "verified": true
+    },
+    "android_apk_sha256": "ca5aa0aa8e8abe780a6a974a47fe25c12994e5284a2b96f3ddc985ab8826e38f",
+    "android_signature": "v2",
+    "apple_source_sha256": "7f7beb9e7c095212f113b5134a916081089f27cca1369212ce48568c6a22890b",
+    "steam_deck_browser_controller_bridge": true,
+    "openxr_loader": {
+      "loader": true,
+      "enumeration": "runtime-enumeration-failed",
+      "xr_result": -51,
+      "extensions": [],
+      "session_created": false,
+      "hardware_tested": false
+    },
+    "platform_hardware_verified": false,
+    "native_windows_verified": false,
+    "apple_build_verified": false,
+    "consoles_certified": false,
+    "published": false
+  },
+  "requirements": [
+    {
+      "criterion": "Linux/Windows e servidor: rotas de build, formato e pacote",
+      "verification": "ELF headless x86-64 executado/empacotado; planos e checagens de formato ARM64/Windows PE, com rota Web offline no Windows. Sem jogo nativo Windows/ARM64 certificado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Render paths Vulkan, WebGPU e fallback",
+      "verification": "Vulkan software realizou transferência de 64 bytes e o WASM mostrou pixels RGBA por Canvas2D. Ponte WebGPU implementada, sem teste de GPU física ou renderer Vulkan completo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Apple Silicon, iOS/iPadOS e Android",
+      "verification": "Projeto Xcode/WKWebView gerado com payload fixado e detecção de disponibilidade Metal. APK Android próprio: manifesto, WebView, eventos de toque e assinatura v2 conferidos pelo SDK. Sem compilação Apple, Metal render, Android nativo Vulkan ou aparelho real verificado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Steam Deck, VR/AR e acesso oficial aos consoles",
+      "verification": "Empacotamento Deck para navegador verificou Gamepad API; loader OpenXR consultado, adaptador normaliza snapshots. Consoles explicitamente encaminhados para autorização e SDK oficial, sem compilação/certificação.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Contabilizada a entrega da matriz, rotas locais testáveis, validação de artefatos e handoffs.",
+    "Não equivale a port completo da engine, certificação nem paridade de backends.",
+    "Não foram verificados DirectX, Windows nativo, Metal render, Apple build, hardware móvel, Steam Deck físico, headset ou consoles.",
+    "Sem publicação ou instalação em aparelhos."
+  ]
+}

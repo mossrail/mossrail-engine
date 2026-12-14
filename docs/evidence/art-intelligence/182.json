@@ -1,0 +1,16 @@
+{
+  "section": 182,
+  "valid_pairs": 4,
+  "seeds": [
+    11,
+    25,
+    89
+  ],
+  "detected": [
+    "collision-seam",
+    "incompatible-neighbors",
+    "missing-tile",
+    "pixel-seam"
+  ],
+  "bad_cases": 6
+}

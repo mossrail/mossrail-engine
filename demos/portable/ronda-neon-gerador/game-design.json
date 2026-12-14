@@ -1,0 +1,63 @@
+{
+  "schema": "mossrail.game-design/v1",
+  "title": "Ronda Neon · rota verificada e hipóteses de balanceamento",
+  "mechanics": [
+    {"id": "navigation", "summary": "Movimento top-down pela rua e pelos corredores do mapa nativo."},
+    {"id": "keeper-dialogue", "summary": "A ação de interação inicia a fala do guardião próximo."},
+    {"id": "exit-marker", "summary": "O jogo sinaliza objetivo alcançado ao entrar na zona de saída."},
+    {"id": "optional-balance-study", "summary": "Combate, recompensas, compras e XP abaixo são hipóteses de design para análise, não sistemas instalados em Ronda Neon."}
+  ],
+  "rules": [
+    {"id": "follow-route", "mechanic": "navigation", "summary": "A rota de teste se aproxima do guardião sem abandonar o mapa."},
+    {"id": "interact-near-keeper", "mechanic": "keeper-dialogue", "summary": "A entrada de interação produz um evento do guardião na rota gravada."},
+    {"id": "enter-goal-area", "mechanic": "exit-marker", "summary": "A rota termina ao atingir a saída a leste; a conversa na rota não é pré-requisito global da saída nativa."}
+  ],
+  "objectives": [
+    {"id": "approach", "rule": "follow-route", "summary": "Sair do ponto inicial e chegar perto do guardião."},
+    {"id": "listen", "rule": "interact-near-keeper", "summary": "Registrar o evento de interação e a progressão visível do diálogo."},
+    {"id": "finish-route", "rule": "enter-goal-area", "summary": "Alcançar a saída durante o replay determinístico de 200 quadros."}
+  ],
+  "progression": [
+    {"objective": "approach", "rank": 1, "unlock_xp": 0},
+    {"objective": "listen", "rank": 2, "unlock_xp": 10},
+    {"objective": "finish-route", "rank": 3, "unlock_xp": 30}
+  ],
+  "difficulty": [
+    {"id": "accessible", "combat_pct": 80, "reward_pct": 85},
+    {"id": "standard", "combat_pct": 100, "reward_pct": 100},
+    {"id": "challenge", "combat_pct": 140, "reward_pct": 130}
+  ],
+  "restrictions": [
+    {"id": "shop-reserve", "metric": "money_median", "min": 15, "max": 52},
+    {"id": "win-rate", "metric": "win_ppm", "min": 700000, "max": 1000000},
+    {"id": "reward-ceiling", "metric": "reward_p95", "min": 12, "max": 44},
+    {"id": "combat-turn-window", "metric": "turns_p95", "min": 3, "max": 10},
+    {"id": "combat-time-window", "metric": "seconds_p95", "min": 6, "max": 20}
+  ],
+  "economy": {
+    "starting_money": 24,
+    "purchases": [
+      {"id": "utility", "price": 10, "probability_ppm": 450000},
+      {"id": "reserve", "price": 14, "probability_ppm": 250000}
+    ],
+    "rewards": [
+      {"id": "standard-reward", "amount": 12, "weight": 75},
+      {"id": "bonus-reward", "amount": 24, "weight": 25}
+    ]
+  },
+  "combat": {
+    "player_hp": 16,
+    "enemy_hp": 12,
+    "player_damage": 4,
+    "enemy_damage": 3,
+    "player_hit_ppm": 850000,
+    "enemy_hit_ppm": 550000,
+    "turn_limit": 12,
+    "seconds_per_turn": 2
+  },
+  "trace": [
+    {"id": "route-approach", "objective": "approach", "implementation": "demos/portable/ronda-neon/project.json", "test": "tests/test_mossrail_design_demo.py"},
+    {"id": "route-dialogue", "objective": "listen", "implementation": "demos/portable/ronda-neon/project.json", "test": "tests/test_mossrail_design_demo.py"},
+    {"id": "route-finish", "objective": "finish-route", "implementation": "demos/portable/ronda-neon/project.json", "test": "tests/test_mossrail_design_demo.py"}
+  ]
+}

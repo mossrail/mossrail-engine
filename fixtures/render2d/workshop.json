@@ -1,0 +1,419 @@
+{
+  "schema": "mossrail.render2d/v1",
+  "sprites": {
+    "front": {
+      "path": "fixtures/workshop/courier-front.png",
+      "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+    },
+    "side": {
+      "path": "fixtures/workshop/courier-side.png",
+      "sha256": "d9d4c735cd71b78dd5f78ba4f48622483a1982225357eb9e7a14f189315a9cc6"
+    },
+    "paper": {
+      "path": "fixtures/workshop/paper.png",
+      "sha256": "d59be52fa17ea841686a6d8fbbe971d5d440dfbfce2bac230f81c887ad890be1"
+    },
+    "tea": {
+      "path": "fixtures/workshop/tea.png",
+      "sha256": "ee51ca37ae900e55000b147699cb4e65d91c3915543c79d58ed49dae31f60b8e"
+    },
+    "glaze": {
+      "path": "fixtures/workshop/glaze.png",
+      "sha256": "68035f5ad8cc6fba4de4127ad4c3d79671504a2b1aa59325021e2f524aed33b6"
+    }
+  },
+  "sheets": {
+    "workshop": {
+      "path": "fixtures/workshop/courier-front.png",
+      "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+      "sprites": {
+        "portrait": [
+          4,
+          4,
+          28,
+          28
+        ]
+      }
+    }
+  },
+  "passes": [
+    {
+      "id": "courtyard",
+      "size": [
+        112,
+        64
+      ],
+      "clear": [
+        18,
+        23,
+        27,
+        255
+      ],
+      "camera": {
+        "x": 0.75,
+        "y": -0.5
+      },
+      "y_sort": true,
+      "tiles": [
+        {
+          "layer": -2,
+          "map": {
+            "layout": "orthogonal",
+            "origin": [
+              1,
+              1
+            ],
+            "size": [
+              12,
+              12
+            ],
+            "rows": [
+              [
+                "a",
+                "a"
+              ],
+              [
+                null,
+                "b"
+              ]
+            ],
+            "tiles": {
+              "a": {
+                "sprite": "paper",
+                "terrain": "yard",
+                "variants": {
+                  "2": "glaze"
+                }
+              },
+              "b": {
+                "sprite": "tea",
+                "animation": [
+                  {
+                    "sprite": "tea",
+                    "ticks": 2
+                  },
+                  {
+                    "sprite": "paper",
+                    "ticks": 2
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "layer": -2,
+          "map": {
+            "layout": "isometric",
+            "origin": [
+              42,
+              1
+            ],
+            "size": [
+              12,
+              12
+            ],
+            "rows": [
+              [
+                "a",
+                "a"
+              ],
+              [
+                null,
+                "b"
+              ]
+            ],
+            "tiles": {
+              "a": {
+                "sprite": "paper",
+                "terrain": "yard",
+                "variants": {
+                  "2": "glaze"
+                }
+              },
+              "b": {
+                "sprite": "tea",
+                "animation": [
+                  {
+                    "sprite": "tea",
+                    "ticks": 2
+                  },
+                  {
+                    "sprite": "paper",
+                    "ticks": 2
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "layer": -2,
+          "map": {
+            "layout": "hex",
+            "origin": [
+              73,
+              1
+            ],
+            "size": [
+              12,
+              12
+            ],
+            "rows": [
+              [
+                "a",
+                "a"
+              ],
+              [
+                null,
+                "b"
+              ]
+            ],
+            "tiles": {
+              "a": {
+                "sprite": "paper",
+                "terrain": "yard",
+                "variants": {
+                  "2": "glaze"
+                }
+              },
+              "b": {
+                "sprite": "tea",
+                "animation": [
+                  {
+                    "sprite": "tea",
+                    "ticks": 2
+                  },
+                  {
+                    "sprite": "paper",
+                    "ticks": 2
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "commands": [
+        {
+          "sprite": "side",
+          "at": [
+            28,
+            23
+          ],
+          "depth": 0.5,
+          "elevation": 4
+        },
+        {
+          "sprite": "front",
+          "at": [
+            31,
+            20
+          ],
+          "sort_y": 53,
+          "parallax": 0.5
+        },
+        {
+          "sprite": "portrait",
+          "at": [
+            74,
+            27
+          ],
+          "clip": [
+            76,
+            28,
+            17,
+            22
+          ],
+          "alpha": 210,
+          "blend": "screen",
+          "material": {
+            "tint": [
+              133,
+              220,
+              255,
+              255
+            ]
+          }
+        }
+      ],
+      "primitives": [
+        {
+          "layer": 1,
+          "shape": {
+            "type": "polyline",
+            "points": [
+              [
+                3,
+                47
+              ],
+              [
+                12,
+                50
+              ],
+              [
+                17,
+                49
+              ]
+            ],
+            "rgba": [
+              205,
+              215,
+              190,
+              100
+            ],
+            "width": 1
+          }
+        },
+        {
+          "shape": {
+            "type": "trail",
+            "points": [
+              {
+                "at": [
+                  4,
+                  59
+                ],
+                "tick": 0
+              },
+              {
+                "at": [
+                  18,
+                  60
+                ],
+                "tick": 2
+              },
+              {
+                "at": [
+                  25,
+                  61
+                ],
+                "tick": 4
+              }
+            ],
+            "window": 4,
+            "rgba": [
+              78,
+              173,
+              125,
+              230
+            ],
+            "width": 1
+          }
+        },
+        {
+          "shape": {
+            "type": "particles",
+            "sprite": "glaze",
+            "points": [
+              {
+                "at": [
+                  4,
+                  24
+                ],
+                "tick": 2,
+                "life": 7
+              },
+              {
+                "at": [
+                  7,
+                  31
+                ],
+                "tick": 4,
+                "life": 7
+              }
+            ]
+          }
+        },
+        {
+          "shape": {
+            "type": "decal",
+            "sprite": "tea",
+            "at": [
+              92,
+              25
+            ],
+            "flip_x": true
+          }
+        },
+        {
+          "shape": {
+            "type": "polygon",
+            "points": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "fill": [
+              128,
+              128,
+              255,
+              60
+            ]
+          }
+        }
+      ],
+      "lighting": {
+        "ambient": [
+          110,
+          114,
+          122
+        ],
+        "lights": [
+          {
+            "x": 41,
+            "y": 31,
+            "radius": 34,
+            "height": 18,
+            "color": [
+              180,
+              160,
+              130
+            ],
+            "intensity": 850
+          }
+        ],
+        "blockers": [
+          {
+            "x": 53,
+            "y": 22,
+            "w": 4,
+            "h": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "presentation",
+      "size": [
+        112,
+        64
+      ],
+      "commands": [
+        {
+          "sprite": "courtyard",
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "postprocess": [
+        {
+          "kind": "scale",
+          "factor": 2
+        }
+      ]
+    }
+  ],
+  "present": "presentation"
+}

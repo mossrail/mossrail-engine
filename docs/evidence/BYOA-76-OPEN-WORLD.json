@@ -1,0 +1,60 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 32,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-open-world"
+      ],
+      "exit": 0,
+      "log_sha256": "024ed01f7285500bbba86dcdf102dbe37f27a9204f0ea28a146b494677419296"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "world-stream",
+        "run",
+        "--plan",
+        "fixtures/open-world/regions.json"
+      ],
+      "exit": 0,
+      "log_sha256": "8273e940a6ebfc5611dcfe927836d69c612b3e087a2854fb18b38d6fa0d31714"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Escultura, altura, pintura, camadas e materiais",
+      "verification": "Escultura e maquete nativa preservadas; alterações absolutas no campo regional recompõem o ponto de borda e são restauradas de um checkpoint vinculado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "LOD, streaming e persistência regional",
+      "verification": "Borda com nove vértices idênticos em LODs diferentes, invalidação explícita e descarte/reload; verificação de base e checksum.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Biomas, montanhas, vales, cavernas, águas e caminhos",
+      "verification": "Campo coerente global, estratos, cortes de boca na malha e coordenadas comuns para água e caminhos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Instâncias, vento, interação e clima",
+      "verification": "Instâncias determinísticas e deflexão local, transição meteorológica em ticks, dia, estação e parâmetros de atmosfera e água.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "loads": 43,
+    "evictions": 34,
+    "reuses": 11,
+    "misses": 0,
+    "max_active": 9,
+    "invalidations": 2
+  },
+  "limits": [
+    "Bounded headless spatial data and mesh; not volumetric cave rendering, physics terrain, asynchronous disk streaming or fluid simulation."
+  ]
+}

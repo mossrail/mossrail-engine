@@ -1,0 +1,31 @@
+{
+  "schema": "mossrail.access-policy/v1",
+  "rules": [
+    {
+      "project": "ronda",
+      "actor": "artist",
+      "directories": [
+        "demos/portable/ronda-neon"
+      ],
+      "operations": [
+        "set_local",
+        "remove"
+      ],
+      "tools": [
+        "scene.inspect",
+        "scene.apply"
+      ]
+    },
+    {
+      "project": "ronda",
+      "actor": "reviewer",
+      "directories": [
+        "demos/portable/ronda-neon"
+      ],
+      "operations": [],
+      "tools": [
+        "scene.inspect"
+      ]
+    }
+  ]
+}

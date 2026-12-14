@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "id": "shelter",
+  "size": [
+    160,
+    96
+  ],
+  "volumes": [
+    {
+      "id": "grass",
+      "kind": "floor",
+      "rect": [
+        0,
+        0,
+        160,
+        96
+      ],
+      "color": "#638569",
+      "level": 0
+    },
+    {
+      "id": "track",
+      "kind": "decor",
+      "rect": [
+        72,
+        53,
+        16,
+        40
+      ],
+      "color": "#B7A57B",
+      "level": 0
+    },
+    {
+      "id": "wood-floor",
+      "kind": "floor",
+      "rect": [
+        48,
+        15,
+        68,
+        39
+      ],
+      "color": "#C89E72",
+      "level": 0
+    },
+    {
+      "id": "wall-left",
+      "kind": "solid",
+      "rect": [
+        48,
+        23,
+        5,
+        31
+      ],
+      "color": "#684E44",
+      "level": 0
+    },
+    {
+      "id": "wall-right",
+      "kind": "solid",
+      "rect": [
+        111,
+        23,
+        5,
+        31
+      ],
+      "color": "#684E44",
+      "level": 0
+    },
+    {
+      "id": "front-left",
+      "kind": "solid",
+      "rect": [
+        48,
+        49,
+        22,
+        5
+      ],
+      "color": "#775549",
+      "level": 0
+    },
+    {
+      "id": "front-right",
+      "kind": "solid",
+      "rect": [
+        86,
+        49,
+        30,
+        5
+      ],
+      "color": "#775549",
+      "level": 0
+    },
+    {
+      "id": "back",
+      "kind": "solid",
+      "rect": [
+        48,
+        15,
+        68,
+        6
+      ],
+      "color": "#684E44",
+      "level": 0
+    },
+    {
+      "id": "table",
+      "kind": "solid",
+      "rect": [
+        92,
+        26,
+        13,
+        9
+      ],
+      "color": "#865D4C",
+      "level": 0
+    },
+    {
+      "id": "roof",
+      "kind": "occluder",
+      "rect": [
+        45,
+        14,
+        74,
+        20
+      ],
+      "color": "#514B66",
+      "level": 0
+    },
+    {
+      "id": "eave",
+      "kind": "occluder",
+      "rect": [
+        45,
+        34,
+        74,
+        3
+      ],
+      "color": "#7A6377",
+      "level": 0
+    }
+  ],
+  "links": [],
+  "decals": [],
+  "interactions": [
+    {
+      "id": "lantern",
+      "event": "lantern_checked",
+      "at": [
+        90,
+        27
+      ],
+      "level": 0,
+      "reach": 6
+    }
+  ],
+  "player": {
+    "at": [
+      76,
+      64
+    ],
+    "level": 0,
+    "asset": "nilo.json",
+    "body": [
+      -3,
+      -2,
+      7,
+      3
+    ],
+    "takes": {
+      "s": [
+        "s-0",
+        "s-1",
+        "s-2"
+      ],
+      "sw": [
+        "sw-0",
+        "sw-1",
+        "sw-2"
+      ],
+      "w": [
+        "w-0",
+        "w-1",
+        "w-2"
+      ],
+      "nw": [
+        "nw-0",
+        "nw-1",
+        "nw-2"
+      ],
+      "n": [
+        "n-0",
+        "n-1",
+        "n-2"
+      ],
+      "ne": [
+        "ne-0",
+        "ne-1",
+        "ne-2"
+      ],
+      "e": [
+        "e-0",
+        "e-1",
+        "e-2"
+      ],
+      "se": [
+        "se-0",
+        "se-1",
+        "se-2"
+      ]
+    }
+  }
+}

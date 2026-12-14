@@ -1,0 +1,342 @@
+{
+  "terrain": {
+    "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+    "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+  },
+  "avatar": {
+    "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+    "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+  },
+  "props": {
+    "path": "fixtures/studio-grade/tiles/props-imagegen.png",
+    "sha256": "844b28d035aecf242dce1ed78ca0cfd80e999c7c291bb95f0fc2bd5fee450548"
+  },
+  "rects": null,
+  "sizes": {
+    "roof": [
+      45,
+      23
+    ],
+    "canopy": [
+      44,
+      42
+    ],
+    "rail": [
+      32,
+      11
+    ],
+    "door": [
+      28,
+      22
+    ],
+    "bridge": [
+      32,
+      19
+    ],
+    "ramp": [
+      32,
+      17
+    ],
+    "curb": [
+      32,
+      5
+    ],
+    "parallax": [
+      286,
+      32
+    ]
+  },
+  "tiles": {
+    "origin": [
+      15,
+      36
+    ],
+    "tile": 32,
+    "rows": [
+      ".........",
+      "......~~~",
+      "......~..",
+      ".....~~..",
+      "........."
+    ],
+    "source_offset": [
+      24,
+      40
+    ],
+    "materials": {
+      ".": {
+        "base": "wet-road",
+        "edge": "curb",
+        "corner": "curb-corner"
+      },
+      "~": {
+        "base": "flood-reflection"
+      }
+    }
+  },
+  "start": [
+    0,
+    2
+  ],
+  "solid": [
+    {
+      "at": [
+        0,
+        2
+      ],
+      "height": 0,
+      "walkable": true
+    },
+    {
+      "at": [
+        1,
+        2
+      ],
+      "height": 0,
+      "walkable": true,
+      "occluders": [
+        "rail"
+      ]
+    },
+    {
+      "at": [
+        2,
+        2
+      ],
+      "height": 0,
+      "walkable": true,
+      "occluders": [
+        "canopy"
+      ]
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "height": 0,
+      "walkable": true,
+      "occluders": [
+        "roof"
+      ]
+    },
+    {
+      "at": [
+        4,
+        2
+      ],
+      "height": 0,
+      "walkable": true,
+      "door_open": false
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "height": 0,
+      "walkable": true,
+      "ramp": {
+        "direction": "e",
+        "end_height": 1
+      }
+    },
+    {
+      "at": [
+        6,
+        2
+      ],
+      "height": -1,
+      "walkable": false,
+      "bridge_height": 1
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "height": 1,
+      "walkable": true
+    },
+    {
+      "at": [
+        8,
+        2
+      ],
+      "height": 1,
+      "walkable": true
+    },
+    {
+      "at": [
+        6,
+        3
+      ],
+      "height": -1,
+      "walkable": false
+    },
+    {
+      "at": [
+        5,
+        1
+      ],
+      "height": 0,
+      "walkable": true
+    },
+    {
+      "at": [
+        7,
+        1
+      ],
+      "height": 0,
+      "walkable": true
+    }
+  ],
+  "steps": [
+    "e",
+    "e",
+    "e",
+    "e",
+    {
+      "door": [
+        4,
+        2
+      ],
+      "open": true
+    },
+    "e",
+    "e",
+    "n",
+    "e",
+    "s",
+    "e",
+    "n",
+    "e"
+  ],
+  "props_at": [
+    {
+      "id": "rail",
+      "role": "rail",
+      "cell": [
+        1,
+        2
+      ],
+      "layer": 3,
+      "occludes": true,
+      "height": 2,
+      "raise_px": 6,
+      "parallax": null
+    },
+    {
+      "id": "canopy",
+      "role": "canopy",
+      "cell": [
+        2,
+        2
+      ],
+      "layer": 3,
+      "occludes": true,
+      "height": 3,
+      "raise_px": 14,
+      "parallax": null
+    },
+    {
+      "id": "roof",
+      "role": "roof",
+      "cell": [
+        3,
+        2
+      ],
+      "layer": 3,
+      "occludes": true,
+      "height": 3,
+      "raise_px": 17,
+      "parallax": null
+    },
+    {
+      "id": "gate",
+      "role": "door",
+      "cell": [
+        4,
+        2
+      ],
+      "layer": 3,
+      "occludes": false,
+      "height": 2,
+      "raise_px": 7,
+      "parallax": null
+    },
+    {
+      "id": "ramp",
+      "role": "ramp",
+      "cell": [
+        5,
+        2
+      ],
+      "layer": 1,
+      "occludes": false,
+      "height": 0,
+      "raise_px": 3,
+      "parallax": null
+    },
+    {
+      "id": "bridge",
+      "role": "bridge",
+      "cell": [
+        6,
+        2
+      ],
+      "layer": 1,
+      "occludes": false,
+      "height": 1,
+      "raise_px": 4,
+      "parallax": null
+    },
+    {
+      "id": "margin",
+      "role": "curb",
+      "cell": [
+        4,
+        4
+      ],
+      "layer": 0,
+      "occludes": false,
+      "height": 0,
+      "raise_px": 0,
+      "parallax": null
+    },
+    {
+      "id": "skyline",
+      "role": "parallax",
+      "cell": [
+        4,
+        -1
+      ],
+      "layer": -1,
+      "occludes": false,
+      "height": 0,
+      "raise_px": -4,
+      "parallax": [
+        1,
+        3
+      ]
+    }
+  ],
+  "captures": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "cameras": {
+    "12": [
+      18,
+      0
+    ]
+  }
+}

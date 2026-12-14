@@ -1,0 +1,55 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; real IPv4 loopback and isolated static engine; Chromium live editor and mobile touch emulation",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "abce17e26e74c8f19b636c97aaa950f130038fbab2c8f65d2408904b98960084"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-collab-live"
+      ],
+      "exit": 0,
+      "log_sha256": "26241fc264230e8dfd7f774bfe9ba2dc6c7c8ce766050ffcb626d3dab145f08a"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-collab-handoff"
+      ],
+      "exit": 0,
+      "log_sha256": "0d84a848c35176ae301c64830aa7c58d96ee3694b788ee84d61e562217bb5f2d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    }
+  ],
+  "implemented": [
+    "bounded loopback live editor with host-controlled lane mapping and exact Origin",
+    "managed fixed-scene read and position-only transactional updates with isolated native checks",
+    "actual concurrent actors against one revision and stale refusal",
+    "browser observes updates without silently moving a draft pin"
+  ],
+  "not_accepted": [
+    "remote or arbitrary engine session exposure",
+    "managed divergent Git merge",
+    "remote approval delivery and automatic session cutover",
+    "full engine host isolation"
+  ]
+}

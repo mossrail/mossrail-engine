@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7efd9">
+  <title>Lume e o Vale das Lanternas</title>
+  <link rel="icon" href="/assets/brand.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a href="/" class="wordmark"><img src="/assets/brand.png" width="32" height="30" alt=""><span>Lume</span></a>
+  <nav aria-label="Opções"><button id="sound" class="quiet" aria-pressed="false">Som desligado</button><button id="pause" class="quiet">Pausa</button></nav>
+</header>
+<main>
+  <div class="hero">
+    <p class="kicker">✧ &nbsp; UMA HISTÓRIA DO VALE</p>
+    <h1>Lume <em>e o Vale das Lanternas</em></h1>
+    <p>Uma raposinha. Uma luz. Um caminho de volta para casa.</p>
+  </div>
+  <div class="desk">
+    <section class="play" aria-label="Jogo">
+      <div class="rim">
+        <div class="head"><span id="chapter-label">O Vale das Lanternas</span><span id="signal">✧ &nbsp; História</span></div>
+        <div class="screen"><img id="picture" alt="Jogo de vista aérea. Use o diário para ler o objetivo." width="320" height="180"></div>
+        <div class="control-strip">
+          <div class="keys" aria-label="Movimento">
+            <button data-action="left" aria-label="Esquerda">←</button>
+            <button data-action="up" aria-label="Cima">↑</button>
+            <button data-action="down" aria-label="Baixo">↓</button>
+            <button data-action="right" aria-label="Direita">→</button>
+          </div>
+          <div class="primary-actions"><button id="primary" class="warm">Começar história</button><button id="second" class="warm" hidden>Guardar a canção</button></div>
+        </div>
+      </div>
+      <p class="keyboard">Setas ou WASD para caminhar · Espaço ou E para interagir · Esc para pausar</p>
+    </section>
+    <aside class="journal" aria-labelledby="journal-title">
+      <div class="journal-head"><p class="kicker">✧ &nbsp; DIÁRIO DE LUME</p><img src="/assets/motif.png" width="40" height="44" alt=""></div>
+      <h2 id="journal-title">Antes da festa</h2>
+      <p class="story" id="story" role="status" aria-live="polite">A noite caiu. O vale está à espera da sua primeira luz.</p>
+      <ol class="chapters" aria-label="Capítulos">
+        <li><span>I</span> Jardim do Entardecer</li>
+        <li><span>II</span> Rio das Folhas</li>
+        <li><span>III</span> Pico da Lua</li>
+      </ol>
+      <div class="memory"><span class="gem">◇</span><div><strong>Lembranças</strong><small id="count">0 de 9 encontradas</small></div></div>
+    </aside>
+  </div>
+  <footer><span>Pixel Engine · Jogo original</span><button id="motion" class="quiet" aria-pressed="false">Reduzir movimento</button></footer>
+</main>
+<dialog id="menu">
+  <form method="dialog" class="dialog-inner">
+    <p class="kicker">✧ &nbsp; O VALE ESPERA</p>
+    <h2>Pausa</h2>
+    <p>O progresso fica salvo neste navegador.</p>
+    <button class="warm" id="resume" value="resume" autofocus>Continuar</button>
+    <button type="button" class="quiet" id="reset">Recomeçar este capítulo</button>
+    <button type="button" class="quiet" id="new-game">Iniciar outra história</button>
+  </form>
+</dialog>
+</body>
+</html>

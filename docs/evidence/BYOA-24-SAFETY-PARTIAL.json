@@ -1,0 +1,64 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64, actual static Mossrail ELF under system Bubblewrap and seccomp",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "2357651c2c73c5f46529d1423e47c31dc18fe100dadd7d88cb8601045c03d187"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_agent_workflow.py"
+      ],
+      "exit": 0,
+      "log_sha256": "60e9e0674e5642dc85c20303703d816ebbed043467fe6dcbbcf9a54ac449d0e7"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/scene_physics_preview.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "c0e69eef113fca33cb5843b44e928c921d42661daf92048a20b5dafa4a0b6acf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    }
+  ],
+  "implemented": [
+    "host-pinned managed native subprocesses for scene graph and rigid-2D preview",
+    "exact RPC/MCP parity for scoped successful fixture and error with no fallback for wrong digest",
+    "bounded approval inventory, operator-only expiry maintenance, persistent used nonces",
+    "post-lock expiry validation and durable one-use reservation"
+  ],
+  "not_accepted": [
+    "isolation of Python host or engine-wide launch paths",
+    "editor collaborative writes and managed branch merging",
+    "external approval delivery and assisted rotation"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "frames": [
+    {
+      "frame_duration": 60,
+      "pixels": [
+        ".............................................",
+        "................BBBBBBBBBBBBB................",
+        ".............BBBBBBBBBBBBBBBBBBB.............",
+        "...........BBBBBBBBBBBBBBBBBBBBBBB...........",
+        "..........BBBBBBBBBBBBBBBBBBBBBBBBB..........",
+        ".........BBBBBBBBBBBBBBBBBBBBBBBBBBB.........",
+        ".......BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.......",
+        "......BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB......",
+        "......BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB......",
+        ".....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.....",
+        "....BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB....",
+        "...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...",
+        "...BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB...",
+        "..BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB..",
+        "..BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB..",
+        "..BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB..",
+        ".BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.",
+        ".BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.",
+        ".BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.",
+        ".BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.",
+        ".BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+        ".............................................",
+        "..AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..",
+        "..99999999999999999999999999999999999999999..",
+        "..99999999999999999999999999999999999999999..",
+        ".............................................",
+        "...999999999999999999999999999999999999999...",
+        "....9999999999999999999999999999999999999....",
+        ".....99999999999999999999999999999999999.....",
+        ".............................................",
+        "......999999999999999999999999999999999......",
+        ".......9999999999999999999999999999999.......",
+        ".........999999999999999999999999999.........",
+        ".............................................",
+        "...........99999999999999999999999...........",
+        ".............9999999999999999999.............",
+        "................9999999999999................",
+        "............................................."
+      ]
+    }
+  ],
+  "hitbox": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "pivot_point": [
+    22,
+    22
+  ]
+}

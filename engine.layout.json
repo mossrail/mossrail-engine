@@ -1,0 +1,287 @@
+{
+  "schema": "mossrail.engine-layout/v1",
+  "modules": [
+    {
+      "namespace": "engine",
+      "paths": [
+        "Makefile",
+        "cli/main.cpp",
+        "core/ecs.cpp",
+        "core/ecs_entity.hpp",
+        "core/project.hpp",
+        "core/runtime_ecs.hpp",
+        "core/types.hpp",
+        "parsers/data.cpp",
+        "parsers/project.cpp",
+        "parsers/project_manifest.cpp",
+        "parsers/toml.cpp"
+      ],
+      "descriptor": "engine/module.json"
+    },
+    {
+      "namespace": "runtime",
+      "paths": [
+        "audio/synth.cpp",
+        "cli/main.cpp",
+        "core/checkpoint.cpp",
+        "core/render.cpp",
+        "core/run.cpp",
+        "core/run_graph.hpp",
+        "core/scene.cpp",
+        "core/scene_effects.cpp",
+        "core/scene_effects.hpp",
+        "core/scene_graph.cpp",
+        "core/timeline.cpp",
+        "game/visual_graph.cpp",
+        "graphics/renderer.cpp",
+        "navigation/grid.cpp",
+        "parsers/scene_effects.cpp",
+        "physics/aabb.cpp",
+        "tools/build_portable_runtime.py",
+        "tools/mossrail-portable-gameplay.js",
+        "tools/portable_runtime/bridge.cpp"
+      ],
+      "descriptor": "runtime/module.json"
+    },
+    {
+      "namespace": "editor",
+      "paths": [
+        "author/grid.cpp",
+        "author/rig.cpp",
+        "author/scene_visual.cpp",
+        "demos/scene-visual/moon-garden/build_demo.py",
+        "docs/EDITOR-SCENE-AUTHORING.md",
+        "docs/MOSSRAIL-EDITOR.md",
+        "docs/REPLAY-WORKFLOW.md",
+        "tests/scene_editor.cjs",
+        "tools/editor-scene-space.js",
+        "tools/mossrail_physics_preview.py",
+        "tools/mossrail_terrain3d.py",
+        "tools/replay-inspector.html",
+        "tools/replay-inspector.js",
+        "tools/scene-editor.html",
+        "tools/scene-space-editor.html"
+      ],
+      "descriptor": "editor/module.json"
+    },
+    {
+      "namespace": "agent",
+      "paths": [
+        "agent/AGENTS.md",
+        "docs/AGENT-SURFACE.md",
+        "docs/PREFABS-VINCULADOS.md",
+        "mossrail",
+        "schemas/agent-scene-operations.schema.json",
+        "tools/mossrail_agent.py",
+        "tools/mossrail_agent_reference.py",
+        "tools/mossrail_docs_index.py",
+        "tools/mossrail_document.py",
+        "tools/mossrail_ecs_plan.py",
+        "tools/mossrail_engine_layout.py",
+        "tools/mossrail_linked_prefabs.py",
+        "tools/mossrail_project_index.py",
+        "tools/mossrail_replay_share.py",
+        "tools/mossrail_replay_time_travel.py",
+        "tools/mossrail_scene_audit.py",
+        "tools/replay_crash.py"
+      ],
+      "descriptor": "agent/module.json"
+    },
+    {
+      "namespace": "cli",
+      "paths": [
+        "cli/main.cpp",
+        "cli/author.cpp",
+        "cli/game.cpp",
+        "cli/localization.cpp"
+      ]
+    },
+    {
+      "namespace": "mcp",
+      "paths": [
+        "docs/AGENT-SURFACE.md",
+        "mcp/serve",
+        "mossrail",
+        "schemas/agent-scene-operations.schema.json",
+        "tests/mossrail_agent.py",
+        "tools/mossrail_agent.py",
+        "tools/mossrail_mcp.py"
+      ],
+      "descriptor": "mcp/module.json"
+    },
+    {
+      "namespace": "sdk",
+      "paths": [
+        "AI_AGENT_GUIDE.md",
+        "core/ecs.hpp",
+        "core/scene_graph.hpp",
+        "docs/AGENT-SURFACE.md",
+        "mossrail",
+        "schemas/agent-scene-operations.schema.json",
+        "schemas/scene.schema.json",
+        "tools/mossrail_agent.py"
+      ],
+      "descriptor": "sdk/module.json"
+    },
+    {
+      "namespace": "schemas",
+      "paths": [
+        "schemas/AGENTS.md",
+        "schemas/agent-scene-operations.schema.json",
+        "schemas/engine-layout.schema.json",
+        "schemas/gameplay-check.v1.schema.json",
+        "schemas/interface-catalog.v1.json"
+      ]
+    },
+    {
+      "namespace": "gameplay",
+      "paths": [
+        "cli/main.cpp",
+        "demos/game-systems/index.html",
+        "docs/GAMEPLAY-QUEST-INVENTORY.md",
+        "docs/VISUAL-GRAPH-NATIVE.md",
+        "game/campaign.cpp",
+        "game/session.cpp",
+        "templates/platformer.cpp",
+        "templates/roguelike.cpp",
+        "templates/topdown.cpp",
+        "tools/combat_rules.py",
+        "tools/game-inventory-cli.cjs",
+        "tools/game-inventory-runtime.js",
+        "tools/game_goap.py",
+        "tools/gameplay-quest-inventory.js",
+        "tools/quest-web-runtime.js"
+      ],
+      "descriptor": "gameplay/module.json"
+    },
+    {
+      "namespace": "importers",
+      "paths": [
+        "MESH-IMPORT.md",
+        "author/asset.cpp",
+        "author/gltf_import.cpp",
+        "author/png.cpp",
+        "cli/author.cpp",
+        "cli/main.cpp",
+        "docs/PROJETO-MANIFESTO-NATIVO.md",
+        "parsers/data.cpp",
+        "parsers/project.cpp",
+        "parsers/toml.cpp",
+        "schemas/import.schema.json",
+        "tools/scene_bundle_verify.py"
+      ],
+      "descriptor": "importers/module.json"
+    },
+    {
+      "namespace": "exporters",
+      "paths": [
+        "graphics/export.cpp",
+        "tools/build_android_test.py",
+        "tools/build_portable_runtime.py",
+        "tools/export_game.py",
+        "tools/export_scene.py",
+        "tools/replay_capsule.py",
+        "tools/scene_bundle.py"
+      ],
+      "descriptor": "exporters/module.json"
+    },
+    {
+      "namespace": "plugins",
+      "paths": [
+        "MOSSRAIL_SPECIFICATION.md",
+        "SECURITY.md",
+        "docs/AGENT-SURFACE.md"
+      ],
+      "descriptor": "plugins/module.json"
+    },
+    {
+      "namespace": "packages",
+      "paths": [
+        "docs/SCENE-BUNDLE-VERIFY.md",
+        "mossrail",
+        "tools/mossrail_project_kit.py",
+        "tools/scene_bundle.py",
+        "tools/scene_bundle_verify.py",
+        "tools/source_release.py"
+      ],
+      "descriptor": "packages/module.json"
+    },
+    {
+      "namespace": "templates",
+      "paths": [
+        "templates/platformer.cpp",
+        "templates/topdown.cpp",
+        "templates/roguelike.cpp",
+        "templates/scaffold.cpp"
+      ]
+    },
+    {
+      "namespace": "examples",
+      "paths": [
+        "demos/README.md",
+        "demos/portable/README.md",
+        "demos/portable/ronda-neon/input.json",
+        "demos/portable/ronda-neon/project.json",
+        "demos/scene-visual/moon-garden/build_demo.py",
+        "fixtures/native-benchmark-v1.json"
+      ],
+      "descriptor": "examples/module.json"
+    },
+    {
+      "namespace": "tools",
+      "paths": [
+        "tools/mossrail_engine_layout.py",
+        "tools/source_release.py",
+        "tools/replay_capsule.py",
+        "tools/asset_inventory.py"
+      ]
+    },
+    {
+      "namespace": "tests",
+      "paths": [
+        "tests/requirements_ledger.py",
+        "tests/test_engine_layout.py",
+        "tests/legacy.py",
+        "tests/source_release.py"
+      ]
+    },
+    {
+      "namespace": "benchmarks",
+      "paths": [
+        "docs/NATIVE-BENCHMARK.md",
+        "fixtures/native-benchmark-v1.json",
+        "tests/native_benchmark.py",
+        "tools/benchmark_nav.py",
+        "tools/native_benchmark.py",
+        "tools/perf_budget.py"
+      ],
+      "descriptor": "benchmarks/module.json"
+    },
+    {
+      "namespace": "docs",
+      "paths": [
+        "docs/AGENT-OPERATIONS.v1.json",
+        "docs/AGENT-SURFACE.md",
+        "docs/AGENTS.md",
+        "docs/ENGINE-LAYOUT.md",
+        "docs/REFERENCIA-AGENTES.md",
+        "docs/RELEASE-READINESS.md",
+        "docs/REQUIREMENTS.json",
+        "docs/agent-docs.v1.json"
+      ]
+    },
+    {
+      "namespace": "scripts",
+      "paths": [
+        "Makefile",
+        "install.sh",
+        "scripts/check-engine-layout",
+        "tools/mossrail_acceptance_evidence.py",
+        "tools/mossrail_release_readiness.py",
+        "tools/source_release.py",
+        "tools/web_build.py"
+      ],
+      "descriptor": "scripts/module.json"
+    }
+  ]
+}

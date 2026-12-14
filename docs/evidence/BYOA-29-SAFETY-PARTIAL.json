@@ -1,0 +1,55 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; real disposable bare Git SHA-1 repository; offline real Chromium editor and mobile touch emulation",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "2b93ae9501dcc7105302d051b5590168d13ac01793edfc750586319ac5c4a640"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-collab-merge"
+      ],
+      "exit": 0,
+      "log_sha256": "b8adc82215d7bb72702e18830167d3c99fa5383a9592de568b18863c1c1a9c24"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    }
+  ],
+  "implemented": [
+    "explicit-path three-way merge comparison with pinned common ancestor and branch",
+    "bounded editor review of an immutable plan with verified canonical digest and typed decisions",
+    "verify externally created two-parent commit against the reviewed plan and explicit whole-file choices",
+    "audited acceptance gaps while preserving the original ledger"
+  ],
+  "not_accepted": [
+    "whole-tree merge result certification or materialization",
+    "managed divergent merge promotion with durable attribution and recovery",
+    "aggregated resource budgets and executor-wide isolation"
+  ]
+}

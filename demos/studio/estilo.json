@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "sample": "Trinca de Barro · Coração da Mata",
+  "font": "art/letras.font.json",
+  "icons": ["art/lua-impossivel.json", "art/broto.json", "art/brasa.json"],
+  "art": ["art/jaguar.json", "art/arco-horizontal.json", "art/arco-compacto.json"],
+  "profile": {
+    "reference_height": 24,
+    "outline": "Contorno escuro no apoio e contra a água",
+    "light_dir": [-1, -1],
+    "materials": ["pelo", "pedra", "barro", "folha", "água"],
+    "detail": "Detalhe concentrado no personagem e no plano de ação"
+  }
+}

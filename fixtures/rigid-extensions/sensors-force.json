@@ -1,0 +1,12 @@
+{
+  "config": {"gravity": [0,0]},
+  "ticks": 100,
+  "sample_every": 1,
+  "bodies": [
+    {"id": 1, "shape": {"type":"circle","radius":0.5}, "center":[-4,0], "velocity":[6,0]},
+    {"id": 2, "shape": {"type":"box","half":[1,2]}, "center":[0,0], "mass":0, "sensor":true},
+    {"id": 3, "shape": {"type":"circle","radius":0.5}, "center":[0,10], "mass":2}
+  ],
+  "joints": [],
+  "actions": [{"tick":1,"id":3,"force":[120,0]}]
+}

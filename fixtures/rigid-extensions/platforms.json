@@ -1,0 +1,14 @@
+{
+  "config": {"gravity": [0,18], "substeps": 4},
+  "ticks": 140,
+  "sample_every": 1,
+  "bodies": [
+    {"id": 1, "shape": {"type":"circle","radius":0.5}, "center":[0,3], "velocity":[0,-18]},
+    {"id": 2, "shape": {"type":"box","half":[4,0.5]}, "center":[0,0], "mass":0, "one_way":true},
+    {"id": 3, "shape": {"type":"box","half":[1,1]}, "center":[16,4], "mass":0, "kinematic":true, "velocity":[4,0]},
+    {"id": 4, "shape": {"type":"box","half":[0.75,0.75]}, "center":[19,4], "mass":1},
+    {"id": 5, "shape": {"type":"box","half":[12,0.5]}, "center":[23,5.25], "mass":0}
+  ],
+  "joints": [],
+  "actions": []
+}

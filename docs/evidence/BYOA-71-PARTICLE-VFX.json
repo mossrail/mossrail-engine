@@ -1,0 +1,92 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 35,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-particle-vfx"
+      ],
+      "exit": 0,
+      "log_sha256": "0b80a3c1f88519ef4faafa0b26168f45fd89ef043c66e0f6490dc154492dba6d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "vfx",
+        "run",
+        "--graph",
+        "fixtures/vfx-graph/impact.json",
+        "--gpu"
+      ],
+      "exit": 0,
+      "log_sha256": "3d896959145d6e56fda94769f62278bbc30db5886bb062092ec4a86a4f815800"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "vfx",
+        "run",
+        "--graph",
+        "graph.json",
+        "--track",
+        "track.json",
+        "--gpu"
+      ],
+      "exit": 0,
+      "log_sha256": "2f3f9c9f3a78be29ea09e243ef941b6a4c69a875d10585df02ac294866cf6929"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Emissores em CPU, formas, burst/contínua/eventos e sub-emissores",
+      "verification": "Grafo técnico com ponto, caixa e faces degeneradas; teste verifica sub-emissão em colisão e morte. Arena fornece eventos reais de impacto nos ticks apresentados 11 e 15.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Forças, turbulência, vento, gravidade, colisão e computação gráfica",
+      "verification": "Varredura bate na parede fina em x10 e inverte vx de +30 para -15. Buffer Mesa executa a integração inteira de 110 passos sem colisão e confere com CPU.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Trilhas, ribbons, curvas, visualizações de luz/densidade e flipbooks",
+      "verification": "Teste confere índice de quadros, valor de escala interpolado, intensidade em idade1 e vértices do strip z±13 no segmento. Preview numérico, sem arte nova.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Grafo, presets, LOD, orçamentos, eventos e inspeção de frames",
+      "verification": "Grafo rejeita dependência cíclica; presets têm parâmetros distintos. Fixture mede pico de 8 ativos, 14 partículas descartadas por orçamento e 21 reduzidas por LOD, mantendo determinismo.",
+      "result": "pass"
+    }
+  ],
+  "totals": {
+    "spawned": 30,
+    "collisions": 1,
+    "dropped": 14,
+    "culled": 21,
+    "peak_live": 8
+  },
+  "gpu": {
+    "backend": {
+      "kind": "egl-opengl",
+      "egl_version": "1.5",
+      "vendor": "Mesa",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "shading_language_version": "4.50"
+    },
+    "cases": 110,
+    "verified": true,
+    "scope": "collision-free-integer-integration"
+  },
+  "arena_trigger_ticks": [
+    11,
+    15
+  ],
+  "limits": [
+    "Structured light, volume density and flipbook metadata; no physical lighting/fluid solver or raster production art.",
+    "Mesa software compute checks collision-free integration only; collisions, emission graph and rendering integration are distinct."
+  ]
+}

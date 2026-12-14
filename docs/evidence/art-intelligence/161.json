@@ -1,0 +1,10 @@
+{
+  "section": 161,
+  "roundtrip_samples": 41,
+  "max_srgb_roundtrip_float_error": 1.437044927499187e-14,
+  "relative_luminance_red": 0.2126,
+  "contrast_black_white": 21,
+  "half_alpha_over_black_contrast": 11,
+  "p3_green_outside_srgb": true,
+  "icc_and_alpha_preserved": true
+}

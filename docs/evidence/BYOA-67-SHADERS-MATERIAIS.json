@@ -1,0 +1,356 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 19,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-material-shaders"
+      ],
+      "exit": 0,
+      "log_sha256": "38e9a870a379d6d44b789da09a03e867d245bd14f061baa8742597685b4fe1d7"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "material",
+        "build",
+        "--recipe",
+        "fixtures/shader-materials/surface.json",
+        "--reload",
+        "fixtures/shader-materials/surface-broken.json",
+        "--reload",
+        "fixtures/shader-materials/surface-edit.json"
+      ],
+      "exit": 0,
+      "log_sha256": "1b7621291e78a7b1cd9a30f7c0c164abefd666cee276a9db6230f5482c8eac4f"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Linguagem documentada, shader graph, includes/bibliotecas, funções e templates",
+      "verification": "JSON v1 tipado com DAG de operações escalares/cores, AST de dados e includes por ID/revisão. Código fixo de dois estágios; ciclo de receita rejeitado antes de mexer no ativo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Instâncias, variantes, uniform buffers, texturas, preview e materiais procedurais",
+      "verification": "UBO std140 de 16 bytes e sampler ativos no driver. Framebuffer RGBA8 foi desenhado e leu cores dos dois ramos do checker, com duas instâncias, nos dois destinos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Compute, storage buffers, validação e compilação em destinos distintos",
+      "verification": "Dispatch compute real GLSL ES 3.10 e desktop 4.30 com SSBO mapeado, verificado contra aritmética exata. Testes de limite usam 64 itens, além de diagnóstico de compilação/link no preflight.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Importação, exportação, hot reload e erros",
+      "verification": "Receitas importadas pelo CLI local, fontes do build vivo exportadas por estágio. CAS recompila e revalida todas as variantes; grafo inválido preserva o último resultado ativo, grafo válido troca os pixels e a revisão.",
+      "result": "pass"
+    }
+  ],
+  "readback": {
+    "before": {
+      "desktop": {
+        "compute": {
+          "backend": {
+            "egl_version": "1.5",
+            "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+            "kind": "egl-opengl",
+            "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+            "shading_language_version": "4.50",
+            "vendor": "Mesa"
+          },
+          "dispatch_groups": 1,
+          "values": [
+            7,
+            10,
+            34,
+            187
+          ]
+        },
+        "instances": {
+          "cool": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              10,
+              36,
+              120,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-opengl",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "4.50",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              20,
+              144,
+              60,
+              255
+            ]
+          },
+          "warm": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              60,
+              20,
+              80,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-opengl",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "4.50",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              120,
+              80,
+              40,
+              255
+            ]
+          }
+        }
+      },
+      "gles": {
+        "compute": {
+          "backend": {
+            "egl_version": "1.5",
+            "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+            "kind": "egl-gles",
+            "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+            "shading_language_version": "OpenGL ES GLSL ES 3.20",
+            "vendor": "Mesa"
+          },
+          "dispatch_groups": 1,
+          "values": [
+            7,
+            10,
+            34,
+            187
+          ]
+        },
+        "instances": {
+          "cool": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              10,
+              36,
+              120,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-gles",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "OpenGL ES GLSL ES 3.20",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              20,
+              144,
+              60,
+              255
+            ]
+          },
+          "warm": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              60,
+              20,
+              80,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-gles",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "OpenGL ES GLSL ES 3.20",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              120,
+              80,
+              40,
+              255
+            ]
+          }
+        }
+      }
+    },
+    "after": {
+      "desktop": {
+        "compute": {
+          "backend": {
+            "egl_version": "1.5",
+            "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+            "kind": "egl-opengl",
+            "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+            "shading_language_version": "4.50",
+            "vendor": "Mesa"
+          },
+          "dispatch_groups": 1,
+          "values": [
+            7,
+            10,
+            34,
+            187
+          ]
+        },
+        "instances": {
+          "cool": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              10,
+              36,
+              120,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-opengl",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "4.50",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              40,
+              72,
+              120,
+              255
+            ]
+          },
+          "warm": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              60,
+              20,
+              80,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-opengl",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "4.50",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              240,
+              40,
+              80,
+              255
+            ]
+          }
+        }
+      },
+      "gles": {
+        "compute": {
+          "backend": {
+            "egl_version": "1.5",
+            "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+            "kind": "egl-gles",
+            "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+            "shading_language_version": "OpenGL ES GLSL ES 3.20",
+            "vendor": "Mesa"
+          },
+          "dispatch_groups": 1,
+          "values": [
+            7,
+            10,
+            34,
+            187
+          ]
+        },
+        "instances": {
+          "cool": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              10,
+              36,
+              120,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-gles",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "OpenGL ES GLSL ES 3.20",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              40,
+              72,
+              120,
+              255
+            ]
+          },
+          "warm": {
+            "active_bindings": {
+              "Material": true,
+              "tex": true
+            },
+            "adjacent_rgba": [
+              60,
+              20,
+              80,
+              255
+            ],
+            "backend": {
+              "egl_version": "1.5",
+              "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+              "kind": "egl-gles",
+              "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+              "shading_language_version": "OpenGL ES GLSL ES 3.20",
+              "vendor": "Mesa"
+            },
+            "rgba": [
+              240,
+              40,
+              80,
+              255
+            ]
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Two GLSL targets executed on Mesa software on one Linux host. No claims on hardware, HLSL, Vulkan, Metal or browsers.",
+    "Recipe CAS for preview and export, not a file watcher or native runtime shader GPU backend.",
+    "Compute is the bounded storage-buffer transform, and textures are parameterized diagnostic RGBA texels."
+  ]
+}

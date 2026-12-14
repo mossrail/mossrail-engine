@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:authoring:asset:1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+    },
+    "kind": {
+      "enum": [
+        "sprite",
+        "icon",
+        "logo"
+      ]
+    },
+    "size": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        },
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "palette": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
+      },
+      "minItems": 1,
+      "maxItems": 64
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "group": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "mask": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "maxItems": 128
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "group": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "mask": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "maxItems": 128
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 32
+    },
+    "cels": {
+      "type": "object"
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "pivot": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "hitbox": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3600
+          },
+          "view": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "minLength": 1
+          },
+          "anchors": {
+            "type": "object"
+          },
+          "events": {
+            "type": "array"
+          },
+          "variant": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cels": {
+            "type": "object"
+          },
+          "source_rect": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "id",
+          "pivot",
+          "duration",
+          "cels"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 128
+    },
+    "history": {
+      "type": "array"
+    },
+    "dependencies": {
+      "type": "array"
+    },
+    "safe_region": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": -8192,
+          "maximum": 8192
+        },
+        {
+          "type": "integer",
+          "minimum": -8192,
+          "maximum": 8192
+        },
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8192
+        },
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8192
+        }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "reduced_motion": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "size",
+    "palette",
+    "layers",
+    "frames",
+    "cels"
+  ]
+}

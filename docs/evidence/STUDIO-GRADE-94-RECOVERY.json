@@ -1,0 +1,270 @@
+{
+  "schema": "mossrail.studio-narrative/v1",
+  "bible_sha256": "32ac543e4790075830294c69966189563a3c81a2a962c242bcceeabb89dd2d73",
+  "validation": {
+    "schema": "mossrail.studio-narrative-validate/v1",
+    "passed": true,
+    "diagnostics": [],
+    "reachable_nodes": [
+      "bilhete",
+      "entrada",
+      "relato",
+      "silencio"
+    ],
+    "reachable_choices": [
+      {
+        "node": "bilhete",
+        "choice": "tell"
+      },
+      {
+        "node": "bilhete",
+        "choice": "withhold"
+      },
+      {
+        "node": "entrada",
+        "choice": "inspect"
+      }
+    ],
+    "explored_states": 4,
+    "transition_checks": 3,
+    "arc_scope": "reachable-nodes-and-observed-edges-not-one-joint-run"
+  },
+  "localization": {
+    "catalog_sha256": "49cb89e53e111166ddf947bbd68bca15ef18b191bfd01bd905bcb3bf2bc3cfda",
+    "strings_per_language": 7,
+    "native_validation": "{\"valid\":true,\"version\":1}",
+    "native_opening": {
+      "pt-BR": "{\"direction\":\"ltr\",\"locale\":\"pt-BR\",\"missing_arguments\":[],\"selected\":\"pt-BR\",\"text\":\"O portão leste está aberto. Veja o bilhete dobrado junto à lanterna.\",\"version\":1}",
+      "en": "{\"direction\":\"ltr\",\"locale\":\"en\",\"missing_arguments\":[],\"selected\":\"en\",\"text\":\"The east gate is open. Look at the folded note by the lantern.\",\"version\":1}"
+    }
+  },
+  "paths": {
+    "alerta-discreto": {
+      "locale": "pt-BR",
+      "path": [
+        {
+          "node": "entrada",
+          "speaker": "guardiao",
+          "text": "O portão leste está aberto. Veja o bilhete dobrado junto à lanterna.",
+          "time": 0,
+          "known_before": [],
+          "flags_before": {
+            "inspected": false,
+            "shared": false,
+            "kept_private": false
+          },
+          "available": [
+            "inspect"
+          ],
+          "choice": "inspect",
+          "choice_text": "Ler o bilhete",
+          "flags_after": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": false
+          },
+          "learned": [
+            "degraus-alagados"
+          ]
+        },
+        {
+          "node": "bilhete",
+          "speaker": "viajante",
+          "text": "A zeladora avisou: a água já cobriu os degraus baixos. Posso contar à vigia sem citar seu nome.",
+          "time": 19,
+          "known_before": [
+            "degraus-alagados"
+          ],
+          "flags_before": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": false
+          },
+          "available": [
+            "tell",
+            "withhold"
+          ],
+          "choice": "tell",
+          "choice_text": "Avisar sobre os degraus, sem citar a fonte",
+          "flags_after": {
+            "inspected": true,
+            "shared": true,
+            "kept_private": false
+          },
+          "learned": []
+        },
+        {
+          "node": "relato",
+          "speaker": "guardiao",
+          "text": "Vou avisar a próxima ronda sobre os degraus. No livro, não vou registrar nenhum nome.",
+          "time": 20,
+          "known_before": [
+            "degraus-alagados"
+          ],
+          "flags_before": {
+            "inspected": true,
+            "shared": true,
+            "kept_private": false
+          },
+          "available": []
+        }
+      ],
+      "consequences": {
+        "inspected": true,
+        "shared": true,
+        "kept_private": false
+      },
+      "knowledge": [
+        "degraus-alagados"
+      ],
+      "final_node": "relato",
+      "finished": true,
+      "arcs": [
+        "alerta-discreto"
+      ]
+    },
+    "confianca-cautelosa": {
+      "locale": "pt-BR",
+      "path": [
+        {
+          "node": "entrada",
+          "speaker": "guardiao",
+          "text": "O portão leste está aberto. Veja o bilhete dobrado junto à lanterna.",
+          "time": 0,
+          "known_before": [],
+          "flags_before": {
+            "inspected": false,
+            "shared": false,
+            "kept_private": false
+          },
+          "available": [
+            "inspect"
+          ],
+          "choice": "inspect",
+          "choice_text": "Ler o bilhete",
+          "flags_after": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": false
+          },
+          "learned": [
+            "degraus-alagados"
+          ]
+        },
+        {
+          "node": "bilhete",
+          "speaker": "viajante",
+          "text": "A zeladora avisou: a água já cobriu os degraus baixos. Posso contar à vigia sem citar seu nome.",
+          "time": 19,
+          "known_before": [
+            "degraus-alagados"
+          ],
+          "flags_before": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": false
+          },
+          "available": [
+            "tell",
+            "withhold"
+          ],
+          "choice": "withhold",
+          "choice_text": "Guardar o bilhete e conferir o caminho",
+          "flags_after": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": true
+          },
+          "learned": []
+        },
+        {
+          "node": "silencio",
+          "speaker": "viajante",
+          "text": "Vou conferir a passagem pela rua alta. Até lá, a próxima ronda ainda não sabe dos degraus.",
+          "time": 20,
+          "known_before": [
+            "degraus-alagados"
+          ],
+          "flags_before": {
+            "inspected": true,
+            "shared": false,
+            "kept_private": true
+          },
+          "available": []
+        }
+      ],
+      "consequences": {
+        "inspected": true,
+        "shared": false,
+        "kept_private": true
+      },
+      "knowledge": [
+        "degraus-alagados"
+      ],
+      "final_node": "silencio",
+      "finished": true,
+      "arcs": [
+        "confianca-cautelosa"
+      ]
+    }
+  },
+  "negative_witnesses": {
+    "flags": [
+      {
+        "code": "flag-contradiction",
+        "node": "relato",
+        "invariant": "registro-ou-sigilo",
+        "flags": [
+          "inspected",
+          "kept_private",
+          "shared"
+        ]
+      }
+    ],
+    "chronology": [
+      {
+        "code": "timeline-order",
+        "event": "decisao",
+        "prerequisite": "aviso"
+      },
+      {
+        "code": "choice-time-reversal",
+        "node": "bilhete",
+        "choice": "tell",
+        "target": "relato"
+      },
+      {
+        "code": "choice-time-reversal",
+        "node": "bilhete",
+        "choice": "withhold",
+        "target": "silencio"
+      },
+      {
+        "code": "unreachable-node",
+        "node": "relato"
+      },
+      {
+        "code": "unreachable-node",
+        "node": "silencio"
+      },
+      {
+        "code": "unreachable-choice",
+        "node": "bilhete",
+        "choice": "tell"
+      },
+      {
+        "code": "unreachable-choice",
+        "node": "bilhete",
+        "choice": "withhold"
+      },
+      {
+        "code": "unverified-arc",
+        "arc": "alerta-discreto"
+      },
+      {
+        "code": "unverified-arc",
+        "arc": "confianca-cautelosa"
+      }
+    ]
+  }
+}

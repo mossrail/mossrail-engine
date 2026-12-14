@@ -1,0 +1,159 @@
+{
+  "estimator": "Sum ceil(UTF-8 bytes / 4) per response or snapshot; deliberately not model/provider tokens.",
+  "excluded": [
+    "request bytes",
+    "common setup/write acknowledgement",
+    "inference",
+    "latency",
+    "RPC/MCP framing",
+    "cache hit or provider billing assumptions"
+  ],
+  "measurement": "Actual UTF-8 response bytes, including JSON formatting and final newline or raw snapshots.",
+  "ok": true,
+  "provider_tokens": null,
+  "schema": "mossrail.agent-efficiency/v1",
+  "tasks": [
+    {
+      "additional_cli_calls": 1,
+      "answer_items": 3,
+      "answer_sha256": "ba875b54d6c07d343040c35f1436cbbd5163869a6362d63ea1670afff6baffe6",
+      "equivalent_answer": true,
+      "fixture": "demos/scene-visual/clareira.json",
+      "id": "scene.sprite_world_positions",
+      "saved_utf8_bytes": 572,
+      "saved_utf8_ppm": 573721,
+      "selective": {
+        "calls": 2,
+        "estimate_ceil_utf8_bytes_per_4": 107,
+        "file_reads": 0,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 60,
+            "label": "page-1",
+            "sha256": "46c0af5db340f6d5e749cd68f389eb72e0601e354813413fe137244a2b1780fa",
+            "source": "cli_stdout",
+            "utf8_bytes": 239
+          },
+          {
+            "estimate_ceil_utf8_bytes_per_4": 47,
+            "label": "page-2",
+            "sha256": "6e7e93f455e7db70f72f00dd53aa15ceeb315d45abe0caba634f037a760c9457",
+            "source": "cli_stdout",
+            "utf8_bytes": 186
+          }
+        ],
+        "utf8_bytes": 425
+      },
+      "verbose": {
+        "calls": 1,
+        "estimate_ceil_utf8_bytes_per_4": 250,
+        "file_reads": 0,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 250,
+            "label": "all-node-fields",
+            "sha256": "120611625d0863dc5f0b2316a2382a309015ae128549134d83ee39f892e40716",
+            "source": "cli_stdout",
+            "utf8_bytes": 997
+          }
+        ],
+        "utf8_bytes": 997
+      }
+    },
+    {
+      "additional_cli_calls": 2,
+      "answer_items": 2,
+      "answer_sha256": "00e2459f1f36c5842fea41d47b63e4a0d944c6a039f87cf0a4896a891fb6949f",
+      "equivalent_answer": true,
+      "fixture": "demos/scene-visual/clareira.json",
+      "id": "scene.changed_local_transforms",
+      "saved_utf8_bytes": 200831,
+      "saved_utf8_ppm": 994739,
+      "selective": {
+        "calls": 2,
+        "estimate_ceil_utf8_bytes_per_4": 266,
+        "file_reads": 0,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 133,
+            "label": "page-1",
+            "sha256": "09d1f6ea60e881fa69434bda037c27c292a972fd1bc382d7250b554108d4ed8a",
+            "source": "cli_stdout",
+            "utf8_bytes": 530
+          },
+          {
+            "estimate_ceil_utf8_bytes_per_4": 133,
+            "label": "page-2",
+            "sha256": "51669e8f95bdb88cf237861fd680d0b6eef080efdf67fd7aacd52e1944fb5fdb",
+            "source": "cli_stdout",
+            "utf8_bytes": 532
+          }
+        ],
+        "utf8_bytes": 1062
+      },
+      "verbose": {
+        "calls": 0,
+        "estimate_ceil_utf8_bytes_per_4": 50474,
+        "file_reads": 2,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 25237,
+            "label": "before-source-snapshot",
+            "sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+            "source": "file_utf8",
+            "utf8_bytes": 100946
+          },
+          {
+            "estimate_ceil_utf8_bytes_per_4": 25237,
+            "label": "after-source-snapshot",
+            "sha256": "b22fab1c49237fb63e23a06d501ae8bbf740f6e8022f587d02fdc35d870e04d2",
+            "source": "file_utf8",
+            "utf8_bytes": 100947
+          }
+        ],
+        "utf8_bytes": 201893
+      }
+    },
+    {
+      "additional_cli_calls": 0,
+      "answer_items": 1,
+      "answer_sha256": "3a5ee3a8178612d5ee850318d2899ae931e40cc02fd886b83151f8bb439b64cf",
+      "equivalent_answer": true,
+      "fixture": "deterministic-120-entity-native-world",
+      "id": "ecs.query_without_world",
+      "saved_utf8_bytes": 7933,
+      "saved_utf8_ppm": 958670,
+      "selective": {
+        "calls": 1,
+        "estimate_ceil_utf8_bytes_per_4": 86,
+        "file_reads": 0,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 86,
+            "label": "query-summary-without-world",
+            "sha256": "3e3d508430d4c5c2eaf7c0fe03aa16354863940b4f4e8ece4cd37fb65bd0454e",
+            "source": "cli_stdout",
+            "utf8_bytes": 342
+          }
+        ],
+        "utf8_bytes": 342
+      },
+      "verbose": {
+        "calls": 1,
+        "estimate_ceil_utf8_bytes_per_4": 2069,
+        "file_reads": 0,
+        "messages": [
+          {
+            "estimate_ceil_utf8_bytes_per_4": 2069,
+            "label": "query-with-world-serialization",
+            "sha256": "03ef5ca0640f4d9d60b74ea9966e51e358db0ba3c85b9a63c32d2ba209f4e681",
+            "source": "cli_stdout",
+            "utf8_bytes": 8275
+          }
+        ],
+        "utf8_bytes": 8275
+      }
+    }
+  ],
+  "tokenizer": null
+}

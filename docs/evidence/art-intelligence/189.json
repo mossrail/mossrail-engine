@@ -1,0 +1,27 @@
+{
+  "section": 189,
+  "ci_failure_exit": 1,
+  "outside_bbox": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "allowed_region": {
+    "box": [
+      3,
+      3,
+      5,
+      5
+    ],
+    "excess": 0,
+    "id": "hand",
+    "max_changed": 1,
+    "measured_changed": 1,
+    "reason": "One pixel is reserved for reviewed hand motion",
+    "tolerance": 0
+  },
+  "promoted_version": 2,
+  "independent_gate": true,
+  "original_baseline_untouched": true
+}

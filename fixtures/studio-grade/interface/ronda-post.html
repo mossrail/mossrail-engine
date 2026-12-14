@@ -1,0 +1,32 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ronda Neon · Posto Leste</title><link rel="stylesheet" href="ronda-post.css"></head>
+<body>
+<main id="console" data-state="ready" aria-labelledby="title">
+<header class="top">
+  <div class="identity"><span class="signal" aria-hidden="true"></span><span>RONDA NEON</span></div>
+  <p class="unit">CANAL 04 / VIGIA</p>
+</header>
+<section class="intro"><p class="eyebrow">TERMINAL DO PORTÃO</p><h1 id="title">Posto Leste</h1>
+<div id="notice" class="notice"><strong>Chuva forte</strong><span>Evite os degraus baixos. Siga as lanternas.</span></div></section>
+<div class="dashboard">
+<section id="mission" class="panel mission" aria-label="Missão atual">
+<p class="eyebrow">01 / MISSÃO ATUAL</p><h2>Travessia noturna</h2>
+<div class="mission-summary"><img src="posto-preview.png" alt="Rua iluminada pelas lanternas do Posto Leste"><p>O guardião deixou o portão aberto. Passe pela rua alta e confira o sinal na saída.</p></div>
+<div class="actions"><button id="continue" type="button" data-command="continue">Continuar</button>
+<button id="route" type="button" data-command="route">Rever rota</button>
+<button type="button" data-command="retry" hidden>Tentar novamente</button>
+<button type="button" data-command="cancel" hidden>Voltar</button>
+<button type="button" data-command="hold" disabled>Em andamento</button></div>
+<p data-role="status" role="status" aria-live="polite">Pronto para continuar.</p>
+<div data-role="route" hidden><h3>Rota alternativa</h3><p>Pelo oeste: confira a margem e retorne ao posto antes de ir ao leste.</p></div>
+</section>
+<aside id="notes" class="panel" aria-label="Notas do posto">
+<p class="eyebrow">02 / NOTAS DO POSTO</p>
+<dl><div><dt>Status da ronda</dt><dd>Portão aberto</dd></div><div><dt>Área segura</dt><dd>Sob as lanternas</dd></div><div><dt>Controles</dt><dd>Setas para escolher. Enter para confirmar.</dd></div></dl>
+</aside>
+</div>
+<footer id="hints"><span><kbd>↔</kbd> Escolher</span><span><kbd>Enter</kbd> Confirmar</span><span><kbd>Esc</kbd> Voltar</span></footer>
+</main>
+<script type="module">import {mount} from './studio-ronda-ui.mjs';window.rondaUI=mount(document.querySelector('#console'));</script>
+</body></html>

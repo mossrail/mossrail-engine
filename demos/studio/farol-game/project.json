@@ -1,0 +1,308 @@
+{
+  "background": 1,
+  "fog": 7,
+  "genre": "platformer",
+  "goal": [
+    277,
+    138
+  ],
+  "ink": 12,
+  "layers": [
+    {
+      "at": [
+        226,
+        50
+      ],
+      "scroll": [
+        0.12,
+        0.05
+      ],
+      "sprite": "sun"
+    },
+    {
+      "at": [
+        0,
+        73
+      ],
+      "fog": 0.26,
+      "repeat_x": true,
+      "scroll": [
+        0.22,
+        0.12
+      ],
+      "sprite": "ridge_far"
+    },
+    {
+      "at": [
+        0,
+        92
+      ],
+      "fog": 0.06,
+      "repeat_x": true,
+      "scroll": [
+        0.45,
+        0.3
+      ],
+      "sprite": "ridge_near"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        13,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        62,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        87,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        150,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        180,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        248,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        305,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        359,
+        144
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        196,
+        128
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    },
+    {
+      "amplitude": 2,
+      "at": [
+        223,
+        128
+      ],
+      "effect": "sway",
+      "sprite": "reed"
+    }
+  ],
+  "map": "map.txt",
+  "materials": [
+    {
+      "base": 15,
+      "top": 24,
+      "atlas": "art/azulejos.json",
+      "ramp": "leaf",
+      "variants": {
+        "default": [
+          {
+            "frame": "base",
+            "weight": 3
+          },
+          {
+            "frame": "edge",
+            "weight": 1
+          }
+        ]
+      },
+      "transitions": [
+        {
+          "target": 0,
+          "offset": [
+            0,
+            -1
+          ],
+          "frame": "grass"
+        }
+      ]
+    },
+    {
+      "base": 4
+    }
+  ],
+  "music": {
+    "loop": true,
+    "scale": "C major",
+    "tracks": [
+      "music/pulse1.mml",
+      "music/pulse2.mml",
+      "music/bass.mml",
+      "music/drums.mml"
+    ]
+  },
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325C",
+    "#55416C",
+    "#765078",
+    "#9C5E83",
+    "#C07083",
+    "#E68979",
+    "#FBA46F",
+    "#FFD086",
+    "#FFE8B0",
+    "#FFF5D9",
+    "#25233A",
+    "#39344C",
+    "#53435B",
+    "#715361",
+    "#91646D",
+    "#B88079",
+    "#D69C83",
+    "#18334B",
+    "#225268",
+    "#2B7280",
+    "#378D82",
+    "#5EAA85",
+    "#92C785",
+    "#C3DF9B",
+    "#2B3153",
+    "#405482",
+    "#5C76AC",
+    "#88A3D2",
+    "#F26091"
+  ],
+  "platforms": [
+    {
+      "box": [
+        140,
+        120,
+        27,
+        5
+      ],
+      "color": 24,
+      "id": "lift",
+      "period": 120,
+      "travel": [
+        28,
+        -20
+      ]
+    }
+  ],
+  "player": {
+    "amplitude": 2,
+    "at": [
+      34,
+      144
+    ],
+    "effect": "squash",
+    "id": "player",
+    "sprite": "wanderer"
+  },
+  "preset": "sunset",
+  "rules": {
+    "buffer_frames": 6,
+    "coyote_frames": 6,
+    "gravity": 0.39,
+    "jump_speed": 6.5,
+    "look_ahead": 44,
+    "speed": 2.25,
+    "terminal_velocity": 8
+  },
+  "seed": 73,
+  "sfx": {
+    "coin": "sfx/coin.json",
+    "explosion": "sfx/explosion.json",
+    "goal": "sfx/goal.json",
+    "interact": "sfx/interact.json",
+    "jump": "sfx/jump.json",
+    "land": "sfx/land.json",
+    "laser": "sfx/laser.json",
+    "step": "sfx/step.json"
+  },
+  "sprites": {
+    "reed": "sprites/reed.json",
+    "ridge_far": "sprites/ridge_far.json",
+    "ridge_near": "sprites/ridge_near.json",
+    "sun": "sprites/sun.json",
+    "wanderer": "art/vigia.json"
+  },
+  "version": 1,
+  "art_profile": {
+    "reference_height": 24,
+    "outline": "escuro nos pontos de contato",
+    "shapes": "silhuetas triangulares",
+    "light_dir": [
+      -1,
+      -1
+    ],
+    "detail_density": 0.38,
+    "ramps": {
+      "stone": [
+        13,
+        14,
+        15,
+        16,
+        19
+      ],
+      "leaf": [
+        20,
+        21,
+        22,
+        24,
+        26
+      ]
+    }
+  },
+  "tile_overrides": [
+    {
+      "at": [
+        3,
+        9
+      ],
+      "frame": "edge"
+    }
+  ]
+}

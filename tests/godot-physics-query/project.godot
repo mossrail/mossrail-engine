@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Oficina Physics Query Oracle"
+[rendering]
+renderer/rendering_method="gl_compatibility"

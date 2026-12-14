@@ -1,0 +1,74 @@
+{
+  "milestone": "BYOA gameplay authored colliders and inspector 07",
+  "fully_accepted_of_65": 0,
+  "requirements_advanced": [
+    3,
+    4,
+    20,
+    24,
+    49,
+    57
+  ],
+  "native_gameplay": [
+    "authored wall blocks continuous top-down player and reports node ID",
+    "both layer/mask directions tested",
+    "authored floor supports platformer with named landing",
+    "authored static box blocks moving platform with player mask off",
+    "ECS typed body and stable handle",
+    "agent revision edit changes real replay; undo restores exact bytes and replay",
+    "reject invalid ID, spawn overlap, out-of-map box, external symlink, unsupported genre"
+  ],
+  "browser_inspector": {
+    "viewports_css": [
+      [
+        1280,
+        800
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "touch_emulated_landscape": true,
+    "controls": [
+      "create/remove",
+      "offset",
+      "dimensions",
+      "layer/mask",
+      "undo",
+      "computed world AABB",
+      "reject invalid dimensions",
+      "reload and export"
+    ],
+    "native_gameplay_from_editor_export": true,
+    "expected_player_right_edge": 164
+  },
+  "portable_compare": {
+    "frames": 60,
+    "states_exact": 60,
+    "rgba_exact": 60,
+    "pcm_blocks_exact": 60,
+    "offline_browser": true,
+    "keyboard": true,
+    "touch_portrait_landscape": true,
+    "goal": false,
+    "events": [
+      "step"
+    ],
+    "index_sha256": "7182b64830dc847e04d80273a6e20cc6c96010e9407b9c0ff40b186e60c15f75"
+  },
+  "visual_design": {
+    "source_library_name": "158069.png",
+    "reference": "collider-inspector-07.png",
+    "generated": true,
+    "sha256": "16ce10fd40cd90044e2446ed5168a0d0363ac3fc7a15e31daf9034c2811f964b",
+    "baked_into_interface": false,
+    "runtime_art_changed": false
+  },
+  "limitations": [
+    "static AABB only in real continuous gameplay",
+    "no roguelike or navigation integration",
+    "no device hardware validation",
+    "no total topic acceptance"
+  ]
+}

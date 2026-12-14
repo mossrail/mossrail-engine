@@ -1,0 +1,15 @@
+{
+  "section": 188,
+  "events": [
+    "submit",
+    "unavailable",
+    "critique",
+    "resolve",
+    "approve"
+  ],
+  "distinct_principal": true,
+  "self_approval_rejected": true,
+  "unresolved_conflict_rejected": true,
+  "forgery_rejected": true,
+  "scope": "synthetic signing sessions using historical independent critique as an evidence attachment; no agent identity attestation"
+}

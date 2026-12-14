@@ -1,0 +1,73 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 61,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "python3 tests/acceptance_ci.py",
+    "receipt_sha256": "d48e8300064e1983b62ac692288bdabdc1ba3bde9f53431ee55119a8070a5c92"
+  },
+  "result": {
+    "ok": true,
+    "scenario": "mossrail-build-to-release-candidate",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "binary_sha256": "75bb46b1b545555386840d6e268f5734455ca8d36e4751e7f144d45012fa39b1",
+    "source_files": 1912,
+    "stages": [
+      "snapshot",
+      "extract-and-verify",
+      "isolation",
+      "static-and-format",
+      "credential-and-workflow-policy",
+      "dependency-and-license-inventory",
+      "toolchain",
+      "cache-restore",
+      "compile",
+      "cache-store",
+      "inspect-binary",
+      "benchmark-and-regression",
+      "requirements-ledger",
+      "assemble-candidate",
+      "verify-candidate"
+    ],
+    "benchmark_cases": 3,
+    "cache_after_build": "hit",
+    "release_candidate_sha256": "533d42aa1beb999d072dd1b3e0f140f63245d19b7397a27d5097eeef58dda8d2",
+    "review_before_distribution": true,
+    "checks_redacted": true,
+    "hosted_runs": 0,
+    "published": false
+  },
+  "requirements": [
+    {
+      "criterion": "GitHub Actions, validação de PR, matriz e pipelines automáticos",
+      "verification": "Dois workflows versionados: matriz GCC 13/14, validação PR/push com token limitado e package após os jobs em tag autorizada; política estática verificada localmente, sem execução hospedada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Build, testes, análise estática, formatação e regressão",
+      "verification": "O perfil de produção de candidato compilou a fonte em um estágio limpo, verificou sintaxe/formatação das rotas CI e confirmou três regressões nativas, incluindo Ronda Neon.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Inventário de dependências/licenças e segurança das credenciais",
+      "verification": "SBOM declarativo e identificação de entradas de distribuição: revisão de licença pendente impede promoção. Credenciais: diagnósticos por classe/caminho/linha sem revelar conteúdo e workflow de PR somente leitura.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Artefatos, versão, changelog e verificação do candidato",
+      "verification": "Candidato SemVer reuniu executável nativo e fonte com pins, changelog e SHA-256SUMS; verificado sem executar artefatos. Não publicado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Isolamento, cache, relatórios de falhas e benchmarks",
+      "verification": "Seccomp bloqueou sockets de rede e preservou socketpair privado; chave exata produziu hit só para o mesmo binário, troca da receita foi miss. Report registra fase/código/hash e tempos dos três benchmarks.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "GitHub Actions foi preparado e validado estaticamente. A execução real foi local com GCC 14; não houve workflow hospedado, deploy ou publicação.",
+    "A revisão de licenças/SBOM ainda pode bloquear promoção. Candidato local não é release público.",
+    "Cache local administrado pela mesma pessoa/runner. Não há confiança sob atacante com mesmo UID nem cache de PR para publicações."
+  ]
+}

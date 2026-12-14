@@ -1,0 +1,109 @@
+{
+  "schema": "mossrail.studio-qa/v1",
+  "engine_sha256": "75bb46b1b545555386840d6e268f5734455ca8d36e4751e7f144d45012fa39b1",
+  "gates": [
+    {
+      "id": "visual",
+      "severity": "high",
+      "status": "pass",
+      "argv_label": "python tests/test_mossrail_visual_diff.py",
+      "exit_code": 0,
+      "log_sha256": "7ecc0bf2c839258957047d35f37033aae4018d5f47b814624927b8cdfafca753",
+      "log_bytes": 102
+    },
+    {
+      "id": "audio",
+      "severity": "high",
+      "status": "pass",
+      "argv_label": "python tests/acceptance_studio_mix.py",
+      "exit_code": 0,
+      "log_sha256": "0a9054969017c79b3abf70918541df9a7e0e10d814928f9fde83d1a33f79ad55",
+      "log_bytes": 24508
+    },
+    {
+      "id": "narrative",
+      "severity": "high",
+      "status": "pass",
+      "argv_label": "python tests/acceptance_studio_narrative.py",
+      "exit_code": 0,
+      "log_sha256": "e9184f242d836122ba0302681349ad107c91159a68c73252133afdbb88c22163",
+      "log_bytes": 7167
+    },
+    {
+      "id": "physics",
+      "severity": "critical",
+      "status": "pass",
+      "argv_label": "python tests/rigid2d.py build/engine",
+      "exit_code": 0,
+      "log_sha256": "bccd8880a2a9aec06a69e08d2a3673a04d8c2415790a630ab51db19431b933f8",
+      "log_bytes": 57
+    },
+    {
+      "id": "network",
+      "severity": "high",
+      "status": "pass",
+      "detail": {
+        "passed": true,
+        "invariants_failed": [],
+        "frames": 240,
+        "goal_ticks": [
+          179
+        ],
+        "telemetry_sha256": "d1e408aea4091c15a066ab7e6e7ba33bf895add27bcf06ae37917db0a7fcc033",
+        "network": {
+          "sent": 9,
+          "delivered": 9,
+          "mean_latency": 1.0
+        }
+      },
+      "argv_label": "native deterministic replay"
+    },
+    {
+      "id": "saves",
+      "severity": "critical",
+      "status": "pass",
+      "argv_label": "python tests/test_mossrail_gameplay_save_gate.py",
+      "exit_code": 0,
+      "log_sha256": "1f595a73b2ed09c1daaeb8becdd5972805c2e54d319d1d1379fd724d863b04e4",
+      "log_bytes": 98
+    },
+    {
+      "id": "accessibility",
+      "severity": "high",
+      "status": "pass",
+      "argv_label": "node tests/test_portable_accessibility_prefs.cjs",
+      "exit_code": 0,
+      "log_sha256": "f575ebe63fdebc32e57b07804f328f4f263cbf5ef66697730d3fa27abfdeb639",
+      "log_bytes": 487
+    },
+    {
+      "id": "localization",
+      "severity": "high",
+      "status": "pass",
+      "argv_label": "python tests/localization_cli.py build/engine",
+      "exit_code": 0,
+      "log_sha256": "f467f8d85dbfb7fcc85c477da864024ab64f0fbc3294159736213f3ba092d87c",
+      "log_bytes": 123
+    },
+    {
+      "id": "soak",
+      "severity": "critical",
+      "status": "pass",
+      "detail": {
+        "passed": true,
+        "invariants_failed": [],
+        "frames": 2400,
+        "goal_ticks": [
+          178
+        ],
+        "telemetry_sha256": "32973da145b3856cbc3a51b20ae05117152bc3c02d1ab669c27680ba63a27361",
+        "network": null
+      },
+      "argv_label": "native deterministic replay"
+    }
+  ],
+  "approved": true,
+  "issues": [],
+  "exception_register": [],
+  "case_scope": "release"
+}

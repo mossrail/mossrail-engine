@@ -1,0 +1,40 @@
+{
+  "schema": "mossrail.kernel-schedule/v1",
+  "scale": [
+    3,
+    2
+  ],
+  "max_steps": 3,
+  "modules": [
+    "clock",
+    "jobs",
+    "registry",
+    "resources",
+    "simulation",
+    "presentation",
+    "data-extension"
+  ],
+  "frames": [
+    {
+      "elapsed_ns": 10000000,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 10000000,
+      "paused": 2
+    },
+    {
+      "elapsed_ns": 20000000,
+      "paused": 1,
+      "reload": "local-weather"
+    },
+    {
+      "elapsed_ns": 250000000,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 10000000,
+      "paused": 3
+    }
+  ]
+}

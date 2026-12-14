@@ -1,0 +1,340 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 72,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-cycle"
+      ],
+      "exit": 0,
+      "log_sha256": "40b30bbf49979f32536cdbbd6ea3642195ac47c19cbb715b68360b992380a046"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "cycle",
+        "review",
+        "--recipe",
+        "fixtures/production-cycle/ronda-neon.json"
+      ],
+      "exit": 0,
+      "log_sha256": "11020fa0b4ace37ff772a12330d0616775bc0b6359de563e5512c63b7a4e87b4"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "50a327ffca8741061a7df0cdd26a723096d726c75331e503311630a5860a1799"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "f7a29053df08cd3d709d5e65225dd925ee50cae8351988891ac910721a0342c2"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Brief, instalação, compreensão, planejamento e arquitetura",
+      "verification": "Fluxo explícito de recipe/guia; explicação, requisitos e arquitetura versionados, primeira validação nativa e instalação local do bundle executada do tar extraído.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Implementação, assets, nível e interface",
+      "verification": "Cópias em staging, importação de 17 arquivos de fontes existentes, alteração real do objetivo e diálogo e captura de render demonstrando diferença.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Simulação, inspeção, correção e polimento",
+      "verification": "Mesmo roteiro nativo de 200 quadros reproduz falha antes, objetivo no 178 após, captura e relatório visual comparados no quadro 60.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Validação, otimização, build e distribuição mediante autorização",
+      "verification": "Build Linux determinístico e comprimido, verificador de manifesto e execução extraída, export local somente sob digest exato, negação sem arquivos por digest diferente e sem envio pela rede.",
+      "result": "pass"
+    }
+  ],
+  "native_review": {
+    "schema": "mossrail.production-cycle-report/v1",
+    "passed": true,
+    "recipe_sha256": "377f06b52cbee4027be198944ef22e5ec3a1b410706d04b4fe8be0d9776bb472",
+    "title": "Ronda Neon: do aviso à saída",
+    "brief": "Dar ao jogador uma rota curta, jogável e verificável do encontro com a guarda até a saída leste.",
+    "architecture": "Preservar o projeto 2D nativo, seus recursos locais e o input gravado. Alterar apenas o destino e a fala da guarda na cópia de produção.",
+    "design": "A guarda confirma a abertura do portão; o trajeto existente deve chegar ao novo destino leste sem alterar as regras de movimento.",
+    "staging": {
+      "inventory": [
+        {
+          "path": "input.json",
+          "sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8",
+          "bytes": 624
+        },
+        {
+          "path": "music/bass.mml",
+          "sha256": "16950833b80c0f2f623a8a346c8c69d50e6b1a2085ed8ebc9f66487467e56b2e",
+          "bytes": 27
+        },
+        {
+          "path": "music/drums.mml",
+          "sha256": "345e9c041b00700adaae9a23d0a98b20f68fe5205847a6db6e9e6ee1a70e6ece",
+          "bytes": 56
+        },
+        {
+          "path": "music/pulse1.mml",
+          "sha256": "d87ee5f5b09efdc869b8518928ec80059b04ff8f9658e87ca08921a6dea9a027",
+          "bytes": 45
+        },
+        {
+          "path": "music/pulse2.mml",
+          "sha256": "c28d11671b352413e45b045049d3a6574786be365bcd643ced738a2155a7aaf6",
+          "bytes": 51
+        },
+        {
+          "path": "project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+          "bytes": 2398
+        },
+        {
+          "path": "sfx/coin.json",
+          "sha256": "9a339768da5b15fcd82e59b38a56018b57274dbdd2f200d660ded31313a62467",
+          "bytes": 99
+        },
+        {
+          "path": "sfx/explosion.json",
+          "sha256": "8bb4ea6318bef69fec074bec87292d9ac9f42bd998843e576cad0181b8d109b4",
+          "bytes": 111
+        },
+        {
+          "path": "sfx/goal.json",
+          "sha256": "63e7a833cca37197d6c86cb1ba87905bfbc6312db1db00f6b2c653499c4ecd76",
+          "bytes": 98
+        },
+        {
+          "path": "sfx/interact.json",
+          "sha256": "39fcc588bb39fc95265b239be2f9d27d3a947180646f48aa4e60b075c555e571",
+          "bytes": 96
+        },
+        {
+          "path": "sfx/jump.json",
+          "sha256": "187cda645ec90726a748f8a2655512f45a7d2f244cecf635e4e5591d4f47e271",
+          "bytes": 131
+        },
+        {
+          "path": "sfx/land.json",
+          "sha256": "f515f7f203edb199f0e5dd8686b25bc5c1ea9bf912bd34b041b547bb8eeac723",
+          "bytes": 72
+        },
+        {
+          "path": "sfx/laser.json",
+          "sha256": "7e685134c66e33d21ce4d2271d3f6544d818ceafed4e20def61a935c89b1c070",
+          "bytes": 112
+        },
+        {
+          "path": "sfx/step.json",
+          "sha256": "d7b4186cb911c8adbf067d5197908b90d56a99fb43517420d6aba621c7d9043f",
+          "bytes": 92
+        },
+        {
+          "path": "sprites/keeper.json",
+          "sha256": "a344dcdcf1fe54259f94dfef7ce9837dcce4daf861d474a165d73c548aea25d8",
+          "bytes": 472
+        },
+        {
+          "path": "sprites/street.json",
+          "sha256": "e1740051d521813b80bd87aba31023f1f3fc004ec61c31ae56fe86e6a27f1ea0",
+          "bytes": 618
+        },
+        {
+          "path": "sprites/wanderer.json",
+          "sha256": "7a5150fb89337c2a6d498127f6c2077715d45f7566ed352761a357f3d16093e7",
+          "bytes": 909
+        }
+      ],
+      "source_sha256": "2424d3f30f3c8cba4a7f2b180c57592fe0774e02b94085d547c2b4f60df1dd47",
+      "before_project_sha256": "b43a2b21a8f5842a8db071a4ddadadb3430205387c266add86a6409c50f7496c",
+      "after_project_sha256": "117c2551d7c3cc4d717e3fd483fe24851374d1718e9597fbaa3dc813eb0c39c3",
+      "changes": {
+        "before_goal": [
+          24,
+          216
+        ],
+        "after_goal": [
+          245,
+          90
+        ],
+        "dialogue_actor": "keeper",
+        "dialogue_changed": true
+      }
+    },
+    "runtime": {
+      "before": {
+        "goal": false,
+        "first_goal_frame": null,
+        "frames": 200,
+        "simulation_ms": 3333,
+        "telemetry": {
+          "bytes": 63793,
+          "sha256": "a7d456ad92be01b29a2e6afde738dbcfe6cba2fb99f3718a1a08563362737f33"
+        }
+      },
+      "after": {
+        "goal": true,
+        "first_goal_frame": 178,
+        "frames": 200,
+        "simulation_ms": 3333,
+        "telemetry": {
+          "bytes": 63805,
+          "sha256": "c0ee4741d6313ad31cea541246b3d63261ca6bfa5716cfdb00aa0ba0b392c1d9"
+        }
+      },
+      "visual": {
+        "frame": 60,
+        "resolution": [
+          320,
+          180
+        ],
+        "entities": [
+          {
+            "clipped_pixels": 0,
+            "covered_by_other_sprites": 0,
+            "drawn_pixels_in_canvas": 82,
+            "filtered_by_fog_of_war": false,
+            "id": "player",
+            "screen_pivot": [
+              109,
+              90
+            ],
+            "topmost_rect": [
+              105,
+              77,
+              113,
+              91
+            ],
+            "topmost_sprite_pixels": 82,
+            "world_pivot": [
+              109,
+              120
+            ]
+          },
+          {
+            "clipped_pixels": 0,
+            "covered_by_other_sprites": 0,
+            "drawn_pixels_in_canvas": 78,
+            "filtered_by_fog_of_war": false,
+            "id": "keeper",
+            "screen_pivot": [
+              131,
+              90
+            ],
+            "topmost_rect": [
+              127,
+              78,
+              135,
+              91
+            ],
+            "topmost_sprite_pixels": 78,
+            "world_pivot": [
+              131,
+              120
+            ]
+          }
+        ],
+        "probe": {
+          "bytes": 542,
+          "sha256": "8edf8200a59cf26a90e0e42263d50ded28f06a32e4e6c464b41dcb08c1beb220"
+        },
+        "png": {
+          "bytes": 4578,
+          "sha256": "557dbfd439372ea7c676d4e1d14fce8696e3bd77a66d73c636508719f52f5504"
+        },
+        "before_png": {
+          "bytes": 4573,
+          "sha256": "221948631020340b872cd0406bc2eb2e1e69edc25681f382c00f5f50341d6b3e"
+        },
+        "before_probe": {
+          "bytes": 542,
+          "sha256": "8edf8200a59cf26a90e0e42263d50ded28f06a32e4e6c464b41dcb08c1beb220"
+        },
+        "changed": true
+      },
+      "passed": true
+    },
+    "package": {
+      "sha256": "23aaebdfe5a1cd90d98c120fd79fbe5566a058f307a61d007c36e0a1db6903c0",
+      "bytes": 3320663,
+      "file_count": 20,
+      "entrypoint": "play.sh",
+      "frames": 200,
+      "uncompressed_tar_bytes": 7946240,
+      "compression_saved_bytes": 4625577
+    },
+    "receipt": null,
+    "phases": [
+      {
+        "id": "brief",
+        "evidence": "declared recipe"
+      },
+      {
+        "id": "engine",
+        "evidence": "verified native executable and project validation"
+      },
+      {
+        "id": "plan",
+        "evidence": "declared design and stage comparison"
+      },
+      {
+        "id": "architecture",
+        "evidence": "declared and curated source layout"
+      },
+      {
+        "id": "mechanics",
+        "evidence": "applied goal and dialogue edits"
+      },
+      {
+        "id": "assets",
+        "evidence": "imported and hashed source assets"
+      },
+      {
+        "id": "level-ui",
+        "evidence": "staged goal and UI dialogue text"
+      },
+      {
+        "id": "simulate",
+        "evidence": "two native replays with the same inputs"
+      },
+      {
+        "id": "inspect",
+        "evidence": "native visual probe and telemetry"
+      },
+      {
+        "id": "iterate",
+        "evidence": "before failure and corrected success"
+      },
+      {
+        "id": "validation-optimization",
+        "evidence": "verified archive with measured compression"
+      },
+      {
+        "id": "delivery",
+        "evidence": "reviewed digest, export requires explicit approval"
+      }
+    ]
+  },
+  "limits": [
+    "Real bounded local 2D production iteration on an existing game; not an arbitrary game generator.",
+    "Optimization demonstrated on packaged size, not native runtime performance.",
+    "Export approved locally by exact SHA; no commercial/public deployment."
+  ]
+}

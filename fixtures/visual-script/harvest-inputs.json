@@ -1,0 +1,5 @@
+[
+  {"event": "harvest", "args": {"plant": "feijão", "count": 2}},
+  {"event": "harvest", "args": {"plant": "ipê", "count": 3}},
+  {"event": "harvest", "args": {"plant": "orquídea", "count": 1}}
+]

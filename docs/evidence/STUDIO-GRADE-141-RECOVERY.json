@@ -1,0 +1,11 @@
+{
+  "section": 141,
+  "frames": 3,
+  "isolated_passes": 8,
+  "preview_png_identical": true,
+  "video_roundtrip": true,
+  "alpha_center": 0.625,
+  "bloom_preserved_alpha": true,
+  "mask_ids": 256,
+  "scope": "scene-linear CPU compositor"
+}

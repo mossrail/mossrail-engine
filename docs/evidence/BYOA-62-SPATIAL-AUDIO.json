@@ -1,0 +1,235 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 34,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-spatial-audio"
+      ],
+      "exit": 0,
+      "log_sha256": "ca84e3a8a561afc8d355b90cd553c5c2ead4c3fd205f257482a2c1341652c36b"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_audio_mix.py",
+        "--score",
+        "fixtures/audio-mix/score.json",
+        "--media-root",
+        "fixtures/workshop",
+        "--telemetry",
+        "<native-200-frame-trace>",
+        "--out",
+        "<new-dir>"
+      ],
+      "exit": 0,
+      "log_sha256": "a651c97678bf052ebf640bf23b5529db9f85c15bee3cdfe7457669f93c2dcae4"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "--sfx",
+        "demos/portable/ronda-neon/sfx/coin.json",
+        "--seed",
+        "42",
+        "--out",
+        "<new-wav>"
+      ],
+      "exit": 0,
+      "log_sha256": "263371af3ffb47a6305e008d75983a3773a563fab30483d94f9e5a6efeda8a2f"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Áudio 2D/3D, fontes, listener, buses, volume, pan, pitch, Doppler, atenuação e obstrução",
+      "verification": "Score de Ronda e os testes espaciais verificam pan, velocidade relativa e caminho direto; o WAV real contém canais distintos e grupos com medidores.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Reverb, eco, delay, chorus, distorção, EQ, compressão, limiting, filtros e sidechain",
+      "verification": "Processamento estéreo medido com impulsos e tons. Ducking altera RMS do canal medido sem alterar o canal isolado, com limiter verificado por teste distinto.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Música adaptada, transições, crossfade, loops, streaming, variações e sincronização",
+      "verification": "Loop local tem leitura incremental, fade e variação sem serviço. Eventos da Ronda chegam às amostras 15200/142400 e uma animação nativa dispara PCM com offset exato.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Procedural, narração, fontes simultâneas, níveis, clipping e integração de produção",
+      "verification": "Trilha MML/nativa preservada, voz sintética de teste local, fontes sobrepostas, PCM/níveis verificáveis e hash; mix de 192000 quadros sem amostras cortadas.",
+      "result": "pass"
+    }
+  ],
+  "mix": {
+    "buses": {
+      "music": {
+        "input_peak": 0.04128098365508623,
+        "output_peak": 0.029724405387979005,
+        "sidechain": "voice"
+      },
+      "space": {
+        "input_peak": 0.10301967887347542,
+        "output_peak": 0.06545189622116036,
+        "sidechain": null
+      },
+      "voice": {
+        "input_peak": 0.6467156727579007,
+        "output_peak": 0.6467156727579007,
+        "sidechain": null
+      }
+    },
+    "channels": 2,
+    "frames": 192000,
+    "master": {
+      "clipped_samples": 0,
+      "input_peak": 0.6517694409456208,
+      "output_peak": 0.6517694409456208
+    },
+    "rate": 48000,
+    "schema": "mossrail.audio-mix/v1",
+    "skipped": [
+      "unused-coin"
+    ],
+    "sources": [
+      {
+        "bus": "music",
+        "event_frame": null,
+        "fade_in": 2400,
+        "fade_out": 7200,
+        "id": "bed",
+        "jitter": 0,
+        "loop_crossfade_frames": 240,
+        "peak": 0.04128098365508623,
+        "samples": 187200,
+        "spatial": {
+          "doppler": 1.0,
+          "gain": 1.0,
+          "lowpass_hz": 24000,
+          "obstructed": false,
+          "occluded": false,
+          "pan": 0.0
+        },
+        "start": 0,
+        "voice": {
+          "cached_chunks": 4,
+          "channels": 1,
+          "chunk_frames": 2048,
+          "chunk_hits": 187826,
+          "chunks_read": 94,
+          "kind": "wav",
+          "length": 48000,
+          "rate": 48000,
+          "sha256": "6d64bd59956c09503931258a2d336c4c77be9ac858572c0cccc42f6355718f26",
+          "verified_bytes": 96044
+        }
+      },
+      {
+        "bus": "voice",
+        "event_frame": 19,
+        "fade_in": 288,
+        "fade_out": 960,
+        "id": "keeper-cue",
+        "jitter": 0,
+        "loop_crossfade_frames": 0,
+        "peak": 0.5656854249492381,
+        "samples": 16800,
+        "spatial": {
+          "doppler": 1.0,
+          "gain": 1.0,
+          "lowpass_hz": 24000,
+          "obstructed": false,
+          "occluded": false,
+          "pan": 0.0
+        },
+        "start": 15200,
+        "voice": {
+          "cached_chunks": 0,
+          "channels": 1,
+          "chunk_frames": 0,
+          "chunk_hits": 0,
+          "chunks_read": 0,
+          "kind": "tone",
+          "length": 16800,
+          "rate": 48000,
+          "sha256": null,
+          "verified_bytes": 0
+        }
+      },
+      {
+        "bus": "voice",
+        "event_frame": 178,
+        "fade_in": 384,
+        "fade_out": 1728,
+        "id": "exit-cue",
+        "jitter": 0,
+        "loop_crossfade_frames": 0,
+        "peak": 0.6467156727579007,
+        "samples": 12000,
+        "spatial": {
+          "doppler": 1.0,
+          "gain": 1.0,
+          "lowpass_hz": 24000,
+          "obstructed": false,
+          "occluded": false,
+          "pan": -0.5
+        },
+        "start": 142400,
+        "voice": {
+          "cached_chunks": 0,
+          "channels": 1,
+          "chunk_frames": 0,
+          "chunk_hits": 0,
+          "chunks_read": 0,
+          "kind": "tone",
+          "length": 12000,
+          "rate": 48000,
+          "sha256": null,
+          "verified_bytes": 0
+        }
+      },
+      {
+        "bus": "space",
+        "event_frame": null,
+        "fade_in": 2640,
+        "fade_out": 6240,
+        "id": "beacon",
+        "jitter": 0,
+        "loop_crossfade_frames": 0,
+        "peak": 0.10301967887347542,
+        "samples": 31200,
+        "spatial": {
+          "doppler": 1.012524128466832,
+          "gain": 0.31111111111111106,
+          "lowpass_hz": 1200,
+          "obstructed": false,
+          "occluded": true,
+          "pan": 0.7071067811865476
+        },
+        "start": 33600,
+        "voice": {
+          "cached_chunks": 0,
+          "channels": 1,
+          "chunk_frames": 0,
+          "chunk_hits": 0,
+          "chunks_read": 0,
+          "kind": "tone",
+          "length": 31200,
+          "rate": 48000,
+          "sha256": null,
+          "verified_bytes": 0
+        }
+      }
+    ],
+    "wav_sha256": "0f091b1315294f87e29e0db2ed79dfbf588888ea0dd0cfa0ee39bec574515959"
+  },
+  "limits": [
+    "Offline USB-free rendered PCM; no actual physical device, real-time fallback, HRTF or commercial middleware.",
+    "Opt-in declarative producer; dynamic events follow observed first timestamps and fades, not live audiovisual deployment.",
+    "Temporary local synthetic voice for test verification only; no user speech or media distribution."
+  ]
+}

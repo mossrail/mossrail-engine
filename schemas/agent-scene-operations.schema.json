@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:schemas:agent-scene-operations:v1",
+  "title": "Mossrail version-1 scene operation plan",
+  "type": "array",
+  "minItems": 1,
+  "maxItems": 256,
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "parent": {"type": ["string", "null"], "minLength": 1, "maxLength": 128},
+    "pair": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "number", "minimum": -1000000000, "maximum": 1000000000}
+    },
+    "collider2d": {
+      "type": ["object","null"], "required": ["box"], "additionalProperties": false,
+      "properties": {
+        "box": {"type":"array","minItems":4,"maxItems":4,
+          "prefixItems":[{"type":"number","minimum":-1000000000,"maximum":1000000000},
+                         {"type":"number","minimum":-1000000000,"maximum":1000000000},
+                         {"type":"number","minimum":0.001,"maximum":1000000},
+                         {"type":"number","minimum":0.001,"maximum":1000000}]},
+        "layer": {"type":"integer","minimum":1,"maximum":4294967295},
+        "mask": {"type":"integer","minimum":0,"maximum":4294967295}
+      }
+    },
+    "local": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "position": {"$ref": "#/$defs/pair"},
+        "rotation_degrees": {"type": "number", "minimum": -1000000000, "maximum": 1000000000},
+        "scale": {"$ref": "#/$defs/pair"}
+      }
+    }
+  },
+  "items": {"oneOf": [
+    {"type": "object", "additionalProperties": false, "required": ["op", "id"],
+     "properties": {"op": {"const": "add"}, "id": {"$ref": "#/$defs/id"}, "parent": {"$ref": "#/$defs/parent"}, "local": {"$ref": "#/$defs/local"}}},
+    {"type": "object", "additionalProperties": false, "required": ["op", "id", "local"],
+     "properties": {"op": {"const": "set_local"}, "id": {"$ref": "#/$defs/id"}, "local": {"$ref": "#/$defs/local"}}},
+    {"type": "object", "additionalProperties": false, "required": ["op", "id", "collider"],
+     "properties": {"op": {"const": "set_collider2d"}, "id": {"$ref": "#/$defs/id"}, "collider": {"$ref": "#/$defs/collider2d"}}},
+    {"type": "object", "additionalProperties": false, "required": ["op", "id", "parent"],
+     "properties": {"op": {"const": "reparent"}, "id": {"$ref": "#/$defs/id"}, "parent": {"$ref": "#/$defs/parent"}}},
+    {"type": "object", "additionalProperties": false, "required": ["op", "id", "new_id"],
+     "properties": {"op": {"const": "rename"}, "id": {"$ref": "#/$defs/id"}, "new_id": {"$ref": "#/$defs/id"}}},
+    {"type": "object", "additionalProperties": false, "required": ["op", "id"],
+     "properties": {"op": {"const": "remove"}, "id": {"$ref": "#/$defs/id"}, "cascade": {"type": "boolean"}}}
+  ]}
+}

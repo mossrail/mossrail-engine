@@ -1,0 +1,39 @@
+{
+  "section": 76,
+  "recovered": true,
+  "schema": "mossrail.studio-vision-result/v1",
+  "pins": {
+    "demos/portable/ronda-neon-gerador/project.json": "f81f5892610616f7d4622ad159266ee102f0e2209dc3b045a9be64e590f4ba9b",
+    "demos/portable/ronda-neon-gerador/input.json": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8",
+    "demos/portable/ronda-neon-gerador/art/game/rua.png": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+    "demos/portable/ronda-neon-gerador/art/game/guardiao.png": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+  },
+  "observed": true,
+  "goal_frame": 178,
+  "requirements": {
+    "orientacao": [
+      "interact"
+    ],
+    "ronda-curta": [
+      "goal"
+    ]
+  },
+  "findings": [],
+  "events": {
+    "interact": 19,
+    "dialogue_end": 88,
+    "goal": 178
+  },
+  "telemetry_sha256": "9dcee4b90461f372ebfaa2f39f35d7b7d9028d4d0108d9f22d9f7057712bd42b",
+  "passed": true,
+  "rejected_alternative_findings": [
+    {
+      "kind": "mechanic-missing",
+      "mechanic": "multiplayer"
+    },
+    {
+      "kind": "success-criteria-fail",
+      "target_tick": 120
+    }
+  ]
+}

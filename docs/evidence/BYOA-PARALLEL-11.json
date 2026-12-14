@@ -1,0 +1,59 @@
+{
+  "milestone": "BYOA 11: observador nativo, cápsula de replay e gates verificados",
+  "accepted_of_original_65": 1,
+  "newly_accepted": [],
+  "totals": {
+    "complete": 1,
+    "partial": 67,
+    "pending": 7
+  },
+  "receipt": "BYOA-11-GATE-RECEIPT.json",
+  "receipt_sha256": "e747a01a0a08f763c910f4e626a7853f098394799db42a1ed9f854f107c3a9d1",
+  "gates_passed": 6,
+  "native_visual_graph": {
+    "replay_frames_equal": 200,
+    "ecs_equal": true,
+    "objective_signal_frame": 178,
+    "signals": 1,
+    "graph_logic_python_cpp_cases": 32,
+    "web_oracle_equal": true,
+    "media_unchanged": true,
+    "scope": "observer; no mutation, persistence, node editor, or compiled WASM interpreter"
+  },
+  "replay_capsule": {
+    "deterministic_exports_equal": true,
+    "replay_ticks": 200,
+    "ecs_equal": true,
+    "different_input_first_divergence": 120,
+    "scope": "local sealed project; no network or reverse debugger"
+  },
+  "mission_qa": {
+    "budget_inconclusive": true,
+    "impossible_door_reported": true,
+    "losing_states": 6,
+    "mission_softlock_steps": 6,
+    "recovery_solvable": true,
+    "states": 21,
+    "winning_steps": 7
+  },
+  "mission_chromium": "BYOA-11-MISSION-REGRESSION.json",
+  "mission_profile_note": "one-slot intentionally adverse profile; engine goal unchanged while campaign reward fails",
+  "art_poses": {
+    "asset_proof": "BYOA-11-ART-POSES.json",
+    "poses_checked": 8,
+    "minimum_support_pixels": 1385,
+    "original_assets_unchanged": true
+  },
+  "portability": {
+    "native_against_previously_verified_web_build": "BYOA-11-PORTABLE-REGRESSION.json",
+    "new_web_compilation": false,
+    "physical_phone_test": false
+  },
+  "new_art": false,
+  "published": false,
+  "regressions": {
+    "native_build": "make -j3 passed",
+    "native_and_tools": "make -j2 test test-tools passed",
+    "source_release": "repeatable archive and full manifest verified in tests"
+  }
+}

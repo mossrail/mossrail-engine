@@ -1,0 +1,2 @@
+# Oficina preview: provas originais
+Nilo atravessa uma ponte de madeira e chega a um abrigo com uma lanterna que pode inspecionar. As imagens são pequenas e deliberadamente simples, com paleta contida e caminhos distinguíveis. São fixtures técnicas, não referências de arte final. Nenhum asset comercial, imagem externa ou arquivo de Trinca de Barro foi usado. Fonte procedural legível em tools/oficina_fixture.py, sob a licença do pacote para as adições.

@@ -1,0 +1,64 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 68,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "verification": {
+    "command": "python3 tests/acceptance_genres.py",
+    "receipt_sha256": "56f48846f79e27bbee30dc779332efd0a7068c01d9468ba1fe121a91e9a696c3"
+  },
+  "result": {
+    "ok": true,
+    "scenario": "mossrail-40-genre-starters",
+    "templates": {
+      "native": 3,
+      "2d": 7,
+      "3d-action": 5,
+      "3d-world": 5,
+      "strategy": 8,
+      "vehicles": 5,
+      "multiplayer": 7
+    },
+    "scripted_victories": 37,
+    "native_base_replays": 3,
+    "native_3d_spatial_replays": 10,
+    "local_multiplayer_templates": 7,
+    "checkpoint_exact_across_peer_sessions": true,
+    "changed_checkpoint_rejected": true,
+    "new_artwork": false,
+    "physical_devices": false,
+    "published": false
+  },
+  "requirements": [
+    {
+      "criterion": "Dez templates 2D incluindo plataformas, RPG, puzzle e narrativa",
+      "verification": "Sete vitórias das novas regras 2D e três projetos nativos criados, validados e reproduzidos por 120 ticks.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Dez templates 3D, de ação até exploração e mundo aberto",
+      "verification": "Dez demos venceram; cada sequência foi também reproduzida no Space3D nativo com frames e posição. Mundo aberto usa o terreno procedural Mossrail.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Oito templates de estratégia, economia e gestão",
+      "verification": "Oito demonstrações com regras distintas de tempo, ordens, utilidades, demanda, inverno, plantio, diplomacia e prazo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Cinco templates veiculares",
+      "verification": "Corrida, aderência arcade, kart, voo arcade e arena fictícia venceram por seus próprios gates e objetivos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Sete templates multiplayer e continuação persistente",
+      "verification": "Sete demos por dois peers Unix; pausa e retomada da sessão persistente mantiveram o mesmo checkpoint final e adulteração foi recusada.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Starters técnicos, não jogos comerciais. Não foram geradas novas artes.",
+    "A lógica dos dez starters 3D continua nos módulos de regras; a mesma sequência de comandos tem replay espacial nativo.",
+    "Dois peers locais via AF_UNIX, sem servidor público ou teste físico."
+  ]
+}

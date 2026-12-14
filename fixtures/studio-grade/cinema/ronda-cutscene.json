@@ -1,0 +1,127 @@
+{
+  "art": {
+    "storyboard": {
+      "path": "fixtures/studio-grade/cinema/ronda-storyboard-imagegen.png",
+      "sha256": "82fe26f2439b9bd748017e3b828dd67223c106b24d0a89e4ab1885928bf8d167"
+    },
+    "street": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+      "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+    },
+    "guard": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+      "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+    },
+    "hero": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+      "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+    },
+    "roof": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/telhado.png",
+      "sha256": "5ff5d4ef9d88640e8f9d5746e3fd7b8272a670e7397f9bf53af0b68337f18053"
+    }
+  },
+  "audio": {
+    "music": {
+      "path": "docs/evidence/studio-98-audio/ronda-loop.wav",
+      "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58"
+    },
+    "voice": {
+      "path": "docs/evidence/studio-86-captures/line.wav",
+      "sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524"
+    }
+  },
+  "fps": 8,
+  "shots": [
+    {
+      "id": "entrada",
+      "duration": 1000,
+      "source": 0,
+      "rail": [
+        156,
+        105,
+        165,
+        104
+      ],
+      "lens": 100,
+      "lighting": 95,
+      "caption": "A chuva encobriu os degraus.",
+      "audio": [
+        [
+          "music",
+          45
+        ]
+      ],
+      "markers": [
+        [
+          0,
+          "entrou"
+        ]
+      ]
+    },
+    {
+      "id": "recado",
+      "duration": 1500,
+      "source": 1000,
+      "rail": [
+        165,
+        104,
+        171,
+        103
+      ],
+      "lens": 143,
+      "lighting": 108,
+      "caption": "Siga as luzes.",
+      "audio": [
+        [
+          "voice",
+          77
+        ]
+      ],
+      "markers": [
+        [
+          1100,
+          "recebeu-aviso"
+        ]
+      ]
+    },
+    {
+      "id": "saida",
+      "duration": 1250,
+      "source": 2500,
+      "rail": [
+        171,
+        103,
+        194,
+        105
+      ],
+      "lens": 100,
+      "lighting": 98,
+      "caption": "O portão leste está aberto.",
+      "audio": [
+        [
+          "music",
+          40
+        ]
+      ],
+      "markers": [
+        [
+          550,
+          "liberou-saida"
+        ]
+      ]
+    }
+  ],
+  "initial": {
+    "gate-open": false,
+    "briefed": false
+  },
+  "effects": {
+    "recebeu-aviso": {
+      "briefed": true
+    },
+    "liberou-saida": {
+      "gate-open": true
+    }
+  }
+}

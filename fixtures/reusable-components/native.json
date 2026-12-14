@@ -1,0 +1,6 @@
+{
+  "schema":"mossrail.component-plan/v1",
+  "instances":[{"id":"runner","kind":"character"},{"id":"camera","kind":"camera","needs":["runner"]}],
+  "transactions":[],
+  "native":{"character":"runner","camera":"camera","mode":"third"}
+}

@@ -1,0 +1,41 @@
+{
+  "section": 153,
+  "chapters_indexed": 78,
+  "requirements_indexed": 593,
+  "visual_reference_files": 18,
+  "roadmap_phases": 10,
+  "previous_chapters_validated": 77,
+  "final_ledger_verified": false,
+  "negative_controls": [
+    "cycle",
+    "missing_operation",
+    "bad_hash",
+    "pending_chapter"
+  ],
+  "integrated_gates": [
+    {
+      "gate": "native-checkpoints",
+      "seconds": 0.152
+    },
+    {
+      "gate": "studio-pixel",
+      "seconds": 0.182
+    },
+    {
+      "gate": "six-native-production-lanes",
+      "seconds": 11.149
+    },
+    {
+      "gate": "game-link",
+      "seconds": 0.699
+    },
+    {
+      "gate": "native-document",
+      "seconds": 0.878
+    },
+    {
+      "gate": "editor-layout",
+      "seconds": 2.734
+    }
+  ]
+}

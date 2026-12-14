@@ -1,0 +1,7 @@
+# Performance de produção: Ronda Neon
+
+`python tests/acceptance_studio_perf.py` recompila somente dois objetos do renderizador com `-O0` para criar uma referência de comparação no mesmo código. O binário principal não é substituído. Para uma referência local confiável já existente, use `python tools/mossrail_studio_perf.py --job fixtures/studio-grade/performance/ronda-perf.json --reference-engine /caminho/engine --reference-sha256 HASH`. O gate retorna 3 se rejeitar o orçamento.
+
+A prova usa a VM AMD EPYC, fixada a um CPU lógico, com 240 quadros por rodada e descarte explícito dos 12 iniciais. Os percentis medem escopos nativos de parede e pacing entre inícios de quadros, não latência de tela. Compara o mesmo replay entre os dois binários e confere telemetria de gameplay e screenshot nativo. A rodada de stress exige PNG em cada tick, com exportação 3×, e fornece tempos reais para o controlador adaptativo. A decisão adaptativa é reproduzida offline; não é uma afirmação de ajuste automático integrado em jogo. A referência é instrumentada para comparação e não é uma versão histórica.
+
+O relatório distingue RSS do processo, bytes de arquivos gerados, cache de leitura e payload local por socketpair. O temporizador Mesa é software; o framebuffer é estimativa RGBA de um buffer, não VRAM. O perfil local não requer GPU física/VRAM; se um orçamento físico for preenchido sem medição, o gate não aprova. Nenhum celular modesto nem rede externa foi medido. Compare novamente no hardware alvo antes de fixar limites de lançamento.

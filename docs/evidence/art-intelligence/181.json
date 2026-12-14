@@ -1,0 +1,58 @@
+{
+  "section": 181,
+  "clips": {
+    "walk": {
+      "loop": true,
+      "duration_ms": 130,
+      "frames": [
+        {
+          "frame": "right",
+          "at_ms": 0,
+          "duration_ms": 75,
+          "events": [
+            {
+              "id": "plant",
+              "at_ms": 30
+            }
+          ]
+        },
+        {
+          "frame": "left",
+          "at_ms": 75,
+          "duration_ms": 55,
+          "events": []
+        }
+      ]
+    },
+    "attack": {
+      "loop": false,
+      "duration_ms": 180,
+      "frames": [
+        {
+          "frame": "left",
+          "at_ms": 0,
+          "duration_ms": 80,
+          "events": []
+        },
+        {
+          "frame": "hit",
+          "at_ms": 80,
+          "duration_ms": 100,
+          "events": [
+            {
+              "id": "impact",
+              "at_ms": 89
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "exact_crops": 3,
+  "label_excluded": true,
+  "rejected": [
+    "bleeding",
+    "clipped grid",
+    "frame count mismatch"
+  ]
+}

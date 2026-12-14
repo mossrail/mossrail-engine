@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "duration": 2,
+  "loop": false,
+  "joints": [
+    {
+      "id": "root",
+      "rest": {
+        "translation": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "mid",
+      "parent": "root",
+      "rest": {
+        "translation": [
+          2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "tip",
+      "parent": "mid",
+      "rest": {
+        "translation": [
+          2,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "head",
+      "parent": "root",
+      "rest": {
+        "translation": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "joint": "root",
+      "translation": {
+        "keys": [
+          [
+            0,
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          [
+            0.625,
+            [
+              2,
+              3,
+              0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

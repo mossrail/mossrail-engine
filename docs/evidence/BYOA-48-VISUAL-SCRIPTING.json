@@ -1,0 +1,364 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 46,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-visual-profiles"
+      ],
+      "exit": 0,
+      "log_sha256": "228f308a11dbd36b98d17c320db3358ef1f42eff76f8d14b0ff26d24eb959b75"
+    },
+    {
+      "argv": [
+        "tests/test_mossrail_visual_script.py",
+        "tests/test_visual_graph_native.py",
+        "tests/test_native_visual_graph_integration.py"
+      ],
+      "exit": 0,
+      "log_sha256": "a07ff09c29a4b499d6cd0c4aefb59f840333a99954906b7f426d4c57b5032f50"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "visual-script",
+        "profile",
+        "--plan",
+        "fixtures/visual-profile/animation.json"
+      ],
+      "exit": 0,
+      "log_sha256": "d23049b2cee0ae1295e3e128d696c797dfa07de79f1197295cbe648ff4c35b2e"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "cee7ef66556e088685b0d39def3ccebaadf8d42d2d4e0a189fb9765f10653965"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Grafos de eventos, funções, comportamento e gameplay",
+      "verification": "Sistema de eventos existente continua nativo e equivalente ao interpretador de referência; perfis comportamentais produzem intenções tipadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Animação, shaders, materiais e VFX",
+      "verification": "Trilha de animação consumida pelo render real; material altera o PNG só na cópia; GLSL ES 3.00 emitido e vinculado no Mesa; efeitos mudam RGBA/PCM com telemetria igual.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Nós personalizados, subgrafos, variáveis, tipos, condições, loops e eventos",
+      "verification": "Subgrafos nomeados e chamados por argumentos, escalares verificados, select, repetição limitada e rejeição de ciclos/recursão. Eventos e fluxo do jogo validados no sistema existente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Debug, inspeção, validação, representação textual, edição programática, diffs e conversão",
+      "verification": "Trace de valores por nó, edição de constante sob SHA e diff estrutural sem tocar fontes; conversão GLSL e dados nativos verificáveis.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "schema": "mossrail.visual-profile-report/v1",
+    "domain": "animation",
+    "profile_sha256": "687bb80c86d61db9efe6df40bb4f70b38a3f9f5da6c8ae05c786224b5cbdba5f",
+    "scene_sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+    "samples": [
+      {
+        "time_ms": 0,
+        "outputs": {
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "x": 137.0,
+          "y": 180.0
+        },
+        "trace": [
+          {
+            "id": "heading",
+            "type": "number",
+            "value": 0.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "origin",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "stride_input",
+            "type": "number",
+            "value": 0.0,
+            "scope": "root",
+            "op": "input"
+          },
+          {
+            "id": "base_x",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root/position_x:two_steps",
+            "op": "input"
+          },
+          {
+            "id": "delta_x",
+            "type": "number",
+            "value": 0.0,
+            "scope": "root/position_x:two_steps",
+            "op": "input"
+          },
+          {
+            "id": "moved_x",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root/position_x:two_steps",
+            "op": "repeat-add"
+          },
+          {
+            "id": "position_x",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root",
+            "op": "call"
+          },
+          {
+            "id": "position_y",
+            "type": "number",
+            "value": 180.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "unit",
+            "type": "number",
+            "value": 1.0,
+            "scope": "root",
+            "op": "const"
+          }
+        ]
+      },
+      {
+        "time_ms": 2400,
+        "outputs": {
+          "rotation": 0.0,
+          "scale_x": 1.0,
+          "scale_y": 1.0,
+          "x": 161.0,
+          "y": 180.0
+        },
+        "trace": [
+          {
+            "id": "heading",
+            "type": "number",
+            "value": 0.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "origin",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "stride_input",
+            "type": "number",
+            "value": 12.0,
+            "scope": "root",
+            "op": "input"
+          },
+          {
+            "id": "base_x",
+            "type": "number",
+            "value": 137.0,
+            "scope": "root/position_x:two_steps",
+            "op": "input"
+          },
+          {
+            "id": "delta_x",
+            "type": "number",
+            "value": 12.0,
+            "scope": "root/position_x:two_steps",
+            "op": "input"
+          },
+          {
+            "id": "moved_x",
+            "type": "number",
+            "value": 161.0,
+            "scope": "root/position_x:two_steps",
+            "op": "repeat-add"
+          },
+          {
+            "id": "position_x",
+            "type": "number",
+            "value": 161.0,
+            "scope": "root",
+            "op": "call"
+          },
+          {
+            "id": "position_y",
+            "type": "number",
+            "value": 180.0,
+            "scope": "root",
+            "op": "const"
+          },
+          {
+            "id": "unit",
+            "type": "number",
+            "value": 1.0,
+            "scope": "root",
+            "op": "const"
+          }
+        ]
+      }
+    ],
+    "artifact": {
+      "motion": {
+        "duration": 2.4,
+        "tracks": {
+          "Onça": [
+            {
+              "t": 0.0,
+              "local": {
+                "position": [
+                  137.0,
+                  180.0
+                ],
+                "rotation_degrees": 0.0,
+                "scale": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "t": 2.4,
+              "local": {
+                "position": [
+                  161.0,
+                  180.0
+                ],
+                "rotation_degrees": 0.0,
+                "scale": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "Batedora": [
+            {
+              "t": 0,
+              "local": {
+                "position": [
+                  345,
+                  177
+                ],
+                "rotation_degrees": 0,
+                "scale": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 0.65,
+              "local": {
+                "position": [
+                  345,
+                  177
+                ],
+                "rotation_degrees": 0,
+                "scale": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 1.2,
+              "local": {
+                "position": [
+                  321,
+                  175
+                ],
+                "rotation_degrees": 0,
+                "scale": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 1.65,
+              "local": {
+                "position": [
+                  321,
+                  177
+                ],
+                "rotation_degrees": 0,
+                "scale": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 2.4,
+              "local": {
+                "position": [
+                  345,
+                  177
+                ],
+                "rotation_degrees": 0,
+                "scale": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "target": "Onça",
+      "preview": {
+        "initial": {
+          "sha256": "4fc4114aebe3b0aae680418abed53ec4c7a20dffdff8cafcd6b26d0e57ec7e04",
+          "bytes": 34732,
+          "time_ms": 0
+        },
+        "later": {
+          "sha256": "c4cf3e4d645a5d2ba199667bc4e52521657efb98606e0322c171dd273a84c46a",
+          "bytes": 34718,
+          "time_ms": 2399
+        },
+        "different": true
+      }
+    }
+  },
+  "limits": [
+    "Typed bounded authored graphs, no arbitrary source/script injection.",
+    "GLSL shader linkage is not a GPU render or software/GPU pixel parity claim.",
+    "Profile outputs are not silently installed in a game; no changes to the visual editor."
+  ]
+}

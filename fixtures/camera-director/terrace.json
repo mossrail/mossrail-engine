@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "ticks": 90,
+  "sky": 0,
+  "palette": ["#8cb4b2", "#85635e", "#aa8666", "#d9ba89", "#517b74", "#6c9c78", "#9eac80", "#6f5137", "#eedaa4"],
+  "materials": {"wood": [1,2,3], "floor": [4,5,6]},
+  "camera": {"projection":"perspective", "distance":6, "pitch":35, "yaw":0},
+  "player": {"at":[0,0,0], "material":"wood"},
+  "boxes": [
+    {"id":"floor","min":[-10,-0.5,-10],"max":[10,0,12],"material":"floor"},
+    {"id":"camera-wall","min":[-2,0,-3.4],"max":[2,3.5,-2.6],"material":"wood"},
+    {"id":"marker","min":[2,0,2],"max":[3,2,3],"material":"wood"},
+    {"id":"ledge","min":[-3,0,4],"max":[-1,0.5,5],"material":"floor"}
+  ]
+}

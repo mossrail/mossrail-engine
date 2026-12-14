@@ -1,0 +1,100 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 50,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "editor_sha256": "33044f30a0bf46e2ccde2ec5340d21c6b272c409a208fc649a2b8a5876215d3e",
+  "requirements": [
+    {
+      "criterion": "Animation Editor/Graph, Shader, Material e VFX",
+      "verification": "Amostras 2D/3D nativas, skinning, RGBA Mesa, recusa e aceitação de recarga, grafo com partículas e colisões.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Audio Mixer, Terrain, Tilemap e UI",
+      "verification": "192.000 frames PCM por buses em memória; carga/descarte de regiões, portal alcançado, HUD offline real.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Dialogue, Quest, Behavior Tree, Navigation, Cinematic Sequencer e Input",
+      "verification": "Escolha, missão concluída, NPC chegou no tick 6, navegação custo 10.000, timeline 1.250 ms com scrubber e 42 quadros de controle.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Physics/Network Debugger, Profiler e Memory Profiler",
+      "verification": "Raio nativo, perdas virtuais 5→0 ao mudar job, tempos nativos e RSS de processo observado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Frame Debugger e Render Graph Viewer",
+      "verification": "Executa frame e reconcilia hashes dos passes; dependência real courtyard→presentation inspecionável no painel.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Build/Package Manager, Localization, Data Table e Asset Dependency Viewer",
+      "verification": "Plano release e positivo Ed25519, ida/volta CSV, edição visual de célula com pin e sem mutação, 25 arestas tipadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Integração das ferramentas via editor e CLI",
+      "verification": "25 fluxos no catálogo do editor; Chromium desktop/móvel emulado exportou job de célula, CLI executou e retornou recibo, fonte intacta. Dados de recibo inertes, nenhuma solicitação HTTP.",
+      "result": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_specialized.py"
+      ],
+      "exit": 0,
+      "log_sha256": "1d8a34eca7fe30d26f1a9d1269659ff6c166dfb40cb679e277dd2fae95b1a053"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_mossrail_specialized_*.py"
+      ],
+      "exit": 0,
+      "log_sha256": "ae03cec67704d81accaef959695dd7a6ffd1e140243c94907b4d8f415e137880"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_specialized.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "122d0ec0d3556407463256efcdedfb03d1b27d3b98c7604719d2fa9c662b27a1"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_command_workbench.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "024073ef6485bbe83b2849e161f716ecc5a28ba3adb6784bc61975730e4e38da"
+    }
+  ],
+  "preview": {
+    "tools": 25,
+    "virtual_loss_sample": 5,
+    "mix_frames": 192000,
+    "asset_edges": 25,
+    "browser_profiles": [
+      "desktop",
+      "mobile-emulated"
+    ],
+    "unit_and_integration_tests": 11
+  },
+  "limits": [
+    "Editor offline com arquivos de job/recibo e cópia editável; não são 25 GUIs independentes.",
+    "Rede virtual; frame debugger por passe, não instrução GPU. Memória é RSS amostrado, não alocação por objeto.",
+    "Sem dispositivo físico, conexões externas, novas artes ou publicação."
+  ]
+}

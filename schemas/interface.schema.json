@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:studio:interface:1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "font": {
+      "type": "string",
+      "minLength": 1
+    },
+    "colors": {
+      "type": "object"
+    },
+    "views": {
+      "type": "object"
+    },
+    "skins": {
+      "type": "object"
+    },
+    "images": {
+      "type": "object"
+    },
+    "safe_area": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 96
+      },
+      "minItems": 4,
+      "maxItems": 4
+    }
+  },
+  "required": [
+    "version",
+    "font",
+    "colors",
+    "views"
+  ]
+}

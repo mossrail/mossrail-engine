@@ -1,0 +1,200 @@
+{
+  "case": "procedural-scene",
+  "clean_root_engine_sha256": "3e75de43e7dc70d571429df03eb8bd571b542f75f6deef04e8a155dab3655ae3",
+  "collision_frames_109": 0,
+  "collision_frames_110": 31,
+  "commands": [
+    {
+      "argv": [
+        "python",
+        "<checkout-limpo>/tools/mossrail_creative_geometry.py",
+        "<workspace-de-teste>/a-graph.json",
+        "<workspace-de-teste>/a-mesh.json"
+      ],
+      "ms": 76.08
+    },
+    {
+      "argv": [
+        "python",
+        "<checkout-limpo>/tools/mossrail_creative_geometry.py",
+        "<workspace-de-teste>/b-graph.json",
+        "<workspace-de-teste>/b-mesh.json"
+      ],
+      "ms": 46.39
+    },
+    {
+      "argv": [
+        "python",
+        "<checkout-limpo>/tools/mossrail_creative_geometry.py",
+        "<workspace-de-teste>/c-graph.json",
+        "<workspace-de-teste>/c-mesh.json"
+      ],
+      "ms": 67.64
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/a-ronda",
+        "--frames",
+        "90",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/a-native",
+        "--scale",
+        "1"
+      ],
+      "ms": 167.14
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/b-ronda",
+        "--frames",
+        "90",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/b-native",
+        "--scale",
+        "1"
+      ],
+      "ms": 163.21
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/c-ronda",
+        "--frames",
+        "90",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/c-native",
+        "--scale",
+        "1"
+      ],
+      "ms": 165.68
+    }
+  ],
+  "failures": [],
+  "imagegen_original_sha256": {
+    "personagens-imagegen.png": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+    "rua-imagegen.png": "ed08c3e7e475daa2ea56d08c8507fbb6807baa8882beb6fbd2cd07c495bd5b56",
+    "telhado-imagegen.png": "a113d1e27eab173158ecf3d6bb287b32ea06d4e1944e21f49e715d839be32586"
+  },
+  "interventions": [
+    "Project assets copied into a new staging directory.",
+    "Apply threshold (z>0) to seed-derived MossGeometry vertices in a 7×3 world patch; use existing ImageGen rooftop tile atlas for new terrain.",
+    "Remove NPC on the eastbound test lane to isolate collision; retain existing movement and collision engine."
+  ],
+  "mesh_alternate_sha256": "b94a8c7a72d9b17ee4f72384487522c51d3212d448f20ce9c895692aac3331dc",
+  "mesh_repeat_sha256": "a6ce771ed745a64879f22d5a0c2d717922882f63e7f36bc0d6ae56037ca86d41",
+  "mesh_triangles": 242,
+  "native_capture_png_sha256": [
+    "c8bf2e4fc77810cf59335c8f1422b0c7df45760b7b556e271ff3da8f4692a597",
+    "c8bf2e4fc77810cf59335c8f1422b0c7df45760b7b556e271ff3da8f4692a597",
+    "da43f126468b0a64e726f5845f89dccde78a56bee38a39063e2cc100d960264c"
+  ],
+  "native_changed_pixels": 53571,
+  "operation_ms": 686.14,
+  "placed_terrain_tiles": [
+    [],
+    [],
+    [
+      [
+        6,
+        5,
+        0.00016968
+      ],
+      [
+        7,
+        5,
+        0.01157032
+      ],
+      [
+        8,
+        5,
+        0.02784778
+      ],
+      [
+        9,
+        5,
+        0.04540861
+      ],
+      [
+        10,
+        5,
+        0.06065937
+      ],
+      [
+        11,
+        5,
+        0.0700066
+      ],
+      [
+        12,
+        5,
+        0.06867998
+      ],
+      [
+        8,
+        6,
+        0.0038769
+      ],
+      [
+        9,
+        6,
+        0.01993077
+      ],
+      [
+        10,
+        6,
+        0.03387281
+      ],
+      [
+        11,
+        6,
+        0.04241793
+      ],
+      [
+        12,
+        6,
+        0.04175723
+      ],
+      [
+        11,
+        7,
+        0.00302773
+      ],
+      [
+        12,
+        7,
+        0.00331781
+      ]
+    ]
+  ],
+  "player_final_pivot_109": [
+    220,
+    120
+  ],
+  "player_final_pivot_110": [
+    172,
+    120
+  ],
+  "project_manifest_sha256": [
+    "7eb3a9a0b1a1b0ba4b3f29ffddfc56dccf208921ea5e30b4bda51b4b7c65658e",
+    "7eb3a9a0b1a1b0ba4b3f29ffddfc56dccf208921ea5e30b4bda51b4b7c65658e",
+    "e5a639d2a81dd5cfb2b22505baaa670bcc04872bd222cf4addb9c6edc557adfd"
+  ],
+  "runtime": "Ronda Neon native 90-frame offscreen replay",
+  "seed_alternate": 110,
+  "seed_repeat": 109,
+  "status": "validated",
+  "unverified": [
+    "Manual play on a physical device."
+  ]
+}

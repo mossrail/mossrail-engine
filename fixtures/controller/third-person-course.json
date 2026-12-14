@@ -1,0 +1,19 @@
+{
+  "schema": "mossrail.controller-course/v1",
+  "mode": "third_person",
+  "start": [0, 0, 0],
+  "world": {
+    "solids": [
+      {"id":"basin-floor","lo":[-320,-35,-320],"hi":[500,0,500],"velocity":[0,0,0]}
+    ],
+    "ramps": [],
+    "zones": [
+      {"id":"marked-water","lo":[-70,-24,-70],"hi":[160,130,150],"kind":"water"}
+    ]
+  },
+  "inputs": [
+    {"repeat":3,"x":1},
+    {"repeat":12,"z":1},
+    {"repeat":4,"x":-1}
+  ]
+}

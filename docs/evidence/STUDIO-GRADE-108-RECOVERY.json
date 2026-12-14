@@ -1,0 +1,1 @@
+{"verified": true, "scene": "ronda-neon", "frames_per_build": 228, "p95_ns": 307567, "p99_ns": 2170485, "stress_p95_ns": 8287116, "reference_p95_ns": 999846, "same_scene_and_telemetry": true, "physical_gpu_measured": false, "pinned_cpu": 0}

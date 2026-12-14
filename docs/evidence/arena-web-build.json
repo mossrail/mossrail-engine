@@ -1,0 +1,10 @@
+{
+  "bytes": 4915171,
+  "sha256": "f3a794554361945c27f7ecbd86a5d828a7df60d793040519d13bd375729c0827",
+  "delivered_base_sha256": "1188a5d9ae7725c56751ef5dec15d2c602dcd03b7638b8d9c7a9711c6ddd3d68",
+  "runtime_matches_base": true,
+  "combat_matches_base": true,
+  "arena_data_preserved": true,
+  "runtime_sha256": "d0bf90f63b3eab813829df7c314d08a8bfc00325a8a7d714ca383c0380a1d505",
+  "combat_sha256": "974cd3559985b4bf82417b28d83b1a457e5c0dcfc7720ca3deff84a10864066d"
+}

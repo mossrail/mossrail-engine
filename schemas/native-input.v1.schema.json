@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:schemas:native-input:v1",
+  "title": "Mossrail native replay inputs",
+  "type": "object",
+  "properties": {
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "frame": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          },
+          "keys": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "left",
+                "right",
+                "up",
+                "down",
+                "jump",
+                "interact"
+              ]
+            },
+            "minItems": 0,
+            "maxItems": 6,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "frame",
+          "keys"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 100000
+    }
+  },
+  "required": [
+    "events"
+  ],
+  "additionalProperties": false,
+  "description": "Input format revision v1; the actual file has no version field. Frames must strictly increase; the engine enforces order."
+}

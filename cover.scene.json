@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "capa-estudo",
+  "size": [
+    627,
+    941
+  ],
+  "base": "fixtures/art-studio/orchard.original.png",
+  "base_rect": [
+    433,
+    0,
+    627,
+    941
+  ],
+  "materials": [
+    {
+      "id": "capa",
+      "role": "enquadramento publicitário",
+      "color": "#c8a87a",
+      "polygons": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            627,
+            0
+          ],
+          [
+            627,
+            941
+          ],
+          [
+            0,
+            941
+          ]
+        ]
+      ]
+    }
+  ],
+  "interface": {
+    "file": "cover.interface.json",
+    "view": "cover",
+    "tokens": {}
+  },
+  "studies": [
+    {
+      "label": "Fonte, capa e estojo da marca permanecem independentes",
+      "rect": [
+        92,
+        45,
+        240,
+        147
+      ]
+    }
+  ]
+}

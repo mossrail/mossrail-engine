@@ -1,0 +1,11 @@
+{
+  "section": 163,
+  "redundant_steps": [
+    0
+  ],
+  "out_of_order_detected": 3,
+  "locked_slot_preserved": true,
+  "remapped_material_pixels": 2,
+  "endpoint_contrast_after": 11.665797806750819,
+  "excess_contrast_floor_refused": true
+}

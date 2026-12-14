@@ -1,0 +1,297 @@
+{
+  "schema": "mossrail.studio-benchmark-152-character-game/v1",
+  "source": "clean build baseline, user fixture previously generated ImageGen texture on reused courier geometry",
+  "platform_limit": "GLB loaded/skinned/textured and rendered in Blender Workbench on CPU Mesa; flat timed 2D sprite validated natively, not interactive native 3D GLB skin playback.",
+  "engine_sha256": "3e75de43e7dc70d571429df03eb8bd571b542f75f6deef04e8a155dab3655ae3",
+  "blender_software_render_seconds": 2.323,
+  "source_glb_sha256": "9bc0195edd95322e282070eead48f94b03077f3d45b6973c236368e3900e5ad3",
+  "sprites": [
+    {
+      "source_frame": 1,
+      "sha256": "9e5e0b056a1ba339edcbb86985e2b74a2e21c7dbe9f578cb89c3e430822ae5a5",
+      "bounds": [
+        5,
+        2,
+        37,
+        37
+      ],
+      "colors": 9
+    },
+    {
+      "source_frame": 5,
+      "sha256": "e5ee84280b8d5f10f15b3bfdef45a03dc442c63a088450b5486dd750ab12dd13",
+      "bounds": [
+        6,
+        2,
+        36,
+        37
+      ],
+      "colors": 8
+    },
+    {
+      "source_frame": 10,
+      "sha256": "3880460cc4f80bcb92e83e853cf57eb34f9598bbcd747d5de3a34bd78cb6df92",
+      "bounds": [
+        8,
+        2,
+        35,
+        37
+      ],
+      "colors": 10
+    },
+    {
+      "source_frame": 15,
+      "sha256": "4b823a084611e957e87f8dbdf78939ab79bdd28f237d569c13be62458d885fb0",
+      "bounds": [
+        12,
+        2,
+        33,
+        37
+      ],
+      "colors": 9
+    },
+    {
+      "source_frame": 20,
+      "sha256": "8655f4ae454888af9cd011b0db92b4c68ffa0f4d04ff27a5286c71fec749c9af",
+      "bounds": [
+        13,
+        2,
+        32,
+        37
+      ],
+      "colors": 9
+    }
+  ],
+  "pivot": [
+    20,
+    36
+  ],
+  "native_visual_report_at_48": {
+    "camera_offset": [
+      0,
+      30
+    ],
+    "entities": [
+      {
+        "clipped_pixels": 0,
+        "covered_by_other_sprites": 0,
+        "drawn_pixels_in_canvas": 86,
+        "filtered_by_fog_of_war": false,
+        "id": "player",
+        "screen_pivot": [
+          109,
+          90
+        ],
+        "topmost_rect": [
+          104,
+          77,
+          113,
+          91
+        ],
+        "topmost_sprite_pixels": 86,
+        "world_pivot": [
+          109,
+          120
+        ]
+      },
+      {
+        "clipped_pixels": 0,
+        "covered_by_other_sprites": 0,
+        "drawn_pixels_in_canvas": 354,
+        "filtered_by_fog_of_war": false,
+        "id": "keeper",
+        "screen_pivot": [
+          131,
+          90
+        ],
+        "topmost_rect": [
+          124,
+          56,
+          143,
+          91
+        ],
+        "topmost_sprite_pixels": 354,
+        "world_pivot": [
+          131,
+          120
+        ]
+      }
+    ],
+    "frame": 48,
+    "resolution": [
+      320,
+      180
+    ],
+    "version": 1
+  },
+  "sprite_width_height": [
+    40,
+    40
+  ],
+  "timeline_ticks_per_pose": 12,
+  "source_native_hitbox": [
+    -4,
+    -5,
+    8,
+    5
+  ],
+  "texture_diff_same_pose_pixels": 487,
+  "geometry_moved_vertices_between_frame_1_20": 324,
+  "same_gameplay_telemetry_and_ecs": true,
+  "visual_overlap_warning_differing_frames": 19,
+  "events": [
+    [
+      19,
+      {
+        "actor": "keeper",
+        "type": "interact"
+      }
+    ],
+    [
+      178,
+      {
+        "type": "goal"
+      }
+    ]
+  ],
+  "display_diff": [
+    {
+      "tick": 0,
+      "changed_pixels": 0,
+      "bounds": null,
+      "animated_sha256": "b12d1eac9cd77bb8af0e93a9cbb1c27e71a3295ed8da23f1bd4ddcd6c46eba3b",
+      "frozen_sha256": "b12d1eac9cd77bb8af0e93a9cbb1c27e71a3295ed8da23f1bd4ddcd6c46eba3b"
+    },
+    {
+      "tick": 12,
+      "changed_pixels": 72,
+      "bounds": [
+        116,
+        57,
+        148,
+        70
+      ],
+      "animated_sha256": "93a747703b12e18398023a35385871de345ed94b5b7d356b3d3abf2041256e1b",
+      "frozen_sha256": "30d69ed15c79a3a4a88a210960bc083e02c819f3bdfffdd554e885cfced5eb54"
+    },
+    {
+      "tick": 24,
+      "changed_pixels": 121,
+      "bounds": [
+        116,
+        57,
+        148,
+        70
+      ],
+      "animated_sha256": "bf7d8cb4ccb41d36e3839db313f3187d775da33e6859fd8b46b9d4d2876eaec5",
+      "frozen_sha256": "804f1ff6c25f502bdc752f1f04f412cd0ddecce9a7b87a1bf41de1185c7809a4"
+    },
+    {
+      "tick": 36,
+      "changed_pixels": 134,
+      "bounds": [
+        116,
+        56,
+        148,
+        70
+      ],
+      "animated_sha256": "1be853235dad4933b9c185c5c830e99e639be45396e55b8ab200327fda933da2",
+      "frozen_sha256": "5e486a4c4115a45b4eab6f9d52d632fc4e9f84e89e228c0d3c669e309b47181c"
+    },
+    {
+      "tick": 48,
+      "changed_pixels": 131,
+      "bounds": [
+        116,
+        56,
+        148,
+        70
+      ],
+      "animated_sha256": "e239af57c78c209753465661f774d44e5c5580f459e927cb8f79f9e02e1e0151",
+      "frozen_sha256": "ef02c3706d970a07b27da964f25e93ba8068c554dd76ac3e4d9aba59084bce23"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--frames",
+        "200",
+        "--capture",
+        "1",
+        "--screenshots",
+        "12",
+        "--scale",
+        "1",
+        "--ecs",
+        "1",
+        "--visual-frame",
+        "48",
+        "--neutral-lighting",
+        "1",
+        "--out",
+        "<workspace-de-teste>/animated"
+      ],
+      "seconds": 0.0365,
+      "exit": 0
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--frames",
+        "200",
+        "--capture",
+        "1",
+        "--screenshots",
+        "12",
+        "--scale",
+        "1",
+        "--ecs",
+        "1",
+        "--visual-frame",
+        "48",
+        "--neutral-lighting",
+        "1",
+        "--out",
+        "<workspace-de-teste>/frozen"
+      ],
+      "seconds": 0.0359,
+      "exit": 0
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--frames",
+        "200",
+        "--capture",
+        "1",
+        "--screenshots",
+        "12",
+        "--scale",
+        "1",
+        "--ecs",
+        "1",
+        "--visual-frame",
+        "48",
+        "--neutral-lighting",
+        "1",
+        "--out",
+        "<workspace-de-teste>/original"
+      ],
+      "seconds": 0.0345,
+      "exit": 0
+    }
+  ]
+}

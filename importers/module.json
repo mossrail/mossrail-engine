@@ -1,0 +1,39 @@
+{
+  "namespace": "importers",
+  "maturity": "partial",
+  "paths": [
+    "MESH-IMPORT.md",
+    "author/asset.cpp",
+    "author/gltf_import.cpp",
+    "author/png.cpp",
+    "cli/author.cpp",
+    "cli/main.cpp",
+    "docs/PROJETO-MANIFESTO-NATIVO.md",
+    "parsers/data.cpp",
+    "parsers/project.cpp",
+    "parsers/toml.cpp",
+    "schemas/import.schema.json",
+    "tools/scene_bundle_verify.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "cli/main.cpp",
+      "kind": "command",
+      "usage": "./build/engine mesh import --in MODELO.gltf --out MAQUETE.json"
+    },
+    {
+      "path": "cli/author.cpp",
+      "kind": "source",
+      "usage": "Despachos de importação e operações de assets."
+    },
+    {
+      "path": "tools/scene_bundle_verify.py",
+      "kind": "command",
+      "usage": "python3 tools/scene_bundle_verify.py --help"
+    }
+  ],
+  "limits": [
+    "glTF e PNG têm subconjuntos documentados; não há suporte geral a todos os formatos DCC.",
+    "Os importadores não executam ferramentas externas encontradas dentro dos arquivos importados."
+  ]
+}

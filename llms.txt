@@ -1,0 +1,55 @@
+# Mossrail Engine
+
+> Local, model-agnostic game engine for external agents. Bring Your Own Agent.
+
+## Versioned offline reference
+- [Agent reference and version policy](docs/REFERENCIA-AGENTES.md): start here for the revision-pinned catalog.
+- [Executable recipes](docs/GUIAS-AGENTES.md): native workflows and their verification.
+- [JSON interface contracts](docs/CONTRATOS-INTERFACE.md): files, events, commands and validated samples.
+- Each canonical module has a local AGENTS.md. Resolve paths from the engine root.
+
+## Get started
+- [Instructions](AGENTS.md): project rules and native workflow.
+- [Agent surface](docs/AGENT-SURFACE.md): inspect, query, validate, atomic scene edits, JSON-RPC and optional MCP.
+- [Scene diff and audit](docs/SCENE-DIFF-AUDIT.md): paged, revision-pinned changes and journal integrity.
+- [Scene operations](schemas/agent-scene-operations.schema.json): inspectable edit contract.
+- [Runtime and export](PORTABLE-RUNTIME.md): Linux/WebAssembly scope; Android is a separately verified package.
+- [Runtime scene colliders](docs/RUNTIME-SCENE-COLLIDERS.md): connect authored static AABBs to 2D gameplay, masks and ECS.
+- [Scene physics preview](docs/SCENE-PHYSICS-PREVIEW.md): author static AABBs and replay native collisions at a pinned revision.
+- [Native scene render](SCENE-VISUAL.md): capture PNG from an editor scene.
+
+## Find the right tool
+- [ECS](docs/ECS.md): reflected C++ world, snapshots, deterministic queries.
+- [Asset inventory](docs/MOSSRAIL-ASSET-INVENTORY.md): hashes, provenance and pagination.
+- [Gameplay invariants](docs/GAMEPLAY-CHECK.md): checks over native telemetry.
+- [Scene dependencies](docs/SCENE-DEPENDENCIES.md): locate broken and nested art/audio and scene dependencies.
+- [Replay comparison](docs/REPLAY-COMPARE.md): point to the first native gameplay divergence.
+- [Scene bundles](docs/SCENE-BUNDLE.md): package an audited authored-stage closure.
+- [Local playtest analytics](docs/PLAYTEST-METRICS.md): opt-in aggregate from native telemetry.
+- [Pixel visibility probe](docs/VISUAL-PROBE.md): inspect actor occlusion from actual raster coverage.
+- [Packaged scene verification](docs/SCENE-BUNDLE-VERIFY.md): verify or safely extract audited archives.
+- [Loot balance](docs/LOOT-BALANCE.md) and [native benchmark](docs/NATIVE-BENCHMARK.md): local quantitative tests.
+- [Specification](MOSSRAIL_SPECIFICATION.md): normative requirements, not a list of implemented features.
+- [Requirement status](docs/REQUIREMENTS.json): machine-readable status and evidence for every topic.
+
+- [Project index](docs/mossrail_project_index.md): local symbols and relationships, bounded session cache.
+- [Game inventory](docs/GAME-INVENTORY.md): transactional inventory, equipment and crafting engine for offline Web games.
+- [Quest graph](docs/QUEST-GRAPH.md): branching quest reducer and inspectable replay.
+- [NPC Goap](docs/GAME-GOAP.md): deterministic bounded planner and action prediction for external agents.
+- [Native checkpoints](docs/PERSISTENCIA-NATIVA.md): Linux headless slots and validated recovery for known project versions.
+- [Visual script v1](docs/VISUAL-SCRIPT.md): offline typed gameplay event graphs, budgets, execution trace and diff.
+- [Level design gate](docs/LEVEL-DESIGN-CHECK.md): static top-down A* route witnesses and line of sight.
+- [Art consistency](docs/ART-CONSISTENCY.md): local PNG and declared-origin checks against authored rules.
+- [Project kit](docs/PROJECT-KIT.md): migrate an existing game layout and verify source drift by lock.
+- [Native project manifest](docs/PROJETO-MANIFESTO-NATIVO.md): open a game through its root or the v1 TOML; legacy entry files still work.
+- [Visual script in the Web player](docs/VISUAL-SCRIPT-WEB.md): opt-in post-step events from the C++/WASM replay and live loop.
+- [Portable quest/inventory events](docs/PORTABLE-GAMEPLAY-BRIDGE.md): optional campaigns consume engine reports without mutating the core replay.
+- [Native visual graph](docs/VISUAL-GRAPH-NATIVE.md): deterministic graph observation from C++ gameplay without checkpoint integration.
+- [Replay capsule](docs/REPLAY-CAPSULE.md): offline fixture with pinned engine, sealed project, inputs and telemetry, then reproduce or find the first divergence.
+- [Release readiness](docs/RELEASE-READINESS.md): check the frozen target, ledger counts and local structured evidence without executing it.
+- [Engine namespaces](docs/ENGINE-LAYOUT.md): list validated source paths, entry points and boundaries using `./scripts/check-engine-layout`.
+- [Production plans](docs/PRODUCTION.md): roadmaps, task dependencies, revisioned status, evidence tracing and offline external exchange.
+- [Visual quality workflow](docs/VISUAL-QUALITY.md): reference PNGs, scene materials and visibility, layout, shader preflight and native/Web parity.
+- [Scene editor workbench](docs/EDITOR-INTERFACE.md): local Scene/Preview/Game, commands, workspace panels, bulk editing and recovery.
+
+- [Bounded agent context](docs/CONTEXTO-AGENTES.md): compact pages, revision-pinned deltas, doc excerpts, grouped diagnostics and optional local cache.

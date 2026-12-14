@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "ticks": 24,
+  "capture": 16,
+  "scale": 1,
+  "seed": 77,
+  "palette": [
+    "#1e2824",
+    "#314037",
+    "#465943",
+    "#60764b",
+    "#798d50",
+    "#97a55a",
+    "#c1bd76",
+    "#dad089",
+    "#483830",
+    "#66503b",
+    "#8b6646",
+    "#ae8457",
+    "#c29c66",
+    "#dfb879",
+    "#f3d397",
+    "#fff1c3",
+    "#652f2b",
+    "#884236",
+    "#b25a40",
+    "#d17650",
+    "#e89761",
+    "#356259",
+    "#477c68",
+    "#61a185",
+    "#87b795",
+    "#b3d0a5",
+    "#20454f",
+    "#2e6470",
+    "#43828b",
+    "#62a2a2",
+    "#92c6bc",
+    "#c7e2cf"
+  ],
+  "background": 0,
+  "ink": 15,
+  "fog": 2,
+  "layers": [
+    {
+      "asset": "kiln-ground.json",
+      "at": [
+        0,
+        0
+      ],
+      "order": -20
+    }
+  ],
+  "composition": {
+    "materials": [
+      {
+        "id": "land",
+        "role": "ground",
+        "polygons": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              239,
+              0
+            ],
+            [
+              239,
+              31
+            ],
+            [
+              229,
+              44
+            ],
+            [
+              235,
+              77
+            ],
+            [
+              225,
+              98
+            ],
+            [
+              231,
+              120
+            ],
+            [
+              218,
+              140
+            ],
+            [
+              211,
+              180
+            ],
+            [
+              0,
+              180
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "water",
+        "role": "water",
+        "polygons": [
+          [
+            [
+              239,
+              0
+            ],
+            [
+              320,
+              0
+            ],
+            [
+              320,
+              180
+            ],
+            [
+              211,
+              180
+            ],
+            [
+              218,
+              140
+            ],
+            [
+              231,
+              120
+            ],
+            [
+              225,
+              98
+            ],
+            [
+              235,
+              77
+            ],
+            [
+              229,
+              44
+            ],
+            [
+              239,
+              31
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "trail",
+        "role": "route",
+        "polygons": [
+          [
+            [
+              0,
+              147
+            ],
+            [
+              36,
+              141
+            ],
+            [
+              76,
+              134
+            ],
+            [
+              102,
+              123
+            ],
+            [
+              111,
+              113
+            ],
+            [
+              120,
+              96
+            ],
+            [
+              147,
+              89
+            ],
+            [
+              159,
+              100
+            ],
+            [
+              142,
+              119
+            ],
+            [
+              133,
+              131
+            ],
+            [
+              113,
+              143
+            ],
+            [
+              77,
+              152
+            ],
+            [
+              37,
+              158
+            ],
+            [
+              0,
+              165
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "canopy",
+        "role": "mass",
+        "polygons": [
+          [
+            [
+              25,
+              53
+            ],
+            [
+              49,
+              53
+            ],
+            [
+              49,
+              76
+            ],
+            [
+              25,
+              76
+            ]
+          ],
+          [
+            [
+              76,
+              40
+            ],
+            [
+              100,
+              40
+            ],
+            [
+              100,
+              63
+            ],
+            [
+              76,
+              63
+            ]
+          ],
+          [
+            [
+              177,
+              37
+            ],
+            [
+              201,
+              37
+            ],
+            [
+              201,
+              60
+            ],
+            [
+              177,
+              60
+            ]
+          ],
+          [
+            [
+              30,
+              107
+            ],
+            [
+              54,
+              107
+            ],
+            [
+              54,
+              130
+            ],
+            [
+              30,
+              130
+            ]
+          ],
+          [
+            [
+              165,
+              114
+            ],
+            [
+              189,
+              114
+            ],
+            [
+              189,
+              137
+            ],
+            [
+              165,
+              137
+            ]
+          ],
+          [
+            [
+              194,
+              92
+            ],
+            [
+              218,
+              92
+            ],
+            [
+              218,
+              115
+            ],
+            [
+              194,
+              115
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "workshop",
+        "role": "landmark",
+        "polygons": [
+          [
+            [
+              105,
+              49
+            ],
+            [
+              166,
+              49
+            ],
+            [
+              166,
+              93
+            ],
+            [
+              105,
+              93
+            ]
+          ],
+          [
+            [
+              103,
+              52
+            ],
+            [
+              135,
+              27
+            ],
+            [
+              167,
+              52
+            ]
+          ]
+        ],
+        "occluder": true
+      },
+      {
+        "id": "reed-props",
+        "role": "prop",
+        "polygons": [
+          [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "courier",
+        "role": "prop",
+        "polygons": [
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "lighting": true,
+    "route": [
+      [
+        14,
+        154
+      ],
+      [
+        60,
+        146
+      ],
+      [
+        100,
+        136
+      ],
+      [
+        125,
+        119
+      ],
+      [
+        138,
+        102
+      ]
+    ],
+    "route_contrast": 5,
+    "transitions": [
+      {
+        "from": "water",
+        "to": "land",
+        "depth": 2,
+        "color": 22
+      }
+    ],
+    "zones": [
+      {
+        "id": "workbench",
+        "rect": [
+          69,
+          59,
+          132,
+          82
+        ],
+        "max": 8,
+        "min": 2
+      },
+      {
+        "id": "rest-edge",
+        "rect": [
+          0,
+          164,
+          209,
+          16
+        ],
+        "max": 0
+      }
+    ],
+    "families": {
+      "bankside": [
+        "pear.json",
+        "willow.json"
+      ],
+      "workshop": [
+        "kiln.json",
+        "mill.json"
+      ],
+      "tools": [
+        "jars.json",
+        "net.json"
+      ]
+    },
+    "placements": [
+      {
+        "id": "tree-0",
+        "family": "bankside",
+        "at": [
+          37,
+          88
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-1",
+        "family": "bankside",
+        "at": [
+          88,
+          75
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-2",
+        "family": "bankside",
+        "at": [
+          189,
+          72
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-3",
+        "family": "bankside",
+        "at": [
+          42,
+          142
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-4",
+        "family": "bankside",
+        "at": [
+          177,
+          149
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-5",
+        "family": "bankside",
+        "at": [
+          206,
+          127
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "landmark",
+        "family": "workshop",
+        "variant": 0,
+        "purpose": "Define o ofício da margem",
+        "at": [
+          135,
+          99
+        ],
+        "order": 1
+      },
+      {
+        "id": "supply",
+        "family": "tools",
+        "variant": 0,
+        "purpose": "Revela o trabalho antes de qualquer linha de diálogo",
+        "at": [
+          174,
+          110
+        ],
+        "order": 2,
+        "material": "reed-props"
+      }
+    ],
+    "lights": [
+      {
+        "id": "service-lamp",
+        "purpose": "Aponta a entrega à entrada da oficina",
+        "at": [
+          142,
+          105
+        ],
+        "radius": 56,
+        "color": 14,
+        "strength": 0.62,
+        "materials": [
+          "land",
+          "trail",
+          "workshop",
+          "reed-props"
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "zones": [
+      {
+        "id": "river",
+        "at": [
+          0,
+          0
+        ],
+        "size": [
+          320,
+          180
+        ],
+        "wav": "bank-loop.wav",
+        "gain": 0.22,
+        "seam_samples": 480,
+        "fade_ms": 60
+      }
+    ],
+    "duck": {
+      "source": "sfx",
+      "target": "ambience",
+      "amount": 0.65,
+      "attack": 0.001,
+      "release": 0.15
+    },
+    "cues": {
+      "trade": [
+        {
+          "bus": "sfx",
+          "sfx": "trade.json",
+          "gain": 0.8
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "tick": 8,
+      "cue": "trade"
+    }
+  ],
+  "actors": [
+    {
+      "id": "lino",
+      "rig": "lino.rig.json",
+      "clip": "receive",
+      "at": [
+        107,
+        123
+      ],
+      "material": "courier",
+      "contact_shadow": true,
+      "order": 4,
+      "keys": [
+        {
+          "tick": 0,
+          "at": [
+            107,
+            123
+          ]
+        },
+        {
+          "tick": 12,
+          "at": [
+            134,
+            106
+          ]
+        },
+        {
+          "tick": 23,
+          "at": [
+            143,
+            101
+          ]
+        }
+      ]
+    }
+  ],
+  "dialogue_ui": {
+    "interface": "courier.interface.json",
+    "view": "dialogue"
+  },
+  "dialogue": [
+    {
+      "tick": 3,
+      "until": 20,
+      "speaker": "Nina da Oficina da Margem",
+      "text": "O barro secou. Pode levar as três jarras.",
+      "reveal": 2,
+      "controls": [
+        {
+          "tick": 7,
+          "action": "pause"
+        },
+        {
+          "tick": 11,
+          "action": "resume"
+        },
+        {
+          "tick": 16,
+          "action": "skip"
+        }
+      ]
+    }
+  ]
+}

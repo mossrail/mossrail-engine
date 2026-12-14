@@ -1,0 +1,193 @@
+{
+  "economy": {
+    "initial_coin": 1,
+    "levels": [
+      0,
+      15,
+      42,
+      80
+    ],
+    "items": {
+      "copper": "common",
+      "prism": "rare",
+      "relay-kit": "crafted",
+      "patch": "crafted"
+    },
+    "drops": [
+      {
+        "item": "copper",
+        "weight": 7
+      },
+      {
+        "item": "prism",
+        "weight": 3
+      }
+    ],
+    "recipes": {
+      "repair-relay": {
+        "coin": 16,
+        "inputs": {
+          "copper": 2,
+          "prism": 1
+        },
+        "output": {
+          "relay-kit": 1
+        },
+        "level": 2
+      },
+      "test-patch": {
+        "coin": 3,
+        "inputs": {
+          "copper": 1
+        },
+        "output": {
+          "patch": 1
+        },
+        "level": 0
+      }
+    },
+    "unlock": {
+      "level": 2,
+      "recipe": "repair-relay"
+    },
+    "adaptive": {
+      "initial": 1,
+      "min": 0,
+      "max": 3,
+      "win_streak": 2,
+      "loss_streak": 2,
+      "cooldown": 1
+    }
+  },
+  "probe": [
+    {
+      "id": "first-short",
+      "won": false,
+      "ticks": 40,
+      "xp": 0,
+      "coin": 0,
+      "craft": "test-patch"
+    },
+    {
+      "id": "second-short",
+      "won": false,
+      "ticks": 40,
+      "xp": 0,
+      "coin": 0,
+      "craft": null
+    },
+    {
+      "id": "relay-delivery-0",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-1",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-2",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-3",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-4",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-5",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-6",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-7",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-8",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-9",
+      "won": true,
+      "ticks": 40,
+      "xp": 18,
+      "coin": 5,
+      "craft": "repair-relay"
+    },
+    {
+      "id": "relay-delivery-3",
+      "won": true,
+      "ticks": 40,
+      "xp": 999,
+      "coin": 999,
+      "craft": "repair-relay"
+    }
+  ],
+  "policies": {
+    "careful": {
+      "win_ppm": 820000,
+      "rounds": 7,
+      "ticks": 60,
+      "xp": 16,
+      "coin": 5,
+      "tier_bias_ppm": 35000
+    },
+    "rushing": {
+      "win_ppm": 570000,
+      "rounds": 8,
+      "ticks": 34,
+      "xp": 19,
+      "coin": 7,
+      "tier_bias_ppm": 55000
+    }
+  },
+  "sample_count": 64,
+  "native": {
+    "profile": "fixtures/gameplay-framework/ronda-neon.json",
+    "project": "demos/portable/ronda-neon-gerador/project.json",
+    "input": "demos/portable/ronda-neon-gerador/input.json",
+    "ticks": 192
+  }
+}

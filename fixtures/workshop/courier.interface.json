@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "font": "letras.font.json",
+  "safe_area": [
+    6,
+    5,
+    6,
+    5
+  ],
+  "colors": {
+    "ink": "#352a1d",
+    "lead": "#7a3729"
+  },
+  "skins": {
+    "paper": {
+      "file": "paper.png",
+      "border": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "tea": {
+      "file": "tea.png",
+      "border": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "glaze": {
+      "file": "glaze.png",
+      "border": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "images": {
+    "front": "courier-front.png",
+    "alt": "courier-side.png"
+  },
+  "views": {
+    "menu": [
+      {
+        "id": "paper",
+        "kind": "panel",
+        "skin": "paper",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          0
+        ],
+        "size": [
+          148,
+          100
+        ]
+      },
+      {
+        "id": "heading",
+        "kind": "text",
+        "text": "Ofícios da Margem",
+        "color": "lead",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          -34
+        ],
+        "size": [
+          128,
+          16
+        ],
+        "align": "center"
+      },
+      {
+        "id": "start",
+        "action": "start",
+        "kind": "panel",
+        "skin": "paper",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          -3
+        ],
+        "size": [
+          108,
+          21
+        ],
+        "states": {
+          "hover": {
+            "skin": "tea"
+          },
+          "focus": {
+            "skin": "tea"
+          },
+          "confirm": {
+            "skin": "glaze"
+          }
+        }
+      },
+      {
+        "id": "start-label",
+        "kind": "text",
+        "text": "Começar",
+        "color": "ink",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          -3
+        ],
+        "size": [
+          99,
+          8
+        ],
+        "align": "center"
+      },
+      {
+        "id": "continue",
+        "action": "continue",
+        "kind": "panel",
+        "skin": "paper",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          21
+        ],
+        "size": [
+          108,
+          21
+        ],
+        "states": {
+          "hover": {
+            "skin": "tea"
+          },
+          "focus": {
+            "skin": "tea"
+          },
+          "confirm": {
+            "skin": "glaze"
+          }
+        }
+      },
+      {
+        "id": "continue-label",
+        "kind": "text",
+        "text": "Continuar",
+        "color": "ink",
+        "x": "center",
+        "y": "center",
+        "at": [
+          0,
+          21
+        ],
+        "size": [
+          99,
+          8
+        ],
+        "align": "center"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "panel",
+        "kind": "panel",
+        "skin": "paper",
+        "x": "center",
+        "y": "end",
+        "at": [
+          0,
+          -2
+        ],
+        "size": [
+          220,
+          51
+        ]
+      },
+      {
+        "id": "portrait",
+        "kind": "image",
+        "image": "front",
+        "frames": [
+          "front",
+          "alt"
+        ],
+        "x": "center",
+        "y": "end",
+        "at": [
+          -84,
+          -8
+        ],
+        "size": [
+          38,
+          36
+        ]
+      },
+      {
+        "id": "speaker",
+        "kind": "text",
+        "bind": "speaker",
+        "color": "lead",
+        "x": "center",
+        "y": "end",
+        "at": [
+          20,
+          -30
+        ],
+        "size": [
+          160,
+          18
+        ],
+        "lines": 2
+      },
+      {
+        "id": "line",
+        "kind": "text",
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "end",
+        "at": [
+          20,
+          -9
+        ],
+        "size": [
+          160,
+          19
+        ],
+        "lines": 2,
+        "reveal": true
+      }
+    ]
+  }
+}

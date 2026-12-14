@@ -1,0 +1,8 @@
+{
+  "attack": 0.003,
+  "decay": 0.19,
+  "freq_end": 95,
+  "freq_start": 1520,
+  "gain": 0.45,
+  "wave": "saw"
+}

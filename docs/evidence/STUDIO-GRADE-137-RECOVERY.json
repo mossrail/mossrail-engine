@@ -1,0 +1,11 @@
+{
+  "section": 137,
+  "seed": 21,
+  "hash": "855dce2b072f5a1dd59799c2178c38ec2ebc580eb5c79d2ac6f3fe2f22b047b9",
+  "vertices": 3129,
+  "triangles": 3032,
+  "volume_samples": 4913,
+  "incremental_hits": 5,
+  "cold_eval_count": 10,
+  "rejections": 4
+}

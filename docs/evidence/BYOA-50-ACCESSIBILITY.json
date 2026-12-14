@@ -1,0 +1,89 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 39,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-portable-accessibility",
+        "PORTABLE_BUILD=../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "673a0163e0800761d7e85c95d963f239cb6bcafad2fdd5637ebd86151ef9e99b"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_mossrail_accessibility_panel.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "c6e8331699ec6933ee50705bf6d1cad4a919606537bf2a8fff1aabf3881534ef"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/portable_runtime/package_accessibility.py",
+        "../runtime06-web",
+        "--transcripts",
+        "lines.json"
+      ],
+      "exit": 0,
+      "log_sha256": "ee51b2532b791b7883981bdf26fa814f5bccdd50ef14a7d177449d52854ba727"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "f06b9abe6478882beb6fcdb417d3cccbcbc031c0f2363825fe2457f6503ce5bc"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Remapeamento, múltiplos dispositivos e alternativas a ações prolongadas",
+      "verification": "Entradas reais de teclado remapeado e toque sintético pelo Chromium, Gamepad API simulada, direção alternável e pausa de input na janela de ajustes.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Legendas, falantes e sons",
+      "verification": "Transcrições revisadas por personagem acionadas por evento nativo, identificação de personagem, sons/objetivo anunciáveis, filtragem de spam, amostra nativa de 200 quadros.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tamanho do texto, contraste, daltonismo, redução de movimento e flashes, vista estável",
+      "verification": "Painel semântico aplica zoom de texto, estilos/filtros opcionais, preferências e suavização de variação ampla na saída visual; não é proteção médica nem modificação de arte.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Dificuldade/assistências, menus acessíveis, tecnologias assistivas e testes",
+      "verification": "Assistência na cadência real sem alterar passo do jogo, formulários e árvore de acessibilidade Chromium, casos teclado/toque/teste de semântica e paridade de WASM.",
+      "result": "pass"
+    }
+  ],
+  "pack": {
+    "index_sha256": "038c7397453f962a4e051c0062549e8919e40bcfbf3f6bf82cc515c06ec92b86",
+    "ok": true,
+    "transcripts_sha256": "6bfba117a9d5b2f4cc2e8b0c07535769b0d4585fdaed9dc53ad8db414bbc89f0",
+    "wasm_sha256": "929311cff54cccce4481d618089abc8a5d840790f6437ca240a9353dc41db5c8"
+  },
+  "limits": [
+    "Portable web player only; no editor appearance change or source release to a third party.",
+    "Real Chromium/AX backend; mobile and gamepad are emulated, no physical hardware or standalone screen reader.",
+    "No photosensitivity safety guarantee; authored subtitles are not audio transcription."
+  ]
+}

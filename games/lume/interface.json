@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "font": "assets/letras.font.json",
+  "colors": {
+    "ink": "#424f3d",
+    "leaf": "#567749"
+  },
+  "skins": {
+    "paper": {
+      "file": "assets/paper.png",
+      "border": [
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  },
+  "images": {
+    "seal": "assets/brand.png",
+    "traveller": "assets/traveller.png",
+    "wordmark": "assets/wordmark.png"
+  },
+  "views": {
+    "title": [
+      {
+        "id": "title-paper-landscape",
+        "kind": "panel",
+        "at": [
+          0,
+          57
+        ],
+        "size": [
+          218,
+          53
+        ],
+        "orientation": "landscape",
+        "skin": "paper",
+        "x": "center"
+      },
+      {
+        "id": "wordmark-landscape",
+        "kind": "image",
+        "at": [
+          0,
+          37
+        ],
+        "size": [
+          104,
+          27
+        ],
+        "orientation": "landscape",
+        "image": "wordmark",
+        "x": "center"
+      },
+      {
+        "id": "title-sub-landscape",
+        "kind": "text",
+        "at": [
+          0,
+          71
+        ],
+        "size": [
+          195,
+          12
+        ],
+        "orientation": "landscape",
+        "text": "E O VALE DAS LANTERNAS",
+        "color": "ink",
+        "x": "center",
+        "align": "center",
+        "scale": 2
+      },
+      {
+        "id": "title-call-landscape",
+        "kind": "text",
+        "at": [
+          0,
+          92
+        ],
+        "size": [
+          158,
+          10
+        ],
+        "orientation": "landscape",
+        "text": "SIGA O FIO DE LUZ",
+        "color": "leaf",
+        "x": "center",
+        "align": "center"
+      },
+      {
+        "id": "scene-hero-landscape",
+        "kind": "image",
+        "at": [
+          -9,
+          -10
+        ],
+        "size": [
+          63,
+          60
+        ],
+        "orientation": "landscape",
+        "image": "traveller",
+        "x": "end",
+        "y": "end"
+      },
+      {
+        "id": "seal-landscape",
+        "kind": "image",
+        "at": [
+          -86,
+          12
+        ],
+        "size": [
+          57,
+          52
+        ],
+        "orientation": "landscape",
+        "image": "seal",
+        "x": "center"
+      },
+      {
+        "id": "title-paper-portrait",
+        "kind": "panel",
+        "at": [
+          0,
+          139
+        ],
+        "size": [
+          218,
+          53
+        ],
+        "orientation": "portrait",
+        "skin": "paper",
+        "x": "center"
+      },
+      {
+        "id": "wordmark-portrait",
+        "kind": "image",
+        "at": [
+          0,
+          119
+        ],
+        "size": [
+          104,
+          27
+        ],
+        "orientation": "portrait",
+        "image": "wordmark",
+        "x": "center"
+      },
+      {
+        "id": "title-sub-portrait",
+        "kind": "text",
+        "at": [
+          0,
+          153
+        ],
+        "size": [
+          195,
+          12
+        ],
+        "orientation": "portrait",
+        "text": "E O VALE DAS LANTERNAS",
+        "color": "ink",
+        "x": "center",
+        "align": "center",
+        "scale": 2
+      },
+      {
+        "id": "title-call-portrait",
+        "kind": "text",
+        "at": [
+          0,
+          174
+        ],
+        "size": [
+          158,
+          10
+        ],
+        "orientation": "portrait",
+        "text": "SIGA O FIO DE LUZ",
+        "color": "leaf",
+        "x": "center",
+        "align": "center"
+      },
+      {
+        "id": "scene-hero-portrait",
+        "kind": "image",
+        "at": [
+          -14,
+          -12
+        ],
+        "size": [
+          63,
+          60
+        ],
+        "orientation": "portrait",
+        "image": "traveller",
+        "x": "end",
+        "y": "end"
+      },
+      {
+        "id": "seal-portrait",
+        "kind": "image",
+        "at": [
+          0,
+          43
+        ],
+        "size": [
+          57,
+          52
+        ],
+        "orientation": "portrait",
+        "image": "seal",
+        "x": "center"
+      }
+    ],
+    "play": [
+      {
+        "id": "placa-landscape",
+        "kind": "panel",
+        "at": [
+          9,
+          7
+        ],
+        "size": [
+          131,
+          19
+        ],
+        "orientation": "landscape",
+        "skin": "paper"
+      },
+      {
+        "id": "current-landscape",
+        "kind": "text",
+        "at": [
+          14,
+          12
+        ],
+        "size": [
+          123,
+          9
+        ],
+        "orientation": "landscape",
+        "bind": "chapter",
+        "color": "ink"
+      },
+      {
+        "id": "hint-landscape",
+        "kind": "panel",
+        "at": [
+          0,
+          -6
+        ],
+        "size": [
+          253,
+          15
+        ],
+        "orientation": "landscape",
+        "skin": "paper",
+        "x": "center",
+        "y": "end"
+      },
+      {
+        "id": "notice-landscape",
+        "kind": "text",
+        "at": [
+          0,
+          -9
+        ],
+        "size": [
+          241,
+          10
+        ],
+        "orientation": "landscape",
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "end",
+        "lines": 1
+      },
+      {
+        "id": "light-indicator-landscape",
+        "kind": "panel",
+        "at": [
+          -8,
+          7
+        ],
+        "size": [
+          101,
+          19
+        ],
+        "orientation": "landscape",
+        "skin": "paper",
+        "x": "end"
+      },
+      {
+        "id": "signal-landscape",
+        "kind": "text",
+        "at": [
+          -13,
+          12
+        ],
+        "size": [
+          94,
+          9
+        ],
+        "orientation": "landscape",
+        "bind": "signal",
+        "color": "leaf",
+        "x": "end",
+        "align": "end"
+      },
+      {
+        "id": "placa-portrait",
+        "kind": "panel",
+        "at": [
+          9,
+          7
+        ],
+        "size": [
+          131,
+          19
+        ],
+        "orientation": "portrait",
+        "skin": "paper"
+      },
+      {
+        "id": "current-portrait",
+        "kind": "text",
+        "at": [
+          14,
+          12
+        ],
+        "size": [
+          123,
+          9
+        ],
+        "orientation": "portrait",
+        "bind": "chapter",
+        "color": "ink"
+      },
+      {
+        "id": "hint-portrait",
+        "kind": "panel",
+        "at": [
+          0,
+          -6
+        ],
+        "size": [
+          216,
+          59
+        ],
+        "orientation": "portrait",
+        "skin": "paper",
+        "x": "center",
+        "y": "end"
+      },
+      {
+        "id": "notice-portrait",
+        "kind": "text",
+        "at": [
+          0,
+          -9
+        ],
+        "size": [
+          197,
+          48
+        ],
+        "orientation": "portrait",
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "end",
+        "lines": 5
+      },
+      {
+        "id": "light-indicator-portrait",
+        "kind": "panel",
+        "at": [
+          -8,
+          7
+        ],
+        "size": [
+          101,
+          19
+        ],
+        "orientation": "portrait",
+        "skin": "paper",
+        "x": "end"
+      },
+      {
+        "id": "signal-portrait",
+        "kind": "text",
+        "at": [
+          -13,
+          12
+        ],
+        "size": [
+          94,
+          9
+        ],
+        "orientation": "portrait",
+        "bind": "signal",
+        "color": "leaf",
+        "x": "end",
+        "align": "end"
+      }
+    ],
+    "chapter": [
+      {
+        "id": "chapter-sheet",
+        "kind": "panel",
+        "at": [
+          0,
+          13
+        ],
+        "size": [
+          221,
+          58
+        ],
+        "skin": "paper",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "chapter-heading",
+        "kind": "text",
+        "at": [
+          0,
+          -3
+        ],
+        "size": [
+          202,
+          13
+        ],
+        "bind": "subtitle",
+        "color": "leaf",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "chapter-copy",
+        "kind": "text",
+        "at": [
+          0,
+          21
+        ],
+        "size": [
+          202,
+          36
+        ],
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "center",
+        "lines": 4
+      }
+    ],
+    "ending": [
+      {
+        "id": "ending-note",
+        "kind": "panel",
+        "at": [
+          0,
+          -10
+        ],
+        "size": [
+          198,
+          89
+        ],
+        "skin": "paper",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "ending-seal",
+        "kind": "image",
+        "at": [
+          0,
+          -62
+        ],
+        "size": [
+          57,
+          52
+        ],
+        "image": "seal",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "heading",
+        "kind": "text",
+        "at": [
+          0,
+          -43
+        ],
+        "size": [
+          180,
+          20
+        ],
+        "color": "ink",
+        "text": "O VALE ACENDEU",
+        "x": "center",
+        "y": "center",
+        "align": "center",
+        "scale": 2
+      },
+      {
+        "id": "last-story",
+        "kind": "text",
+        "at": [
+          0,
+          2
+        ],
+        "size": [
+          166,
+          43
+        ],
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "center",
+        "lines": 4
+      }
+    ],
+    "credits": [
+      {
+        "id": "ending-note",
+        "kind": "panel",
+        "at": [
+          0,
+          -10
+        ],
+        "size": [
+          198,
+          89
+        ],
+        "skin": "paper",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "ending-seal",
+        "kind": "image",
+        "at": [
+          0,
+          -62
+        ],
+        "size": [
+          57,
+          52
+        ],
+        "image": "seal",
+        "x": "center",
+        "y": "center"
+      },
+      {
+        "id": "heading",
+        "kind": "text",
+        "at": [
+          0,
+          -43
+        ],
+        "size": [
+          180,
+          20
+        ],
+        "color": "ink",
+        "text": "O VALE ACENDEU",
+        "x": "center",
+        "y": "center",
+        "align": "center",
+        "scale": 2
+      },
+      {
+        "id": "last-story",
+        "kind": "text",
+        "at": [
+          0,
+          2
+        ],
+        "size": [
+          166,
+          43
+        ],
+        "bind": "story",
+        "color": "ink",
+        "x": "center",
+        "y": "center",
+        "lines": 4
+      }
+    ]
+  }
+}

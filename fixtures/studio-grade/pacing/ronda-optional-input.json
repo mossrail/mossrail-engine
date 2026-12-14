@@ -1,0 +1,59 @@
+{
+  "events": [
+    {
+      "frame": 0,
+      "keys": [
+        "left"
+      ]
+    },
+    {
+      "frame": 10,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 39,
+      "keys": [
+        "interact"
+      ]
+    },
+    {
+      "frame": 40,
+      "keys": []
+    },
+    {
+      "frame": 104,
+      "keys": [
+        "interact"
+      ]
+    },
+    {
+      "frame": 105,
+      "keys": []
+    },
+    {
+      "frame": 108,
+      "keys": [
+        "interact"
+      ]
+    },
+    {
+      "frame": 109,
+      "keys": [
+        "right",
+        "up"
+      ]
+    },
+    {
+      "frame": 140,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 204,
+      "keys": []
+    }
+  ]
+}

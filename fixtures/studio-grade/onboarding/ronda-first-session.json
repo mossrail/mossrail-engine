@@ -1,0 +1,47 @@
+{
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "input": "fixtures/studio-grade/onboarding/ronda-first-input.json",
+  "gate_plan": {
+    "gates": [
+      {
+        "id": "move-east",
+        "event": "move-observed",
+        "hint": "hint-move-east",
+        "assist": "show-direction"
+      },
+      {
+        "id": "talk",
+        "event": "interact",
+        "hint": "hint-talk",
+        "assist": "show-interact"
+      },
+      {
+        "id": "listen",
+        "event": "dialogue_end",
+        "hint": "hint-listen",
+        "assist": null
+      },
+      {
+        "id": "reach-gate",
+        "event": "goal",
+        "hint": "hint-reach-gate",
+        "assist": "mark-exit"
+      }
+    ],
+    "hint_after": 5
+  },
+  "settings": {
+    "captions": true,
+    "reduced_motion": true,
+    "assist": true
+  },
+  "split": 95,
+  "ticks": 210,
+  "idle_ticks": 24,
+  "hint_text": {
+    "hint-move-east": "Siga as lanternas até o guardião.",
+    "hint-talk": "Fale com o guardião quando estiver perto.",
+    "hint-listen": "Confirme para terminar a conversa.",
+    "hint-reach-gate": "A saída fica à direita, seguindo a rua alta."
+  }
+}

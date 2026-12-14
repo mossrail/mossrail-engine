@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mossrail · Inspetor de replay</title><link rel="stylesheet" href="replay-inspector.css"><script defer src="replay-inspector.js"></script></head>
+<body><header><h1>Mossrail · Inspetor de replay</h1><a href="scene-editor.html">Voltar ao editor 2D</a></header>
+<main>
+<section aria-label="Arquivos de replay"><div class="ri-file-row">
+<label>Replay A<input id="ri-file-a" type="file" accept=".json,application/json"></label>
+<label>Entrada A <small>opcional</small><input id="ri-input-a" type="file" accept=".json,application/json" disabled></label>
+<label>Replay B <small>comparação</small><input id="ri-file-b" type="file" accept=".json,application/json"></label>
+<label>Entrada B <small>opcional</small><input id="ri-input-b" type="file" accept=".json,application/json" disabled></label>
+<button id="ri-clear-b" type="button" disabled>Fechar B</button>
+</div><output id="ri-status" role="status" aria-live="polite">Abra um JSON de telemetria, captura portátil ou cápsula de replay local.</output></section>
+<section aria-label="Controles de reprodução" class="ri-transport">
+<div class="ri-controls"><button id="ri-prev" type="button" disabled>◀ Tick anterior</button><button id="ri-play" type="button" disabled aria-pressed="false">Reproduzir</button><button id="ri-next" type="button" disabled>Próximo tick ▶</button>
+<label>Velocidade<select id="ri-rate"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+<label>Ir ao tick<input id="ri-seek" type="number" step="1" inputmode="numeric" disabled></label><output id="ri-tick">Sem dados</output></div>
+<input id="ri-range" type="range" min="0" max="0" value="0" step="1" aria-label="Linha do tempo" disabled>
+</section>
+<section id="ri-comparison" aria-label="Comparação dos registros" hidden><div class="ri-controls">
+<strong id="ri-compare-state"></strong><button id="ri-first" type="button" disabled>Ir à primeira divergência</button>
+</div><p id="ri-meta-diff"></p><p id="ri-difference-tick"></p><pre id="ri-diff-path"></pre></section>
+<div class="ri-sides">
+<section id="ri-a" aria-labelledby="ri-a-title" hidden><h2 id="ri-a-title">Replay A</h2><p id="ri-a-meta"></p><p id="ri-a-message"></p><div id="ri-a-inspect">
+<h3>Entrada</h3><pre id="ri-a-input"></pre><h3>Eventos</h3><pre id="ri-a-events"></pre><h3>Estado do quadro</h3><pre id="ri-a-frame"></pre>
+</div></section>
+<section id="ri-b" aria-labelledby="ri-b-title" hidden><h2 id="ri-b-title">Replay B</h2><p id="ri-b-meta"></p><p id="ri-b-message"></p><div id="ri-b-inspect">
+<h3>Entrada</h3><pre id="ri-b-input"></pre><h3>Eventos</h3><pre id="ri-b-events"></pre><h3>Estado do quadro</h3><pre id="ri-b-frame"></pre>
+</div></section>
+</div>
+</main></body></html>

@@ -1,0 +1,222 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 24,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-character-controller"
+      ],
+      "exit": 0,
+      "log_sha256": "7a76e8bbeb159849d072fe1875a9cd0df64024ffbc7121ee3ab1520b35121b54"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_scene_colliders.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "f5a6e3f880daf6aeb48acf2054e5815a57c55849f8758b75ce5c2e4cd506aa84"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/legacy.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "10c2d99e3c2151bb937fe899c20674409e44186162d9720c741b283b1b7a0768"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "controller",
+        "run",
+        "--course",
+        "fixtures/controller/side-course.json"
+      ],
+      "exit": 0,
+      "log_sha256": "fc9da8d27c9565ae4248fae28357e4022cc876619d45cf8c7e582089ed3b9c46"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "controller",
+        "run",
+        "--course",
+        "fixtures/controller/side-platform.json"
+      ],
+      "exit": 0,
+      "log_sha256": "fd728bc3f3b7cdd691f86aa0a99db42575ab460e7f1a5682e72311b748a99a35"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "controller",
+        "run",
+        "--course",
+        "fixtures/controller/third-person-course.json"
+      ],
+      "exit": 0,
+      "log_sha256": "017116f376b1993d6b989efcacc89c8d44ec7b4538c6762ed404755e58401cc6"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Controladores 2D/3D, primeira/terceira pessoa, top-down, side-scroller, isométrico e voo",
+      "verification": "Presets exercitados pela CLI real com câmeras inteiras distintas, eixo Z fixo na visão lateral, movimento XYZ de voo e nado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Caminhar, correr, salto, agachar, deslizar, escalar, nadar, voo, dash, wall jump/slide e grappling",
+      "verification": "Testes observam o deslocamento, não só o nome do estado: teto e pouso, abaixar sob viga, subida de escada, nado, dash de 64, chutar na direção da normal X/Z e tração em âncora.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Mantling, vaulting, rampas, escadas, plataformas móveis e controle de borda",
+      "verification": "Varridas deixam passar um obstáculo alcançável sem atrito fictício, degrau de 12 unidades, rampa por interpolação inteira e plataforma carrega 2 unidades por tick. Testes de tolerância e buffer com comparação contra entrada neutra.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Aceleração, freio, controle aéreo, estados, câmera, root motion e knockback",
+      "verification": "Perfil por curso, forças externas como vetores compostos antes do sweep. Teste com deslocamento 500 fica a 16 unidades da parede de 4 unidades, de ambos os lados. A câmera é saída do estado.",
+      "result": "pass"
+    }
+  ],
+  "examples": {
+    "side_end": {
+      "tick": 42,
+      "pos": [
+        504,
+        38,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "action": "walk",
+      "grounded": true,
+      "contacts": {
+        "x": {
+          "id": "end-wall",
+          "normal": -1,
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "y": {
+          "id": "upper-shelf",
+          "normal": 1,
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "shape_height": 60,
+      "camera": {
+        "position": [
+          504,
+          68,
+          160
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "moving_platform_end": {
+      "tick": 12,
+      "pos": [
+        24,
+        0,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "action": "idle",
+      "grounded": true,
+      "contacts": {
+        "y": {
+          "id": "moving-pallet",
+          "normal": 1,
+          "velocity": [
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "shape_height": 60,
+      "camera": {
+        "position": [
+          24,
+          30,
+          160
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "third_person_end": {
+      "tick": 19,
+      "pos": [
+        -10,
+        0,
+        159
+      ],
+      "velocity": [
+        -20,
+        0,
+        0
+      ],
+      "action": "walk",
+      "grounded": true,
+      "contacts": {
+        "y": {
+          "id": "basin-floor",
+          "normal": 1,
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "shape_height": 60,
+      "camera": {
+        "position": [
+          118,
+          100,
+          159
+        ],
+        "direction": [
+          -4,
+          -1,
+          0
+        ]
+      }
+    }
+  },
+  "limits": [
+    "Authoring/QA kinematic controller runner in Python, not automatically enabled in legacy games. Legacy collider/golden suite is separate.",
+    "Integer AABB/slope/volume and camera pose; no arbitrary triangle character collider, ragdoll or raster output. Root motion consumed as input data."
+  ]
+}

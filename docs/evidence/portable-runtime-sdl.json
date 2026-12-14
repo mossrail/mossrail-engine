@@ -1,0 +1,1 @@
+{"renders":60,"state":{"camera":[0,30],"collisions":[{"axis":"x","other":"keeper","type":"contact"}],"entities":[{"aabb":[118.99999742507966,113.0,8.0,7.0],"grounded":false,"id":"player","pivot":[123,120],"velocity":[0.0,0.0]},{"aabb":[127.0,115.0,8.0,5.0],"id":"keeper","pivot":[131,120]}],"events":[],"frame":59,"goal":false,"particles":0,"warnings":[]}}

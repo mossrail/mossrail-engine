@@ -1,0 +1,137 @@
+{
+  "schema": "mossrail.agent-docs-acceptance/v1",
+  "section": 8,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Contrato AGENTS global, llms.txt e guia por namespace; índice JSON versionado fixa os hashes dos documentos e reprova deriva.",
+    "Referência Markdown e JSON determinística para o CLI realmente anunciado, ajuda nativa e negociação RPC/MCP nas duas permissões.",
+    "Receitas executáveis mínimas e avançadas para plataforma, RPG top-down, roguelike e sessão espacial; arquitetura, medição, depuração, migração, segurança e preparação de pacote local verificadas.",
+    "Esquemas versionados de componentes, arquivos, entradas, eventos e comandos testados contra CLI e protocolos reais, com casos inválidos.",
+    "Catálogo JSON/Markdown de erros, efeitos e drivers de custo, com limites, diagnósticos provocados por testes e alternativas rotuladas sem inventar depreciações."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--engine",
+        "build/engine",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_agent_reference.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_docs_index.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_interface_catalog.py",
+        "build/engine"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_agent_operations_catalog.py",
+        "build/engine"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_agent_recipes.py",
+        "build/engine"
+      ],
+      "exit": 0
+    }
+  ],
+  "integrated_argv": [
+    "make",
+    "test-agent-docs"
+  ],
+  "integrated_stdout_sha256": "49d9ea14dec89ada47d385750861c969e48824e0872da966b632ab83aef35e7e",
+  "canonical_modules": 20,
+  "module_guides": 29,
+  "executed_recipes": [
+    {
+      "proof": {
+        "local": true,
+        "scene_nodes": 4,
+        "schemas": true
+      },
+      "recipe": "discovery"
+    },
+    {
+      "proof": {
+        "platformer": "dab59b37eaaf99775daa3511100fce45d435baf71ab85ce579b1aca15cd0cdd9",
+        "roguelike": "89d0266c3dbaa837ab93bfd89ec49c308154167334b2f71369be427565f50b8e",
+        "topdown-rpg": "efb37fabb9d8e9e67296bfff61b053baab4b9ad67587021c8df274ed3928db5a"
+      },
+      "recipe": "templates"
+    },
+    {
+      "proof": {
+        "blocked_x": 1.7,
+        "dimension": 3
+      },
+      "recipe": "space3d"
+    },
+    {
+      "proof": {
+        "byte_exact_undo": true,
+        "diff": "Onça",
+        "dry_run": true,
+        "projected_pages": 2
+      },
+      "recipe": "transaction"
+    },
+    {
+      "proof": {
+        "identical_ticks": 200,
+        "telemetry_sha256": "9dcee4b90461f372ebfaa2f39f35d7b7d9028d4d0108d9f22d9f7057712bd42b"
+      },
+      "recipe": "debugging"
+    },
+    {
+      "proof": {
+        "observational_benchmark_cases": 3
+      },
+      "recipe": "optimization"
+    },
+    {
+      "proof": {
+        "strict_lock_verified": true,
+        "telemetry_sha256": "9dcee4b90461f372ebfaa2f39f35d7b7d9028d4d0108d9f22d9f7057712bd42b"
+      },
+      "recipe": "migration"
+    },
+    {
+      "proof": {
+        "namespaces": 20,
+        "source_archive_only": true
+      },
+      "recipe": "packaging"
+    }
+  ],
+  "cli_routes": 48,
+  "native_help_topics": 17,
+  "scope_limits": [
+    "Documenta interfaces reais; metas não implementadas não aparecem como capacidades.",
+    "Exemplos são executados localmente; nenhum release enviado ou publicação externa.",
+    "Custos descrevem trabalho e limites, não prometem latência."
+  ]
+}

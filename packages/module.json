@@ -1,0 +1,33 @@
+{
+  "namespace": "packages",
+  "maturity": "partial",
+  "paths": [
+    "docs/SCENE-BUNDLE-VERIFY.md",
+    "mossrail",
+    "tools/mossrail_project_kit.py",
+    "tools/scene_bundle.py",
+    "tools/scene_bundle_verify.py",
+    "tools/source_release.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "tools/scene_bundle.py",
+      "kind": "command",
+      "usage": "python3 tools/scene_bundle.py --help"
+    },
+    {
+      "path": "tools/scene_bundle_verify.py",
+      "kind": "command",
+      "usage": "python3 tools/scene_bundle_verify.py --help"
+    },
+    {
+      "path": "mossrail",
+      "kind": "command",
+      "usage": "./mossrail --workspace PROJETO project check --strict"
+    }
+  ],
+  "limits": [
+    "Pacotes locais são bundles, lock do projeto ou fonte para entrega, não um gerenciador de dependências.",
+    "Não há registro público, atualização automática ou distribuição autorizada por este módulo."
+  ]
+}

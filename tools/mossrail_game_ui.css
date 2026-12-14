@@ -1,0 +1,29 @@
+.mrui-standalone {color-scheme: dark;font-family: system-ui,sans-serif;}
+.mrui-standalone *, #mossrail-game-ui * {box-sizing: border-box;}
+body.mrui-standalone {margin: 0; min-width: 0; color: #eff8ec; background: #0c1613;}
+#mossrail-game-ui {position:relative; min-width:0; overflow-wrap:anywhere;}
+.mrui-standalone #mossrail-game-ui,.mrui-standalone .mossrail-game-ui {min-height:100dvh;}
+#mossrail-game-ui :is(button,input,textarea,select) {font:inherit;color:inherit;}
+#mossrail-game-ui :is(button,input,textarea,select):not([type=range],[type=checkbox],[type=radio]) {
+  border:1px solid currentColor; border-radius:.4rem; background:transparent;
+  padding:.4rem .65rem;
+}
+#mossrail-game-ui button {min-height:2.5rem; cursor:pointer;}
+#mossrail-game-ui :focus-visible {outline:3px solid var(--ui-accent,#aee4a5);outline-offset:2px;}
+#mossrail-game-ui [hidden] {display:none !important;}
+#mossrail-game-ui dialog {margin:auto;max-inline-size:min(92vw,42rem);max-block-size:90dvh;
+  overflow:auto;color:inherit;background:var(--ui-surface,#1b3028);border:1px solid currentColor;border-radius:.6rem;}
+#mossrail-game-ui dialog::backdrop {background:#020803b0;}
+#mossrail-game-ui select option {background:var(--ui-surface,#1b3028);}
+#mossrail-game-ui canvas[data-atlas-ready] {width:auto;aspect-ratio:auto;background:none;touch-action:auto;}
+#mossrail-game-ui img {max-inline-size:100%;height:auto;}
+#mossrail-game-ui :is(th,td) {padding:.3em .5em;text-align:start;}
+@media(prefers-reduced-motion:reduce){
+ #mossrail-game-ui * {animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+
+.mossrail-game-ui [data-drag-id] {touch-action:none;cursor:grab;}
+.mossrail-game-ui [data-ui-grabbed] {outline:2px dashed var(--mr-accent);}
+.mossrail-game-ui [role=tab][aria-selected=true] {border-bottom:3px solid var(--mr-accent)!important;}
+.mossrail-game-ui :is(dialog,[role=tabpanel]):not([hidden]) {animation:mr-ui-enter .12s ease-out;}
+@keyframes mr-ui-enter {from{opacity:.7}to{opacity:1}}

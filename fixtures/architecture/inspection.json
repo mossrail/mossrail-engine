@@ -1,0 +1,24 @@
+{
+  "schema": "mossrail.architecture-plan/v1",
+  "checks": {
+    "inspection": {
+      "sources": [
+        "fixtures/scene-graph/stage.json"
+      ],
+      "directory": "fixtures/optimization",
+      "query": {
+        "kind": "node",
+        "contains": "",
+        "limit": 1,
+        "offset": 0
+      },
+      "artifacts": [
+        {
+          "path": "fixtures/optimization/lab.json",
+          "schema": "mossrail.optimization-plan/v1",
+          "sha256": "ff16cc50de24f0cb548170e3a71559789becd28c1cb86f3d99e7a304724cde8c"
+        }
+      ]
+    }
+  }
+}

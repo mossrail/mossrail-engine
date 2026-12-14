@@ -1,0 +1,34 @@
+{
+  "namespace": "exporters",
+  "maturity": "partial",
+  "paths": [
+    "graphics/export.cpp",
+    "tools/build_android_test.py",
+    "tools/build_portable_runtime.py",
+    "tools/export_game.py",
+    "tools/export_scene.py",
+    "tools/replay_capsule.py",
+    "tools/scene_bundle.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "tools/export_scene.py",
+      "kind": "command",
+      "usage": "python3 tools/export_scene.py --help"
+    },
+    {
+      "path": "tools/export_game.py",
+      "kind": "command",
+      "usage": "python3 tools/export_game.py --help"
+    },
+    {
+      "path": "tools/replay_capsule.py",
+      "kind": "command",
+      "usage": "python3 tools/replay_capsule.py export --help"
+    }
+  ],
+  "limits": [
+    "Cria artefatos locais; exportar não publica em loja nem assina com identidade do usuário.",
+    "As rotas Web, Android de teste e Linux não garantem suporte às demais plataformas."
+  ]
+}

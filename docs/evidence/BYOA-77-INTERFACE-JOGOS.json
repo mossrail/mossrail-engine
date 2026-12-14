@@ -1,0 +1,82 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 38,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-game-ui"
+      ],
+      "exit": 0,
+      "log_sha256": "21428313e2a4cd46c9ec868cffb0134cc2214fa8f457177cefdd0bb884150d4c"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "game-ui",
+        "inspect",
+        "--scene",
+        "fixtures/game-ui/hud.json"
+      ],
+      "exit": 0,
+      "log_sha256": "f8e5739609e32a6fea2bdccdcbe08ee9ce98758c343f0bc2e295074b402cb693"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "game-ui",
+        "render",
+        "--scene",
+        "fixtures/game-ui/hud.json"
+      ],
+      "exit": 0,
+      "log_sha256": "44105af6dced84bcde19801a6b567201036b2dce59cc36f6755c9e80a1f27614"
+    },
+    {
+      "argv": [
+        "Chromium offline",
+        "portable player smoke using prior WASM and current player template"
+      ],
+      "exit": 0,
+      "log_sha256": "d56f0fe82306867df40ed090e94f8357c64c40513dcfbaf2e09c48ec6ca08cbf"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Componentes declarativos, layout, responsividade, HUD",
+      "verification": "Fixture de 24 IDs em CSS grid/flex, campos inertes e posição/hierarquia estáveis: Chromium em 360 e 1140 CSS px, sem overflow no modo toque e sem rede.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Widgets e navegação",
+      "verification": "Modal com Tab/Shift+Tab e retorno de foco; abas/direcional, slider, touch tap, HTML sem dependências, e lista de 50 rotas com no máximo 16 nós residentes.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Visual, interação, tipos e inspeção",
+      "verification": "Arraste por ponteiro e teclado, tema e movimento reduzido, safe area CSS injetada, inspeção DPR, projeção diegética com descarte; alfa bitmap igual ao atlas, SDF distinto.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Integração no player de jogo",
+      "verification": "Exportação opcional no player C++/WASM com HUD na mesma página; WASM anterior reutilizado no smoke offline, canvas opaco e modal abre/fecha sem erro.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "component_count": 24,
+    "asset_count": 1,
+    "portable_smoke": {
+      "offline": true,
+      "runtime_canvas": true,
+      "dialog_open_close": true,
+      "page_errors": []
+    }
+  },
+  "limits": [
+    "Web/DOM backend, not native widgets. Gamepad and touch emulated, CSS safe area injected, no physical Android test.",
+    "Diegetic projection clips the camera volume, not geometry occlusion. No original game art was added."
+  ]
+}

@@ -1,0 +1,1356 @@
+{
+  "schema": "mossrail.studio-pacing/v1",
+  "project_sha256": "f81f5892610616f7d4622ad159266ee102f0e2209dc3b045a9be64e590f4ba9b",
+  "blockout": {
+    "passed": true,
+    "routes": {
+      "tile_clearance": 1,
+      "goals": [
+        {
+          "id": "exit",
+          "at": [
+            15,
+            3
+          ],
+          "reachable": true,
+          "route": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              14,
+              3
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          "steps": 11,
+          "distance_px": 160,
+          "portal_transitions": [
+            {
+              "id": "east-rune",
+              "from": [
+                6,
+                3
+              ],
+              "to": [
+                10,
+                3
+              ],
+              "step": 6
+            }
+          ]
+        }
+      ],
+      "visited_cells": 74,
+      "heatmap": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          null,
+          null,
+          null,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          null
+        ],
+        [
+          null,
+          1,
+          null,
+          null,
+          4,
+          5,
+          6,
+          null,
+          null,
+          null,
+          7,
+          null,
+          null,
+          10,
+          11,
+          12,
+          null
+        ],
+        [
+          null,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          null,
+          null,
+          null,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          null
+        ],
+        [
+          null,
+          1,
+          2,
+          null,
+          null,
+          5,
+          6,
+          null,
+          null,
+          null,
+          7,
+          8,
+          null,
+          null,
+          11,
+          12,
+          null
+        ],
+        [
+          null,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          null,
+          null,
+          null,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          null
+        ],
+        [
+          null,
+          3,
+          null,
+          5,
+          6,
+          7,
+          8,
+          null,
+          null,
+          null,
+          9,
+          null,
+          11,
+          12,
+          13,
+          14,
+          null
+        ],
+        [
+          null,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          null,
+          null,
+          null,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "sight": [
+      {
+        "id": "same-courtyard",
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          6,
+          3
+        ],
+        "visible": true,
+        "expected": true,
+        "blocker": null,
+        "passed": true
+      },
+      {
+        "id": "across-wall",
+        "from": [
+          1,
+          3
+        ],
+        "to": [
+          15,
+          3
+        ],
+        "visible": false,
+        "expected": false,
+        "blocker": {
+          "kind": "solid",
+          "cells": [
+            [
+              7,
+              3
+            ]
+          ]
+        },
+        "passed": true
+      }
+    ],
+    "distribution": {
+      "enemies": 1,
+      "resources": 1,
+      "volumes": [
+        {
+          "id": "arrival-safe",
+          "kind": "safe",
+          "area_cells": 2,
+          "walkable_cells": 2,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "walkthrough-trigger",
+          "kind": "trigger",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "return-pad",
+          "kind": "checkpoint",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "east-alcove",
+          "kind": "secret",
+          "area_cells": 1,
+          "walkable_cells": 1,
+          "enemies": 0,
+          "resources": 0
+        },
+        {
+          "id": "east-encounter",
+          "kind": "encounter",
+          "area_cells": 2,
+          "walkable_cells": 2,
+          "enemies": 1,
+          "resources": 0
+        }
+      ]
+    },
+    "replay": {
+      "spawn": [
+        1,
+        3
+      ],
+      "final_position": [
+        15,
+        3
+      ],
+      "respawn_position": [
+        4,
+        3
+      ],
+      "trace": [
+        {
+          "step": 1,
+          "action": "right",
+          "before": [
+            1,
+            3
+          ],
+          "after": [
+            2,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 2,
+          "action": "right",
+          "before": [
+            2,
+            3
+          ],
+          "after": [
+            3,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 3,
+          "action": "right",
+          "before": [
+            3,
+            3
+          ],
+          "after": [
+            4,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 4,
+          "action": "right",
+          "before": [
+            4,
+            3
+          ],
+          "after": [
+            5,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 5,
+          "action": "respawn",
+          "before": [
+            5,
+            3
+          ],
+          "after": [
+            4,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 6,
+          "action": "right",
+          "before": [
+            4,
+            3
+          ],
+          "after": [
+            5,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 7,
+          "action": "right",
+          "before": [
+            5,
+            3
+          ],
+          "after": [
+            6,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 8,
+          "action": "portal:east-rune",
+          "before": [
+            6,
+            3
+          ],
+          "after": [
+            10,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 9,
+          "action": "right",
+          "before": [
+            10,
+            3
+          ],
+          "after": [
+            11,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 10,
+          "action": "right",
+          "before": [
+            11,
+            3
+          ],
+          "after": [
+            12,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 11,
+          "action": "right",
+          "before": [
+            12,
+            3
+          ],
+          "after": [
+            13,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 12,
+          "action": "right",
+          "before": [
+            13,
+            3
+          ],
+          "after": [
+            14,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        },
+        {
+          "step": 13,
+          "action": "right",
+          "before": [
+            14,
+            3
+          ],
+          "after": [
+            15,
+            3
+          ],
+          "blocked": false,
+          "reason": null
+        }
+      ],
+      "events": [
+        {
+          "step": 0,
+          "kind": "safe",
+          "id": "arrival-safe",
+          "at": [
+            1,
+            3
+          ]
+        },
+        {
+          "step": 2,
+          "kind": "trigger",
+          "id": "walkthrough-trigger",
+          "at": [
+            3,
+            3
+          ]
+        },
+        {
+          "step": 3,
+          "kind": "checkpoint",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 4,
+          "kind": "resource",
+          "id": "supply",
+          "at": [
+            5,
+            3
+          ]
+        },
+        {
+          "step": 5,
+          "kind": "respawn",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 5,
+          "kind": "checkpoint",
+          "id": "return-pad",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "step": 8,
+          "kind": "portal",
+          "id": "east-rune",
+          "at": [
+            10,
+            3
+          ]
+        },
+        {
+          "step": 9,
+          "kind": "secret",
+          "id": "east-alcove",
+          "at": [
+            11,
+            3
+          ]
+        },
+        {
+          "step": 10,
+          "kind": "encounter",
+          "id": "east-encounter",
+          "at": [
+            12,
+            3
+          ]
+        },
+        {
+          "step": 10,
+          "kind": "enemy",
+          "id": "lookout",
+          "at": [
+            12,
+            3
+          ]
+        },
+        {
+          "step": 13,
+          "kind": "goal",
+          "id": "exit",
+          "at": [
+            15,
+            3
+          ]
+        }
+      ],
+      "goals_reached": [
+        "exit"
+      ],
+      "resources_collected": [
+        "supply"
+      ],
+      "blocked_attempts": 0
+    }
+  },
+  "sessions": {
+    "direct": {
+      "review": {
+        "schema": "mossrail.studio-pacing-review/v1",
+        "ok": true,
+        "fps": 60,
+        "observed_ticks": 192,
+        "goal_ticks": [
+          178
+        ],
+        "zones": {
+          "arrival": {
+            "kind": "start",
+            "rect_xyxy": [
+              74,
+              113,
+              91,
+              128
+            ],
+            "intensity": 50,
+            "visits": [
+              [
+                0,
+                5
+              ]
+            ],
+            "total_ticks": 6,
+            "seconds": 0.1,
+            "max_contiguous_ticks": 6,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 0,
+            "min_dwell_met": true
+          },
+          "west-cache": {
+            "kind": "secret",
+            "rect_xyxy": [
+              61,
+              112,
+              71,
+              128
+            ],
+            "intensity": 120,
+            "visits": [],
+            "total_ticks": 0,
+            "seconds": 0.0,
+            "max_contiguous_ticks": 0,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": null,
+            "min_dwell_met": false
+          },
+          "path-sign": {
+            "kind": "tutorial",
+            "rect_xyxy": [
+              99,
+              115,
+              106,
+              128
+            ],
+            "intensity": 240,
+            "visits": [
+              [
+                11,
+                15
+              ]
+            ],
+            "total_ticks": 5,
+            "seconds": 0.08333333333333333,
+            "max_contiguous_ticks": 5,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 11,
+            "min_dwell_met": true
+          },
+          "keeper": {
+            "kind": "encounter",
+            "rect_xyxy": [
+              106,
+              109,
+              129,
+              128
+            ],
+            "intensity": 650,
+            "visits": [
+              [
+                16,
+                98
+              ]
+            ],
+            "total_ticks": 83,
+            "seconds": 1.3833333333333333,
+            "max_contiguous_ticks": 83,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 16,
+            "min_dwell_met": true
+          },
+          "quiet-street": {
+            "kind": "rest",
+            "rect_xyxy": [
+              121,
+              94,
+              146,
+              108
+            ],
+            "intensity": 90,
+            "visits": [
+              [
+                100,
+                112
+              ]
+            ],
+            "total_ticks": 13,
+            "seconds": 0.21666666666666667,
+            "max_contiguous_ticks": 13,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 100,
+            "min_dwell_met": true
+          },
+          "neon-alley": {
+            "kind": "landmark",
+            "rect_xyxy": [
+              152,
+              83,
+              179,
+              95
+            ],
+            "intensity": 320,
+            "visits": [
+              [
+                125,
+                141
+              ]
+            ],
+            "total_ticks": 17,
+            "seconds": 0.2833333333333333,
+            "max_contiguous_ticks": 17,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 125,
+            "min_dwell_met": true
+          },
+          "east-exit": {
+            "kind": "exit",
+            "rect_xyxy": [
+              229,
+              82,
+              246,
+              94
+            ],
+            "intensity": 130,
+            "visits": [
+              [
+                174,
+                191
+              ]
+            ],
+            "total_ticks": 18,
+            "seconds": 0.3,
+            "max_contiguous_ticks": 18,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 174,
+            "min_dwell_met": true
+          }
+        },
+        "required_order": {
+          "expected": [
+            "arrival",
+            "path-sign",
+            "keeper",
+            "quiet-street",
+            "neon-alley",
+            "east-exit"
+          ],
+          "first_ticks": [
+            0,
+            11,
+            16,
+            100,
+            125,
+            174
+          ],
+          "present": true,
+          "ordered": true,
+          "dwell_met": true
+        },
+        "optional_order": {
+          "expected": [
+            "west-cache"
+          ],
+          "first_ticks": [
+            null
+          ],
+          "present": false,
+          "ordered": false,
+          "dwell_met": false
+        },
+        "secret_zones_seen": [],
+        "trail": [
+          {
+            "zone": "arrival",
+            "tick": 0
+          },
+          {
+            "zone": "path-sign",
+            "tick": 11
+          },
+          {
+            "zone": "keeper",
+            "tick": 16
+          },
+          {
+            "zone": "quiet-street",
+            "tick": 100
+          },
+          {
+            "zone": "neon-alley",
+            "tick": 125
+          },
+          {
+            "zone": "east-exit",
+            "tick": 174
+          }
+        ],
+        "overlapping_frames": 0,
+        "revisited_zones": {},
+        "reverse_edge_count": 0,
+        "reverse_edge_witnesses": [],
+        "backtrack_count": 0,
+        "backtrack_witnesses": [],
+        "recovery": [
+          {
+            "encounter_start": 16,
+            "encounter_last_tick": 98,
+            "rest_zone": "quiet-street",
+            "rest_start": 100,
+            "rest_after_ticks": 2
+          }
+        ],
+        "encounters_without_later_rest": 0,
+        "rest_zones": [
+          "quiet-street"
+        ],
+        "tutorial": {
+          "zone": "path-sign",
+          "first_zone_tick": 11,
+          "available_camera_ticks_before_zone": 11,
+          "visible_ticks_before_zone": 11,
+          "first_visible_tick": 0,
+          "last_visible_tick": 10,
+          "min_visible_ticks": 5,
+          "ok": true,
+          "scope": "actual camera extent plus optional authored blockers; not pixel or attention evidence"
+        },
+        "scope": "deterministic supplied replay, not human pacing inference"
+      },
+      "raw_telemetry_sha256": "0a46f7122defe9e5d89e9c844b91b5012d227adbea3a0e1db56dc59ec80252db",
+      "input_sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8",
+      "events": [
+        {
+          "tick": 10,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 19,
+          "events": [
+            "interact"
+          ]
+        },
+        {
+          "tick": 88,
+          "events": [
+            "dialogue_end"
+          ]
+        },
+        {
+          "tick": 99,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 110,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 121,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 132,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 143,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 154,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 165,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 176,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 178,
+          "events": [
+            "goal"
+          ]
+        }
+      ]
+    },
+    "detour": {
+      "review": {
+        "schema": "mossrail.studio-pacing-review/v1",
+        "ok": true,
+        "fps": 60,
+        "observed_ticks": 220,
+        "goal_ticks": [
+          198
+        ],
+        "zones": {
+          "arrival": {
+            "kind": "start",
+            "rect_xyxy": [
+              74,
+              113,
+              91,
+              128
+            ],
+            "intensity": 50,
+            "visits": [
+              [
+                0,
+                3
+              ],
+              [
+                15,
+                25
+              ]
+            ],
+            "total_ticks": 15,
+            "seconds": 0.25,
+            "max_contiguous_ticks": 11,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 0,
+            "min_dwell_met": true
+          },
+          "west-cache": {
+            "kind": "secret",
+            "rect_xyxy": [
+              61,
+              112,
+              71,
+              128
+            ],
+            "intensity": 120,
+            "visits": [
+              [
+                6,
+                12
+              ]
+            ],
+            "total_ticks": 7,
+            "seconds": 0.11666666666666667,
+            "max_contiguous_ticks": 7,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 6,
+            "min_dwell_met": true
+          },
+          "path-sign": {
+            "kind": "tutorial",
+            "rect_xyxy": [
+              99,
+              115,
+              106,
+              128
+            ],
+            "intensity": 240,
+            "visits": [
+              [
+                31,
+                35
+              ]
+            ],
+            "total_ticks": 5,
+            "seconds": 0.08333333333333333,
+            "max_contiguous_ticks": 5,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 31,
+            "min_dwell_met": true
+          },
+          "keeper": {
+            "kind": "encounter",
+            "rect_xyxy": [
+              106,
+              109,
+              129,
+              128
+            ],
+            "intensity": 650,
+            "visits": [
+              [
+                36,
+                118
+              ]
+            ],
+            "total_ticks": 83,
+            "seconds": 1.3833333333333333,
+            "max_contiguous_ticks": 83,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 36,
+            "min_dwell_met": true
+          },
+          "quiet-street": {
+            "kind": "rest",
+            "rect_xyxy": [
+              121,
+              94,
+              146,
+              108
+            ],
+            "intensity": 90,
+            "visits": [
+              [
+                120,
+                132
+              ]
+            ],
+            "total_ticks": 13,
+            "seconds": 0.21666666666666667,
+            "max_contiguous_ticks": 13,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 120,
+            "min_dwell_met": true
+          },
+          "neon-alley": {
+            "kind": "landmark",
+            "rect_xyxy": [
+              152,
+              83,
+              179,
+              95
+            ],
+            "intensity": 320,
+            "visits": [
+              [
+                145,
+                161
+              ]
+            ],
+            "total_ticks": 17,
+            "seconds": 0.2833333333333333,
+            "max_contiguous_ticks": 17,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 145,
+            "min_dwell_met": true
+          },
+          "east-exit": {
+            "kind": "exit",
+            "rect_xyxy": [
+              229,
+              82,
+              246,
+              94
+            ],
+            "intensity": 130,
+            "visits": [
+              [
+                194,
+                219
+              ]
+            ],
+            "total_ticks": 26,
+            "seconds": 0.43333333333333335,
+            "max_contiguous_ticks": 26,
+            "min_contiguous_ticks": 1,
+            "observed_first_tick": 194,
+            "min_dwell_met": true
+          }
+        },
+        "required_order": {
+          "expected": [
+            "arrival",
+            "path-sign",
+            "keeper",
+            "quiet-street",
+            "neon-alley",
+            "east-exit"
+          ],
+          "first_ticks": [
+            0,
+            31,
+            36,
+            120,
+            145,
+            194
+          ],
+          "present": true,
+          "ordered": true,
+          "dwell_met": true
+        },
+        "optional_order": {
+          "expected": [
+            "west-cache"
+          ],
+          "first_ticks": [
+            6
+          ],
+          "present": true,
+          "ordered": true,
+          "dwell_met": true
+        },
+        "secret_zones_seen": [
+          "west-cache"
+        ],
+        "trail": [
+          {
+            "zone": "arrival",
+            "tick": 0
+          },
+          {
+            "zone": "west-cache",
+            "tick": 6
+          },
+          {
+            "zone": "arrival",
+            "tick": 15
+          },
+          {
+            "zone": "path-sign",
+            "tick": 31
+          },
+          {
+            "zone": "keeper",
+            "tick": 36
+          },
+          {
+            "zone": "quiet-street",
+            "tick": 120
+          },
+          {
+            "zone": "neon-alley",
+            "tick": 145
+          },
+          {
+            "zone": "east-exit",
+            "tick": 194
+          }
+        ],
+        "overlapping_frames": 0,
+        "revisited_zones": {
+          "arrival": 1
+        },
+        "reverse_edge_count": 1,
+        "reverse_edge_witnesses": [
+          {
+            "from": "west-cache",
+            "to": "arrival",
+            "tick": 15
+          }
+        ],
+        "backtrack_count": 1,
+        "backtrack_witnesses": [
+          {
+            "at": "arrival",
+            "via": "west-cache",
+            "return_tick": 15
+          }
+        ],
+        "recovery": [
+          {
+            "encounter_start": 36,
+            "encounter_last_tick": 118,
+            "rest_zone": "quiet-street",
+            "rest_start": 120,
+            "rest_after_ticks": 2
+          }
+        ],
+        "encounters_without_later_rest": 0,
+        "rest_zones": [
+          "quiet-street"
+        ],
+        "tutorial": {
+          "zone": "path-sign",
+          "first_zone_tick": 31,
+          "available_camera_ticks_before_zone": 31,
+          "visible_ticks_before_zone": 31,
+          "first_visible_tick": 0,
+          "last_visible_tick": 30,
+          "min_visible_ticks": 5,
+          "ok": true,
+          "scope": "actual camera extent plus optional authored blockers; not pixel or attention evidence"
+        },
+        "scope": "deterministic supplied replay, not human pacing inference"
+      },
+      "raw_telemetry_sha256": "ad6794c0edd8326c8b815837eb168249c445c87e2e5c88514f9591cff3d2dfb8",
+      "input_sha256": "70ba4639605bff0184f985f5e927972ec2e741f137b88cc9e2fd1a257388a852",
+      "events": [
+        {
+          "tick": 10,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 21,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 32,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 39,
+          "events": [
+            "interact"
+          ]
+        },
+        {
+          "tick": 108,
+          "events": [
+            "dialogue_end"
+          ]
+        },
+        {
+          "tick": 119,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 130,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 141,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 152,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 163,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 174,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 185,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 196,
+          "events": [
+            "step"
+          ]
+        },
+        {
+          "tick": 198,
+          "events": [
+            "goal"
+          ]
+        }
+      ]
+    }
+  },
+  "scope": "Two native scripted Ronda Neon sessions; separate stand-alone blockout demo. Zones are design annotations, not added game content."
+}

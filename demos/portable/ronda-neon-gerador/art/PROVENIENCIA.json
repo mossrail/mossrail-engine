@@ -1,0 +1,11 @@
+{
+  "source_art": {
+    "telhado-imagegen.png": "a113d1e27eab173158ecf3d6bb287b32ea06d4e1944e21f49e715d839be32586",
+    "personagens-imagegen.png": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+    "rua-imagegen.png": "ed08c3e7e475daa2ea56d08c8507fbb6807baa8882beb6fbd2cd07c495bd5b56"
+  },
+  "editor": "Pixelorama 1.2.4",
+  "published": false,
+  "original_fixture_modified": false,
+  "runtime_note": "ImageGen RGB originals retained; cropped and resized offline; export Pixelorama plus indexed import at the native game grid."
+}

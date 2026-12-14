@@ -1,0 +1,7 @@
+# MossTile
+
+`python tools/mossrail_creative_tile.py --job fixtures/studio-grade/mosstile/ronda-map.json --zip > tiles.zip` produz prévias e diagnóstico do mesmo mapa. O plano compartilhado aceita células quadradas, isométricas e hex axiais; o centro e polígono usados no hit-test são os mesmos da pintura, representação de colisão e composição. Declara atlas por recorte nativo fixado, variantes por bitmask, rótulos de bordas Wang, animação por duração, navegabilidade e altura. `paint` escolhe o terreno pelo clique projetado. `tile-pixel` resolve o mesmo clique para o texel do atlas e muda todas as instâncias daquele cel no preview.
+
+As bordas recíprocas exigem o mesmo rótulo Wang. A validação de seam compara pares de pixels em uma remontagem da região original. A prévia de repetição também mostra e mede diferenças na borda externa; um recorte que não era repetível não é declarado seamless. Células bloqueadas usam o polígono da própria projeção, BFS respeita os vizinhos do grid e uma cobertura mais alta pode ocultar o avatar sem bloquear a navegação.
+
+`python tests/acceptance_creative_tile.py` percorre 256 + 256 vizinhanças de quadrado/isométrico e 64 de hex, 128 pares de seam do atlas, oclusão, animação, edição da textura e fechamento de rota. É uma ferramenta local por JSON; não promete que um atlas arbitrário fique seamless nem que toda regra deste laboratório já esteja no gameplay de produção.

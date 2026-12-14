@@ -1,0 +1,8024 @@
+{
+  "schema": "mossrail.studio-tiles-preview/v1",
+  "terrain": {
+    "schema": "mossrail.studio-tiles-terrain/v1",
+    "size": [
+      9,
+      5
+    ],
+    "origin": [
+      15,
+      36
+    ],
+    "tile_px": 32,
+    "cells": [
+      {
+        "cell": [
+          0,
+          0
+        ],
+        "at": [
+          15,
+          36
+        ],
+        "material": ".",
+        "same_mask": 6,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          1,
+          0
+        ],
+        "at": [
+          47,
+          36
+        ],
+        "material": ".",
+        "same_mask": 14,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          2,
+          0
+        ],
+        "at": [
+          79,
+          36
+        ],
+        "material": ".",
+        "same_mask": 14,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          3,
+          0
+        ],
+        "at": [
+          111,
+          36
+        ],
+        "material": ".",
+        "same_mask": 14,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          4,
+          0
+        ],
+        "at": [
+          143,
+          36
+        ],
+        "material": ".",
+        "same_mask": 14,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          5,
+          0
+        ],
+        "at": [
+          175,
+          36
+        ],
+        "material": ".",
+        "same_mask": 14,
+        "edge_mask": 0,
+        "corner_mask": 2,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": "curb-corner"
+        }
+      },
+      {
+        "cell": [
+          6,
+          0
+        ],
+        "at": [
+          207,
+          36
+        ],
+        "material": ".",
+        "same_mask": 10,
+        "edge_mask": 4,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "S",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          7,
+          0
+        ],
+        "at": [
+          239,
+          36
+        ],
+        "material": ".",
+        "same_mask": 10,
+        "edge_mask": 4,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "S",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          8,
+          0
+        ],
+        "at": [
+          271,
+          36
+        ],
+        "material": ".",
+        "same_mask": 8,
+        "edge_mask": 4,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "S",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          0,
+          1
+        ],
+        "at": [
+          15,
+          68
+        ],
+        "material": ".",
+        "same_mask": 7,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          1,
+          1
+        ],
+        "at": [
+          47,
+          68
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          2,
+          1
+        ],
+        "at": [
+          79,
+          68
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          3,
+          1
+        ],
+        "at": [
+          111,
+          68
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          4,
+          1
+        ],
+        "at": [
+          143,
+          68
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          5,
+          1
+        ],
+        "at": [
+          175,
+          68
+        ],
+        "material": ".",
+        "same_mask": 13,
+        "edge_mask": 2,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "E",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          6,
+          1
+        ],
+        "at": [
+          207,
+          68
+        ],
+        "material": "~",
+        "same_mask": 6,
+        "edge_mask": 9,
+        "corner_mask": 2,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "."
+          },
+          {
+            "edge": "W",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          7,
+          1
+        ],
+        "at": [
+          239,
+          68
+        ],
+        "material": "~",
+        "same_mask": 10,
+        "edge_mask": 5,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "."
+          },
+          {
+            "edge": "S",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          8,
+          1
+        ],
+        "at": [
+          271,
+          68
+        ],
+        "material": "~",
+        "same_mask": 8,
+        "edge_mask": 5,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "."
+          },
+          {
+            "edge": "S",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          0,
+          2
+        ],
+        "at": [
+          15,
+          100
+        ],
+        "material": ".",
+        "same_mask": 7,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          1,
+          2
+        ],
+        "at": [
+          47,
+          100
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          2,
+          2
+        ],
+        "at": [
+          79,
+          100
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          3,
+          2
+        ],
+        "at": [
+          111,
+          100
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          4,
+          2
+        ],
+        "at": [
+          143,
+          100
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 2,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": "curb-corner"
+        }
+      },
+      {
+        "cell": [
+          5,
+          2
+        ],
+        "at": [
+          175,
+          100
+        ],
+        "material": ".",
+        "same_mask": 9,
+        "edge_mask": 6,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "E",
+            "neighbor": "~"
+          },
+          {
+            "edge": "S",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          6,
+          2
+        ],
+        "at": [
+          207,
+          100
+        ],
+        "material": "~",
+        "same_mask": 5,
+        "edge_mask": 10,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "E",
+            "neighbor": "."
+          },
+          {
+            "edge": "W",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          7,
+          2
+        ],
+        "at": [
+          239,
+          100
+        ],
+        "material": ".",
+        "same_mask": 6,
+        "edge_mask": 9,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "~"
+          },
+          {
+            "edge": "W",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          8,
+          2
+        ],
+        "at": [
+          271,
+          100
+        ],
+        "material": ".",
+        "same_mask": 12,
+        "edge_mask": 1,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          0,
+          3
+        ],
+        "at": [
+          15,
+          132
+        ],
+        "material": ".",
+        "same_mask": 7,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          1,
+          3
+        ],
+        "at": [
+          47,
+          132
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          2,
+          3
+        ],
+        "at": [
+          79,
+          132
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          3,
+          3
+        ],
+        "at": [
+          111,
+          132
+        ],
+        "material": ".",
+        "same_mask": 15,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          4,
+          3
+        ],
+        "at": [
+          143,
+          132
+        ],
+        "material": ".",
+        "same_mask": 13,
+        "edge_mask": 2,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "E",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          5,
+          3
+        ],
+        "at": [
+          175,
+          132
+        ],
+        "material": "~",
+        "same_mask": 2,
+        "edge_mask": 13,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "."
+          },
+          {
+            "edge": "S",
+            "neighbor": "."
+          },
+          {
+            "edge": "W",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          6,
+          3
+        ],
+        "at": [
+          207,
+          132
+        ],
+        "material": "~",
+        "same_mask": 9,
+        "edge_mask": 6,
+        "corner_mask": 8,
+        "edges_to": [
+          {
+            "edge": "E",
+            "neighbor": "."
+          },
+          {
+            "edge": "S",
+            "neighbor": "."
+          }
+        ],
+        "art": {
+          "base": "flood-reflection",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          7,
+          3
+        ],
+        "at": [
+          239,
+          132
+        ],
+        "material": ".",
+        "same_mask": 7,
+        "edge_mask": 8,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "W",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          8,
+          3
+        ],
+        "at": [
+          271,
+          132
+        ],
+        "material": ".",
+        "same_mask": 13,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          0,
+          4
+        ],
+        "at": [
+          15,
+          164
+        ],
+        "material": ".",
+        "same_mask": 3,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          1,
+          4
+        ],
+        "at": [
+          47,
+          164
+        ],
+        "material": ".",
+        "same_mask": 11,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          2,
+          4
+        ],
+        "at": [
+          79,
+          164
+        ],
+        "material": ".",
+        "same_mask": 11,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          3,
+          4
+        ],
+        "at": [
+          111,
+          164
+        ],
+        "material": ".",
+        "same_mask": 11,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          4,
+          4
+        ],
+        "at": [
+          143,
+          164
+        ],
+        "material": ".",
+        "same_mask": 11,
+        "edge_mask": 0,
+        "corner_mask": 1,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": "curb-corner"
+        }
+      },
+      {
+        "cell": [
+          5,
+          4
+        ],
+        "at": [
+          175,
+          164
+        ],
+        "material": ".",
+        "same_mask": 10,
+        "edge_mask": 1,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          6,
+          4
+        ],
+        "at": [
+          207,
+          164
+        ],
+        "material": ".",
+        "same_mask": 10,
+        "edge_mask": 1,
+        "corner_mask": 0,
+        "edges_to": [
+          {
+            "edge": "N",
+            "neighbor": "~"
+          }
+        ],
+        "art": {
+          "base": "wet-road",
+          "edge": "curb",
+          "corner": null
+        }
+      },
+      {
+        "cell": [
+          7,
+          4
+        ],
+        "at": [
+          239,
+          164
+        ],
+        "material": ".",
+        "same_mask": 11,
+        "edge_mask": 0,
+        "corner_mask": 8,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": "curb-corner"
+        }
+      },
+      {
+        "cell": [
+          8,
+          4
+        ],
+        "at": [
+          271,
+          164
+        ],
+        "material": ".",
+        "same_mask": 9,
+        "edge_mask": 0,
+        "corner_mask": 0,
+        "edges_to": [],
+        "art": {
+          "base": "wet-road",
+          "edge": null,
+          "corner": null
+        }
+      }
+    ],
+    "commands": [
+      {
+        "at": [
+          15,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          47,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          79,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          111,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          143,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          175,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          239,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          271,
+          36
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          15,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          47,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          79,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          111,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          143,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          175,
+          68
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          68
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          239,
+          68
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          271,
+          68
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          15,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          47,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          79,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          111,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          143,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          175,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          100
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          239,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          271,
+          100
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          15,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          47,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          79,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          111,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          143,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          175,
+          132
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          132
+        ],
+        "sprite": "flood-reflection",
+        "layer": 0
+      },
+      {
+        "at": [
+          239,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          271,
+          132
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          15,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          47,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          79,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          111,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          143,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          175,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          239,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          271,
+          164
+        ],
+        "sprite": "wet-road",
+        "layer": 0
+      },
+      {
+        "at": [
+          207,
+          36
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          239,
+          36
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          271,
+          36
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          175,
+          68
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          175,
+          100
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          239,
+          100
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          271,
+          100
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          143,
+          132
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          239,
+          132
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          175,
+          164
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          207,
+          164
+        ],
+        "sprite": "curb",
+        "layer": 1
+      },
+      {
+        "at": [
+          175,
+          36
+        ],
+        "sprite": "curb-corner",
+        "layer": 2
+      },
+      {
+        "at": [
+          143,
+          100
+        ],
+        "sprite": "curb-corner",
+        "layer": 2
+      },
+      {
+        "at": [
+          143,
+          164
+        ],
+        "sprite": "curb-corner",
+        "layer": 2
+      },
+      {
+        "at": [
+          239,
+          164
+        ],
+        "sprite": "curb-corner",
+        "layer": 2
+      }
+    ],
+    "transition_boundaries": 13,
+    "coordinate_space": "orthogonal-native-pixels",
+    "boundary_policy": "no-outside-material"
+  },
+  "seams": {
+    "native_atlas_pixel_exact": true,
+    "seam_pairs": 2432,
+    "seam_mismatches": 0
+  },
+  "walking": {
+    "start": {
+      "at": [
+        0,
+        2
+      ],
+      "height": 0,
+      "surface": "terrain",
+      "occluders": []
+    },
+    "final": {
+      "at": [
+        8,
+        2
+      ],
+      "height": 1,
+      "surface": "terrain",
+      "occluders": []
+    },
+    "trace": [
+      {
+        "step": 0,
+        "action": "e",
+        "from": [
+          0,
+          2
+        ],
+        "to": [
+          1,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          1,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": [
+          "rail"
+        ]
+      },
+      {
+        "step": 1,
+        "action": "e",
+        "from": [
+          1,
+          2
+        ],
+        "to": [
+          2,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          2,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": [
+          "canopy"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "e",
+        "from": [
+          2,
+          2
+        ],
+        "to": [
+          3,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          3,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": [
+          "roof"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "e",
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          4,
+          2
+        ],
+        "result": "blocked",
+        "reason": "closed_door",
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          3,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": [
+          "roof"
+        ]
+      },
+      {
+        "step": 4,
+        "action": "door",
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          4,
+          2
+        ],
+        "result": "door",
+        "reason": "opened",
+        "door_open_before": false,
+        "door_open": true,
+        "at": [
+          3,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": [
+          "roof"
+        ]
+      },
+      {
+        "step": 5,
+        "action": "e",
+        "from": [
+          3,
+          2
+        ],
+        "to": [
+          4,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          4,
+          2
+        ],
+        "height": 0,
+        "surface": "terrain",
+        "occluders": []
+      },
+      {
+        "step": 6,
+        "action": "e",
+        "from": [
+          4,
+          2
+        ],
+        "to": [
+          5,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 0,
+          "to": 0
+        },
+        "at": [
+          5,
+          2
+        ],
+        "height": 0.5,
+        "surface": "ramp",
+        "occluders": []
+      },
+      {
+        "step": 7,
+        "action": "n",
+        "from": [
+          5,
+          2
+        ],
+        "to": [
+          5,
+          1
+        ],
+        "result": "blocked",
+        "reason": "ramp_side",
+        "edge_heights": {
+          "from": null,
+          "to": 0
+        },
+        "at": [
+          5,
+          2
+        ],
+        "height": 0.5,
+        "surface": "ramp",
+        "occluders": []
+      },
+      {
+        "step": 8,
+        "action": "e",
+        "from": [
+          5,
+          2
+        ],
+        "to": [
+          6,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 1,
+          "to": 1
+        },
+        "at": [
+          6,
+          2
+        ],
+        "height": 1,
+        "surface": "bridge",
+        "occluders": []
+      },
+      {
+        "step": 9,
+        "action": "s",
+        "from": [
+          6,
+          2
+        ],
+        "to": [
+          6,
+          3
+        ],
+        "result": "blocked",
+        "reason": "not_walkable",
+        "edge_heights": {
+          "from": 1,
+          "to": -1
+        },
+        "at": [
+          6,
+          2
+        ],
+        "height": 1,
+        "surface": "bridge",
+        "occluders": []
+      },
+      {
+        "step": 10,
+        "action": "e",
+        "from": [
+          6,
+          2
+        ],
+        "to": [
+          7,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 1,
+          "to": 1
+        },
+        "at": [
+          7,
+          2
+        ],
+        "height": 1,
+        "surface": "terrain",
+        "occluders": []
+      },
+      {
+        "step": 11,
+        "action": "n",
+        "from": [
+          7,
+          2
+        ],
+        "to": [
+          7,
+          1
+        ],
+        "result": "blocked",
+        "reason": "height_mismatch",
+        "edge_heights": {
+          "from": 1,
+          "to": 0
+        },
+        "at": [
+          7,
+          2
+        ],
+        "height": 1,
+        "surface": "terrain",
+        "occluders": []
+      },
+      {
+        "step": 12,
+        "action": "e",
+        "from": [
+          7,
+          2
+        ],
+        "to": [
+          8,
+          2
+        ],
+        "result": "traversed",
+        "reason": null,
+        "edge_heights": {
+          "from": 1,
+          "to": 1
+        },
+        "at": [
+          8,
+          2
+        ],
+        "height": 1,
+        "surface": "terrain",
+        "occluders": []
+      }
+    ],
+    "traversed": 8,
+    "blocked": 4
+  },
+  "source_props": {
+    "schema": "mossrail.studio-tile-props/v1",
+    "sheet_size": [
+      1772,
+      886
+    ],
+    "sheet_rgba_sha256": "c2b155935ab48e17a07b5cafb92e31906e47a0237feb2267de9dd22b637b6f3a",
+    "crops": [
+      {
+        "role": "roof",
+        "rect_xywh": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "rgba_sha256": "9b50274433e090e1454fe4071ce0eb7b03be8827782b83241278842add314d5a",
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "transparent_pixels": 116904,
+        "partial_alpha_pixels": 79296
+      },
+      {
+        "role": "canopy",
+        "rect_xywh": [
+          443,
+          0,
+          443,
+          443
+        ],
+        "rgba_sha256": "ebe9de821a6b23dd24a542454b4dccc1dbc5df526ff3ec0dc3ab4cf3da856054",
+        "alpha_bounds_xyxy": [
+          0,
+          9,
+          443,
+          443
+        ],
+        "transparent_pixels": 95656,
+        "partial_alpha_pixels": 100590
+      },
+      {
+        "role": "rail",
+        "rect_xywh": [
+          886,
+          0,
+          443,
+          443
+        ],
+        "rgba_sha256": "4415a5d0abb510c1cb6913388cd50a6dd8c3220e05656baa442c224eacaaa446",
+        "alpha_bounds_xyxy": [
+          0,
+          3,
+          443,
+          443
+        ],
+        "transparent_pixels": 127558,
+        "partial_alpha_pixels": 68685
+      },
+      {
+        "role": "door",
+        "rect_xywh": [
+          1329,
+          0,
+          443,
+          443
+        ],
+        "rgba_sha256": "19e7b5b03c29a4bc881f269333fbaf475dc925005e28071e6b15e52cf1c7072c",
+        "alpha_bounds_xyxy": [
+          0,
+          5,
+          436,
+          443
+        ],
+        "transparent_pixels": 110751,
+        "partial_alpha_pixels": 85452
+      },
+      {
+        "role": "bridge",
+        "rect_xywh": [
+          0,
+          443,
+          443,
+          443
+        ],
+        "rgba_sha256": "859553727f08df70a5654fc6912022c2e519151d0b4c4f98823a31f24c7052c7",
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "transparent_pixels": 113365,
+        "partial_alpha_pixels": 82848
+      },
+      {
+        "role": "ramp",
+        "rect_xywh": [
+          443,
+          443,
+          443,
+          443
+        ],
+        "rgba_sha256": "f821f24653e0c9645c7db5a50127766a3d9f31ea09306508649066563c52ebb9",
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "transparent_pixels": 103635,
+        "partial_alpha_pixels": 92585
+      },
+      {
+        "role": "curb",
+        "rect_xywh": [
+          886,
+          443,
+          443,
+          443
+        ],
+        "rgba_sha256": "730749bd5fa08d39889cb6d72bef94644ad18ee27e3369eb99b0ad9f39b35957",
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "transparent_pixels": 105862,
+        "partial_alpha_pixels": 90386
+      },
+      {
+        "role": "parallax",
+        "rect_xywh": [
+          1329,
+          443,
+          443,
+          443
+        ],
+        "rgba_sha256": "8247aa0611de4cffd07d325d78ddb68b9081c86f3797fc22cd9d0b0fc595a149",
+        "alpha_bounds_xyxy": [
+          0,
+          0,
+          443,
+          443
+        ],
+        "transparent_pixels": 82849,
+        "partial_alpha_pixels": 113292
+      }
+    ],
+    "resampled": false,
+    "source_size": [
+      1774,
+      887
+    ],
+    "outer_trim": [
+      2,
+      1
+    ]
+  },
+  "frames": {
+    "0": {
+      "actor_cell": [
+        1,
+        2
+      ],
+      "center_world": [
+        63,
+        116
+      ],
+      "height": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "0d6881ff99c66e6c67479927ad5bdfa92395d5720b202ccaa435dc02b2c14d84",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "gate",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              56,
+              86
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              56,
+              86,
+              70,
+              116
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "gate",
+            "role": "door",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              145,
+              98
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              145,
+              98,
+              173,
+              120
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "rail",
+            "alpha_overlap_pixels": 36,
+            "cover_allowed": true,
+            "cover_pixels": 36,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "1": {
+      "actor_cell": [
+        2,
+        2
+      ],
+      "center_world": [
+        95,
+        116
+      ],
+      "height": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "e0d63e9c3ee976228af2337b513b376ca9ab77988a8e9aa3006663fb4acab1f2",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "gate",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              88,
+              86
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              88,
+              86,
+              102,
+              116
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "gate",
+            "role": "door",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              145,
+              98
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              145,
+              98,
+              173,
+              120
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "canopy",
+            "alpha_overlap_pixels": 232,
+            "cover_allowed": true,
+            "cover_pixels": 232,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "2": {
+      "actor_cell": [
+        3,
+        2
+      ],
+      "center_world": [
+        127,
+        116
+      ],
+      "height": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "7134ba308079b2d1badc1ad8e056150414bd2e5595777df23163eed70140b3b5",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "gate",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              120,
+              86
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              120,
+              86,
+              134,
+              116
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "gate",
+            "role": "door",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              145,
+              98
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              145,
+              98,
+              173,
+              120
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "roof",
+            "alpha_overlap_pixels": 209,
+            "cover_allowed": true,
+            "cover_pixels": 209,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "3": {
+      "actor_cell": [
+        3,
+        2
+      ],
+      "center_world": [
+        127,
+        116
+      ],
+      "height": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "7134ba308079b2d1badc1ad8e056150414bd2e5595777df23163eed70140b3b5",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "gate",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              120,
+              86
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              120,
+              86,
+              134,
+              116
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "gate",
+            "role": "door",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              145,
+              98
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              145,
+              98,
+              173,
+              120
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "roof",
+            "alpha_overlap_pixels": 209,
+            "cover_allowed": true,
+            "cover_pixels": 209,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "5": {
+      "actor_cell": [
+        4,
+        2
+      ],
+      "center_world": [
+        159,
+        116
+      ],
+      "height": 0,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "13409b8cf0ba807172714e31884777626304711cf158ed2911ebcb21d0f14b44",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              152,
+              86
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              152,
+              86,
+              166,
+              116
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "6": {
+      "actor_cell": [
+        5,
+        2
+      ],
+      "center_world": [
+        191,
+        116
+      ],
+      "height": 0.5,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "03fc3e300b749071455777be7020cbc9d9d55cea395ca57f3d920eacba8fd462",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 1,
+            "screen_xy": [
+              184,
+              84
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              184,
+              84,
+              198,
+              114
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "ramp",
+            "alpha_overlap_pixels": 34,
+            "cover_allowed": false,
+            "cover_pixels": 0,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "8": {
+      "actor_cell": [
+        6,
+        2
+      ],
+      "center_world": [
+        223,
+        116
+      ],
+      "height": 1,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "1e4621935211f905a39104a841ec166186ff8b635f9e46aca8559d7a24c31139",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              216,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              216,
+              81,
+              230,
+              111
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "bridge",
+            "alpha_overlap_pixels": 26,
+            "cover_allowed": false,
+            "cover_pixels": 0,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "9": {
+      "actor_cell": [
+        6,
+        2
+      ],
+      "center_world": [
+        223,
+        116
+      ],
+      "height": 1,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "1e4621935211f905a39104a841ec166186ff8b635f9e46aca8559d7a24c31139",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              216,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              216,
+              81,
+              230,
+              111
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "bridge",
+            "alpha_overlap_pixels": 26,
+            "cover_allowed": false,
+            "cover_pixels": 0,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "10": {
+      "actor_cell": [
+        7,
+        2
+      ],
+      "center_world": [
+        255,
+        116
+      ],
+      "height": 1,
+      "camera": [
+        0,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "f365a93925df21e618c53515744cc935acd439738c07fb16e8b757a8bcf75c24",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              16,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              16,
+              8,
+              302,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              203,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              64,
+              208,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              207,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              64,
+              239,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              239,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              64,
+              271,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              271,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              64,
+              303,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              203,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              68,
+              208,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              203,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              203,
+              100,
+              208,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              271,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              239,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              100,
+              244,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              271,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              271,
+              100,
+              303,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              171,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              128,
+              176,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              175,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              128,
+              207,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              171,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              132,
+              176,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              239,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              132,
+              244,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              171,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              171,
+              164,
+              176,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              239,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              239,
+              164,
+              244,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              175,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              164,
+              207,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              207,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              164,
+              239,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              143,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              143,
+              178,
+              175,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              207,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              207,
+              103,
+              239,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              175,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              175,
+              105,
+              207,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              248,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              248,
+              81,
+              262,
+              111
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              73,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              73,
+              81,
+              117,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              47,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              47,
+              105,
+              79,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              105,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              105,
+              88,
+              150,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "edge-7-2-1",
+            "alpha_overlap_pixels": 34,
+            "cover_allowed": false,
+            "cover_pixels": 0,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    },
+    "12": {
+      "actor_cell": [
+        8,
+        2
+      ],
+      "center_world": [
+        287,
+        116
+      ],
+      "height": 1,
+      "camera": [
+        18,
+        0
+      ],
+      "composition": {
+        "schema": "mossrail.studio-tile-composite/v1",
+        "size": [
+          303,
+          196
+        ],
+        "rgba_sha256": "fdcad2f279fb38d63a4f371e70fdb1915b53b03fd9d64496f2f1679a78a29df0",
+        "draw_order": [
+          "skyline",
+          "corner-5-0-2",
+          "edge-6-0-4",
+          "edge-7-0-4",
+          "edge-8-0-4",
+          "edge-5-1-2",
+          "edge-5-2-2",
+          "edge-7-2-1",
+          "edge-7-2-8",
+          "edge-8-2-1",
+          "corner-4-2-2",
+          "edge-5-2-4",
+          "edge-4-3-2",
+          "edge-7-3-8",
+          "corner-4-4-1",
+          "corner-7-4-8",
+          "edge-5-4-1",
+          "edge-6-4-1",
+          "margin",
+          "bridge",
+          "ramp",
+          "avatar",
+          "canopy",
+          "rail",
+          "roof"
+        ],
+        "projected": [
+          {
+            "id": "skyline",
+            "role": "parallax",
+            "layer": -1,
+            "y_sort": 20,
+            "height": 0,
+            "screen_xy": [
+              10,
+              8
+            ],
+            "parallax": [
+              1,
+              3
+            ],
+            "clip_xyxy": [
+              10,
+              8,
+              296,
+              40
+            ]
+          },
+          {
+            "id": "corner-5-0-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              185,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              185,
+              64,
+              190,
+              69
+            ]
+          },
+          {
+            "id": "edge-6-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              189,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              189,
+              64,
+              221,
+              69
+            ]
+          },
+          {
+            "id": "edge-7-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              221,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              221,
+              64,
+              253,
+              69
+            ]
+          },
+          {
+            "id": "edge-8-0-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 64,
+            "height": 0,
+            "screen_xy": [
+              253,
+              64
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              253,
+              64,
+              285,
+              69
+            ]
+          },
+          {
+            "id": "edge-5-1-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 68,
+            "height": 0,
+            "screen_xy": [
+              185,
+              68
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              185,
+              68,
+              190,
+              100
+            ]
+          },
+          {
+            "id": "edge-5-2-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              185,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              185,
+              100,
+              190,
+              132
+            ]
+          },
+          {
+            "id": "edge-7-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              221,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              221,
+              100,
+              253,
+              105
+            ]
+          },
+          {
+            "id": "edge-7-2-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              221,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              221,
+              100,
+              226,
+              132
+            ]
+          },
+          {
+            "id": "edge-8-2-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 100,
+            "height": 0,
+            "screen_xy": [
+              253,
+              100
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              253,
+              100,
+              285,
+              105
+            ]
+          },
+          {
+            "id": "corner-4-2-2",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              153,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              153,
+              128,
+              158,
+              133
+            ]
+          },
+          {
+            "id": "edge-5-2-4",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 128,
+            "height": 0,
+            "screen_xy": [
+              157,
+              128
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              157,
+              128,
+              189,
+              133
+            ]
+          },
+          {
+            "id": "edge-4-3-2",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              153,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              153,
+              132,
+              158,
+              164
+            ]
+          },
+          {
+            "id": "edge-7-3-8",
+            "role": "transition-v",
+            "layer": 0,
+            "y_sort": 132,
+            "height": 0,
+            "screen_xy": [
+              221,
+              132
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              221,
+              132,
+              226,
+              164
+            ]
+          },
+          {
+            "id": "corner-4-4-1",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              153,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              153,
+              164,
+              158,
+              169
+            ]
+          },
+          {
+            "id": "corner-7-4-8",
+            "role": "transition-dot",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              221,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              221,
+              164,
+              226,
+              169
+            ]
+          },
+          {
+            "id": "edge-5-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              157,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              157,
+              164,
+              189,
+              169
+            ]
+          },
+          {
+            "id": "edge-6-4-1",
+            "role": "transition-h",
+            "layer": 0,
+            "y_sort": 164,
+            "height": 0,
+            "screen_xy": [
+              189,
+              164
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              189,
+              164,
+              221,
+              169
+            ]
+          },
+          {
+            "id": "margin",
+            "role": "curb",
+            "layer": 0,
+            "y_sort": 180,
+            "height": 0,
+            "screen_xy": [
+              125,
+              178
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              125,
+              178,
+              157,
+              183
+            ]
+          },
+          {
+            "id": "bridge",
+            "role": "bridge",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              189,
+              103
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              189,
+              103,
+              221,
+              122
+            ]
+          },
+          {
+            "id": "ramp",
+            "role": "ramp",
+            "layer": 1,
+            "y_sort": 116,
+            "height": 0,
+            "screen_xy": [
+              157,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              157,
+              105,
+              189,
+              122
+            ]
+          },
+          {
+            "id": "avatar",
+            "role": "actor",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 2,
+            "screen_xy": [
+              262,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              262,
+              81,
+              276,
+              111
+            ]
+          },
+          {
+            "id": "canopy",
+            "role": "canopy",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              55,
+              81
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              55,
+              81,
+              99,
+              123
+            ]
+          },
+          {
+            "id": "rail",
+            "role": "rail",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 4,
+            "screen_xy": [
+              29,
+              105
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              29,
+              105,
+              61,
+              116
+            ]
+          },
+          {
+            "id": "roof",
+            "role": "roof",
+            "layer": 3,
+            "y_sort": 116,
+            "height": 6,
+            "screen_xy": [
+              87,
+              88
+            ],
+            "parallax": [
+              1,
+              1
+            ],
+            "clip_xyxy": [
+              87,
+              88,
+              132,
+              111
+            ]
+          }
+        ],
+        "actor_overlap": [
+          {
+            "id": "edge-8-2-1",
+            "alpha_overlap_pixels": 34,
+            "cover_allowed": false,
+            "cover_pixels": 0,
+            "opaque_cover_pixels": 0
+          }
+        ],
+        "collision_changed": false,
+        "resampled": false
+      }
+    }
+  },
+  "avatar_rgba_sha256": "ff5ab570c12f13b2efd2c23ccd41191aa6ee445653ec49a8d15a3441e2eaefcb",
+  "avatar_size": [
+    14,
+    30
+  ],
+  "atlas_layers": 17,
+  "captures_verified": [
+    "frame-01.png",
+    "frame-02.png",
+    "frame-03.png",
+    "frame-08.png",
+    "frame-12.png"
+  ],
+  "scope": "Headless logical-grid preview using Ronda Neon ImageGen assets; does not replace native Ronda Neon scene/player."
+}

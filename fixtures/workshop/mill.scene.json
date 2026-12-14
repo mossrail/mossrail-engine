@@ -1,0 +1,730 @@
+{
+  "version": 1,
+  "ticks": 24,
+  "capture": 16,
+  "scale": 1,
+  "seed": 77,
+  "palette": [
+    "#1e2824",
+    "#314037",
+    "#465943",
+    "#60764b",
+    "#798d50",
+    "#97a55a",
+    "#c1bd76",
+    "#dad089",
+    "#483830",
+    "#66503b",
+    "#8b6646",
+    "#ae8457",
+    "#c29c66",
+    "#dfb879",
+    "#f3d397",
+    "#fff1c3",
+    "#652f2b",
+    "#884236",
+    "#b25a40",
+    "#d17650",
+    "#e89761",
+    "#356259",
+    "#477c68",
+    "#61a185",
+    "#87b795",
+    "#b3d0a5",
+    "#20454f",
+    "#2e6470",
+    "#43828b",
+    "#62a2a2",
+    "#92c6bc",
+    "#c7e2cf"
+  ],
+  "background": 0,
+  "ink": 15,
+  "fog": 2,
+  "layers": [
+    {
+      "asset": "mill-ground.json",
+      "at": [
+        0,
+        0
+      ],
+      "order": -20
+    }
+  ],
+  "composition": {
+    "materials": [
+      {
+        "id": "land",
+        "role": "ground",
+        "polygons": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              320,
+              0
+            ],
+            [
+              320,
+              180
+            ],
+            [
+              230,
+              180
+            ],
+            [
+              222,
+              154
+            ],
+            [
+              224,
+              127
+            ],
+            [
+              208,
+              99
+            ],
+            [
+              164,
+              88
+            ],
+            [
+              138,
+              61
+            ],
+            [
+              88,
+              64
+            ],
+            [
+              67,
+              46
+            ],
+            [
+              48,
+              54
+            ],
+            [
+              0,
+              46
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "water",
+        "role": "water",
+        "polygons": [
+          [
+            [
+              0,
+              46
+            ],
+            [
+              48,
+              54
+            ],
+            [
+              67,
+              46
+            ],
+            [
+              88,
+              64
+            ],
+            [
+              138,
+              61
+            ],
+            [
+              164,
+              88
+            ],
+            [
+              208,
+              99
+            ],
+            [
+              224,
+              127
+            ],
+            [
+              222,
+              154
+            ],
+            [
+              230,
+              180
+            ],
+            [
+              0,
+              180
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "trail",
+        "role": "route",
+        "polygons": [
+          [
+            [
+              109,
+              0
+            ],
+            [
+              135,
+              0
+            ],
+            [
+              146,
+              24
+            ],
+            [
+              173,
+              37
+            ],
+            [
+              213,
+              38
+            ],
+            [
+              225,
+              50
+            ],
+            [
+              230,
+              63
+            ],
+            [
+              270,
+              75
+            ],
+            [
+              295,
+              109
+            ],
+            [
+              320,
+              105
+            ],
+            [
+              320,
+              130
+            ],
+            [
+              292,
+              133
+            ],
+            [
+              273,
+              115
+            ],
+            [
+              254,
+              93
+            ],
+            [
+              226,
+              87
+            ],
+            [
+              208,
+              69
+            ],
+            [
+              191,
+              58
+            ],
+            [
+              159,
+              56
+            ],
+            [
+              127,
+              41
+            ],
+            [
+              119,
+              17
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "canopy",
+        "role": "mass",
+        "polygons": [
+          [
+            [
+              40,
+              10
+            ],
+            [
+              64,
+              10
+            ],
+            [
+              64,
+              33
+            ],
+            [
+              40,
+              33
+            ]
+          ],
+          [
+            [
+              79,
+              20
+            ],
+            [
+              103,
+              20
+            ],
+            [
+              103,
+              43
+            ],
+            [
+              79,
+              43
+            ]
+          ],
+          [
+            [
+              160,
+              8
+            ],
+            [
+              184,
+              8
+            ],
+            [
+              184,
+              31
+            ],
+            [
+              160,
+              31
+            ]
+          ],
+          [
+            [
+              290,
+              46
+            ],
+            [
+              314,
+              46
+            ],
+            [
+              314,
+              69
+            ],
+            [
+              290,
+              69
+            ]
+          ],
+          [
+            [
+              248,
+              104
+            ],
+            [
+              272,
+              104
+            ],
+            [
+              272,
+              127
+            ],
+            [
+              248,
+              127
+            ]
+          ],
+          [
+            [
+              283,
+              132
+            ],
+            [
+              307,
+              132
+            ],
+            [
+              307,
+              155
+            ],
+            [
+              283,
+              155
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "workshop",
+        "role": "landmark",
+        "polygons": [
+          [
+            [
+              200,
+              0
+            ],
+            [
+              261,
+              0
+            ],
+            [
+              261,
+              44
+            ],
+            [
+              200,
+              44
+            ]
+          ],
+          [
+            [
+              198,
+              3
+            ],
+            [
+              230,
+              -22
+            ],
+            [
+              262,
+              3
+            ]
+          ]
+        ],
+        "occluder": true
+      },
+      {
+        "id": "reed-props",
+        "role": "prop",
+        "polygons": [
+          [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "courier",
+        "role": "prop",
+        "polygons": [
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "lighting": false,
+    "route": [
+      [
+        122,
+        7
+      ],
+      [
+        136,
+        31
+      ],
+      [
+        175,
+        47
+      ],
+      [
+        206,
+        51
+      ],
+      [
+        223,
+        71
+      ],
+      [
+        258,
+        84
+      ],
+      [
+        274,
+        96
+      ],
+      [
+        281,
+        106
+      ],
+      [
+        289,
+        115
+      ],
+      [
+        309,
+        121
+      ]
+    ],
+    "route_contrast": 5,
+    "transitions": [
+      {
+        "from": "water",
+        "to": "land",
+        "depth": 2,
+        "color": 22
+      }
+    ],
+    "zones": [
+      {
+        "id": "workbench",
+        "rect": [
+          164,
+          10,
+          132,
+          82
+        ],
+        "max": 8,
+        "min": 2
+      },
+      {
+        "id": "rest-edge",
+        "rect": [
+          0,
+          164,
+          209,
+          16
+        ],
+        "max": 0
+      }
+    ],
+    "families": {
+      "bankside": [
+        "pear.json",
+        "willow.json"
+      ],
+      "workshop": [
+        "kiln.json",
+        "mill.json"
+      ],
+      "tools": [
+        "jars.json",
+        "net.json"
+      ]
+    },
+    "placements": [
+      {
+        "id": "tree-0",
+        "family": "bankside",
+        "at": [
+          52,
+          45
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-1",
+        "family": "bankside",
+        "at": [
+          91,
+          55
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-2",
+        "family": "bankside",
+        "at": [
+          172,
+          43
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-3",
+        "family": "bankside",
+        "at": [
+          302,
+          81
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-4",
+        "family": "bankside",
+        "at": [
+          260,
+          139
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "tree-5",
+        "family": "bankside",
+        "at": [
+          295,
+          167
+        ],
+        "purpose": "Enquadra a margem e filtra a vista",
+        "order": 0
+      },
+      {
+        "id": "landmark",
+        "family": "workshop",
+        "variant": 1,
+        "purpose": "Define o ofício da margem",
+        "at": [
+          230,
+          50
+        ],
+        "order": 1
+      },
+      {
+        "id": "supply",
+        "family": "tools",
+        "variant": 1,
+        "purpose": "Revela o trabalho antes de qualquer linha de diálogo",
+        "at": [
+          269,
+          61
+        ],
+        "order": 2,
+        "material": "reed-props"
+      }
+    ],
+    "lights": [
+      {
+        "id": "service-lamp",
+        "purpose": "Aponta a entrega à entrada da oficina",
+        "at": [
+          237,
+          56
+        ],
+        "radius": 56,
+        "color": 14,
+        "strength": 0.62,
+        "materials": [
+          "land",
+          "trail",
+          "workshop",
+          "reed-props"
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "zones": [
+      {
+        "id": "river",
+        "at": [
+          0,
+          0
+        ],
+        "size": [
+          320,
+          180
+        ],
+        "wav": "bank-loop.wav",
+        "gain": 0.22,
+        "seam_samples": 480,
+        "fade_ms": 60
+      }
+    ],
+    "duck": {
+      "source": "sfx",
+      "target": "ambience",
+      "amount": 0.65,
+      "attack": 0.001,
+      "release": 0.15
+    },
+    "cues": {
+      "trade": [
+        {
+          "bus": "sfx",
+          "sfx": "trade.json",
+          "gain": 0.8
+        }
+      ]
+    }
+  },
+  "effects": [
+    {
+      "tick": 8,
+      "cue": "trade"
+    }
+  ],
+  "actors": [
+    {
+      "id": "lino",
+      "rig": "lino.rig.json",
+      "clip": "receive",
+      "at": [
+        166,
+        46
+      ],
+      "material": "courier",
+      "contact_shadow": true,
+      "order": 4,
+      "keys": [
+        {
+          "tick": 0,
+          "at": [
+            166,
+            46
+          ]
+        },
+        {
+          "tick": 12,
+          "at": [
+            192,
+            51
+          ]
+        },
+        {
+          "tick": 23,
+          "at": [
+            221,
+            69
+          ]
+        }
+      ]
+    }
+  ]
+}

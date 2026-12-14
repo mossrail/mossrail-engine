@@ -1,0 +1,108 @@
+{
+  "section": 140,
+  "shadowed_ground_pixels": 214,
+  "profiles": [
+    {
+      "id": "raster",
+      "engine": "BLENDER_EEVEE_NEXT",
+      "camera": "front",
+      "seconds": 25.58837748699989,
+      "bvh": null,
+      "samples": 12,
+      "denoise": null,
+      "hardware_vram_bytes": null,
+      "device": "EGL software profile",
+      "passes": [
+        "Linear",
+        "Composited",
+        "Depth",
+        "Normal"
+      ],
+      "blender_allocator_peak_mib": 46.62
+    },
+    {
+      "id": "draft",
+      "engine": "CYCLES",
+      "camera": "front",
+      "seconds": 0.01985191499989014,
+      "bvh": "DYNAMIC_BVH",
+      "samples": 4,
+      "denoise": null,
+      "hardware_vram_bytes": null,
+      "device": "CPU",
+      "passes": [
+        "Linear",
+        "Composited",
+        "Depth",
+        "Normal",
+        "IndexOB",
+        "DiffDir"
+      ],
+      "blender_allocator_peak_mib": 16.77
+    },
+    {
+      "id": "refine",
+      "engine": "CYCLES",
+      "camera": "front",
+      "seconds": 0.02960063899990928,
+      "bvh": "DYNAMIC_BVH",
+      "samples": 16,
+      "denoise": "normal-guided bilateral",
+      "hardware_vram_bytes": null,
+      "device": "CPU",
+      "passes": [
+        "Linear",
+        "Composited",
+        "Depth",
+        "Normal",
+        "IndexOB",
+        "DiffDir"
+      ],
+      "blender_allocator_peak_mib": 16.79
+    },
+    {
+      "id": "alt",
+      "engine": "CYCLES",
+      "camera": "side",
+      "seconds": 0.01138568500027759,
+      "bvh": "DYNAMIC_BVH",
+      "samples": 4,
+      "denoise": null,
+      "hardware_vram_bytes": null,
+      "device": "CPU",
+      "passes": [
+        "Linear",
+        "Composited",
+        "Depth",
+        "Normal",
+        "IndexOB",
+        "DiffDir"
+      ],
+      "blender_allocator_peak_mib": 16.77
+    },
+    {
+      "id": "control",
+      "engine": "CYCLES",
+      "camera": "front",
+      "seconds": 0.00934988799963321,
+      "bvh": "DYNAMIC_BVH",
+      "samples": 4,
+      "denoise": null,
+      "hardware_vram_bytes": null,
+      "device": "CPU",
+      "passes": [
+        "Linear",
+        "Composited",
+        "Depth",
+        "Normal",
+        "IndexOB",
+        "DiffDir"
+      ],
+      "blender_allocator_peak_mib": 16.78
+    }
+  ],
+  "reference_silhouette_iou": 0.9827315541601256,
+  "shadow_depth_normal_ids_exported": true,
+  "camera_change_mean": 9.32586669921875,
+  "denoised_difference": 24.26324462890625
+}

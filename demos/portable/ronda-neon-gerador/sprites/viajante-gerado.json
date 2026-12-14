@@ -1,0 +1,151 @@
+{
+  "cels": {
+    "import:0": [
+      "......opk.....",
+      ".....qpooG....",
+      "....soqqoot...",
+      "....toopq8z...",
+      "....oooqppz...",
+      "....9roo88ob..",
+      "...9opz88JGq..",
+      "..qqqHJrIIrpq.",
+      "..9qpqIJBHoqo.",
+      "..ootpHIJoqqp.",
+      ".9pqppAAorqto.",
+      ".opqoooJtpqtpp",
+      "spp.qpqIrtp.pp",
+      "prrs.prpootpoo",
+      "tr.prqrtzArq8o",
+      "tzsprzoprzpq..",
+      "Ipqprpopqqot..",
+      ".r.oprqptqot..",
+      "....qtppooo...",
+      "...Pqppqooo...",
+      "...oqpp.joo...",
+      "....ppq.oq....",
+      "...qopo.ooo...",
+      "...oqot..mpp..",
+      "...oto....om..",
+      "...rp.........",
+      "...op.........",
+      "...op.........",
+      "...rp.........",
+      "...ko........."
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "viajante.png",
+      "sha256": "11b528b91529e618e7e32fc7ea07402229955d7e6c4a73879688676e7a68c023"
+    }
+  ],
+  "frames": [
+    {
+      "cels": {
+        "ink": "import:0"
+      },
+      "duration": 60,
+      "hitbox": [
+        -4,
+        -7,
+        8,
+        7
+      ],
+      "id": "idle",
+      "pivot": [
+        7,
+        29
+      ],
+      "source_rect": [
+        0,
+        0,
+        14,
+        30
+      ]
+    }
+  ],
+  "id": "viajante-gerado",
+  "kind": "sprite",
+  "layers": [
+    {
+      "id": "ink"
+    }
+  ],
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325c",
+    "#55416c",
+    "#765078",
+    "#9c5e83",
+    "#c07083",
+    "#e68979",
+    "#fba46f",
+    "#ffd086",
+    "#ffe8b0",
+    "#fff5d9",
+    "#25233a",
+    "#39344c",
+    "#53435b",
+    "#715361",
+    "#91646d",
+    "#b88079",
+    "#d69c83",
+    "#18334b",
+    "#225268",
+    "#2b7280",
+    "#378d82",
+    "#5eaa85",
+    "#92c785",
+    "#c3df9b",
+    "#2b3153",
+    "#405482",
+    "#5c76ac",
+    "#88a3d2",
+    "#f26091",
+    "#1a2230",
+    "#19202e",
+    "#1b2231",
+    "#1a212e",
+    "#222a39",
+    "#1a2532",
+    "#1f2534",
+    "#1d2331",
+    "#313d48",
+    "#171e2b",
+    "#1b212f",
+    "#1b222f",
+    "#1b1e28",
+    "#242531",
+    "#2b2b37",
+    "#20212c",
+    "#171821",
+    "#393741",
+    "#331c23",
+    "#63362f",
+    "#591e2d",
+    "#8d5846",
+    "#dca06a",
+    "#1d0e17",
+    "#434a4e",
+    "#292f3e",
+    "#1f1f2c",
+    "#3c383f",
+    "#888770",
+    "#13111a",
+    "#1b2331",
+    "#202a3a"
+  ],
+  "provenance": {
+    "editor_export": "Pixelorama v1.2.4",
+    "generator": "OpenAI ImageGen",
+    "input": "viajante.png",
+    "logical_scale": 1
+  },
+  "size": [
+    14,
+    30
+  ],
+  "version": 1
+}

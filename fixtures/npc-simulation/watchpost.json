@@ -1,0 +1,43 @@
+{
+  "schema": "mossrail.npc-simulation/v1",
+  "rows": [
+    "############",
+    "#..........#",
+    "#..........#",
+    "#...#......#",
+    "#...#......#",
+    "#...#......#",
+    "############"
+  ],
+  "ticks": 12,
+  "vision": 5,
+  "hearing": 5,
+  "ttl": 2,
+  "actors": [
+    {
+      "id": "guide", "at": [2, 1], "group": "watch", "leader": null, "offset": [0, 0],
+      "patrol": [[9, 1], [2, 1]], "relations": {}, "hunger": 0, "fatigue": 0,
+      "mode": "hfsm", "schedule": []
+    },
+    {
+      "id": "escort", "at": [1, 2], "group": "watch", "leader": "guide", "offset": [-1, 1],
+      "patrol": [[8, 2], [1, 2]], "relations": {}, "hunger": 0, "fatigue": 0,
+      "mode": "behavior-tree", "schedule": []
+    },
+    {
+      "id": "listener", "at": [2, 4], "group": null, "leader": null, "offset": [0, 0],
+      "patrol": [[2, 4]], "relations": {}, "hunger": 0, "fatigue": 0,
+      "mode": "decision-tree", "schedule": []
+    },
+    {
+      "id": "sentry", "at": [10, 5], "group": null, "leader": null, "offset": [0, 0],
+      "patrol": [[10, 5]], "relations": {"bell": 25}, "hunger": 0, "fatigue": 0,
+      "mode": "utility", "schedule": [{"period": 12, "start": 5, "end": 8, "intent": "rest"}]
+    }
+  ],
+  "stimuli": [
+    {"tick": 0, "id": "bell", "at": [6, 4], "noise": 5, "kind": "neutral", "active": true},
+    {"tick": 1, "id": "bell", "at": [6, 4], "noise": 0, "kind": "neutral", "active": false}
+  ],
+  "goal": {"agent": "guide", "at": [9, 1]}
+}

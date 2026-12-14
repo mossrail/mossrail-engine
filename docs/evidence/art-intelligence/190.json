@@ -1,0 +1,25 @@
+{
+  "section": 190,
+  "reference_overlap_score": 1.0,
+  "diversity": {
+    "actor": {
+      "pairs": 3,
+      "mean_distance": 0.30685331825037704,
+      "below_target": false
+    }
+  },
+  "drift": [
+    {
+      "asset": "drift",
+      "role": "actor",
+      "metric": "mean_chroma",
+      "observed": 1.0,
+      "band": [
+        0.12,
+        0.55
+      ]
+    }
+  ],
+  "unauthorized_ref_rejected": true,
+  "fixture_only": true
+}

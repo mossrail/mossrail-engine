@@ -1,0 +1,365 @@
+{
+  "spec_sha256": "e57cfd288cc62f0a251d20f2ce6831dc81bac3522919af71290c304ba76780a1",
+  "chapters": [
+    {
+      "id": 154,
+      "title": "Reconstrução de pixel art verdadeira",
+      "status": "validated",
+      "code": "tools/mossrail_art_grid.py",
+      "test": "tests/acceptance_art_grid.py",
+      "documentation": "docs/MOSS-ART-GRID.md",
+      "evidence": "docs/evidence/art-intelligence/154.json"
+    },
+    {
+      "id": 155,
+      "title": "Detecção de grades inconsistentes",
+      "status": "validated",
+      "code": "tools/mossrail_art_grid_drift.py",
+      "test": "tests/acceptance_art_grid_drift.py",
+      "documentation": "docs/MOSS-ART-GRID.md",
+      "evidence": "docs/evidence/art-intelligence/155.json"
+    },
+    {
+      "id": 156,
+      "title": "Normalização da resolução nativa",
+      "status": "validated",
+      "code": "tools/mossrail_art_native_resolution.py",
+      "test": "tests/acceptance_art_native_resolution.py",
+      "documentation": "docs/MOSS-ART-GRID.md",
+      "evidence": "docs/evidence/art-intelligence/156.json"
+    },
+    {
+      "id": 157,
+      "title": "Análise de clusters de pixels",
+      "status": "validated",
+      "code": "tools/mossrail_art_clusters.py",
+      "test": "tests/acceptance_art_clusters.py",
+      "documentation": "docs/MOSS-ART-CLUSTERS.md",
+      "evidence": "docs/evidence/art-intelligence/157.json"
+    },
+    {
+      "id": 158,
+      "title": "Correção de pixels isolados",
+      "status": "validated",
+      "code": "tools/mossrail_art_isolated.py",
+      "test": "tests/acceptance_art_isolated.py",
+      "documentation": "docs/MOSS-ART-CLUSTERS.md",
+      "evidence": "docs/evidence/art-intelligence/158.json"
+    },
+    {
+      "id": 159,
+      "title": "Controle de antialiasing artístico",
+      "status": "validated",
+      "code": "tools/mossrail_art_aa.py",
+      "test": "tests/acceptance_art_aa.py",
+      "documentation": "docs/MOSS-ART-CLUSTERS.md",
+      "evidence": "docs/evidence/art-intelligence/159.json"
+    },
+    {
+      "id": 160,
+      "title": "Controle de dithering",
+      "status": "validated",
+      "code": "tools/mossrail_art_dither.py",
+      "test": "tests/acceptance_art_dither.py",
+      "documentation": "docs/MOSS-ART-CLUSTERS.md",
+      "evidence": "docs/evidence/art-intelligence/160.json"
+    },
+    {
+      "id": 161,
+      "title": "Ciência das cores",
+      "status": "validated",
+      "code": "tools/mossrail_art_colorimetry.py",
+      "test": "tests/acceptance_art_colorimetry.py",
+      "documentation": "docs/MOSS-ART-COLOR.md",
+      "evidence": "docs/evidence/art-intelligence/161.json"
+    },
+    {
+      "id": 162,
+      "title": "Paleta global compartilhada",
+      "status": "validated",
+      "code": "tools/mossrail_art_palette_registry.py",
+      "test": "tests/acceptance_art_palette_registry.py",
+      "documentation": "docs/MOSS-ART-COLOR.md",
+      "evidence": "docs/evidence/art-intelligence/162.json"
+    },
+    {
+      "id": 163,
+      "title": "Rampas de cores e hue shifting",
+      "status": "validated",
+      "code": "tools/mossrail_art_ramps.py",
+      "test": "tests/acceptance_art_ramps.py",
+      "documentation": "docs/MOSS-ART-COLOR.md",
+      "evidence": "docs/evidence/art-intelligence/163.json"
+    },
+    {
+      "id": 164,
+      "title": "Consistência de materiais",
+      "status": "validated",
+      "code": "tools/mossrail_art_material_consistency.py",
+      "test": "tests/acceptance_art_materials.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/164.json"
+    },
+    {
+      "id": 165,
+      "title": "Consistência de escala",
+      "status": "validated",
+      "code": "tools/mossrail_art_scale.py",
+      "test": "tests/acceptance_art_scale.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/165.json"
+    },
+    {
+      "id": 166,
+      "title": "Consistência de perspectiva",
+      "status": "validated",
+      "code": "tools/mossrail_art_perspective.py",
+      "test": "tests/acceptance_art_perspective.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/166.json"
+    },
+    {
+      "id": 167,
+      "title": "Consistência de iluminação",
+      "status": "validated",
+      "code": "tools/mossrail_art_lighting.py",
+      "test": "tests/acceptance_art_lighting.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/167.json"
+    },
+    {
+      "id": 168,
+      "title": "Preservação da identidade",
+      "status": "validated",
+      "code": "tools/mossrail_art_identity.py",
+      "test": "tests/acceptance_art_identity.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/168.json"
+    },
+    {
+      "id": 169,
+      "title": "Preservação anatômica",
+      "status": "validated",
+      "code": "tools/mossrail_art_anatomy.py",
+      "test": "tests/acceptance_art_anatomy.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/169.json"
+    },
+    {
+      "id": 170,
+      "title": "Análise de silhuetas",
+      "status": "validated",
+      "code": "tools/mossrail_art_silhouette.py",
+      "test": "tests/acceptance_art_silhouette.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/170.json"
+    },
+    {
+      "id": 171,
+      "title": "Legibilidade em resolução nativa",
+      "status": "validated",
+      "code": "tools/mossrail_art_readability.py",
+      "test": "tests/acceptance_art_readability.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/171.json"
+    },
+    {
+      "id": 172,
+      "title": "Economia de detalhes",
+      "status": "validated",
+      "code": "tools/mossrail_art_detail.py",
+      "test": "tests/acceptance_art_detail.py",
+      "documentation": "docs/MOSS-ART-CONSISTENCY.md",
+      "evidence": "docs/evidence/art-intelligence/172.json"
+    },
+    {
+      "id": 173,
+      "title": "Intenção artística",
+      "status": "validated",
+      "code": "tools/mossrail_art_intent.py",
+      "test": "tests/acceptance_art_intent.py",
+      "documentation": "docs/MOSS-ART-INTENT.md",
+      "evidence": "docs/evidence/art-intelligence/173.json"
+    },
+    {
+      "id": 174,
+      "title": "Hierarquia visual",
+      "status": "validated",
+      "code": "tools/mossrail_art_hierarchy.py",
+      "test": "tests/acceptance_art_hierarchy.py",
+      "documentation": "docs/MOSS-ART-INTENT.md",
+      "evidence": "docs/evidence/art-intelligence/174.json"
+    },
+    {
+      "id": 175,
+      "title": "Composição e enquadramento",
+      "status": "validated",
+      "code": "tools/mossrail_art_composition.py",
+      "test": "tests/acceptance_art_composition.py",
+      "documentation": "docs/MOSS-ART-INTENT.md",
+      "evidence": "docs/evidence/art-intelligence/175.json"
+    },
+    {
+      "id": 176,
+      "title": "Espaços negativos e respiro",
+      "status": "validated",
+      "code": "tools/mossrail_art_space.py",
+      "test": "tests/acceptance_art_space.py",
+      "documentation": "docs/MOSS-ART-INTENT.md",
+      "evidence": "docs/evidence/art-intelligence/176.json"
+    },
+    {
+      "id": 177,
+      "title": "Continuidade temporal",
+      "status": "validated",
+      "code": "tools/mossrail_art_temporal.py",
+      "test": "tests/acceptance_art_temporal.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/177.json"
+    },
+    {
+      "id": 178,
+      "title": "Preservação de volumes",
+      "status": "validated",
+      "code": "tools/mossrail_art_volume.py",
+      "test": "tests/acceptance_art_volume.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/178.json"
+    },
+    {
+      "id": 179,
+      "title": "Avaliação de peso e movimento",
+      "status": "validated",
+      "code": "tools/mossrail_art_motion_weight.py",
+      "test": "tests/acceptance_art_motion_weight.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/179.json"
+    },
+    {
+      "id": 180,
+      "title": "Prevenção de deformações",
+      "status": "validated",
+      "code": "tools/mossrail_art_deformation.py",
+      "test": "tests/acceptance_art_deformation.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/180.json"
+    },
+    {
+      "id": 181,
+      "title": "Validação de spritesheets",
+      "status": "validated",
+      "code": "tools/mossrail_art_spritesheet.py",
+      "test": "tests/acceptance_art_spritesheet.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/181.json"
+    },
+    {
+      "id": 182,
+      "title": "Validação de tilesets",
+      "status": "validated",
+      "code": "tools/mossrail_art_tileset.py",
+      "test": "tests/acceptance_art_tileset.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/182.json"
+    },
+    {
+      "id": 183,
+      "title": "Correção de transições ambientais",
+      "status": "validated",
+      "code": "tools/mossrail_art_transition.py",
+      "test": "tests/acceptance_art_transition.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/183.json"
+    },
+    {
+      "id": 184,
+      "title": "Revisão artística contextual",
+      "status": "validated",
+      "code": "tools/mossrail_art_context_review.py",
+      "test": "tests/acceptance_art_context_review.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/184.json"
+    },
+    {
+      "id": 185,
+      "title": "Correção regional não destrutiva",
+      "status": "validated",
+      "code": "tools/mossrail_art_region_patch.py",
+      "test": "tests/acceptance_art_region_patch.py",
+      "documentation": "docs/MOSS-ART-TEMPORAL.md",
+      "evidence": "docs/evidence/art-intelligence/185.json"
+    },
+    {
+      "id": 186,
+      "title": "Memória artística persistente",
+      "status": "validated",
+      "code": "tools/mossrail_art_memory.py",
+      "test": "tests/acceptance_art_memory.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/186.json"
+    },
+    {
+      "id": 187,
+      "title": "Aprendizado por referências autorizadas",
+      "status": "validated",
+      "code": "tools/mossrail_art_reference_learning.py",
+      "test": "tests/acceptance_art_reference_learning.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/187.json"
+    },
+    {
+      "id": 188,
+      "title": "Revisão independente entre agentes",
+      "status": "validated",
+      "code": "tools/mossrail_art_peer_review.py",
+      "test": "tests/acceptance_art_peer_review.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/188.json"
+    },
+    {
+      "id": 189,
+      "title": "Prevenção de regressões artísticas",
+      "status": "validated",
+      "code": "tools/mossrail_art_regression.py",
+      "test": "tests/acceptance_art_regression.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/189.json"
+    },
+    {
+      "id": 190,
+      "title": "Originalidade e identidade visual",
+      "status": "validated",
+      "code": "tools/mossrail_art_visual_identity.py",
+      "test": "tests/acceptance_art_visual_identity.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/190.json"
+    },
+    {
+      "id": 191,
+      "title": "Procedência, licenciamento e transparência",
+      "status": "validated",
+      "code": "tools/mossrail_art_provenance.py",
+      "test": "tests/acceptance_art_provenance.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/191.json"
+    },
+    {
+      "id": 192,
+      "title": "Eficiência computacional",
+      "status": "validated",
+      "code": "tools/mossrail_art_efficiency.py",
+      "test": "tests/acceptance_art_efficiency.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/192.json"
+    },
+    {
+      "id": 193,
+      "title": "Benchmarks artísticos comparativos",
+      "status": "partial",
+      "code": "tools/mossrail_art_benchmark.py",
+      "test": "tests/acceptance_art_benchmark.py",
+      "documentation": "docs/MOSS-ART-GOVERNANCE.md",
+      "evidence": "docs/evidence/art-intelligence/193.json"
+    }
+  ]
+}

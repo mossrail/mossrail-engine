@@ -1,0 +1,1134 @@
+{
+  "schema": "mossrail.studio-chiptune/v1",
+  "score": {
+    "schema": "mossrail.studio-music-compiled/v1",
+    "tempo_bpm": 120,
+    "bpm": 120,
+    "bar_ticks": 384,
+    "ticks_per_quarter": 96,
+    "rate": 24000,
+    "total_ticks": 1536,
+    "total_samples": 192000,
+    "meters": "4/4",
+    "accents": [
+      0,
+      96,
+      192,
+      288
+    ],
+    "instruments": {
+      "bass": {
+        "wave": "triangle",
+        "attack_ms": 12,
+        "release_ms": 30,
+        "gain": 0.18
+      },
+      "dust": {
+        "wave": "noise",
+        "attack_ms": 3,
+        "release_ms": 20,
+        "gain": 0.055
+      },
+      "glint": {
+        "wave": "sine",
+        "attack_ms": 14,
+        "release_ms": 28,
+        "gain": 0.12
+      },
+      "lead": {
+        "wave": "square",
+        "attack_ms": 8,
+        "release_ms": 34,
+        "gain": 0.19
+      }
+    },
+    "bars": [
+      {
+        "bar": 0,
+        "tick": 0,
+        "sample": 0,
+        "chord": [
+          57,
+          60,
+          64,
+          67
+        ],
+        "intensity": 0,
+        "cue": true,
+        "layers": [
+          {
+            "name": "lead",
+            "instrument": "lead",
+            "motif": "amble",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 4,
+            "authored_notes": 4
+          },
+          {
+            "name": "bass",
+            "instrument": "bass",
+            "motif": "pulsebass",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 2,
+            "authored_notes": 2
+          }
+        ]
+      },
+      {
+        "bar": 1,
+        "tick": 384,
+        "sample": 48000,
+        "chord": [
+          60,
+          64,
+          67,
+          71
+        ],
+        "intensity": 2,
+        "cue": true,
+        "layers": [
+          {
+            "name": "lead",
+            "instrument": "lead",
+            "motif": "lantern",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 4,
+            "authored_notes": 4
+          },
+          {
+            "name": "bass",
+            "instrument": "bass",
+            "motif": "bassmajor",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 2,
+            "authored_notes": 2
+          },
+          {
+            "name": "glint",
+            "instrument": "glint",
+            "motif": "glint",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 2,
+            "accent_checks": 0,
+            "authored_notes": 4
+          },
+          {
+            "name": "dust",
+            "instrument": "dust",
+            "motif": "dust",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 2,
+            "accent_checks": 0,
+            "authored_notes": 4
+          }
+        ]
+      },
+      {
+        "bar": 2,
+        "tick": 768,
+        "sample": 96000,
+        "chord": [
+          50,
+          53,
+          57,
+          60
+        ],
+        "intensity": 1,
+        "cue": true,
+        "layers": [
+          {
+            "name": "lead",
+            "instrument": "lead",
+            "motif": "amble",
+            "variant": "retrograde",
+            "transpose": -7,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 0,
+            "authored_notes": 4
+          },
+          {
+            "name": "bass",
+            "instrument": "bass",
+            "motif": "pulsebass",
+            "variant": "forward",
+            "transpose": -7,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 2,
+            "authored_notes": 2
+          },
+          {
+            "name": "glint",
+            "instrument": "glint",
+            "motif": "glint",
+            "variant": "forward",
+            "transpose": -7,
+            "active": true,
+            "active_from": 1,
+            "accent_checks": 0,
+            "authored_notes": 4
+          }
+        ]
+      },
+      {
+        "bar": 3,
+        "tick": 1152,
+        "sample": 144000,
+        "chord": [
+          57,
+          60,
+          64,
+          67
+        ],
+        "intensity": 1,
+        "cue": false,
+        "layers": [
+          {
+            "name": "lead",
+            "instrument": "lead",
+            "motif": "amble",
+            "variant": "retrograde",
+            "transpose": 12,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 0,
+            "authored_notes": 4
+          },
+          {
+            "name": "bass",
+            "instrument": "bass",
+            "motif": "pulsebass",
+            "variant": "forward",
+            "transpose": 0,
+            "active": true,
+            "active_from": 0,
+            "accent_checks": 2,
+            "authored_notes": 2
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "bar": 0,
+        "tick": 0,
+        "end_tick": 92,
+        "pitch": 45,
+        "velocity": 92,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 0,
+        "end_sample": 11500
+      },
+      {
+        "bar": 0,
+        "tick": 0,
+        "end_tick": 60,
+        "pitch": 69,
+        "velocity": 83,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 0,
+        "end_sample": 7500
+      },
+      {
+        "bar": 0,
+        "tick": 96,
+        "end_tick": 156,
+        "pitch": 72,
+        "velocity": 80,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 12000,
+        "end_sample": 19500
+      },
+      {
+        "bar": 0,
+        "tick": 192,
+        "end_tick": 274,
+        "pitch": 52,
+        "velocity": 80,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 24000,
+        "end_sample": 34250
+      },
+      {
+        "bar": 0,
+        "tick": 192,
+        "end_tick": 252,
+        "pitch": 76,
+        "velocity": 77,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 24000,
+        "end_sample": 31500
+      },
+      {
+        "bar": 0,
+        "tick": 288,
+        "end_tick": 348,
+        "pitch": 72,
+        "velocity": 74,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 36000,
+        "end_sample": 43500
+      },
+      {
+        "bar": 1,
+        "tick": 384,
+        "end_tick": 476,
+        "pitch": 48,
+        "velocity": 82,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 48000,
+        "end_sample": 59500
+      },
+      {
+        "bar": 1,
+        "tick": 384,
+        "end_tick": 444,
+        "pitch": 72,
+        "velocity": 83,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 48000,
+        "end_sample": 55500
+      },
+      {
+        "bar": 1,
+        "tick": 432,
+        "end_tick": 461,
+        "pitch": 35,
+        "velocity": 75,
+        "layer": "dust",
+        "instrument": "dust",
+        "sample": 54000,
+        "end_sample": 57625
+      },
+      {
+        "bar": 1,
+        "tick": 432,
+        "end_tick": 462,
+        "pitch": 84,
+        "velocity": 63,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 54000,
+        "end_sample": 57750
+      },
+      {
+        "bar": 1,
+        "tick": 480,
+        "end_tick": 540,
+        "pitch": 76,
+        "velocity": 80,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 60000,
+        "end_sample": 67500
+      },
+      {
+        "bar": 1,
+        "tick": 528,
+        "end_tick": 552,
+        "pitch": 35,
+        "velocity": 65,
+        "layer": "dust",
+        "instrument": "dust",
+        "sample": 66000,
+        "end_sample": 69000
+      },
+      {
+        "bar": 1,
+        "tick": 528,
+        "end_tick": 570,
+        "pitch": 88,
+        "velocity": 54,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 66000,
+        "end_sample": 71250
+      },
+      {
+        "bar": 1,
+        "tick": 576,
+        "end_tick": 658,
+        "pitch": 55,
+        "velocity": 80,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 72000,
+        "end_sample": 82250
+      },
+      {
+        "bar": 1,
+        "tick": 576,
+        "end_tick": 636,
+        "pitch": 79,
+        "velocity": 77,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 72000,
+        "end_sample": 79500
+      },
+      {
+        "bar": 1,
+        "tick": 624,
+        "end_tick": 653,
+        "pitch": 35,
+        "velocity": 75,
+        "layer": "dust",
+        "instrument": "dust",
+        "sample": 78000,
+        "end_sample": 81625
+      },
+      {
+        "bar": 1,
+        "tick": 624,
+        "end_tick": 655,
+        "pitch": 84,
+        "velocity": 56,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 78000,
+        "end_sample": 81875
+      },
+      {
+        "bar": 1,
+        "tick": 672,
+        "end_tick": 732,
+        "pitch": 76,
+        "velocity": 74,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 84000,
+        "end_sample": 91500
+      },
+      {
+        "bar": 1,
+        "tick": 720,
+        "end_tick": 744,
+        "pitch": 35,
+        "velocity": 65,
+        "layer": "dust",
+        "instrument": "dust",
+        "sample": 90000,
+        "end_sample": 93000
+      },
+      {
+        "bar": 1,
+        "tick": 720,
+        "end_tick": 744,
+        "pitch": 81,
+        "velocity": 50,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 90000,
+        "end_sample": 93000
+      },
+      {
+        "bar": 2,
+        "tick": 768,
+        "end_tick": 860,
+        "pitch": 38,
+        "velocity": 92,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 96000,
+        "end_sample": 107500
+      },
+      {
+        "bar": 2,
+        "tick": 804,
+        "end_tick": 864,
+        "pitch": 65,
+        "velocity": 74,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 100500,
+        "end_sample": 108000
+      },
+      {
+        "bar": 2,
+        "tick": 816,
+        "end_tick": 846,
+        "pitch": 77,
+        "velocity": 63,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 102000,
+        "end_sample": 105750
+      },
+      {
+        "bar": 2,
+        "tick": 900,
+        "end_tick": 960,
+        "pitch": 69,
+        "velocity": 77,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 112500,
+        "end_sample": 120000
+      },
+      {
+        "bar": 2,
+        "tick": 912,
+        "end_tick": 954,
+        "pitch": 81,
+        "velocity": 54,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 114000,
+        "end_sample": 119250
+      },
+      {
+        "bar": 2,
+        "tick": 960,
+        "end_tick": 1042,
+        "pitch": 45,
+        "velocity": 80,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 120000,
+        "end_sample": 130250
+      },
+      {
+        "bar": 2,
+        "tick": 996,
+        "end_tick": 1056,
+        "pitch": 65,
+        "velocity": 80,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 124500,
+        "end_sample": 132000
+      },
+      {
+        "bar": 2,
+        "tick": 1008,
+        "end_tick": 1039,
+        "pitch": 77,
+        "velocity": 56,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 126000,
+        "end_sample": 129875
+      },
+      {
+        "bar": 2,
+        "tick": 1092,
+        "end_tick": 1152,
+        "pitch": 62,
+        "velocity": 83,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 136500,
+        "end_sample": 144000
+      },
+      {
+        "bar": 2,
+        "tick": 1104,
+        "end_tick": 1128,
+        "pitch": 74,
+        "velocity": 50,
+        "layer": "glint",
+        "instrument": "glint",
+        "sample": 138000,
+        "end_sample": 141000
+      },
+      {
+        "bar": 3,
+        "tick": 1152,
+        "end_tick": 1244,
+        "pitch": 45,
+        "velocity": 92,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 144000,
+        "end_sample": 155500
+      },
+      {
+        "bar": 3,
+        "tick": 1188,
+        "end_tick": 1248,
+        "pitch": 84,
+        "velocity": 74,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 148500,
+        "end_sample": 156000
+      },
+      {
+        "bar": 3,
+        "tick": 1284,
+        "end_tick": 1344,
+        "pitch": 88,
+        "velocity": 77,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 160500,
+        "end_sample": 168000
+      },
+      {
+        "bar": 3,
+        "tick": 1344,
+        "end_tick": 1426,
+        "pitch": 52,
+        "velocity": 80,
+        "layer": "bass",
+        "instrument": "bass",
+        "sample": 168000,
+        "end_sample": 178250
+      },
+      {
+        "bar": 3,
+        "tick": 1380,
+        "end_tick": 1440,
+        "pitch": 84,
+        "velocity": 80,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 172500,
+        "end_sample": 180000
+      },
+      {
+        "bar": 3,
+        "tick": 1476,
+        "end_tick": 1536,
+        "pitch": 81,
+        "velocity": 83,
+        "layer": "lead",
+        "instrument": "lead",
+        "sample": 184500,
+        "end_sample": 192000
+      }
+    ],
+    "phrases": [],
+    "loop": {
+      "start_bar": 0,
+      "end_bar": 4,
+      "start_tick": 0,
+      "end_tick": 1536,
+      "start_sample": 0,
+      "end_sample": 192000
+    },
+    "cue_timing": "explicit bar boundaries, integer sample targets; loop seam must be checked after rendering"
+  },
+  "runtime_ticks": {
+    "interact": 19,
+    "goal": 178
+  },
+  "adaptive_bars": {
+    "0": 0,
+    "1": 2,
+    "2": 1
+  },
+  "telemetry_sha256": "efb37fabb9d8e9e67296bfff61b053baab4b9ad67587021c8df274ed3928db5a",
+  "voices": {
+    "lead": {
+      "wave": "pulse",
+      "duty": 0.25,
+      "attack_ms": 8,
+      "release_ms": 34,
+      "gain": 0.19,
+      "pan": 0.18,
+      "program": 80
+    },
+    "bass": {
+      "wave": "triangle",
+      "duty": 0.5,
+      "attack_ms": 12,
+      "release_ms": 30,
+      "gain": 0.18,
+      "pan": -0.2,
+      "program": 38
+    },
+    "glint": {
+      "wave": "sine",
+      "duty": 0.5,
+      "attack_ms": 14,
+      "release_ms": 28,
+      "gain": 0.12,
+      "pan": 0.6,
+      "program": 81
+    },
+    "dust": {
+      "wave": "noise",
+      "duty": 0.5,
+      "attack_ms": 3,
+      "release_ms": 20,
+      "gain": 0.055,
+      "pan": -0.4,
+      "program": 116
+    }
+  },
+  "note_witness": [
+    {
+      "layer": "bass",
+      "beat_tick": 0,
+      "samples": [
+        0,
+        11500
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 0,
+      "samples": [
+        0,
+        7500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 96,
+      "samples": [
+        12000,
+        19500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 192,
+      "samples": [
+        24000,
+        34250
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 192,
+      "samples": [
+        24000,
+        31500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 288,
+      "samples": [
+        36000,
+        43500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 384,
+      "samples": [
+        48000,
+        59500
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 384,
+      "samples": [
+        48000,
+        55500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "dust",
+      "beat_tick": 432,
+      "samples": [
+        54000,
+        57625
+      ],
+      "envelope_samples": [
+        72,
+        480
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 432,
+      "samples": [
+        54000,
+        57750
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 480,
+      "samples": [
+        60000,
+        67500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "dust",
+      "beat_tick": 528,
+      "samples": [
+        66000,
+        69000
+      ],
+      "envelope_samples": [
+        72,
+        480
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 528,
+      "samples": [
+        66000,
+        71250
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 576,
+      "samples": [
+        72000,
+        82250
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 576,
+      "samples": [
+        72000,
+        79500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "dust",
+      "beat_tick": 624,
+      "samples": [
+        78000,
+        81625
+      ],
+      "envelope_samples": [
+        72,
+        480
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 624,
+      "samples": [
+        78000,
+        81875
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 672,
+      "samples": [
+        84000,
+        91500
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "dust",
+      "beat_tick": 720,
+      "samples": [
+        90000,
+        93000
+      ],
+      "envelope_samples": [
+        72,
+        480
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 720,
+      "samples": [
+        90000,
+        93000
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 768,
+      "samples": [
+        96000,
+        107500
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 804,
+      "samples": [
+        100500,
+        108000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 816,
+      "samples": [
+        102000,
+        105750
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 900,
+      "samples": [
+        112500,
+        120000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 912,
+      "samples": [
+        114000,
+        119250
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 960,
+      "samples": [
+        120000,
+        130250
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 996,
+      "samples": [
+        124500,
+        132000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 1008,
+      "samples": [
+        126000,
+        129875
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 1092,
+      "samples": [
+        136500,
+        144000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "glint",
+      "beat_tick": 1104,
+      "samples": [
+        138000,
+        141000
+      ],
+      "envelope_samples": [
+        336,
+        672
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 1152,
+      "samples": [
+        144000,
+        155500
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 1188,
+      "samples": [
+        148500,
+        156000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 1284,
+      "samples": [
+        160500,
+        168000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "bass",
+      "beat_tick": 1344,
+      "samples": [
+        168000,
+        178250
+      ],
+      "envelope_samples": [
+        288,
+        720
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 1380,
+      "samples": [
+        172500,
+        180000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    },
+    {
+      "layer": "lead",
+      "beat_tick": 1476,
+      "samples": [
+        184500,
+        192000
+      ],
+      "envelope_samples": [
+        192,
+        816
+      ]
+    }
+  ],
+  "wave": {
+    "samples_per_channel": 192000,
+    "rate": 24000,
+    "channels": 2,
+    "peak": 0.21965846419334412,
+    "clipped_samples": 0,
+    "seam_delta": 0,
+    "edge_ramp_samples": 192
+  },
+  "outputs": {
+    "ronda-loop.wav": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58",
+    "ronda.midi": "cd27e590d79063c0023734ef5577d0b0d41d38cd4df141ee5429e0aea3698253",
+    "ronda-tracker.txt": "60f4e0c73db1712c540cbfea2f24fe02dfbea3a180cc4f0044cfa85d68db5ab5"
+  },
+  "scope": "Offline synthesized audio; no hardware or outside listener acceptance asserted."
+}

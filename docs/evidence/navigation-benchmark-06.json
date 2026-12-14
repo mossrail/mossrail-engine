@@ -1,0 +1,254 @@
+{
+  "schema": "oficina.benchmark.navigation/v2",
+  "scope": "A* cardinal, 96x96, prepared map, path result; timings include the native/script call boundary",
+  "fixture_sha256": "1b803cd368462d74b7bdbf0ec2b5e95d40031c011933930355e89d24397d3386",
+  "source_sha256": {
+    "navigation/grid.cpp": "7086f286ddc93464879835ace5b5f5afa07162250930e9882acc673892773240",
+    "navigation/grid.hpp": "c9d9333af1436df109842aafa2ebaa40910360a2f30d8fd2998a302ed02cbd4c",
+    "core/types.hpp": "4acfbd4572c15151912290b012fb9f038742c18d4bfc31f1072f483399192be6",
+    "tools/benchmark-nav/oficina.cpp": "d58d4a7adf618be10b13b779c3ab131e79e3b7271cebd470a56989d1695cb915",
+    "tools/benchmark-nav/godot/bench.gd": "0d507b0978f95a245bb40414cc6bd11dbea74cc2401d3e74e12fd989fb29047b",
+    "tools/benchmark_nav.py": "f7b3a9a4fb8aa46b6e3e12f0015419d021c7fdeb95784f89e0e0a837a37f1327"
+  },
+  "compiler_flags": [
+    "-O2",
+    "-DNDEBUG",
+    "-std=c++20",
+    "-I.",
+    "-isystem",
+    "third_party"
+  ],
+  "versions": {
+    "compilador": "g++ (Debian 14.2.0-19) 14.2.0",
+    "godot": "4.7.2.stable.official.ed1daf0bf"
+  },
+  "machine": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "logical_cpus": 9
+  },
+  "launches_per_engine": 3,
+  "warmup_batches_per_launch": 2,
+  "timed_batches_per_launch": 5,
+  "results": [
+    {
+      "id": "open",
+      "queries": 120,
+      "reachable": 120,
+      "engines": {
+        "oficina": {
+          "median_ms_per_batch": 13.227247,
+          "min_ms_per_batch": 13.055202,
+          "max_ms_per_batch": 16.491748,
+          "raw_batch_ns": [
+            14020025,
+            14762068,
+            14648489,
+            14264508,
+            14785392,
+            13227247,
+            13189481,
+            13199606,
+            13193528,
+            16491748,
+            13288478,
+            13055202,
+            13066909,
+            13123473,
+            13062132
+          ]
+        },
+        "oficina_prefer_goal": {
+          "median_ms_per_batch": 1.03667,
+          "min_ms_per_batch": 0.952786,
+          "max_ms_per_batch": 1.586568,
+          "raw_batch_ns": [
+            988349,
+            1028839,
+            1132352,
+            1185482,
+            1036670,
+            980226,
+            952786,
+            1056480,
+            996581,
+            964813,
+            1078773,
+            1586568,
+            1341924,
+            1042399,
+            962160
+          ]
+        },
+        "godot": {
+          "median_ms_per_batch": 0.963,
+          "min_ms_per_batch": 0.899,
+          "max_ms_per_batch": 1.218,
+          "raw_batch_ns": [
+            922000,
+            909000,
+            1003000,
+            901000,
+            899000,
+            988000,
+            941000,
+            963000,
+            956000,
+            931000,
+            1085000,
+            1032000,
+            1046000,
+            1103000,
+            1218000
+          ]
+        }
+      }
+    },
+    {
+      "id": "obstacles",
+      "queries": 120,
+      "reachable": 120,
+      "engines": {
+        "oficina": {
+          "median_ms_per_batch": 11.299522,
+          "min_ms_per_batch": 11.174647,
+          "max_ms_per_batch": 12.265328,
+          "raw_batch_ns": [
+            12175744,
+            11685266,
+            12171217,
+            11976508,
+            12265328,
+            11767848,
+            11400633,
+            11194166,
+            11175999,
+            11174647,
+            11283838,
+            11289548,
+            11269718,
+            11262267,
+            11299522
+          ]
+        },
+        "oficina_prefer_goal": {
+          "median_ms_per_batch": 6.35898,
+          "min_ms_per_batch": 6.133986,
+          "max_ms_per_batch": 6.750632,
+          "raw_batch_ns": [
+            6269867,
+            6133986,
+            6368334,
+            6358980,
+            6641871,
+            6462053,
+            6211111,
+            6511643,
+            6750632,
+            6374173,
+            6181867,
+            6161837,
+            6255637,
+            6472699,
+            6262406
+          ]
+        },
+        "godot": {
+          "median_ms_per_batch": 6.933,
+          "min_ms_per_batch": 6.604,
+          "max_ms_per_batch": 7.5,
+          "raw_batch_ns": [
+            7013000,
+            6826000,
+            6982000,
+            7500000,
+            6933000,
+            6956000,
+            6900000,
+            6764000,
+            6633000,
+            6604000,
+            6720000,
+            6900000,
+            7412000,
+            7436000,
+            7257000
+          ]
+        }
+      }
+    },
+    {
+      "id": "partition",
+      "queries": 120,
+      "reachable": 24,
+      "engines": {
+        "oficina": {
+          "median_ms_per_batch": 33.78677,
+          "min_ms_per_batch": 33.474076,
+          "max_ms_per_batch": 38.387337,
+          "raw_batch_ns": [
+            37760395,
+            37971880,
+            36198294,
+            35536140,
+            36876762,
+            33786770,
+            33607213,
+            38387337,
+            33920439,
+            33481126,
+            33604029,
+            33474076,
+            33569218,
+            33550580,
+            33706381
+          ]
+        },
+        "oficina_prefer_goal": {
+          "median_ms_per_batch": 37.106169,
+          "min_ms_per_batch": 36.671227,
+          "max_ms_per_batch": 40.311382,
+          "raw_batch_ns": [
+            40311382,
+            36796974,
+            36853959,
+            37422724,
+            36671227,
+            37555431,
+            38051449,
+            37030701,
+            37082878,
+            37342004,
+            36722954,
+            38130485,
+            37779223,
+            37106169,
+            37001087
+          ]
+        },
+        "godot": {
+          "median_ms_per_batch": 38.676,
+          "min_ms_per_batch": 36.593,
+          "max_ms_per_batch": 43.444,
+          "raw_batch_ns": [
+            43444000,
+            39714000,
+            38206000,
+            38290000,
+            39756000,
+            36723000,
+            37349000,
+            39370000,
+            36593000,
+            36693000,
+            39016000,
+            39477000,
+            38928000,
+            38676000,
+            38315000
+          ]
+        }
+      }
+    }
+  ]
+}

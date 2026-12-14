@@ -1,0 +1,145 @@
+{
+  "schema": "mossrail.replay-bugs-acceptance/v1",
+  "section": 57,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Grava controles e eventos reais, seed, estado e hashes por tick e permite reproduzir a captura.",
+    "Inspeção de snapshots ECS e checkpoint real para andar para trás, para frente e por quadro em replay determinístico.",
+    "Inspector offline navega, busca quadro e roda a 0,25–4×, com estado e entrada consultáveis.",
+    "Comparação nativa e no inspector informa divergências e primeiro quadro; regressão real provocada no tick 120.",
+    "Exportação mínima verificável recria replay com kit e binário confiáveis, sem telemetria bruta, binário nem caminhos locais.",
+    "Captura Linux headless de exit/sinal/timeout, últimos quadros disponíveis e recibos com hash que permitem repetição da falha."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tests/replay_capsule.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "084f4735ac397dcbf131fd281b729676c7e2a898172247e1d1c621b69e110f9a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/replay_compare.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "73ad7a5b7114d5b99fcf62060cc042643d0bf23f631231c0eff8153388ab2337"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_replay_workflow.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "0c69a047a97f7a5141ea9f9bc21d91fe12d1ca764fc288d0b003ccf58f89973a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_replay_time_travel.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "0c69a047a97f7a5141ea9f9bc21d91fe12d1ca764fc288d0b003ccf58f89973a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_replay_share.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "0c69a047a97f7a5141ea9f9bc21d91fe12d1ca764fc288d0b003ccf58f89973a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/replay_crash.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "0c69a047a97f7a5141ea9f9bc21d91fe12d1ca764fc288d0b003ccf58f89973a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/native_checkpoints.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "0c69a047a97f7a5141ea9f9bc21d91fe12d1ca764fc288d0b003ccf58f89973a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/build_portable_runtime.py",
+        "PROJECT",
+        "--out",
+        "BUILD",
+        "--wasi-sysroot",
+        "SYSROOT"
+      ],
+      "exit": 0,
+      "log_sha256": "743b0189484ed9435748ae35b1ed58c703fec12eae27bd7b8ee07d22eb64f886"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_replay_live_recording.cjs",
+        "BUILD/index.html"
+      ],
+      "exit": 0,
+      "log_sha256": "903ae47ac9ed70fef2ff273059fa02357dc5d449b23d295d017465dbcf1f6ee7"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/replay_inspector.cjs",
+        "tools/replay-inspector.html",
+        "build/engine",
+        "BUILD/index.html"
+      ],
+      "exit": 0,
+      "log_sha256": "903ae47ac9ed70fef2ff273059fa02357dc5d449b23d295d017465dbcf1f6ee7"
+    }
+  ],
+  "workflow": {
+    "capture_reproduce_compare_tick": 120,
+    "native_cursor_last_tick": 18,
+    "minimal_bundle_reproduced": true,
+    "privacy_safe_receipt_matched": true
+  },
+  "portable_capture": {
+    "actual_keyboard_capture": true,
+    "editor_inspector_roundtrip": true,
+    "offline": true,
+    "states_rgba_pcm_reproduced": 58,
+    "seed": 73
+  },
+  "offline_inspector": {
+    "genuine_native_frames": 200,
+    "seed": 73,
+    "events_and_input": true,
+    "playback_rates": [
+      0.25,
+      4
+    ],
+    "divergence_at": 120,
+    "capsule_hashes": true,
+    "actual_checkpoint_offset": 8,
+    "genuine_portable_frames": 200,
+    "touch_emulated": true,
+    "offline": true
+  },
+  "scope_limits": [
+    "Linux headless e Chromium offline; Android físico e outros sistemas não testados.",
+    "Captura falhas de processo, não extrai stack/core dump, não faz upload.",
+    "Time travel é reproduzir segmentos com checkpoints reais, não debugger de instruções C++.",
+    "O inspector lê estados e hashes. Imagem e áudio são verificados ao reexecutar o jogo, não armazenados no arquivo."
+  ]
+}

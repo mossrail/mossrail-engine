@@ -1,0 +1,277 @@
+{
+  "actors": [
+    {
+      "amplitude": 1,
+      "at": [
+        131,
+        120
+      ],
+      "dialogue": "THE EAST GATE IS OPEN.\nFOLLOW THE LIGHTS TO THE EXIT.",
+      "effect": "sway",
+      "id": "keeper",
+      "sprite": "keeper"
+    }
+  ],
+  "background": 2,
+  "fog": 28,
+  "genre": "topdown-rpg",
+  "goal": [
+    245,
+    90
+  ],
+  "ink": 12,
+  "layers": [
+    {
+      "sprite": "rua-00",
+      "at": [
+        0,
+        0
+      ]
+    },
+    {
+      "sprite": "rua-01",
+      "at": [
+        128,
+        0
+      ]
+    },
+    {
+      "sprite": "rua-02",
+      "at": [
+        256,
+        0
+      ]
+    },
+    {
+      "sprite": "rua-10",
+      "at": [
+        0,
+        120
+      ]
+    },
+    {
+      "sprite": "rua-11",
+      "at": [
+        128,
+        120
+      ]
+    },
+    {
+      "sprite": "rua-12",
+      "at": [
+        256,
+        120
+      ]
+    }
+  ],
+  "map": [
+    "222222222222222222222222",
+    "200000000000000000000002",
+    "202222200222220022222202",
+    "202222200222220022222202",
+    "202222200222220022222202",
+    "200000000000000000000002",
+    "200000000000000000000002",
+    "200000000000000000000002",
+    "200000000000000002200002",
+    "200000000000011111100002",
+    "200011111100011111100002",
+    "200011111100011111100002",
+    "200011111100011111100002",
+    "200000000000000000000002",
+    "222222222222222222222222"
+  ],
+  "materials": [
+    {
+      "base": 20,
+      "top": 22,
+      "atlas": "sprites/telhado-atlas.json",
+      "variants": {
+        "default": [
+          {
+            "frame": "tile-00",
+            "weight": 1
+          },
+          {
+            "frame": "tile-01",
+            "weight": 1
+          },
+          {
+            "frame": "tile-02",
+            "weight": 1
+          },
+          {
+            "frame": "tile-03",
+            "weight": 1
+          },
+          {
+            "frame": "tile-10",
+            "weight": 1
+          },
+          {
+            "frame": "tile-11",
+            "weight": 1
+          },
+          {
+            "frame": "tile-12",
+            "weight": 1
+          },
+          {
+            "frame": "tile-13",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "base": 4,
+      "top": 6,
+      "atlas": "sprites/telhado-atlas.json",
+      "variants": {
+        "default": [
+          {
+            "frame": "tile-20",
+            "weight": 1
+          },
+          {
+            "frame": "tile-21",
+            "weight": 1
+          },
+          {
+            "frame": "tile-22",
+            "weight": 1
+          },
+          {
+            "frame": "tile-23",
+            "weight": 1
+          },
+          {
+            "frame": "tile-30",
+            "weight": 1
+          },
+          {
+            "frame": "tile-31",
+            "weight": 1
+          },
+          {
+            "frame": "tile-32",
+            "weight": 1
+          },
+          {
+            "frame": "tile-33",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "music": {
+    "loop": true,
+    "scale": "A minor",
+    "tracks": [
+      "music/pulse1.mml",
+      "music/pulse2.mml",
+      "music/bass.mml",
+      "music/drums.mml"
+    ]
+  },
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325c",
+    "#55416c",
+    "#765078",
+    "#9c5e83",
+    "#c07083",
+    "#e68979",
+    "#fba46f",
+    "#ffd086",
+    "#ffe8b0",
+    "#fff5d9",
+    "#25233a",
+    "#39344c",
+    "#53435b",
+    "#715361",
+    "#91646d",
+    "#b88079",
+    "#d69c83",
+    "#18334b",
+    "#225268",
+    "#2b7280",
+    "#378d82",
+    "#5eaa85",
+    "#92c785",
+    "#c3df9b",
+    "#2b3153",
+    "#405482",
+    "#5c76ac",
+    "#88a3d2",
+    "#f26091",
+    "#1a2230",
+    "#19202e",
+    "#1b2231",
+    "#1a212e",
+    "#222a39",
+    "#1a2532",
+    "#1f2534",
+    "#1d2331",
+    "#313d48",
+    "#171e2b",
+    "#1b212f",
+    "#1b222f",
+    "#1b1e28",
+    "#242531",
+    "#2b2b37",
+    "#20212c",
+    "#171821",
+    "#393741",
+    "#331c23",
+    "#63362f",
+    "#591e2d",
+    "#8d5846",
+    "#dca06a",
+    "#1d0e17",
+    "#434a4e",
+    "#292f3e",
+    "#1f1f2c",
+    "#3c383f",
+    "#888770",
+    "#13111a",
+    "#1b2331",
+    "#202a3a"
+  ],
+  "player": {
+    "amplitude": 2,
+    "at": [
+      80,
+      120
+    ],
+    "effect": "none",
+    "id": "player",
+    "sprite": "wanderer"
+  },
+  "preset": "sunset",
+  "seed": 73,
+  "sfx": {
+    "coin": "sfx/coin.json",
+    "explosion": "sfx/explosion.json",
+    "goal": "sfx/goal.json",
+    "interact": "sfx/interact.json",
+    "jump": "sfx/jump.json",
+    "land": "sfx/land.json",
+    "laser": "sfx/laser.json",
+    "step": "sfx/step.json"
+  },
+  "sprites": {
+    "keeper": "sprites/guardiao-gerado.json",
+    "wanderer": "sprites/viajante-gerado.json",
+    "rua-00": "sprites/rua-00.json",
+    "rua-01": "sprites/rua-01.json",
+    "rua-02": "sprites/rua-02.json",
+    "rua-10": "sprites/rua-10.json",
+    "rua-11": "sprites/rua-11.json",
+    "rua-12": "sprites/rua-12.json"
+  },
+  "version": 1
+}

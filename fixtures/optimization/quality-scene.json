@@ -1,0 +1,34 @@
+{
+  "schema": "mossrail.render2d/v1",
+  "present": "probe",
+  "sprites": {
+    "courier": {
+      "path": "fixtures/workshop/courier-front.png",
+      "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+    }
+  },
+  "passes": [
+    {
+      "id": "probe",
+      "size": [
+        224,
+        128
+      ],
+      "clear": [
+        12,
+        20,
+        25,
+        255
+      ],
+      "commands": [
+        {
+          "sprite": "courier",
+          "at": [
+            24,
+            12
+          ]
+        }
+      ]
+    }
+  ]
+}

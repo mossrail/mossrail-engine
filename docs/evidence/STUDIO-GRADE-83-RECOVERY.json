@@ -1,0 +1,1231 @@
+{
+  "schema": "mossrail.studio-character-rig/v1",
+  "skinning": "native-linear-blend-cpu",
+  "lod_triangles": {
+    "near": 204,
+    "low": 156
+  },
+  "rig_audit": {
+    "schema": "mossrail.studio-rig-character/v1",
+    "lod": "near",
+    "boxes": {
+      "near": 17,
+      "low": 13
+    },
+    "low_inside_near_aabb": true,
+    "weights": "linear-adjacent-joint-ramp",
+    "joint_limits": "validated-authored-not-solved"
+  },
+  "rig_proportions": [
+    {
+      "id": "root",
+      "source": [
+        0.0,
+        0.74,
+        0.0
+      ],
+      "target": [
+        0.0,
+        0.851,
+        0.0
+      ]
+    },
+    {
+      "id": "head",
+      "source": [
+        0.0,
+        0.8,
+        0.0
+      ],
+      "target": [
+        0.0,
+        1.04,
+        0.0
+      ]
+    },
+    {
+      "id": "arm-l",
+      "source": [
+        -0.34,
+        0.54,
+        0.0
+      ],
+      "target": [
+        -0.391,
+        0.621,
+        0.0
+      ]
+    },
+    {
+      "id": "wrist-l",
+      "source": [
+        -0.47000000000000003,
+        0.0,
+        0.0
+      ],
+      "target": [
+        -0.6305,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "arm-r",
+      "source": [
+        0.34,
+        0.54,
+        0.0
+      ],
+      "target": [
+        0.391,
+        0.621,
+        0.0
+      ]
+    },
+    {
+      "id": "wrist-r",
+      "source": [
+        0.47000000000000003,
+        0.0,
+        0.0
+      ],
+      "target": [
+        0.6305,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "leg-l",
+      "source": [
+        -0.15,
+        -0.05999999999999994,
+        0.0
+      ],
+      "target": [
+        -0.1725,
+        -0.06899999999999992,
+        0.0
+      ]
+    },
+    {
+      "id": "leg-r",
+      "source": [
+        0.15,
+        -0.05999999999999994,
+        0.0
+      ],
+      "target": [
+        0.1725,
+        -0.06899999999999992,
+        0.0
+      ]
+    },
+    {
+      "id": "eye-l",
+      "source": [
+        -0.105,
+        0.18999999999999995,
+        0.16
+      ],
+      "target": [
+        -0.12074999999999998,
+        0.21849999999999992,
+        0.184
+      ]
+    },
+    {
+      "id": "eye-r",
+      "source": [
+        0.105,
+        0.18999999999999995,
+        0.16
+      ],
+      "target": [
+        0.12074999999999998,
+        0.21849999999999992,
+        0.184
+      ]
+    }
+  ],
+  "retarget_scale": 1.15,
+  "retarget_joint_offsets": {
+    "head": [
+      0,
+      0.12,
+      0
+    ],
+    "wrist-r": [
+      0.09,
+      0,
+      0
+    ],
+    "wrist-l": [
+      -0.09,
+      0,
+      0
+    ]
+  },
+  "active_variants": {
+    "hair": "cap"
+  },
+  "expressions_tested": [
+    {
+      "id": "bind",
+      "time": 0,
+      "facial_and_sockets": {
+        "weights": {
+          "coat-correct": 0,
+          "lip-down": 0,
+          "lip-up": 0
+        },
+        "correctives": [
+          {
+            "morph": "coat-correct",
+            "joint": "arm-l",
+            "angle_deg": 0,
+            "weight_ppm": 0
+          }
+        ],
+        "attachments": [
+          {
+            "id": "socket-eye-l",
+            "category": "eyes",
+            "joint": "eye-l",
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -0.105,
+              1.73,
+              0.179,
+              1.0
+            ],
+            "position": [
+              -0.105,
+              1.73,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-eye-r",
+            "category": "eyes",
+            "joint": "eye-r",
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.105,
+              1.73,
+              0.179,
+              1.0
+            ],
+            "position": [
+              0.105,
+              1.73,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "hair-cap",
+            "category": "hair",
+            "joint": "head",
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              1.92,
+              0.0,
+              1.0
+            ],
+            "position": [
+              0.0,
+              1.92,
+              0.0
+            ],
+            "variant": "cap"
+          },
+          {
+            "id": "scarf-clothes",
+            "category": "clothes",
+            "joint": "head",
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              1.44,
+              0.12,
+              1.0
+            ],
+            "position": [
+              0.0,
+              1.44,
+              0.12
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-glove",
+            "category": "accessory",
+            "joint": "wrist-r",
+            "matrix": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.89,
+              1.28,
+              0.006,
+              1.0
+            ],
+            "position": [
+              0.89,
+              1.28,
+              0.006
+            ],
+            "variant": null
+          }
+        ]
+      },
+      "intersection": {
+        "schema": "mossrail.studio-rig-intersection/v1",
+        "epsilon": 1e-08,
+        "ok": true,
+        "pairs": [
+          {
+            "id": "arm-l-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 0,
+            "counts": {
+              "crossing": 0,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": true
+          },
+          {
+            "id": "arm-l-head",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 0,
+            "counts": {
+              "crossing": 0,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": true
+          },
+          {
+            "id": "arm-r-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 0,
+            "counts": {
+              "crossing": 0,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": true
+          }
+        ],
+        "scope": "triangle surface intersections at supplied pose, not volumetric containment"
+      },
+      "lod_silhouette": {
+        "front": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            40,
+            13,
+            83,
+            60
+          ],
+          "far_bbox_xyxy": [
+            40,
+            13,
+            83,
+            60
+          ],
+          "near_pixels": 690,
+          "far_pixels": 688,
+          "intersection": 688,
+          "union": 690,
+          "iou_ppm": 997101,
+          "near_sha256": "7234c385b3f4fcf0e87fa2d5aff52c6aee3e6689397656684fa628351b73b25a",
+          "far_sha256": "502d77fbc644e32074d69226e3c877de9e458b86efad3e6f776f33461bfe1c51",
+          "camera_verified": true
+        },
+        "quarter": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            42,
+            13,
+            80,
+            61
+          ],
+          "far_bbox_xyxy": [
+            42,
+            13,
+            80,
+            61
+          ],
+          "near_pixels": 819,
+          "far_pixels": 804,
+          "intersection": 804,
+          "union": 819,
+          "iou_ppm": 981684,
+          "near_sha256": "e9213aaf27e3d36a538ed008410b9ce8816501bb59502b7351b68803dcddc513",
+          "far_sha256": "4c858ff7278285813a7418130ae5052f3d3ded70836a1e6fdf8a6aa1043f5ff3",
+          "camera_verified": true
+        }
+      },
+      "skinned_vertex_hash": "607796c953d2db77f29902f6915675836b40e93d42c1eb8949657fd7ad613eb7",
+      "morph_displaced_vertices": 0,
+      "retargeted_mesh_hash": "af2a532cd95a939bfe81beaf2ebe9e7697930af0a88f7630840ba0c90e672b29"
+    },
+    {
+      "id": "reach",
+      "time": 0.8,
+      "facial_and_sockets": {
+        "weights": {
+          "coat-correct": 0,
+          "lip-down": 0,
+          "lip-up": 720000
+        },
+        "correctives": [
+          {
+            "morph": "coat-correct",
+            "joint": "arm-l",
+            "angle_deg": -110,
+            "weight_ppm": 0
+          }
+        ],
+        "attachments": [
+          {
+            "id": "socket-eye-l",
+            "category": "eyes",
+            "joint": "eye-l",
+            "matrix": [
+              0.9743700647852352,
+              0.22495105434386498,
+              0.0,
+              0.0,
+              -0.22495105434386498,
+              0.9743700647852352,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -0.14504955712778403,
+              1.7015104516030888,
+              0.179,
+              1.0
+            ],
+            "position": [
+              -0.14504955712778403,
+              1.7015104516030888,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-eye-r",
+            "category": "eyes",
+            "joint": "eye-r",
+            "matrix": [
+              0.9743700647852352,
+              0.22495105434386498,
+              0.0,
+              0.0,
+              -0.22495105434386498,
+              0.9743700647852352,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.05956815647711536,
+              1.7487501730153006,
+              0.179,
+              1.0
+            ],
+            "position": [
+              0.05956815647711536,
+              1.7487501730153006,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "hair-cap",
+            "category": "hair",
+            "joint": "head",
+            "matrix": [
+              0.9743700647852352,
+              0.22495105434386498,
+              0.0,
+              0.0,
+              -0.22495105434386498,
+              0.9743700647852352,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -0.0854814006506687,
+              1.9102606246183895,
+              0.0,
+              1.0
+            ],
+            "position": [
+              -0.0854814006506687,
+              1.9102606246183895,
+              0.0
+            ],
+            "variant": "cap"
+          },
+          {
+            "id": "scarf-clothes",
+            "category": "clothes",
+            "joint": "head",
+            "matrix": [
+              0.9743700647852352,
+              0.22495105434386498,
+              0.0,
+              0.0,
+              -0.22495105434386498,
+              0.9743700647852352,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0224951054343865,
+              1.4425629935214765,
+              0.12,
+              1.0
+            ],
+            "position": [
+              0.0224951054343865,
+              1.4425629935214765,
+              0.12
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-glove",
+            "category": "accessory",
+            "joint": "wrist-r",
+            "matrix": [
+              0.10452846326765369,
+              0.9945218953682733,
+              0.0,
+              0.0,
+              -0.9945218953682733,
+              0.10452846326765369,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.5833622770614125,
+              1.766593691408148,
+              0.006,
+              1.0
+            ],
+            "position": [
+              0.5833622770614125,
+              1.766593691408148,
+              0.006
+            ],
+            "variant": null
+          }
+        ]
+      },
+      "intersection": {
+        "schema": "mossrail.studio-rig-intersection/v1",
+        "epsilon": 1e-08,
+        "ok": false,
+        "pairs": [
+          {
+            "id": "arm-l-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 28,
+            "counts": {
+              "crossing": 10,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [
+                [
+                  120,
+                  8
+                ],
+                [
+                  120,
+                  11
+                ],
+                [
+                  121,
+                  8
+                ],
+                [
+                  122,
+                  8
+                ],
+                [
+                  122,
+                  11
+                ],
+                [
+                  123,
+                  8
+                ],
+                [
+                  126,
+                  11
+                ],
+                [
+                  127,
+                  11
+                ],
+                [
+                  128,
+                  8
+                ],
+                [
+                  129,
+                  8
+                ]
+              ],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": false
+          },
+          {
+            "id": "arm-l-head",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 28,
+            "counts": {
+              "crossing": 10,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [
+                [
+                  120,
+                  58
+                ],
+                [
+                  120,
+                  59
+                ],
+                [
+                  121,
+                  58
+                ],
+                [
+                  122,
+                  59
+                ],
+                [
+                  123,
+                  58
+                ],
+                [
+                  123,
+                  59
+                ],
+                [
+                  124,
+                  59
+                ],
+                [
+                  125,
+                  59
+                ],
+                [
+                  128,
+                  58
+                ],
+                [
+                  129,
+                  58
+                ]
+              ],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": false
+          },
+          {
+            "id": "arm-r-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 20,
+            "counts": {
+              "crossing": 8,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [
+                [
+                  133,
+                  6
+                ],
+                [
+                  133,
+                  9
+                ],
+                [
+                  135,
+                  6
+                ],
+                [
+                  135,
+                  9
+                ],
+                [
+                  140,
+                  9
+                ],
+                [
+                  141,
+                  9
+                ],
+                [
+                  142,
+                  6
+                ],
+                [
+                  143,
+                  6
+                ]
+              ],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": false
+          }
+        ],
+        "scope": "triangle surface intersections at supplied pose, not volumetric containment"
+      },
+      "lod_silhouette": {
+        "front": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            50,
+            12,
+            76,
+            60
+          ],
+          "far_bbox_xyxy": [
+            50,
+            12,
+            76,
+            60
+          ],
+          "near_pixels": 656,
+          "far_pixels": 652,
+          "intersection": 652,
+          "union": 656,
+          "iou_ppm": 993902,
+          "near_sha256": "5aae89ef360325b9d468f8c21c9a198c2928250e6cef290c7112333de1c383e2",
+          "far_sha256": "3a54d006c6d643922c842b996fbd441fd2b65c0e8ced6398cd078659b77fd7cb",
+          "camera_verified": true
+        },
+        "quarter": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            51,
+            13,
+            75,
+            61
+          ],
+          "far_bbox_xyxy": [
+            51,
+            13,
+            75,
+            61
+          ],
+          "near_pixels": 792,
+          "far_pixels": 781,
+          "intersection": 781,
+          "union": 792,
+          "iou_ppm": 986111,
+          "near_sha256": "b341d007b4bdb2abbb8a89695a82110b6ea4003eb7da26807f1b8ee641094bfc",
+          "far_sha256": "b52501f888e7fd45e9a6e3e887d0dd8cd73b1e4a4cde2543f1ab3819ecd02fee",
+          "camera_verified": true
+        }
+      },
+      "skinned_vertex_hash": "d0c07a7ebd02ceff4e72139b7b29216c6113c6137e18e87643f30a37f48d53ca",
+      "morph_displaced_vertices": 4,
+      "retargeted_mesh_hash": "9092707591b5269e557b5c470a00d0ede82845fec4a6287127214a2bf61ffee9"
+    },
+    {
+      "id": "crossed",
+      "time": 1.6,
+      "facial_and_sockets": {
+        "weights": {
+          "coat-correct": 1000000,
+          "lip-down": 520000,
+          "lip-up": 0
+        },
+        "correctives": [
+          {
+            "morph": "coat-correct",
+            "joint": "arm-l",
+            "angle_deg": 145,
+            "weight_ppm": 1000000
+          }
+        ],
+        "attachments": [
+          {
+            "id": "socket-eye-l",
+            "category": "eyes",
+            "joint": "eye-l",
+            "matrix": [
+              0.9396926207859084,
+              -0.34202014332566877,
+              0.0,
+              0.0,
+              0.34202014332566877,
+              0.9396926207859084,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -0.03368389795064333,
+              1.7544537129985178,
+              0.179,
+              1.0
+            ],
+            "position": [
+              -0.03368389795064333,
+              1.7544537129985178,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-eye-r",
+            "category": "eyes",
+            "joint": "eye-r",
+            "matrix": [
+              0.9396926207859084,
+              -0.34202014332566877,
+              0.0,
+              0.0,
+              0.34202014332566877,
+              0.9396926207859084,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.16365155241439744,
+              1.6826294829001274,
+              0.179,
+              1.0
+            ],
+            "position": [
+              0.16365155241439744,
+              1.6826294829001274,
+              0.179
+            ],
+            "variant": null
+          },
+          {
+            "id": "hair-cap",
+            "category": "hair",
+            "joint": "head",
+            "matrix": [
+              0.9396926207859084,
+              -0.34202014332566877,
+              0.0,
+              0.0,
+              0.34202014332566877,
+              0.9396926207859084,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.12996765446375413,
+              1.8970831958986452,
+              0.0,
+              1.0
+            ],
+            "position": [
+              0.12996765446375413,
+              1.8970831958986452,
+              0.0
+            ],
+            "variant": "cap"
+          },
+          {
+            "id": "scarf-clothes",
+            "category": "clothes",
+            "joint": "head",
+            "matrix": [
+              0.9396926207859084,
+              -0.34202014332566877,
+              0.0,
+              0.0,
+              0.34202014332566877,
+              0.9396926207859084,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -0.03420201433256688,
+              1.4460307379214092,
+              0.12,
+              1.0
+            ],
+            "position": [
+              -0.03420201433256688,
+              1.4460307379214092,
+              0.12
+            ],
+            "variant": null
+          },
+          {
+            "id": "socket-glove",
+            "category": "accessory",
+            "joint": "wrist-r",
+            "matrix": [
+              -0.25881904510252074,
+              -0.9659258262890683,
+              0.0,
+              0.0,
+              0.9659258262890683,
+              -0.25881904510252074,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.19764952519361362,
+              0.7487407955410124,
+              0.006,
+              1.0
+            ],
+            "position": [
+              0.19764952519361362,
+              0.7487407955410124,
+              0.006
+            ],
+            "variant": null
+          }
+        ]
+      },
+      "intersection": {
+        "schema": "mossrail.studio-rig-intersection/v1",
+        "epsilon": 1e-08,
+        "ok": false,
+        "pairs": [
+          {
+            "id": "arm-l-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 16,
+            "counts": {
+              "crossing": 10,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [
+                [
+                  120,
+                  10
+                ],
+                [
+                  120,
+                  11
+                ],
+                [
+                  121,
+                  10
+                ],
+                [
+                  122,
+                  11
+                ],
+                [
+                  123,
+                  11
+                ],
+                [
+                  126,
+                  11
+                ],
+                [
+                  127,
+                  11
+                ],
+                [
+                  128,
+                  10
+                ],
+                [
+                  128,
+                  11
+                ],
+                [
+                  129,
+                  11
+                ]
+              ],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": false
+          },
+          {
+            "id": "arm-l-head",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 0,
+            "counts": {
+              "crossing": 0,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": true
+          },
+          {
+            "id": "arm-r-torso",
+            "candidate_pairs": 144,
+            "overlapping_aabbs": 12,
+            "counts": {
+              "crossing": 8,
+              "coplanar_overlap": 0,
+              "contact": 0
+            },
+            "face_witnesses": {
+              "crossing": [
+                [
+                  133,
+                  6
+                ],
+                [
+                  135,
+                  6
+                ],
+                [
+                  135,
+                  7
+                ],
+                [
+                  140,
+                  6
+                ],
+                [
+                  140,
+                  7
+                ],
+                [
+                  141,
+                  7
+                ],
+                [
+                  142,
+                  6
+                ],
+                [
+                  143,
+                  6
+                ]
+              ],
+              "coplanar_overlap": [],
+              "contact": []
+            },
+            "degenerate_faces": 0,
+            "degenerate_witness": [],
+            "ok": false
+          }
+        ],
+        "scope": "triangle surface intersections at supplied pose, not volumetric containment"
+      },
+      "lod_silhouette": {
+        "front": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            51,
+            12,
+            70,
+            60
+          ],
+          "far_bbox_xyxy": [
+            51,
+            12,
+            70,
+            60
+          ],
+          "near_pixels": 581,
+          "far_pixels": 573,
+          "intersection": 573,
+          "union": 581,
+          "iou_ppm": 986230,
+          "near_sha256": "d65955f4f81b87264d1ea374041e2577693b16747cc466c8845e15b8da5a2380",
+          "far_sha256": "8267ce1f7066b3e7a5bf7c964422296fb1e4dcdc894e0e6f68210c4b986e9ad8",
+          "camera_verified": true
+        },
+        "quarter": {
+          "schema": "mossrail.studio-rig-silhouette/v1",
+          "size": [
+            120,
+            120
+          ],
+          "near_bbox_xyxy": [
+            50,
+            12,
+            69,
+            61
+          ],
+          "far_bbox_xyxy": [
+            50,
+            12,
+            69,
+            61
+          ],
+          "near_pixels": 733,
+          "far_pixels": 715,
+          "intersection": 715,
+          "union": 733,
+          "iou_ppm": 975443,
+          "near_sha256": "47753dafaef6c2583647a187b4a5a6feed8fe9ba91f02bed19855088bbd8db45",
+          "far_sha256": "56b31237f7f8f056b849c41495c531b151c12368d8c2a71d4b2e2f58ba629b98",
+          "camera_verified": true
+        }
+      },
+      "skinned_vertex_hash": "b02b98035504059bf69d7efff347c234575eb7ff9a316c7e8c145b90888c484a",
+      "morph_displaced_vertices": 12,
+      "retargeted_mesh_hash": "929f03a6d65162f59e5fb8a890dfc035c9e540193fd8504fe1d035a72b65a1b6"
+    }
+  ],
+  "captures_verified": [
+    "bind-near-front.png",
+    "reach-near-quarter.png",
+    "crossed-near-quarter.png",
+    "crossed-low-quarter.png"
+  ],
+  "scope": "Technical character blockout; reported crossings reject the extreme poses as production-ready."
+}

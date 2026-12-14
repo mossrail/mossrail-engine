@@ -1,0 +1,43 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 36,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-asset-pipeline"
+      ],
+      "exit": 0,
+      "log_sha256": "cee04cbed91626ef6253c6dad4210c9cb1200762095e1e151bf6ab32b2386031"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Lote, reimportação automática, cache e dependências fixadas",
+      "verification": "A CLI processa plano inteiro por ordenação determinística, valida pins e recusa dependências ausentes ou cíclicas. Após troca do pin, refaz exatamente a fonte e seu dependente. A volta do mesmo perfil com campos reordenados dá hits.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Conversão, compressão, thumbnails, metadados, memória e configurações",
+      "verification": "PNG mantém todos os pixels RGBA da Clareira. JPEG/WebP/TIFF testados no decoder, thumbnails nearest e limites. Áudio real normaliza 24 kHz PCM16; cópias locais curtas verificam cinco codecs. Dados/mapas/OBJ/glTF/GLB passaram inspeção limitada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "IDs, duplicatas, licença, origem, autoria, versão, tamanho, Git LFS e gates",
+      "verification": "Relatório com IDs estáveis, SHA de fonte/derivados, versão de receita, proveniência declarada e caps. Arquivo LFS ainda não materializado, caminho simbólico, adulteração e perfil inválido são recusados. Conteúdo/receita iguais compartilham cache.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Adaptadores e exportação locais, cache e streaming no pipeline",
+      "verification": "Adaptadores limitados por tipo e perfil, aliases declarativos seguros, derivados emitidos em blocos de 64 KiB com offsets/hashes conferidos. Bundle determinístico e extração segura já existentes reexecutados.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Local profile and supported format subsets only; optional SVG, EXR, HDR, KTX2, FBX, USD, WOFF2 and BVH are not enabled.",
+    "Video, fonts, maps and models are bounded structural intake, not runtime decode/renderability or device proof.",
+    "Streaming refers to exported bytes, not renderer-managed live asset streaming. Provenance fields are declared, not license adjudication."
+  ]
+}

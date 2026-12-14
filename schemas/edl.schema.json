@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:authoring:edl:1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "story": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:-]{1,80}$"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "in": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3599
+          },
+          "out": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3600
+          },
+          "wide": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "vertical": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": -8192,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8192
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "transition": {
+            "enum": [
+              "cut",
+              "dissolve"
+            ]
+          },
+          "fade_ticks": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "caption": {
+            "type": "string",
+            "minLength": 1
+          },
+          "gain": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 2
+          },
+          "audio": {
+            "type": "array"
+          },
+          "hook": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertical_fit": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "in",
+          "out",
+          "wide",
+          "vertical",
+          "hook"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 24
+    },
+    "require_gameplay": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "version",
+    "title",
+    "story",
+    "shots"
+  ]
+}

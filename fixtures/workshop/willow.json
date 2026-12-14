@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "id": "willow",
+  "kind": "sprite",
+  "palette": [
+    "#1e2824",
+    "#314037",
+    "#465943",
+    "#60764b",
+    "#798d50",
+    "#97a55a",
+    "#c1bd76",
+    "#dad089",
+    "#483830",
+    "#66503b",
+    "#8b6646",
+    "#ae8457",
+    "#c29c66",
+    "#dfb879",
+    "#f3d397",
+    "#fff1c3",
+    "#652f2b",
+    "#884236",
+    "#b25a40",
+    "#d17650",
+    "#e89761",
+    "#356259",
+    "#477c68",
+    "#61a185",
+    "#87b795",
+    "#b3d0a5",
+    "#20454f",
+    "#2e6470",
+    "#43828b",
+    "#62a2a2",
+    "#92c6bc",
+    "#c7e2cf"
+  ],
+  "size": [
+    50,
+    57
+  ],
+  "layers": [
+    {
+      "id": "art"
+    }
+  ],
+  "cels": {
+    "ink": [
+      "..................................................",
+      "..................................................",
+      "..................................................",
+      ".............................QP2..................",
+      "...............QP2.......QQRQQQQQQPP2.............",
+      "...........QQRQQQQQQPP2RRRRRRRRRQQQPPP2...........",
+      "........RRRRRRRRRRRQQQRRRRRRRRRRRQQQQPP22.........",
+      ".......RRRRRRRRRRRRRQRRRRRRRRRRRRRQP2PPP22........",
+      "......RRRRRRRRRRRRRRPRRRRRRRRRRQRQQQQQP2222.......",
+      ".....PPRRRRRRRRRRRR2RRRRRRRRRRRRRRRQQQQPP222......",
+      ".....PQQRRRRRRRRRRRPPRRRRRRRRRRRRRRRQQQQPP22......",
+      "....2PPQQQQP2RQQQQ2PQRRRRRRRRRRRRRRRRQQQPPP22.....",
+      "....PPPQRQQQQPP2QQ2PPQQP2RRPRRRRRRRRRQQQQPPP22....",
+      "....2PPRRRQQQQPP22PQRQQQQQPP2RRRRRRRRRQQQPPP22....",
+      "...22PRRRRRQQQQPP2RRRRRQQQQPP22RRRRRRRQQQQPPP22...",
+      "....2RRRRRRRQQQPPRRRRRRRQQQPPP22RRRRRRQQQQPPP222..",
+      "....PRRRRRRRQQQQPRRRRRRRQQQQPPP22RRRRRQQQQPPPP22..",
+      "....PRRRRRRRQQQPRRRRRRRRRQQQPPPP22RRRRQQQQPPPP22..",
+      "...2PRRRRRRRQQQPPRRRRRRRQQQQPPPP22RRRRRQQQPPPP222.",
+      "...PPRRRRRRRQQ2PQRRRRRRRQQQQQPPP222RRRQQQQPPPP222.",
+      "..2PRRRRRRRRRQ2PPQRRRRRQQQQQPPPP222RRRQQQQQPPP222.",
+      "..2PPRRRRRRRQQPPPQQQRQQQQQQQPPPPP22RRRQQQQPPPP222.",
+      "..2PQRRRRRRRQQ2PPQQQQQQQQQQQPPPP222RRRQQQQPPPPP22.",
+      "..2PPRRRRRRRQ22PPPQQQQQQQQQPPPPP2222RRQQQQPPPP222.",
+      "..PPPRRRRRRRQQ2PPPQQQQQQQQQPPPPP222RRQQQQQPPPP2222",
+      "..2PPRRRRRRRQQ2PPPPQQQQQQQPPPPPP222RRQQQQQPPPP222.",
+      ".22PPQRRSRRQQQ22PPPPPPQPPPPPPPP2222RQQQQQQPPPP222.",
+      "..2PPQQRQQQQQQ222PPPPPPPPPPPPP22222QQQQQSPPPPP222.",
+      "..2PPQQQQQQQQQQ222PPPPPPPPPPP22222QQQQQQQQPPPP222.",
+      "..2PPPQQQQQQQQQ2222PPPPPPPPP222222QQQQQQQQPPP2222.",
+      "..22PPQQQQQQSQQP2222222P222222222QQQQQQQQQPPP2222.",
+      "..22PPPQQQQQQQPPP222222222222222QQQSQQQPQQPP2222..",
+      "..22PPPPQQQQQQPPPP2222222222222QQQQQQQPPQQPP2222..",
+      "...22PPPPPQPQQPPPP22222222222PPPPPQQQPPPPPP22222..",
+      "...222PPPPPPQQPPP22222.82A222PPPPPPQQPPPPP22222...",
+      "....222PPPPPQQPP22222..8AAA222PPPPPQQPPPP22222....",
+      "....2222PPPPPPP222222.88AAA22222PPPQQPP2222222....",
+      ".....222222P22222222..88AAA82222222P222222222.....",
+      "......2222222222222...88AAA88222222222222222......",
+      ".......22222222222....88AAA88.2222222222222.......",
+      ".........2222222......88AAA88...222222222.........",
+      "............2.........88AAA88.......2.............",
+      "......................88AAA88.....................",
+      "......................88AAA88.....................",
+      "......................88AAA88.....................",
+      "......................88AAA88.....................",
+      "......................88AAA88.....................",
+      ".....................888AAA888....................",
+      ".....................888AAA888....................",
+      ".....................888AAA888....................",
+      "..............2222222888AAA888222222222...........",
+      "..........22222222222888AAA8882222222222222.......",
+      "........2222222222222888888888222222222222222.....",
+      ".......222222222222288888888888222222222222222....",
+      "........2222222222222222222222222222222222222.....",
+      "..........222222222222222222222222222222222.......",
+      "..............2222222222222222222222222..........."
+    ]
+  },
+  "frames": [
+    {
+      "id": "still",
+      "duration": 1,
+      "pivot": [
+        25,
+        53
+      ],
+      "hitbox": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "cels": {
+        "art": "ink"
+      }
+    }
+  ]
+}

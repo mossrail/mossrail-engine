@@ -1,0 +1,74 @@
+{
+  "milestone": "BYOA native production gates 04",
+  "official_target": {
+    "fully_accepted": 0,
+    "requested_topics": 65
+  },
+  "verified_native": [
+    "make test",
+    "make test-tools",
+    "make test-parity"
+  ],
+  "runtime_2d": {
+    "scope": "live player, npc pivot/collider and kinematic platform bounds",
+    "platform_carry_ticks_verified": 16,
+    "legacy_platformer_topdown_roguelike_golden": "pass",
+    "ronda_baseline": {
+      "frames": 200,
+      "byte_identical": [
+        "telemetry.json",
+        "screenshot.png",
+        "animation.gif",
+        "audio.wav"
+      ]
+    }
+  },
+  "visual_probe": {
+    "real_pixel_occlusion": true,
+    "tested": [
+      "fully covered mirror actor",
+      "no changes in ordinary replay output",
+      "input bounds"
+    ]
+  },
+  "bundle": {
+    "archive_test_groups": 5,
+    "safe_extract_test_groups": 6,
+    "native_kiln_render_from_extracted_bundle": true
+  },
+  "playtests": {
+    "native_replay_inputs": 6,
+    "offline": true,
+    "cohort_suppression": true
+  },
+  "loot": {
+    "reproducible_draws_verified": 200000,
+    "native_pickup_crosscheck": true
+  },
+  "benchmark": {
+    "native_case_types": [
+      "navigation",
+      "physics",
+      "headless_gameplay"
+    ],
+    "successful_calls": 9,
+    "scope": "engineering regression evidence, not a full agent benchmark"
+  },
+  "rebuilt_linux_and_web_parity": {
+    "frames": 200,
+    "states_exact": 200,
+    "rgba_exact": 200,
+    "pcm_blocks_exact": 200,
+    "offline_browser": true,
+    "keyboard": true,
+    "touch_portrait_landscape": true,
+    "goal": true,
+    "events": [
+      "dialogue_end",
+      "goal",
+      "interact",
+      "step"
+    ],
+    "index_sha256": "4ff08e1c65c79d843d5bf6190decd220105f87f737d440fc846e8b3cb52c89e8"
+  }
+}

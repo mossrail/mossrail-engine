@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "project": "estudos-do-vale",
+  "identity": {
+    "setting": "Oficina seca em pomar habitado e posto molhado à beira do rio, em planos independentes.",
+    "motifs": [
+      "Cobre nas lanternas",
+      "Roupas de trabalho em linho e musgo",
+      "Construções reparadas pelos moradores"
+    ],
+    "avoid": [
+      "Unificar os dois lugares por filtro roxo global",
+      "Carimbar detalhes por toda a superfície",
+      "Girar a câmera para mascarar faltas de apoio"
+    ],
+    "readability": "Revisar personagem, área de descanso e ação em 1×, e bordas/material em recorte 4×."
+  },
+  "references": [
+    {
+      "source": "https://www.derekyu.com/makegames/pixelart.html",
+      "takeaway": "Escalas de valores produzem clusters legíveis; revisar forma antes de polir arestas."
+    },
+    {
+      "source": "https://store.steampowered.com/app/1062140/Garden_Story/",
+      "takeaway": "A materialidade do chão e das casas é distinguível mesmo com blocos econômicos; UI usa fundo claro próprio."
+    },
+    {
+      "source": "https://store.steampowered.com/app/977880/Eastward/",
+      "takeaway": "O quadro pode conduzir o olhar com uma fonte de luz localizada e superfícies em sombra."
+    },
+    {
+      "source": "https://raw.githubusercontent.com/godotengine/godot-docs/master/classes/class_ninepatchrect.rst",
+      "takeaway": "A borda de uma moldura tem proporções protegidas, independente da dimensão final."
+    }
+  ],
+  "checks": {
+    "ui_contrast": [
+      {
+        "name": "tinta do diário",
+        "ink": "#424f3d",
+        "paper": "#fff1ce",
+        "minimum": 4.5
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "posto-do-rio",
+      "frame": "river/scene.png",
+      "landmark": "river.original.png",
+      "materials": {
+        "ground": "#5d736a",
+        "foliage": "#38654d",
+        "structure": "#74624b",
+        "accent": "#f5c278"
+      },
+      "focus": "Lanterna âmbar à frente da madeira molhada e da água fria",
+      "quiet": [
+        944,
+        685,
+        72,
+        40
+      ],
+      "scan": [
+        360,
+        530,
+        604,
+        255
+      ],
+      "avoid_hue": [
+        272,
+        318,
+        0.03
+      ],
+      "max_repeat": 0.45,
+      "quiet_max_edges": 0.1
+    },
+    {
+      "id": "oficina-do-pomar",
+      "frame": "orchard/scene.png",
+      "landmark": "orchard.original.png",
+      "materials": {
+        "ground": "#d6ae6a",
+        "foliage": "#8c854d",
+        "structure": "#965638",
+        "accent": "#fae298"
+      },
+      "focus": "Raposinha com a lanterna pequena sob a varanda, objetos sugerem trabalho",
+      "quiet": [
+        806,
+        32,
+        125,
+        78
+      ],
+      "scan": [
+        227,
+        335,
+        732,
+        536
+      ],
+      "avoid_hue": [
+        272,
+        318,
+        0.03
+      ],
+      "max_repeat": 0.45,
+      "quiet_max_edges": 0.09
+    }
+  ]
+}

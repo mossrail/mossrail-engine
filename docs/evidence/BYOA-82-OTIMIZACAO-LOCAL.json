@@ -1,0 +1,107 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 56,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_optimization.py"
+      ],
+      "exit": 0,
+      "log_sha256": "43b3dc5e03d496888a0553c59e199783d957d38f3020d1862ca9590e570596fd"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_optimize_*.py"
+      ],
+      "exit": 0,
+      "log_sha256": "551997e91accf30209d03244cc42b4c664ed414dcfcd809f3f74e436c0f4b184"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Pooling, batching, instancing, culling, LOD e HLOD",
+      "verification": "Pool 40 vagas para 4.320 registros baseline; 138 sprites visíveis em quatro draws Mesa; culling de clusters e HLOD 2D de 90→37 comandos com pixels idênticos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Compressão de texturas, áudio, malha e animação",
+      "verification": "Round-trip exato de RGBA, PCM16 e dados numéricos; binário e overhead do envelope relatados separadamente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Streaming, leitura preguiçosa/assíncrona, cache e precompilação",
+      "verification": "Mesma entrega SHA a SHA, 9→4 requisições de leitura do processo; prefetch em threads, LRU e reutilização verificada do probe ELF.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Resolução dinâmica, qualidade adaptativa e trabalho de UI/partículas",
+      "verification": "Raster direto 29.968→16.857 em quadro reduzido e recuperação; 141→94 passos de VFX com contato preservado; 8→3 builds de HUD sem alterar bytes.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Física em repouso, distância, multidões, navegação e rede",
+      "verification": "Operações executadas e medidas em laboratório offline, estado físico/observações críticas/entrega virtual idênticos e wakeup provado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tamanho de build, remoção segura, gargalos e comparação",
+      "verification": "Tar gzip de 5.125→3.375 bytes no subgrafo declarado; prova isolada de includes pelo compilador; sem remover fonte, sem pressupor imports dinâmicos; relatório de recomendações a partir das métricas verificadas.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "cases": 10,
+    "sprite_pool": [
+      4320,
+      40
+    ],
+    "gles_draw_calls": 4,
+    "stream_reads": [
+      9,
+      4
+    ],
+    "stream_bytes": [
+      4452,
+      1800
+    ],
+    "hlod_commands": [
+      90,
+      37
+    ],
+    "hlod_raster_pixels": [
+      203616,
+      179616
+    ],
+    "adaptive_raster_pixels": [
+      29968,
+      16857
+    ],
+    "particle_steps": [
+      141,
+      94
+    ],
+    "hud_compiles": [
+      8,
+      3
+    ],
+    "prune_gzip_bytes": [
+      5125,
+      3375
+    ]
+  },
+  "limits": [
+    "Comparações locais em cargas declaradas, sem FPS, GPU física, Android ou modificação automática do projeto.",
+    "HLOD cobre proxy de sprites estáticos; redes são filas virtuais. Navegação/multidões e sleep são laboratório pequeno, não o solver inteiro.",
+    "Prune remove apenas membros fora do fechamento declarado do arquivo candidato, não símbolos ELF. Algumas amostras comprimidas em envelope JSON ficam maiores."
+  ]
+}

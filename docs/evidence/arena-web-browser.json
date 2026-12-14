@@ -1,0 +1,90 @@
+[
+  {
+    "id": "arquivo-toque",
+    "url": "offline-local",
+    "w": 390,
+    "h": 844,
+    "touch": true,
+    "matchTitle": "",
+    "impacts": 1,
+    "image": "191,179,131,255",
+    "route": "?modo=guardioes&dificuldade=facil&music=70&effects=85&dialogue=90&textSpeed=normal",
+    "resultOpen": false,
+    "config": {
+      "difficulty": "Sua vez · ×",
+      "arena": true,
+      "combat": true,
+      "cells": 9,
+      "fieldSize": [
+        304,
+        183
+      ],
+      "docOverflow": [
+        0,
+        0
+      ]
+    },
+    "turns": 3,
+    "outside": [],
+    "errors": []
+  },
+  {
+    "id": "arquivo-paisagem-compacta",
+    "url": "offline-local",
+    "w": 568,
+    "h": 320,
+    "touch": true,
+    "matchTitle": "",
+    "impacts": 1,
+    "image": "191,179,131,255",
+    "route": "?modo=guardioes&dificuldade=facil&music=70&effects=85&dialogue=90&textSpeed=normal",
+    "resultOpen": false,
+    "config": {
+      "difficulty": "Sua vez · ×",
+      "arena": true,
+      "combat": true,
+      "cells": 9,
+      "fieldSize": [
+        304,
+        183
+      ],
+      "docOverflow": [
+        0,
+        0
+      ]
+    },
+    "turns": 4,
+    "outside": [],
+    "errors": []
+  },
+  {
+    "id": "web-pc-jogo-completo",
+    "url": "http-isolated",
+    "w": 1280,
+    "h": 800,
+    "touch": false,
+    "full": true,
+    "matchTitle": "Vitória",
+    "impacts": 17,
+    "image": "192,182,131,255",
+    "route": "?modo=guardioes&dificuldade=facil&music=70&effects=85&dialogue=90&textSpeed=normal",
+    "resultOpen": true,
+    "config": {
+      "difficulty": "Sua vez · ×",
+      "arena": true,
+      "combat": true,
+      "cells": 9,
+      "fieldSize": [
+        304,
+        183
+      ],
+      "docOverflow": [
+        0,
+        0
+      ]
+    },
+    "turns": 61,
+    "outside": [],
+    "errors": []
+  }
+]

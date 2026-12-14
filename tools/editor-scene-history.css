@@ -1,0 +1,7 @@
+#mossrail-history-dialog{width:min(480px,calc(100% - 24px));color:var(--ink);background:var(--panel);border:1px solid var(--line-2);border-radius:6px;padding:12px}
+#mossrail-history-dialog::backdrop{background:#0908149c}
+#mossrail-history-dialog h2{font-size:1.12rem;margin-bottom:5px}
+#mossrail-history-state{color:var(--muted);font-size:.81rem}
+#mossrail-history-entries{display:grid;gap:4px;max-height:min(250px,40dvh);overflow:auto;padding-inline-start:24px;margin-block:10px}
+#mossrail-history-actions{display:flex;flex-wrap:wrap;gap:5px}
+@media(max-width:640px){#mossrail-history-actions button{min-height:43px}}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "family": "biped",
+  "assets": {
+    "body": "lino-side.json"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "asset": "body",
+      "bone": "root",
+      "order": 0,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "anchors": {
+    "support": {
+      "bone": "root",
+      "offset": [
+        3,
+        1
+      ]
+    }
+  },
+  "clips": {
+    "receive": {
+      "ticks": 13,
+      "loop": false,
+      "parts": {
+        "body": [
+          {
+            "tick": 0,
+            "squash": 0
+          },
+          {
+            "tick": 5,
+            "squash": -3
+          },
+          {
+            "tick": 10,
+            "squash": 2
+          },
+          {
+            "tick": 12,
+            "squash": 0
+          }
+        ]
+      }
+    }
+  }
+}

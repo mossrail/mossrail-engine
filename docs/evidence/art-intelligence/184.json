@@ -1,0 +1,111 @@
+{
+  "section": 184,
+  "operation": "art.184",
+  "cases": {
+    "state-0": {
+      "state": 0,
+      "lighting": "scene",
+      "scale": 1,
+      "camera": [
+        0,
+        30
+      ],
+      "reference_sha256": "67e027a5a1db1e985db7783b074b7bbb6b19d35733590568163a629676f8a745",
+      "reference_label": "captured technical baseline",
+      "capture_sha256": "67e027a5a1db1e985db7783b074b7bbb6b19d35733590568163a629676f8a745",
+      "total_changed_pixels": 0,
+      "unjustified_pixels": 0,
+      "unjustified_bbox": null,
+      "assets": [
+        {
+          "id": "player",
+          "screen_rect": [
+            75,
+            61,
+            89,
+            91
+          ],
+          "changed_pixels": 0
+        }
+      ],
+      "justifications": []
+    },
+    "state-1": {
+      "state": 19,
+      "lighting": "neutral",
+      "scale": 1,
+      "camera": [
+        0,
+        30
+      ],
+      "reference_sha256": "e0221a296c7ab6a6c5de52bb025843c5b1833cd06a3d33320ccd912900283517",
+      "reference_label": "technical baseline with two injected witness defects",
+      "capture_sha256": "c9147e194593d348df0f08d6ed7dbdbdcb9f7ecd45b3fd5e5087c2da85383941",
+      "total_changed_pixels": 2,
+      "unjustified_pixels": 1,
+      "unjustified_bbox": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "assets": [
+        {
+          "id": "player",
+          "screen_rect": [
+            102,
+            61,
+            116,
+            91
+          ],
+          "changed_pixels": 1
+        }
+      ],
+      "justifications": [
+        {
+          "entity": "player",
+          "rect": [
+            102,
+            61,
+            1,
+            1
+          ],
+          "reason": "Known one-pixel palette witness in the comparison fixture",
+          "changed": 1
+        }
+      ]
+    },
+    "state-2": {
+      "state": 178,
+      "lighting": "scene",
+      "scale": 2,
+      "camera": [
+        62,
+        0
+      ],
+      "reference_sha256": "8dcb12c0b5e32931e361c37b2627964df8c8d2a8f5aca66a77e3b8874b9002ee",
+      "reference_label": "captured technical baseline",
+      "capture_sha256": "8dcb12c0b5e32931e361c37b2627964df8c8d2a8f5aca66a77e3b8874b9002ee",
+      "total_changed_pixels": 0,
+      "unjustified_pixels": 0,
+      "unjustified_bbox": null,
+      "assets": [
+        {
+          "id": "player",
+          "screen_rect": [
+            332,
+            116,
+            360,
+            176
+          ],
+          "changed_pixels": 0
+        }
+      ],
+      "justifications": []
+    }
+  },
+  "engine_sha256": "3e75de43e7dc70d571429df03eb8bd571b542f75f6deef04e8a155dab3655ae3",
+  "project_sha256": "f81f5892610616f7d4622ad159266ee102f0e2209dc3b045a9be64e590f4ba9b",
+  "input_sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8",
+  "reference_scope": "deterministic technical captures and two injected fixture defects, not independent artistic approval"
+}

@@ -1,0 +1,1 @@
+{"verified":true,"csg_volumes":{"union":12.000000000000002,"intersection":4.0,"difference":3.9999999999999996,"coplanar-touch":15.999999999999996,"thin-difference":8.0108642578125e-05,"hole-weld":8.000000635782879},"degenerate_refused":true,"coplanar_and_crossing_detected":true,"bvh_candidates":3,"all_pair_count":120,"weld_and_hole_fill":true}

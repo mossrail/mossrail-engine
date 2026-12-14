@@ -1,0 +1,10 @@
+{
+  "schema": "mossrail.scene-visual-quality/v1",
+  "mode": "runtime",
+  "scene": "demos/portable/ronda-neon/project.json",
+  "samples": [0],
+  "expectations": [
+    {"entity": "player", "sample": 0, "min_visible_pixels": 10, "max_clipped_permille": 0, "max_overlap_permille": 0},
+    {"entity": "keeper", "sample": 0, "min_visible_pixels": 10, "max_clipped_permille": 0, "max_overlap_permille": 0}
+  ]
+}

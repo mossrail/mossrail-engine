@@ -1,0 +1,1 @@
+{"verified":true,"worker_killed_and_reconnected":true,"staged_rollout_percent":25,"stable_after_rollback":"r1","stable_after_independent_restore":"r2","no_auth_material_in_backup":true,"consent_revoked_and_honored":true,"ticket_isolated":true,"real_store_submission":false,"transport":"local inherited AF_UNIX socketpair"}

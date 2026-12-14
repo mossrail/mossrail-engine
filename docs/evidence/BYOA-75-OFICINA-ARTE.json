@@ -1,0 +1,208 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 37,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-art-workflow"
+      ],
+      "exit": 0,
+      "log_sha256": "74e31f205a9b9d842f68ab3edcddedb0f06a803114ffd566495cfa87142c83a8"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "art-workflow",
+        "sprites",
+        "--sheet",
+        "fixtures/workshop/courier-front.png",
+        "--plan",
+        "fixtures/art-workflow/courier.json"
+      ],
+      "exit": 0,
+      "log_sha256": "0107ad28566c6c7b4c66df54c71891209c7ee2a07274423e71b124869e02e277"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "art-workflow",
+        "mesh",
+        "--recipe",
+        "fixtures/art-workflow/cut.json",
+        "--texture",
+        "fixtures/workshop/courier-front.png"
+      ],
+      "exit": 0,
+      "log_sha256": "f2cc623561d323fa1d535f06121a9f280b553d76db647900f305e7448700b5ed"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Edição de sprites, recortes, atlas e colisores",
+      "verification": "Pega PNG existente no workshop, valida SHA e recorta sem resampling. Compare o RGBA de cada quadro, caixa alfa observada e timeline de duração/metadados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Fluxo modular de produtores de arte e materiais",
+      "verification": "Consolida contratos existentes de edição tilemap, composição, gradientes/grafos, terrenos, luz, partículas, rigs, animação e colisores sem substituir a interface. PNG gerado por ferramenta autorizada pode entrar com campos de origem; nenhum gerador foi invocado para o exemplo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Geometria, CSG, LOD, normais, tangentes, UV e bake amostral",
+      "verification": "Blender headless retirou 6 unidades cúbicas da malha de teste; 28 triângulos no detalhe e 12 no LOD. Oráculo independente verifica UV/TBN e interpolação, usa texels do PNG original e receptor do lightmap calculado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Integração programática com Blender, Aseprite e Krita",
+      "verification": "Blender executado de verdade com script fixo e receita de dados. Aseprite JSON Hash e OpenRaster são exportados e reimportados no fluxo, com bytes de camadas preservados e validação de caminhos/ZIP.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "atlas": {
+      "schema": "mossrail.sprite-workflow-report/v1",
+      "size": [
+        72,
+        36
+      ],
+      "records": [
+        {
+          "id": "front",
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 36,
+          "duration": 100
+        },
+        {
+          "id": "body",
+          "x": 36,
+          "y": 0,
+          "w": 23,
+          "h": 30,
+          "duration": 100
+        }
+      ],
+      "verification": {
+        "exact": true,
+        "frames": [
+          {
+            "id": "front",
+            "pixels": 1296,
+            "rgba_sha256": "ab4c74356406fb4493d803bad538a142e332eac05dd9a8b20f3ce3f50c3330e9",
+            "alpha_bounds": [
+              7,
+              4,
+              30,
+              34
+            ]
+          },
+          {
+            "id": "body",
+            "pixels": 690,
+            "rgba_sha256": "f313c736937f2c984e3b1a60a231085c812affc58c59d4f81d76917af2f3090c",
+            "alpha_bounds": [
+              0,
+              0,
+              23,
+              30
+            ]
+          }
+        ],
+        "pixels": 1986,
+        "atlas_sha256": "ceb685445a4a6ff62d55f9c4736c1252ffcc90697fd9fd7abdf93d62826fcace",
+        "source_sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+      },
+      "aseprite": {
+        "frames": {
+          "front": {
+            "frame": {
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "h": 36
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "h": 36
+            },
+            "sourceSize": {
+              "w": 36,
+              "h": 36
+            },
+            "duration": 100
+          },
+          "body": {
+            "frame": {
+              "x": 36,
+              "y": 0,
+              "w": 23,
+              "h": 30
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+              "x": 0,
+              "y": 0,
+              "w": 23,
+              "h": 30
+            },
+            "sourceSize": {
+              "w": 23,
+              "h": 30
+            },
+            "duration": 100
+          }
+        },
+        "meta": {
+          "app": "Mossrail",
+          "image": "atlas.png",
+          "format": "RGBA8888",
+          "size": {
+            "w": 72,
+            "h": 36
+          },
+          "scale": "1"
+        }
+      },
+      "collider_bounds": {
+        "front": [
+          7,
+          4,
+          30,
+          34
+        ],
+        "body": [
+          0,
+          0,
+          23,
+          30
+        ]
+      },
+      "ora_sha256": "a4cb70782df3e36d30a5d9ff3729bdd915de1e426da13ef77abaa92858894284",
+      "png_sha256": "ceb685445a4a6ff62d55f9c4736c1252ffcc90697fd9fd7abdf93d62826fcace",
+      "provenance": {
+        "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967",
+        "origin": "existing",
+        "author": "Não identificado na fixture",
+        "license": "NOASSERTION"
+      }
+    },
+    "mesh_counts": [
+      28,
+      12
+    ],
+    "blender_version": "4.3.2"
+  },
+  "limits": [
+    "Krita and Aseprite interoperability is through file contracts, not running those GUI apps or native .kra/.ase binaries.",
+    "Technical sample bake, supplied PNG and geometry diagnostics only. No generation, upload or new game art was done."
+  ]
+}

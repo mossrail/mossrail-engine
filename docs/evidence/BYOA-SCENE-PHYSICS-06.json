@@ -1,0 +1,19 @@
+{
+  "milestone": "BYOA revisioned scene physics preview 06",
+  "fully_accepted_of_65": 0,
+  "requirements_advanced": [4, 5, 6, 20, 49, 57],
+  "fixture": "disposable copy of demos/scene-visual/clareira.json",
+  "frames": 12,
+  "without_collider": {"final_x": 220, "contacts": 0},
+  "authored_collider": {"first_contact_tick": 4, "final_x": 132},
+  "after_editor_export": {"first_contact_tick": 6, "final_x": 155},
+  "editor_chromium": [
+    {"viewport": [1280, 800], "touch_emulated": false},
+    {"viewport": [844, 390], "touch_emulated": true}
+  ],
+  "editor_native_oracles": {"hierarchy_transforms": 960, "collider_bounds": 160},
+  "identical_result_transports": ["CLI", "JSON-RPC stdio", "MCP stdio"],
+  "controls_proven": ["dry run leaves original bytes and no journal", "undo restores original bytes and replay", "collision mask can filter the authored body", "degenerate collider transform rejected"],
+  "scope": "Separate native Rigid2D collision probe, not a gameplay-runtime migration or dedicated editor inspector.",
+  "new_art_or_layout": false
+}

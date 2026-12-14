@@ -1,0 +1,27 @@
+{
+  "pages": [
+    {
+      "sha256": "e8aaa86feb0035a53c2fc968ab010791fbc5d298e10b64774fc40fe13532efa2",
+      "path": "fixtures/render3d/maquette-mesh-page.json",
+      "bytes": 129
+    }
+  ],
+  "meshes": [
+    {
+      "id": "maquette",
+      "levels": [
+        "e8aaa86feb0035a53c2fc968ab010791fbc5d298e10b64774fc40fe13532efa2"
+      ]
+    }
+  ],
+  "budget_bytes": 129,
+  "steps": [
+    [
+      "maquette"
+    ],
+    [],
+    [
+      "maquette"
+    ]
+  ]
+}

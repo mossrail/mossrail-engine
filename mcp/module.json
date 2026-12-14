@@ -1,0 +1,34 @@
+{
+  "namespace": "mcp",
+  "maturity": "partial",
+  "paths": [
+    "docs/AGENT-SURFACE.md",
+    "mcp/serve",
+    "mossrail",
+    "schemas/agent-scene-operations.schema.json",
+    "tests/mossrail_agent.py",
+    "tools/mossrail_agent.py",
+    "tools/mossrail_mcp.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "mossrail",
+      "kind": "protocol",
+      "usage": "./mossrail --workspace PROJETO mcp"
+    },
+    {
+      "path": "tools/mossrail_mcp.py",
+      "kind": "source",
+      "usage": "Adaptador opcional de ferramentas MCP por stdio."
+    },
+    {
+      "path": "mcp/serve",
+      "kind": "protocol",
+      "usage": "Execute /CAMINHO/MOSSRAIL/mcp/serve a partir da pasta do projeto; inicia o protocolo stdio."
+    }
+  ],
+  "limits": [
+    "Não abre servidor de rede e não declara certificação de clientes MCP de terceiros.",
+    "Começa somente leitura; a opção --allow-write dá escrita apenas nas ferramentas documentadas."
+  ]
+}

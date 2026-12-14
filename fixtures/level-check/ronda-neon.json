@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "checkpoints": [
+    {
+      "id": "north-lookout",
+      "at": [
+        88,
+        24
+      ]
+    },
+    {
+      "id": "east-street",
+      "at": [
+        210,
+        120
+      ]
+    }
+  ],
+  "sight": [
+    {
+      "id": "clear-street",
+      "from": "spawn",
+      "to": "east-street",
+      "expect": "visible"
+    },
+    {
+      "id": "warehouse-occludes",
+      "from": "spawn",
+      "to": "north-lookout",
+      "expect": "occluded"
+    }
+  ]
+}

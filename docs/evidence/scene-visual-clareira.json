@@ -1,0 +1,30 @@
+{
+  "candidate_pixels": 172608,
+  "height": 270,
+  "layers": [
+    {
+      "frame": 0,
+      "id": "Fundo original",
+      "intersects_view": true
+    },
+    {
+      "frame": 3,
+      "id": "Onça",
+      "intersects_view": true
+    },
+    {
+      "frame": 3,
+      "id": "Batedora",
+      "intersects_view": true
+    }
+  ],
+  "origin": [
+    0.0,
+    0.0
+  ],
+  "rendering": "native_cpu_rgba_nearest",
+  "sample_seconds": 0.6,
+  "schema": 1,
+  "time_ms": 600,
+  "width": 480
+}

@@ -1,0 +1,41 @@
+{
+  "section": 54,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "scope": "Gates reproduzíveis de qualidade visual dos formatos e saídas suportados; não é avaliação estética nem implementação de backend GPU.",
+  "clauses": [
+    "Renders de referência são comparados pixel a pixel, com tolerância configurável, resolução e caixa das diferenças.",
+    "O gate de cenas detecta texturas ausentes, materiais inválidos e shaders não suportados. O pré-voo EGL/GLES detecta erros GLSL reais de compilação e link.",
+    "A inspeção mede invisibilidade inesperada, clipping e sobreposição na cobertura real do rasterizador.",
+    "A interface de cena e prévia é verificada em Chromium para fontes e texto, overflow, proporção, resolução, áreas seguras e alvos.",
+    "O raster nativo e do canvas Web coincide byte a byte em quadros de referência, em desktop, retrato e paisagem."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "make",
+        "test-visual-quality",
+        "PORTABLE_BUILD=RondaNeonWeb"
+      ],
+      "exit": 0,
+      "environment": [
+        "CHROMIUM=executável verificado",
+        "EGL/GLES software"
+      ]
+    }
+  ],
+  "integrated_report": "BYOA-14-VISUAL-WORKFLOW.json",
+  "integrated_report_sha256": "2d20d2ad1a4d47e29f858479a83c22dc4255f0734e5758368a0c67b60b853827",
+  "observed": {
+    "ui_runs": 6,
+    "ui_negative_regressions": 7,
+    "native_and_wasm_renders_compared": 15,
+    "RGBA_bytes_equal": 3456000,
+    "shader_compile_link_preflight": true,
+    "original_art_unchanged": true
+  },
+  "not_claimed": [
+    "Physical mobile devices",
+    "GPU shader rendering inside Mossrail",
+    "New art or editor redesign"
+  ]
+}

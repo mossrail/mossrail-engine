@@ -1,0 +1,133 @@
+{
+  "actors": [
+    {
+      "amplitude": 1,
+      "at": [
+        131,
+        120
+      ],
+      "dialogue": "THE EAST GATE IS OPEN.\nFOLLOW THE LIGHTS TO THE EXIT.",
+      "effect": "sway",
+      "id": "keeper",
+      "sprite": "keeper"
+    }
+  ],
+  "background": 2,
+  "fog": 28,
+  "genre": "topdown-rpg",
+  "goal": [
+    245,
+    90
+  ],
+  "ink": 12,
+  "layers": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "repeat_x": true,
+      "repeat_y": true,
+      "sprite": "street"
+    }
+  ],
+  "map": [
+    "222222222222222222222222",
+    "200000000000000000000002",
+    "202222200222220022222202",
+    "202222200222220022222202",
+    "202222200222220022222202",
+    "200000000000000000000002",
+    "200000000000000000000002",
+    "200000000000000000000002",
+    "200000000000000002200002",
+    "200000000000011111100002",
+    "200011111100011111100002",
+    "200011111100011111100002",
+    "200011111100011111100002",
+    "200000000000000000000002",
+    "222222222222222222222222"
+  ],
+  "materials": [
+    {
+      "base": 20,
+      "top": 22
+    },
+    {
+      "base": 4,
+      "top": 6
+    }
+  ],
+  "music": {
+    "loop": true,
+    "scale": "A minor",
+    "tracks": [
+      "music/pulse1.mml",
+      "music/pulse2.mml",
+      "music/bass.mml",
+      "music/drums.mml"
+    ]
+  },
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325C",
+    "#55416C",
+    "#765078",
+    "#9C5E83",
+    "#C07083",
+    "#E68979",
+    "#FBA46F",
+    "#FFD086",
+    "#FFE8B0",
+    "#FFF5D9",
+    "#25233A",
+    "#39344C",
+    "#53435B",
+    "#715361",
+    "#91646D",
+    "#B88079",
+    "#D69C83",
+    "#18334B",
+    "#225268",
+    "#2B7280",
+    "#378D82",
+    "#5EAA85",
+    "#92C785",
+    "#C3DF9B",
+    "#2B3153",
+    "#405482",
+    "#5C76AC",
+    "#88A3D2",
+    "#F26091"
+  ],
+  "player": {
+    "amplitude": 2,
+    "at": [
+      80,
+      120
+    ],
+    "effect": "none",
+    "id": "player",
+    "sprite": "wanderer"
+  },
+  "preset": "cyberpunk_rain",
+  "seed": 73,
+  "sfx": {
+    "coin": "sfx/coin.json",
+    "explosion": "sfx/explosion.json",
+    "goal": "sfx/goal.json",
+    "interact": "sfx/interact.json",
+    "jump": "sfx/jump.json",
+    "land": "sfx/land.json",
+    "laser": "sfx/laser.json",
+    "step": "sfx/step.json"
+  },
+  "sprites": {
+    "keeper": "sprites/keeper.json",
+    "street": "sprites/street.json",
+    "wanderer": "sprites/wanderer.json"
+  },
+  "version": 1
+}

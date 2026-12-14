@@ -1,0 +1,15 @@
+{
+  "section": 187,
+  "coarse_rules": 7,
+  "distinct_candidate_passed": true,
+  "deviant_candidate_features": [
+    "mean_chroma",
+    "foreground_coverage",
+    "height_width_ratio",
+    "quadrant_balance"
+  ],
+  "denied_before_read": true,
+  "reference_reuse_rejected": true,
+  "raster_exported": false,
+  "scope": "synthetic diagnostic rights fixtures"
+}

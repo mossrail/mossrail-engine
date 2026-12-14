@@ -1,0 +1,1275 @@
+{
+  "checks": [
+    {
+      "check": "reference-frames",
+      "observed": {},
+      "ok": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "scene-contracts",
+      "observed": {
+        "fixture_assets": "existing",
+        "mesa_viewport": true,
+        "missing_invalid_textures": true,
+        "runtime_coverage": true,
+        "shader_support": "not_supported",
+        "studio_materials": true
+      },
+      "ok": true,
+      "stdout_sha256": "5a4e81df7a764cea7ea4a164d54ac75f750ff104c7aac6e6ca7159f1aed915db"
+    },
+    {
+      "check": "editor-ui",
+      "observed": {
+        "browser": "131.0.6778.0",
+        "html_sha256": "54fa393f4e132513a4238c06dfbb9de49f31fccd5862a42a08db64075ca79bb4",
+        "injected": [
+          {
+            "detected": true,
+            "expected": "UI_TEXT_CLIPPED",
+            "findings": [
+              {
+                "axes": [
+                  "x"
+                ],
+                "code": "UI_TEXT_CLIPPED",
+                "selector": "#stage-preview"
+              }
+            ],
+            "id": "clipping",
+            "target": "#stage-preview"
+          },
+          {
+            "detected": true,
+            "expected": "UI_FONT_NOT_LOADED",
+            "findings": [
+              {
+                "code": "UI_FONT_NOT_LOADED",
+                "computed": "MossrailMissingVisualQA, system-ui",
+                "declared": [
+                  {
+                    "family": "MossrailMissingVisualQA",
+                    "status": "error"
+                  }
+                ],
+                "selector": ".brand h1"
+              }
+            ],
+            "id": "font",
+            "target": ".brand h1"
+          },
+          {
+            "detected": true,
+            "expected": "UI_HORIZONTAL_OVERFLOW",
+            "findings": [
+              {
+                "code": "UI_HORIZONTAL_OVERFLOW",
+                "contentWidth": 551,
+                "expected": 390,
+                "selector": "html",
+                "viewport": 390
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 133.5,
+                  "x": 4,
+                  "y": 1120
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#palco\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 133.5,
+                  "x": 140.5,
+                  "y": 1120
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#project-dock\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 133.5,
+                  "x": 277,
+                  "y": 1120
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#hierarchy\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 133.5,
+                  "x": 413.5,
+                  "y": 1120
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#inspector\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              }
+            ],
+            "id": "overflow",
+            "target": "html"
+          },
+          {
+            "detected": true,
+            "expected": "UI_CANVAS_ASPECT",
+            "findings": [
+              {
+                "backing": [
+                  760,
+                  1250
+                ],
+                "code": "UI_CANVAS_ASPECT",
+                "css": [
+                  380,
+                  312.265625
+                ],
+                "dpr": 2,
+                "selector": "#canvas"
+              }
+            ],
+            "id": "aspect",
+            "target": "#canvas"
+          },
+          {
+            "detected": true,
+            "expected": "UI_VIEWPORT_SIZE",
+            "findings": [
+              {
+                "actual": [
+                  100,
+                  312.265625
+                ],
+                "code": "UI_VIEWPORT_SIZE",
+                "expected": [
+                  300,
+                  190
+                ],
+                "selector": "#canvas"
+              },
+              {
+                "canvas": {
+                  "height": 312.265625,
+                  "width": 100,
+                  "x": 5,
+                  "y": 248
+                },
+                "code": "UI_VIEWPORT_COVERAGE",
+                "selector": "#canvas",
+                "viewport": {
+                  "height": 312.265625,
+                  "width": 380,
+                  "x": 5,
+                  "y": 248
+                }
+              }
+            ],
+            "id": "preview-size",
+            "target": "#canvas"
+          },
+          {
+            "detected": true,
+            "expected": "UI_TARGET_SIZE",
+            "findings": [
+              {
+                "actual": [
+                  93.25,
+                  18
+                ],
+                "code": "UI_TARGET_SIZE",
+                "expected": [
+                  44,
+                  44
+                ],
+                "selector": ".mobile-jump a[href=\"#palco\"]"
+              }
+            ],
+            "id": "phone-target",
+            "target": ".mobile-jump a[href=\"#palco\"]"
+          },
+          {
+            "detected": true,
+            "expected": "UI_SAFE_AREA",
+            "findings": [
+              {
+                "code": "UI_SAFE_AREA_PADDING",
+                "paddingBottom": 3,
+                "requiredBottom": 24,
+                "selector": ".mobile-jump"
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 93.25,
+                  "x": 4,
+                  "y": 797
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#palco\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 93.25,
+                  "x": 100.25,
+                  "y": 797
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#project-dock\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 93.25,
+                  "x": 196.5,
+                  "y": 797
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#hierarchy\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              },
+              {
+                "actual": {
+                  "height": 44,
+                  "width": 93.25,
+                  "x": 292.75,
+                  "y": 797
+                },
+                "code": "UI_SAFE_AREA",
+                "selector": ".mobile-jump a[href=\"#inspector\"]",
+                "usable": {
+                  "bottom": 820,
+                  "left": 0,
+                  "right": 390,
+                  "top": 0
+                }
+              }
+            ],
+            "id": "safe-area",
+            "target": ".mobile-jump a[href=\"#palco\"]"
+          }
+        ],
+        "ok": true,
+        "runs": [
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 315.65625,
+                "width": 710.5,
+                "x": 241,
+                "y": 189
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 317.5,
+                "y": 87
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 241,
+                "y": 87
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 9,
+                "y": 514.15625
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 208.765625,
+                "y": 514.15625
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 98.46875,
+                "y": 514.15625
+              }
+            },
+            "documentWidth": 1280,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "desktop",
+            "safe_area": {
+              "insets": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "zero"
+            },
+            "stage": "cena",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              }
+            ],
+            "touch_emulated": false,
+            "viewport": [
+              1280,
+              850
+            ]
+          },
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 315.65625,
+                "width": 710.5,
+                "x": 241,
+                "y": 189
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 317.5,
+                "y": 87
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 241,
+                "y": 87
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 9,
+                "y": 514.15625
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 208.765625,
+                "y": 514.15625
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 98.46875,
+                "y": 514.15625
+              }
+            },
+            "documentWidth": 1280,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "desktop",
+            "safe_area": {
+              "insets": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "zero"
+            },
+            "stage": "previa",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              }
+            ],
+            "touch_emulated": false,
+            "viewport": [
+              1280,
+              850
+            ]
+          },
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 312.265625,
+                "width": 380,
+                "x": 5,
+                "y": 248
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 81.5,
+                "y": 93
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 5,
+                "y": 93
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 5,
+                "y": 568.765625
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 204.765625,
+                "y": 568.765625
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 94.46875,
+                "y": 568.765625
+              },
+              ".mobile-jump a[href=\"#hierarchy\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 196.5,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#inspector\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 292.75,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#palco\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 4,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#project-dock\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 100.25,
+                "y": 773
+              }
+            },
+            "documentWidth": 390,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "telefone-retrato",
+            "safe_area": {
+              "insets": {
+                "bottom": 24,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "css-synthetic",
+              "substitutions": 2
+            },
+            "stage": "cena",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#palco\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#project-dock\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#hierarchy\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#inspector\"]"
+              }
+            ],
+            "touch_emulated": true,
+            "viewport": [
+              390,
+              844
+            ]
+          },
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 312.265625,
+                "width": 380,
+                "x": 5,
+                "y": 248
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 81.5,
+                "y": 93
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 5,
+                "y": 93
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 5,
+                "y": 568.765625
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 204.765625,
+                "y": 568.765625
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 94.46875,
+                "y": 568.765625
+              },
+              ".mobile-jump a[href=\"#hierarchy\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 196.5,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#inspector\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 292.75,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#palco\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 4,
+                "y": 773
+              },
+              ".mobile-jump a[href=\"#project-dock\"]": {
+                "height": 44,
+                "width": 93.25,
+                "x": 100.25,
+                "y": 773
+              }
+            },
+            "documentWidth": 390,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "telefone-retrato",
+            "safe_area": {
+              "insets": {
+                "bottom": 24,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "css-synthetic",
+              "substitutions": 2
+            },
+            "stage": "previa",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#palco\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#project-dock\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#hierarchy\"]"
+              },
+              {
+                "rectangles": 1,
+                "selector": ".mobile-jump a[href=\"#inspector\"]"
+              }
+            ],
+            "touch_emulated": true,
+            "viewport": [
+              390,
+              844
+            ]
+          },
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 202.796875,
+                "width": 826,
+                "x": 9,
+                "y": 156
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 85.5,
+                "y": 87
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 9,
+                "y": 87
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 9,
+                "y": 368.296875
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 208.765625,
+                "y": 368.296875
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 98.46875,
+                "y": 368.296875
+              }
+            },
+            "documentWidth": 844,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "telefone-paisagem",
+            "safe_area": {
+              "insets": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "zero"
+            },
+            "stage": "cena",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              }
+            ],
+            "touch_emulated": true,
+            "viewport": [
+              844,
+              390
+            ]
+          },
+          {
+            "boxes": {
+              "#canvas": {
+                "height": 202.796875,
+                "width": 826,
+                "x": 9,
+                "y": 156
+              },
+              "#stage-preview": {
+                "height": 32,
+                "width": 82.203125,
+                "x": 85.5,
+                "y": 87
+              },
+              "#stage-scene": {
+                "height": 32,
+                "width": 73.5,
+                "x": 9,
+                "y": 87
+              },
+              "#tab-assets": {
+                "height": 32,
+                "width": 89.46875,
+                "x": 9,
+                "y": 368.296875
+              },
+              "#tab-console": {
+                "height": 32,
+                "width": 95.59375,
+                "x": 208.765625,
+                "y": 368.296875
+              },
+              "#tab-timeline": {
+                "height": 32,
+                "width": 110.296875,
+                "x": 98.46875,
+                "y": 368.296875
+              }
+            },
+            "documentWidth": 844,
+            "findings": [],
+            "fonts": [
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": ".brand h1",
+                "used": [
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 8,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#stage-preview",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 7,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              },
+              {
+                "computed": "system-ui, -apple-system, sans-serif",
+                "declared": [],
+                "selector": "#tab-timeline",
+                "used": [
+                  {
+                    "familyName": "DejaVu Sans",
+                    "glyphCount": 1,
+                    "isCustomFont": false,
+                    "postScriptName": "DejaVuSans"
+                  },
+                  {
+                    "familyName": "Noto Sans",
+                    "glyphCount": 9,
+                    "isCustomFont": false,
+                    "postScriptName": "NotoSans-Bold"
+                  }
+                ]
+              }
+            ],
+            "profile": "telefone-paisagem",
+            "safe_area": {
+              "insets": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "mode": "zero"
+            },
+            "stage": "previa",
+            "text": [
+              {
+                "rectangles": 1,
+                "selector": ".brand h1"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-scene"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#stage-preview"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-assets"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-timeline"
+              },
+              {
+                "rectangles": 1,
+                "selector": "#tab-console"
+              }
+            ],
+            "touch_emulated": true,
+            "viewport": [
+              844,
+              390
+            ]
+          }
+        ],
+        "schema": "mossrail.ui-visual-quality/v1",
+        "source_unchanged": true
+      },
+      "ok": true,
+      "stdout_sha256": "26d5cced68eafff0e2b680ae1dd3cdba3095ea94e012a3b5f40d0f46e4bd6eef"
+    },
+    {
+      "check": "shader-preflight",
+      "observed": {},
+      "ok": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "linux-chromium-parity",
+      "observed": {
+        "checks": [
+          {
+            "DPR": 1,
+            "RGBA_bytes_compared": 1152000,
+            "frames": 5,
+            "size": [
+              980,
+              680
+            ],
+            "viewport": "desktop"
+          },
+          {
+            "DPR": 2,
+            "RGBA_bytes_compared": 1152000,
+            "frames": 5,
+            "size": [
+              390,
+              844
+            ],
+            "viewport": "portrait"
+          },
+          {
+            "DPR": 2,
+            "RGBA_bytes_compared": 1152000,
+            "frames": 5,
+            "size": [
+              600,
+              360
+            ],
+            "viewport": "landscape"
+          }
+        ],
+        "index_sha256": "b3a4e2efb00fbcc19f9265cb7f63f113f3991214fced6295cf1c431c8f9d4e78",
+        "native_and_wasm_rgba_equal": true,
+        "offline": true,
+        "physical_mobile": false,
+        "schema": "mossrail.visual-platforms/v1",
+        "ticks": [
+          0,
+          19,
+          88,
+          178,
+          199
+        ]
+      },
+      "ok": true,
+      "stdout_sha256": "5c7ae35001e5f3afacc0ad0e683fe2310d8552d100bdfe5e54e9f74d9a9ecc4d"
+    }
+  ],
+  "limitations": [
+    "touch and safe area emulated; no physical mobile device tested",
+    "shader preflight is OpenGL ES validation, not an engine shader renderer",
+    "authored visual contracts and fixtures, not an automatic aesthetic score"
+  ],
+  "ok": true,
+  "schema": "mossrail.visual-quality-workflow/v1"
+}

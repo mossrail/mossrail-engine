@@ -1,0 +1,93 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 40,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-portable-localization",
+        "PORTABLE_BUILD=../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "cbdab9d380e308a2a87b6705457a0ec7e332fef929f12a3f16884552ee919b10"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_mossrail_localization_player.cjs",
+        "../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "35c6f19419f71319f9509f9407bcfefca630c5bb05202a6557108653b939b6b5"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_mossrail_accessibility_browser.cjs",
+        "../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "b8f7af53cdcfd11a50212c0499cba0507b223186c559efb2e8c7af0fd5593c6d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/portable_runtime/package_localization.py",
+        "../runtime06-web",
+        "--catalog",
+        "fixtures/localization-portable/catalog.json",
+        "--media-root",
+        "<fixtures>",
+        "--out",
+        "<new-html>"
+      ],
+      "exit": 0,
+      "log_sha256": "7f57f05f566a5a60ca9a70554f9c1c0d476e5acebce245de20c214f58b00c912"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Arquivos, chaves, idiomas, fallback, plurais, números, datas, moedas e Unicode",
+      "verification": "Catálogo versionado e auditado pelo motor; Chromium usa Intl com argumentos tipados, plurais e fallback na troca de idiomas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "RTL, idiomas asiáticos, shaping e font fallback",
+      "verification": "Arábico e japonês na interface real do Chromium, direção e controles independentes, shaping e fontes de fallback do host.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Imagens, áudio, vídeo e troca em runtime",
+      "verification": "PNG, WAV PCM e WebM decodificados no HTML portátil sem rede ou autoplay; a troca ao vivo preserva o WASM e a simulação.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Ausências, clipping, pseudo, placeholders e importação/exportação",
+      "verification": "Texto renderizado auditado por medidas no DOM; fallback e argumentos faltantes observáveis; CSV seguro e roundtrip de texto Unicode e plural.",
+      "result": "pass"
+    }
+  ],
+  "pack": {
+    "catalog_sha256": "47437c2464e143c8f8b3edf5b0acb770795fe5290767bd3afa0054bc2520888d",
+    "index_sha256": "ed04cfbe49b034087641ad783b7f06b653fcdc4e2737f60dd11a59b8399eb45b",
+    "media": {
+      "bank-loop.wav": "6d64bd59956c09503931258a2d336c4c77be9ac858572c0cccc42f6355718f26",
+      "clareira-ja.png": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+      "clareira.png": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+      "clareira.webm": "7646ba85b4c34da1fc8989a3ab66d7a057670abc03ea22594b7192990d2abd1e"
+    },
+    "media_bytes": 182776,
+    "media_count": 4,
+    "ok": true,
+    "wasm_sha256": "929311cff54cccce4481d618089abc8a5d840790f6437ca240a9353dc41db5c8"
+  },
+  "browser_result": "OK offline Chromium: five locale modes, native game continuity, Arabic RTL/LTR controls, Intl plural/value/date/currency, fallback/pseudo/clipping, decoded PNG/PCM/WebM without autoplay, no source writes or network.",
+  "limits": [
+    "Opt-in portable Web shell and bound UI strings, not all game content or native font shaping.",
+    "Host system fonts and browser codecs, emulated mobile viewport, no physical handset.",
+    "Only audited DOM boxes; canvas and ancestor clipping are not automatically audited."
+  ]
+}

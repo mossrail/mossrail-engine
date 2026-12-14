@@ -1,0 +1,83 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "environment": "Linux x86-64 static native CLI and offline Chromium; real portable WASM fixture",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-import-consumers",
+        "PORTABLE_BUILD=../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "69340d034c3d5988cdfe506e259c367ac11429d51c00354641e716237f93439c"
+    },
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "86fa87379cd6d094a3a00d41dbff3591c90c485f5ffa479b5459cfd080e0f181"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-scene-import-inert"
+      ],
+      "exit": 0,
+      "log_sha256": "6e7615533f7fb7ba65712ad3d05fa59d08960eb4e535ec1e3c33f25e3349235c"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "python3 tests/native_project_manifest.py build/engine && python3 tests/test_mossrail_project_kit.py build/engine && python3 tests/legacy.py build/engine && python3 tests/authoring.py build/engine && python3 tests/test_mossrail_import_surfaces.py"
+      ],
+      "exit": 0,
+      "log_sha256": "c6ed2cbef87a743f43715233779e6b238130ec22d1c06881a34ec7facecb553f"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "./mossrail docs index --check && python3 tests/test_mossrail_docs_index.py"
+      ],
+      "exit": 0,
+      "log_sha256": "1c4495831116a871232450ed53b4dbb8e1fe94a306b587cbce1e8f9dc45c6881"
+    }
+  ],
+  "implemented": [
+    "strict regular unlinked implicit legacy entry and asset inputs; invalid existing JSON never falls back to TOML",
+    "legacy JSON and TOML preserve 200-frame game and ECS output; CLI kit IDs independent of managed session IDs",
+    "native PNG/glTF, graph and host context checks at real entrypoints",
+    "actual editor scene imports remain inert text/metadata; rejected reads retain prior scene",
+    "standalone packaging discards imported HTML wrapper and pins the real portable payload"
+  ],
+  "not_accepted": [
+    "all importers or hostile concurrent local filesystem writers",
+    "host aggregate resources and privilege separation, full sandbox for direct native CLI",
+    "publisher identity or general WASM runtime quota guarantees"
+  ]
+}

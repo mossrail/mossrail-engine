@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "fallback": "pt-BR",
+  "locales": {
+    "pt-BR": {
+      "ui.language": "Idioma",
+      "ui.loading": "Carregando",
+      "ui.ready": "Motor pronto",
+      "ui.unavailable": "Motor indisponível",
+      "ui.movement": "Movimento",
+      "ui.controls": "Comandos",
+      "ui.up": "Cima",
+      "ui.left": "Esquerda",
+      "ui.down": "Baixo",
+      "ui.right": "Direita",
+      "ui.jump": "Pular",
+      "ui.use": "Usar",
+      "ui.sound": "Som",
+      "ui.sound_on": "Som ligado",
+      "ui.no_audio": "Sem áudio",
+      "ui.reset": "Reiniciar",
+      "ui.help": "Use as setas para mover e E para conversar.",
+      "ui.title": "Ronda Neon",
+      "ui.record_replay": "Reiniciar e gravar",
+      "ui.download_replay": "Baixar gravação",
+      "ui.canvas": "Tela jogável",
+      "demo.plural": {
+        "one": "{count} item",
+        "other": "{count} itens"
+      },
+      "demo.number": "Número: {value}",
+      "demo.date": "Data: {value}",
+      "demo.currency": "Preço: {value}"
+    },
+    "en": {
+      "ui.language": "Language",
+      "ui.loading": "Loading",
+      "ui.ready": "Engine ready",
+      "ui.unavailable": "Engine unavailable",
+      "ui.movement": "Movement",
+      "ui.controls": "Controls",
+      "ui.up": "Up",
+      "ui.left": "Left",
+      "ui.down": "Down",
+      "ui.right": "Right",
+      "ui.jump": "Jump",
+      "ui.use": "Use",
+      "ui.sound": "Sound",
+      "ui.sound_on": "Sound on",
+      "ui.no_audio": "No audio",
+      "ui.reset": "Restart",
+      "ui.title": "Neon Patrol",
+      "ui.record_replay": "Restart and record",
+      "ui.download_replay": "Download recording",
+      "ui.canvas": "Playable screen",
+      "demo.plural": {
+        "one": "{count} item",
+        "other": "{count} items"
+      },
+      "demo.number": "Number: {value}",
+      "demo.date": "Date: {value}",
+      "demo.currency": "Price: {value}"
+    },
+    "ar": {
+      "ui.language": "اللغة",
+      "ui.loading": "جارٍ التحميل",
+      "ui.ready": "المحرك جاهز",
+      "ui.unavailable": "المحرك غير متاح",
+      "ui.movement": "الحركة",
+      "ui.controls": "التحكم",
+      "ui.up": "أعلى",
+      "ui.left": "يسار",
+      "ui.down": "أسفل",
+      "ui.right": "يمين",
+      "ui.jump": "قفز",
+      "ui.use": "استخدام",
+      "ui.sound": "الصوت",
+      "ui.sound_on": "الصوت يعمل",
+      "ui.no_audio": "لا صوت",
+      "ui.reset": "إعادة",
+      "ui.help": "استخدم الأسهم للحركة وتفاعل مع الحارس.",
+      "ui.title": "دورية النيون",
+      "ui.record_replay": "إعادة وتسجيل",
+      "ui.download_replay": "تنزيل التسجيل",
+      "ui.canvas": "شاشة اللعب",
+      "demo.plural": {
+        "one": "عنصر واحد",
+        "two": "عنصران ({count})",
+        "other": "{count} عناصر"
+      },
+      "demo.number": "العدد: {value}",
+      "demo.date": "التاريخ: {value}",
+      "demo.currency": "السعر: {value}"
+    },
+    "ja": {
+      "ui.language": "言語",
+      "ui.loading": "読み込み中",
+      "ui.ready": "エンジン準備完了",
+      "ui.unavailable": "エンジン利用不可",
+      "ui.movement": "移動",
+      "ui.controls": "操作",
+      "ui.up": "上",
+      "ui.left": "左",
+      "ui.down": "下",
+      "ui.right": "右",
+      "ui.jump": "ジャンプ",
+      "ui.use": "使う",
+      "ui.sound": "音",
+      "ui.sound_on": "音あり",
+      "ui.no_audio": "音なし",
+      "ui.reset": "再開",
+      "ui.help": "矢印キーで移動します。",
+      "ui.title": "ネオン巡回",
+      "ui.record_replay": "再開して記録",
+      "ui.download_replay": "記録をダウンロード",
+      "ui.canvas": "ゲーム画面",
+      "demo.plural": {
+        "other": "{count} 個"
+      },
+      "demo.number": "数値: {value}",
+      "demo.date": "日付: {value}",
+      "demo.currency": "価格: {value}"
+    }
+  },
+  "assets": {
+    "pt-BR": {
+      "image": "clareira.png",
+      "audio": "bank-loop.wav",
+      "video": "clareira.webm"
+    },
+    "ja": {
+      "image": "clareira-ja.png"
+    }
+  }
+}

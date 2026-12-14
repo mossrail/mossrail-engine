@@ -1,0 +1,9 @@
+{
+  "section": 157,
+  "ring_area_px": 16,
+  "ring_perimeter_segments": 32,
+  "ring_holes": 1,
+  "clusters_connect4": 4,
+  "clusters_connect8": 3,
+  "shared_edges": 2
+}

@@ -1,0 +1,19 @@
+{
+  "section": 156,
+  "native_size": [
+    20,
+    17
+  ],
+  "native_pivot": [
+    10,
+    16
+  ],
+  "world_size": [
+    2.5,
+    2.125
+  ],
+  "nearest_preview_scale": 6,
+  "exact_pixel_and_reconstructed_control": true,
+  "off_grid_pivot_rejected": true,
+  "original_revision_preserved": true
+}

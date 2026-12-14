@@ -1,0 +1,10 @@
+{
+  "wave": "triangle",
+  "freq_start": 370,
+  "freq_end": 220,
+  "attack": 0.002,
+  "decay": 0.075,
+  "sustain": 0.2,
+  "release": 0.04,
+  "gain": 0.24
+}

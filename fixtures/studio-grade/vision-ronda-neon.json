@@ -1,0 +1,71 @@
+{
+  "schema": "mossrail.studio-vision/v1",
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "input": "demos/portable/ronda-neon-gerador/input.json",
+  "pillars": [
+    {
+      "id": "orientacao",
+      "text": "Uma conversa curta aponta a direção e devolve o controle, sem abrir um menu de missão.",
+      "events": [
+        "interact"
+      ]
+    },
+    {
+      "id": "ronda-curta",
+      "text": "A travessia termina quando a viajante alcança a saída, não quando o diálogo acaba.",
+      "events": [
+        "goal"
+      ]
+    }
+  ],
+  "audience": "Pessoas que gostam de exploração 2D curta, com objetivo claro e sem exigir familiaridade com RPGs.",
+  "fantasy": "Ser uma viajante noturna que cruza uma rua de neon seguindo a indicação de um guardião.",
+  "identity": "Pixel art em vista superior, rua de neon em chuva noturna, contraste quente das luzes sobre uma base fria e uma saída a leste.",
+  "scope": {
+    "max_frames": 200,
+    "allowed_mechanics": [
+      "move",
+      "interact",
+      "goal"
+    ]
+  },
+  "authorized_refs": [
+    {
+      "path": "demos/portable/ronda-neon-gerador/project.json",
+      "sha256": "f81f5892610616f7d4622ad159266ee102f0e2209dc3b045a9be64e590f4ba9b"
+    },
+    {
+      "path": "demos/portable/ronda-neon-gerador/input.json",
+      "sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8"
+    },
+    {
+      "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+      "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+    },
+    {
+      "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+      "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+    }
+  ],
+  "decisions": [
+    {
+      "pillar": "orientacao",
+      "option": "Pista falada pelo guardião perto da entrada.",
+      "rejected": "Mapa de missão e marcador permanente.",
+      "why": "O percurso é curto; uma indicação contextual mantém a atenção na rua e é comprovável pelo evento de interação."
+    },
+    {
+      "pillar": "ronda-curta",
+      "option": "Uma saída ao fim da travessia.",
+      "rejected": "Combate, inventário ou fase adicional antes da saída.",
+      "why": "A fixture precisa provar orientação e deslocamento com a rota já existente, sem afirmar mecânicas que o projeto não implementa."
+    }
+  ],
+  "success": {
+    "required_events": [
+      "interact",
+      "goal"
+    ],
+    "goal_by_frame": 190
+  }
+}

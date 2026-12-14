@@ -1,0 +1,15 @@
+{
+  "section": 175,
+  "real_camera_states": [
+    0,
+    178
+  ],
+  "real_viewport_aspects": [
+    1.6,
+    1.192090395480226,
+    0.38537549407114624
+  ],
+  "real_views": 5,
+  "cropped_control_visible_fraction": 0.5,
+  "mass_is_local_proxy_not_art_rating": true
+}

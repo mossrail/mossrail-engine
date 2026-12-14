@@ -1,0 +1,32 @@
+{
+  "frames": [
+    {
+      "frame_duration": 60,
+      "pixels": [
+        "...DDD.....",
+        "..DTTTD....",
+        ".DTTUUTD...",
+        ".DUTTTUD...",
+        ".DUDDDUD...",
+        ".DUDCDUD...",
+        "..DTCTD....",
+        "..DKKKKD...",
+        ".DKLLKLKD..",
+        ".DKLMMLKD..",
+        "..DKKKKD...",
+        "...DKDKD...",
+        "...DD.DD..."
+      ]
+    }
+  ],
+  "hitbox": [
+    -4,
+    -5,
+    8,
+    5
+  ],
+  "pivot_point": [
+    5,
+    12
+  ]
+}

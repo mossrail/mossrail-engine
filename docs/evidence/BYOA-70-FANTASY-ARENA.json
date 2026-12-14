@@ -1,0 +1,213 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 26,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-fantasy-arena"
+      ],
+      "exit": 0,
+      "log_sha256": "504a5afbfe0db8f80dd6d04cc96d67b279392e5cb9e77f4733f2a144bb37d751"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "arena",
+        "run",
+        "--scenario",
+        "fixtures/arena-combat/orchard.json"
+      ],
+      "exit": 0,
+      "log_sha256": "e5f934c4c5c631045d8bf760e89b356be2bb7cf6cd3b3eb98ac3a2a7b8aacdb6"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "arena",
+        "run",
+        "--scenario",
+        "fixtures/arena-combat/orchard.json",
+        "--format",
+        "feedback-track"
+      ],
+      "exit": 0,
+      "log_sha256": "d6967747f34d955f4a3cd5e3195ded0b8df7f4879e605299d99534d25c977e30"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Pools, defesas, tipos, escudos e volumes de contato 2D/3D",
+      "verification": "Desfechos analíticos de armadura/resistência/escudo e recurso no CLI. Orbe de fantasia varre volume fino em 3D, feixe instantâneo respeita política de fogo amigo. Golpes curtos, área e cura demonstrados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Combos, bloqueio, esquiva, aparo, carga, knockback, stagger e alvo",
+      "verification": "Janela de recarga com dívida exata, dois disparos carregados observados em frames distintos, combo incrementa. O reducer aplica janelas de guarda, crítico tipado, deslocamentos, cura e invulnerabilidade sem overdraft.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Feedback, hitstop, shake e integração de eventos",
+      "verification": "Dano real gera número, cue e pausa de apresentação (32 ticks de sistema produzem 40 apresentados). Mixer PCM existente usa o track para soar nas amostras 1600 e 16800; cue de animação/partícula é contrato para consumidor.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Testes e replay determinístico",
+      "verification": "Mesma entrada e seed preservam bytes JSON e hashes de estado por tick. Fogo amigo, desvio em Z e parâmetros inválidos cobertos; reducer legado por turno passa regressão separada.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "ticks": 32,
+    "visual_ticks": 40,
+    "audio_samples": [
+      1600,
+      16800
+    ],
+    "events": [
+      {
+        "type": "guard",
+        "tick": 0,
+        "source": "ash",
+        "status": "block"
+      },
+      {
+        "type": "cast",
+        "tick": 2,
+        "source": "willow",
+        "target": "ash",
+        "ability": "flash"
+      },
+      {
+        "type": "release",
+        "tick": 2,
+        "source": "willow",
+        "target": "ash",
+        "ability": "flash",
+        "charge": 0,
+        "combo": 1
+      },
+      {
+        "type": "impact",
+        "tick": 2,
+        "source": "willow",
+        "target": "ash",
+        "ability": "flash",
+        "status": "block",
+        "life_damage": 3,
+        "shield_damage": 4,
+        "critical": true,
+        "amount": 7,
+        "defeated": false
+      },
+      {
+        "type": "cast",
+        "tick": 6,
+        "source": "willow",
+        "target": "ash",
+        "ability": "orb"
+      },
+      {
+        "type": "release",
+        "tick": 6,
+        "source": "willow",
+        "target": "ash",
+        "ability": "orb",
+        "charge": 0,
+        "combo": 1
+      },
+      {
+        "type": "launched",
+        "tick": 6,
+        "source": "willow",
+        "target": "ash",
+        "ability": "orb"
+      },
+      {
+        "type": "impact",
+        "tick": 7,
+        "source": "willow",
+        "target": "ash",
+        "ability": "orb",
+        "status": "hit",
+        "life_damage": 13,
+        "shield_damage": 0,
+        "critical": false,
+        "amount": 13,
+        "defeated": false
+      },
+      {
+        "type": "cast",
+        "tick": 9,
+        "source": "willow",
+        "target": "ash",
+        "ability": "mist"
+      },
+      {
+        "type": "release",
+        "tick": 9,
+        "source": "willow",
+        "target": "ash",
+        "ability": "mist",
+        "charge": 0,
+        "combo": 1
+      },
+      {
+        "type": "impact",
+        "tick": 9,
+        "source": "willow",
+        "target": "ash",
+        "ability": "mist",
+        "status": "hit",
+        "life_damage": 10,
+        "shield_damage": 0,
+        "critical": false,
+        "amount": 10,
+        "defeated": false
+      },
+      {
+        "type": "impact",
+        "tick": 9,
+        "source": "willow",
+        "target": "moss",
+        "ability": "mist",
+        "status": "hit",
+        "life_damage": 10,
+        "shield_damage": 0,
+        "critical": false,
+        "amount": 10,
+        "defeated": false
+      },
+      {
+        "type": "cast",
+        "tick": 13,
+        "source": "moss",
+        "target": "ash",
+        "ability": "renew"
+      },
+      {
+        "type": "release",
+        "tick": 13,
+        "source": "moss",
+        "target": "ash",
+        "ability": "renew",
+        "charge": 0,
+        "combo": 1
+      },
+      {
+        "type": "heal",
+        "tick": 13,
+        "source": "moss",
+        "target": "ash",
+        "healed": 8,
+        "ability": "renew"
+      }
+    ]
+  },
+  "limits": [
+    "Fictional game abstraction in an offline tick runner; not shared-world network play or real-world weapon modelling.",
+    "Audio cue integration tested with the offline mixer; visual/animation cues are typed outputs for a consumer, not graphics produced by the arena."
+  ]
+}

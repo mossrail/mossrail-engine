@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><title>Mossrail · Documento criativo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{background:#14202a;color:#edf7fc;font:16px system-ui;margin:2rem}button,select,input{margin:.3rem;padding:.5rem;font:inherit}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #60f0da}canvas{display:block;background:#263542;width:min(70vw,480px);image-rendering:pixelated;outline:1px solid #526c7e;margin:1rem 0} #status{min-height:2em} fieldset{max-width:27rem} #tools{margin-top:.7rem}</style>
+<h1>Mossrail · Documento criativo</h1>
+<input type="file" id="open" aria-label="Abrir documento" accept=".json,application/json">
+<label>Workspace <select id="workspace"><option>2d</option><option>3d</option><option>hybrid</option></select></label>
+<fieldset><legend>Cor no pixel do canvas</legend><label>X <input id="x" type="number" value="0" min="0" max="127"></label><label>Y <input id="y" type="number" value="0" min="0" max="127"></label><label>Cor <input id="color" type="color" value="#43e3cd"></label><button id="edit">Aplicar pixel</button></fieldset>
+<div id="tools"><button id="undo">Desfazer</button><button id="redo">Refazer</button><button id="gpu">Verificar WebGL</button></div>
+<canvas id="view" aria-label="Prévia do documento"></canvas><div id="status" role="status"></div>
+<script src="core.js"></script><script src="gpu.js"></script><script src="core-editor.js"></script>
+</html>

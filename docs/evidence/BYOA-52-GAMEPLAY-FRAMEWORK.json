@@ -1,0 +1,144 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 25,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b34022fa6d8e3aaf1475cc404d831bc3bc682d19dbd87132da05bf34761b15bb",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-gameplay-framework"
+      ],
+      "exit": 0,
+      "log_sha256": "713f35eed8711460c9a4a36aaa6691a8dfa53b11679eac3c4a2a5f43d8fd3fdb"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/legacy.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "10c2d99e3c2151bb937fe899c20674409e44186162d9720c741b283b1b7a0768"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "gameplay-framework",
+        "run",
+        "fixtures/gameplay-framework/ronda-neon.json",
+        "--project",
+        "demos/portable/ronda-neon",
+        "--input",
+        "demos/portable/ronda-neon/input.json",
+        "--frames",
+        "200"
+      ],
+      "exit": 0,
+      "log_sha256": "93ec77ef9cb99311c4e4afcfb093913691037498fa6e83a41c0b77e73f179f7c"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Modos, estados, jogador, controllers, pawns, spawn e respawn",
+      "verification": "A CLI vincula controle à Scene nativa; morte, captura e restauração alteram o pawn físico, com tempo externo monotônico.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Regras, objetivos, vitória/derrota, pontuação, timers e cooldowns",
+      "verification": "Objetivo real Ronda Neon no tick 178, derrota por prazo, vitória de sobrevivência, score por coleta e habilidade recusada enquanto em cooldown.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Tags, eventos, efeitos, atributos, status, buffs e debuffs",
+      "verification": "Eventos e tags habilitam habilidades; efeitos alteram atributos e saúde; movimento do pawn bloqueia e retoma no motor nativo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Habilidades, progressão, níveis, XP, skill trees, perks, facções, equipes, relacionamentos e reputação",
+      "verification": "Concessões, DAG de habilidades e decisões observadas em testes reais e C++; recompensas únicas por instância física sobrevivem ao rewind.",
+      "result": "pass"
+    }
+  ],
+  "ronda": {
+    "checkpoints": {
+      "captures": 1,
+      "next_frame": 20,
+      "restores": 0
+    },
+    "controller": "keyboard",
+    "effects": {
+      "attributes": {
+        "armor": 10,
+        "mana": 17,
+        "max_health": 100,
+        "movement": 100
+      },
+      "cooldowns": {},
+      "statuses": [],
+      "vitality": {
+        "defeated": false,
+        "health": 100,
+        "max_health": 100
+      }
+    },
+    "final_pivot": [
+      235,
+      87
+    ],
+    "genre": "topdown-rpg",
+    "initial_pivot": [
+      80,
+      120
+    ],
+    "pawn": "player",
+    "processed_frames": 179,
+    "profile": "ronda-neon-framework",
+    "progression": {
+      "faction": "watch",
+      "level": 3,
+      "perks": [
+        "bright-light",
+        "night-patrol"
+      ],
+      "relationships": {
+        "keeper": 3
+      },
+      "reputation": {
+        "watch": 5
+      },
+      "skill_points": 1,
+      "skills": [
+        "focus"
+      ],
+      "team": "east-watch",
+      "xp": 30
+    },
+    "rules": {
+      "checkpoint": false,
+      "elapsed": 178,
+      "life_state": "alive",
+      "lives": 3,
+      "mode": "objective",
+      "objectives": {
+        "exit": {
+          "complete": true,
+          "count": 1,
+          "required": 1
+        }
+      },
+      "phase": "won",
+      "respawn": false,
+      "respawn_in": null,
+      "score": 0,
+      "timer_remaining": null
+    },
+    "schema": "mossrail.gameplay-framework/v1"
+  },
+  "limits": [
+    "One local native 2D player pawn and world, three exercised native genres.",
+    "Opt-in headless runtime; no network, multi-pawn switching or inter-process persistence.",
+    "Native fixture commands exercise gameplay without changing legacy project assets."
+  ]
+}

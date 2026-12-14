@@ -1,0 +1,9 @@
+{
+  "attack": 0.005,
+  "decay": 0.12,
+  "duty": 0.26,
+  "freq_end": 730,
+  "freq_start": 220,
+  "gain": 0.29,
+  "wave": "square"
+}

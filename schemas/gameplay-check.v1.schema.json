@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:gameplay-check:1",
+  "title": "Mossrail native gameplay invariants v1",
+  "type": "object",
+  "required": ["version", "rules"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "rules": {
+      "type": "array", "minItems": 1, "maxItems": 128,
+      "items": {"$ref": "#/$defs/rule"}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "frame": {"type": "integer", "minimum": 0, "maximum": 100000},
+    "matches": {"type": "integer", "minimum": 0, "maximum": 102400000},
+    "rule": {
+      "type": "object",
+      "required": ["id", "mode", "path", "op"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "mode": {"enum": ["every", "eventually", "final", "count", "occurrences"]},
+        "entity": {"$ref": "#/$defs/id"},
+        "collection": {"enum": ["events", "warnings", "collisions"]},
+        "path": {
+          "type": "array", "minItems": 1, "maxItems": 12,
+          "items": {"anyOf": [{"$ref": "#/$defs/id"}, {"type": "integer", "minimum": 0, "maximum": 65535}]}
+        },
+        "op": {"enum": ["eq", "ne", "lt", "lte", "gt", "gte", "contains", "exists"]},
+        "value": {"type": ["string", "number", "boolean", "null"], "maxLength": 128},
+        "from": {"$ref": "#/$defs/frame"},
+        "to": {"$ref": "#/$defs/frame"},
+        "min": {"$ref": "#/$defs/matches"},
+        "max": {"$ref": "#/$defs/matches"}
+      },
+      "allOf": [
+        {"if": {"properties": {"op": {"const": "exists"}}}, "then": {"not": {"required": ["value"]}}, "else": {"required": ["value"]}},
+        {"if": {"properties": {"op": {"enum": ["lt", "lte", "gt", "gte"]}}}, "then": {"properties": {"value": {"type": "number"}}}},
+        {
+          "if": {"properties": {"mode": {"enum": ["count", "occurrences"]}}},
+          "then": {"anyOf": [{"required": ["min"]}, {"required": ["max"]}]},
+          "else": {"not": {"anyOf": [{"required": ["min"]}, {"required": ["max"]}]}}
+        },
+        {
+          "if": {"properties": {"mode": {"const": "occurrences"}}},
+          "then": {"required": ["collection"], "not": {"required": ["entity"]}},
+          "else": {"not": {"required": ["collection"]}}
+        }
+      ]
+    }
+  }
+}

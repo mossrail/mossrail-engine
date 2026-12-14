@@ -1,0 +1,1898 @@
+{
+  "schema": "mossrail.studio-game-feel/v1",
+  "variants": {
+    "control": {
+      "platform": {
+        "schema": "mossrail.studio-feel-motion/v1",
+        "frames": [
+          {
+            "tick": 0,
+            "position": [
+              300,
+              0
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "ledge",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 1,
+            "position": [
+              600,
+              -150
+            ],
+            "velocity": [
+              300,
+              -150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 2,
+            "position": [
+              900,
+              -450
+            ],
+            "velocity": [
+              300,
+              -300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 3,
+            "position": [
+              1200,
+              -900
+            ],
+            "velocity": [
+              300,
+              -450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 4,
+            "position": [
+              1500,
+              -1500
+            ],
+            "velocity": [
+              300,
+              -600
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 5,
+            "position": [
+              1800,
+              -2250
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 6,
+            "position": [
+              2100,
+              -2250
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 7,
+            "position": [
+              2400,
+              -2250
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 8,
+            "position": [
+              2700,
+              -2250
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 9,
+            "position": [
+              3000,
+              -2250
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 10,
+            "position": [
+              3300,
+              -1650
+            ],
+            "velocity": [
+              300,
+              600
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 11,
+            "position": [
+              3600,
+              -1200
+            ],
+            "velocity": [
+              300,
+              450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 12,
+            "position": [
+              3900,
+              -900
+            ],
+            "velocity": [
+              300,
+              300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 13,
+            "position": [
+              4200,
+              -750
+            ],
+            "velocity": [
+              300,
+              150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 14,
+            "position": [
+              4500,
+              -750
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 15,
+            "position": [
+              4800,
+              -900
+            ],
+            "velocity": [
+              300,
+              -150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 16,
+            "position": [
+              4875,
+              -1200
+            ],
+            "velocity": [
+              75,
+              -300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 17,
+            "position": [
+              4950,
+              -1650
+            ],
+            "velocity": [
+              75,
+              -450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 18,
+            "position": [
+              5025,
+              -2250
+            ],
+            "velocity": [
+              75,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 19,
+            "position": [
+              5100,
+              -2250
+            ],
+            "velocity": [
+              75,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 20,
+            "position": [
+              5100,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 21,
+            "position": [
+              5100,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 22,
+            "position": [
+              5100,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 23,
+            "position": [
+              5100,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          }
+        ],
+        "events": [
+          {
+            "tick": 1,
+            "type": "left_platform",
+            "platform": "ledge"
+          },
+          {
+            "tick": 5,
+            "type": "land",
+            "platform": "landing"
+          },
+          {
+            "tick": 10,
+            "type": "jump",
+            "source": "grounded",
+            "pressed_at": 10
+          },
+          {
+            "tick": 18,
+            "type": "land",
+            "platform": "landing"
+          }
+        ],
+        "collision": "point-foot-axis-separated-one-way-platforms",
+        "clock": "fixed-integer-ticks"
+      },
+      "action": {
+        "frames": [
+          {
+            "tick": 0,
+            "action": "swing",
+            "phase": "windup",
+            "command": 0,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 1,
+            "action": "swing",
+            "phase": "windup",
+            "command": 0,
+            "elapsed": 1,
+            "queue": []
+          },
+          {
+            "tick": 2,
+            "action": "swing",
+            "phase": "active",
+            "command": 0,
+            "elapsed": 2,
+            "queue": []
+          },
+          {
+            "tick": 3,
+            "action": "swing",
+            "phase": "recovery",
+            "command": 0,
+            "elapsed": 3,
+            "queue": []
+          },
+          {
+            "tick": 4,
+            "action": "swing",
+            "phase": "recovery",
+            "command": 0,
+            "elapsed": 4,
+            "queue": [
+              {
+                "command": 1,
+                "pressed_tick": 4,
+                "action": "evade"
+              }
+            ]
+          },
+          {
+            "tick": 5,
+            "action": "swing",
+            "phase": "recovery",
+            "command": 0,
+            "elapsed": 5,
+            "queue": [
+              {
+                "command": 1,
+                "pressed_tick": 4,
+                "action": "evade"
+              },
+              {
+                "command": 2,
+                "pressed_tick": 5,
+                "action": "swing"
+              }
+            ]
+          },
+          {
+            "tick": 6,
+            "action": "swing",
+            "phase": "recovery",
+            "command": 0,
+            "elapsed": 6,
+            "queue": [
+              {
+                "command": 2,
+                "pressed_tick": 5,
+                "action": "swing"
+              }
+            ]
+          },
+          {
+            "tick": 7,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 8,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 9,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 10,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 11,
+            "action": "evade",
+            "phase": "windup",
+            "command": 3,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 12,
+            "action": "evade",
+            "phase": "active",
+            "command": 3,
+            "elapsed": 1,
+            "queue": []
+          },
+          {
+            "tick": 13,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 3,
+            "elapsed": 2,
+            "queue": []
+          },
+          {
+            "tick": 14,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 3,
+            "elapsed": 3,
+            "queue": []
+          },
+          {
+            "tick": 15,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 16,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 17,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 18,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 19,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 20,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 21,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 22,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 23,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          }
+        ],
+        "events": [
+          {
+            "tick": 0,
+            "type": "press",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 0,
+            "type": "start",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 0,
+            "started_tick": 0
+          },
+          {
+            "tick": 2,
+            "type": "active",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 2,
+            "started_tick": 0
+          },
+          {
+            "tick": 3,
+            "type": "recovery",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 3,
+            "started_tick": 0
+          },
+          {
+            "tick": 4,
+            "type": "press",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 5,
+            "type": "press",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 6,
+            "type": "expired",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 2
+          },
+          {
+            "tick": 7,
+            "type": "expired",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 2
+          },
+          {
+            "tick": 7,
+            "type": "end",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 7,
+            "started_tick": 0
+          },
+          {
+            "tick": 11,
+            "type": "press",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 11,
+            "type": "start",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 0,
+            "started_tick": 11
+          },
+          {
+            "tick": 12,
+            "type": "active",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 1,
+            "started_tick": 11
+          },
+          {
+            "tick": 13,
+            "type": "recovery",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 2,
+            "started_tick": 11
+          },
+          {
+            "tick": 15,
+            "type": "end",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 4,
+            "started_tick": 11
+          }
+        ],
+        "consumed": 2,
+        "expired": 2,
+        "pending": 0,
+        "buffer_ticks": 1,
+        "assist": {
+          "buffer_bonus_ticks": 0,
+          "cancel_grace_ticks": 0
+        }
+      }
+    },
+    "assist": {
+      "platform": {
+        "schema": "mossrail.studio-feel-motion/v1",
+        "frames": [
+          {
+            "tick": 0,
+            "position": [
+              300,
+              0
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": true,
+            "support": "ledge",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 1,
+            "position": [
+              600,
+              -150
+            ],
+            "velocity": [
+              300,
+              -150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 2,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 2,
+            "position": [
+              900,
+              450
+            ],
+            "velocity": [
+              300,
+              600
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 3,
+            "position": [
+              1200,
+              900
+            ],
+            "velocity": [
+              300,
+              450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 4,
+            "position": [
+              1500,
+              1200
+            ],
+            "velocity": [
+              300,
+              300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 5,
+            "position": [
+              1800,
+              1350
+            ],
+            "velocity": [
+              300,
+              150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 6,
+            "position": [
+              2100,
+              1350
+            ],
+            "velocity": [
+              300,
+              0
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 7,
+            "position": [
+              2400,
+              1200
+            ],
+            "velocity": [
+              300,
+              -150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 8,
+            "position": [
+              2700,
+              900
+            ],
+            "velocity": [
+              300,
+              -300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 9,
+            "position": [
+              3000,
+              450
+            ],
+            "velocity": [
+              300,
+              -450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 10,
+            "position": [
+              3300,
+              -150
+            ],
+            "velocity": [
+              300,
+              -600
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 3
+          },
+          {
+            "tick": 11,
+            "position": [
+              3600,
+              -900
+            ],
+            "velocity": [
+              300,
+              -750
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 2
+          },
+          {
+            "tick": 12,
+            "position": [
+              3900,
+              -1800
+            ],
+            "velocity": [
+              300,
+              -900
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 1
+          },
+          {
+            "tick": 13,
+            "position": [
+              4200,
+              -2250
+            ],
+            "velocity": [
+              300,
+              600
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 14,
+            "position": [
+              4500,
+              -1800
+            ],
+            "velocity": [
+              300,
+              450
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 15,
+            "position": [
+              4800,
+              -1500
+            ],
+            "velocity": [
+              300,
+              300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 16,
+            "position": [
+              4950,
+              -1350
+            ],
+            "velocity": [
+              150,
+              150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 17,
+            "position": [
+              5100,
+              -1350
+            ],
+            "velocity": [
+              150,
+              0
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 18,
+            "position": [
+              5250,
+              -1500
+            ],
+            "velocity": [
+              150,
+              -150
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 19,
+            "position": [
+              5400,
+              -1800
+            ],
+            "velocity": [
+              150,
+              -300
+            ],
+            "grounded": false,
+            "support": null,
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 20,
+            "position": [
+              5400,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 21,
+            "position": [
+              5400,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 22,
+            "position": [
+              5400,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          },
+          {
+            "tick": 23,
+            "position": [
+              5400,
+              -2250
+            ],
+            "velocity": [
+              0,
+              0
+            ],
+            "grounded": true,
+            "support": "landing",
+            "coyote_remaining": 0,
+            "buffer_remaining": 0
+          }
+        ],
+        "events": [
+          {
+            "tick": 1,
+            "type": "left_platform",
+            "platform": "ledge"
+          },
+          {
+            "tick": 2,
+            "type": "jump",
+            "source": "coyote",
+            "pressed_at": 2
+          },
+          {
+            "tick": 13,
+            "type": "land",
+            "platform": "landing"
+          },
+          {
+            "tick": 13,
+            "type": "jump",
+            "source": "buffered",
+            "pressed_at": 10
+          },
+          {
+            "tick": 20,
+            "type": "land",
+            "platform": "landing"
+          }
+        ],
+        "collision": "point-foot-axis-separated-one-way-platforms",
+        "clock": "fixed-integer-ticks"
+      },
+      "action": {
+        "frames": [
+          {
+            "tick": 0,
+            "action": "swing",
+            "phase": "windup",
+            "command": 0,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 1,
+            "action": "swing",
+            "phase": "windup",
+            "command": 0,
+            "elapsed": 1,
+            "queue": []
+          },
+          {
+            "tick": 2,
+            "action": "swing",
+            "phase": "active",
+            "command": 0,
+            "elapsed": 2,
+            "queue": []
+          },
+          {
+            "tick": 3,
+            "action": "swing",
+            "phase": "recovery",
+            "command": 0,
+            "elapsed": 3,
+            "queue": []
+          },
+          {
+            "tick": 4,
+            "action": "evade",
+            "phase": "windup",
+            "command": 1,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 5,
+            "action": "evade",
+            "phase": "active",
+            "command": 1,
+            "elapsed": 1,
+            "queue": [
+              {
+                "command": 2,
+                "pressed_tick": 5,
+                "action": "swing"
+              }
+            ]
+          },
+          {
+            "tick": 6,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 1,
+            "elapsed": 2,
+            "queue": [
+              {
+                "command": 2,
+                "pressed_tick": 5,
+                "action": "swing"
+              }
+            ]
+          },
+          {
+            "tick": 7,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 1,
+            "elapsed": 3,
+            "queue": [
+              {
+                "command": 2,
+                "pressed_tick": 5,
+                "action": "swing"
+              }
+            ]
+          },
+          {
+            "tick": 8,
+            "action": "swing",
+            "phase": "windup",
+            "command": 2,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 9,
+            "action": "swing",
+            "phase": "windup",
+            "command": 2,
+            "elapsed": 1,
+            "queue": []
+          },
+          {
+            "tick": 10,
+            "action": "swing",
+            "phase": "active",
+            "command": 2,
+            "elapsed": 2,
+            "queue": []
+          },
+          {
+            "tick": 11,
+            "action": "evade",
+            "phase": "windup",
+            "command": 3,
+            "elapsed": 0,
+            "queue": []
+          },
+          {
+            "tick": 12,
+            "action": "evade",
+            "phase": "active",
+            "command": 3,
+            "elapsed": 1,
+            "queue": []
+          },
+          {
+            "tick": 13,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 3,
+            "elapsed": 2,
+            "queue": []
+          },
+          {
+            "tick": 14,
+            "action": "evade",
+            "phase": "recovery",
+            "command": 3,
+            "elapsed": 3,
+            "queue": []
+          },
+          {
+            "tick": 15,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 16,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 17,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 18,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 19,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 20,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 21,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 22,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          },
+          {
+            "tick": 23,
+            "action": null,
+            "phase": "idle",
+            "command": null,
+            "elapsed": null,
+            "queue": []
+          }
+        ],
+        "events": [
+          {
+            "tick": 0,
+            "type": "press",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 0,
+            "type": "start",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 0,
+            "started_tick": 0
+          },
+          {
+            "tick": 2,
+            "type": "active",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 2,
+            "started_tick": 0
+          },
+          {
+            "tick": 3,
+            "type": "recovery",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 3,
+            "started_tick": 0
+          },
+          {
+            "tick": 4,
+            "type": "press",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 4,
+            "type": "cancel",
+            "action": "swing",
+            "command": 0,
+            "pressed_tick": 0,
+            "latency_ticks": 4,
+            "started_tick": 0,
+            "successor": "evade",
+            "successor_command": 1,
+            "assisted": true
+          },
+          {
+            "tick": 4,
+            "type": "start",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 0,
+            "started_tick": 4
+          },
+          {
+            "tick": 5,
+            "type": "press",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 5,
+            "type": "active",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 1,
+            "started_tick": 4
+          },
+          {
+            "tick": 6,
+            "type": "recovery",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 2,
+            "started_tick": 4
+          },
+          {
+            "tick": 8,
+            "type": "end",
+            "action": "evade",
+            "command": 1,
+            "pressed_tick": 4,
+            "latency_ticks": 4,
+            "started_tick": 4
+          },
+          {
+            "tick": 8,
+            "type": "start",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 3,
+            "started_tick": 8
+          },
+          {
+            "tick": 10,
+            "type": "active",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 5,
+            "started_tick": 8
+          },
+          {
+            "tick": 11,
+            "type": "press",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 0
+          },
+          {
+            "tick": 11,
+            "type": "cancel",
+            "action": "swing",
+            "command": 2,
+            "pressed_tick": 5,
+            "latency_ticks": 6,
+            "started_tick": 8,
+            "successor": "evade",
+            "successor_command": 3,
+            "assisted": false
+          },
+          {
+            "tick": 11,
+            "type": "start",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 0,
+            "started_tick": 11
+          },
+          {
+            "tick": 12,
+            "type": "active",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 1,
+            "started_tick": 11
+          },
+          {
+            "tick": 13,
+            "type": "recovery",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 2,
+            "started_tick": 11
+          },
+          {
+            "tick": 15,
+            "type": "end",
+            "action": "evade",
+            "command": 3,
+            "pressed_tick": 11,
+            "latency_ticks": 4,
+            "started_tick": 11
+          }
+        ],
+        "consumed": 4,
+        "expired": 0,
+        "pending": 0,
+        "buffer_ticks": 4,
+        "assist": {
+          "buffer_bonus_ticks": 3,
+          "cancel_grace_ticks": 1
+        }
+      }
+    }
+  },
+  "cue_frames": [
+    {
+      "tick": 2,
+      "frame": 2,
+      "shake": 4,
+      "haptic": [
+        28,
+        18,
+        12
+      ],
+      "kind": "critical",
+      "sound": "critical_tone"
+    },
+    {
+      "tick": 7,
+      "frame": 11,
+      "shake": 2,
+      "haptic": [
+        12
+      ],
+      "kind": "hit",
+      "sound": "impact_tone"
+    },
+    {
+      "tick": 9,
+      "frame": 15,
+      "shake": 2,
+      "haptic": [
+        12
+      ],
+      "kind": "hit",
+      "sound": "impact_tone"
+    },
+    {
+      "tick": 9,
+      "frame": 15,
+      "shake": 2,
+      "haptic": [
+        12
+      ],
+      "kind": "hit",
+      "sound": "impact_tone"
+    }
+  ],
+  "visual_haptic_probe": {
+    "yes": {
+      "triggered": true,
+      "reason": "accepted"
+    },
+    "no": {
+      "triggered": false,
+      "reason": "disabled"
+    },
+    "calls": [
+      [
+        28,
+        18,
+        12
+      ]
+    ],
+    "poses": [
+      {
+        "shakeX": 4,
+        "shakeY": -1.52,
+        "scaleX": 1.04,
+        "scaleY": 0.9615384615384615
+      },
+      {
+        "shakeX": 1.6199999999999999,
+        "shakeY": -1.2600000000000002,
+        "scaleX": 1.00945,
+        "scaleY": 0.9906384664916539
+      },
+      {
+        "shakeX": 0,
+        "shakeY": 0,
+        "scaleX": 1,
+        "scaleY": 1
+      }
+    ],
+    "quiet": {
+      "shakeX": 0,
+      "shakeY": 0,
+      "scaleX": 1,
+      "scaleY": 1
+    }
+  },
+  "pair_source_identical": true,
+  "samples": [
+    {
+      "id": "proof-critical",
+      "start": 1600
+    },
+    {
+      "id": "proof-heal",
+      "start": 16800
+    }
+  ],
+  "clock": [
+    {
+      "tick": 0,
+      "state_sha256": "9e0326c37c4686c8a3d0be9e8ccd1f613777f1c3122cef3e97e2975e51b311ce",
+      "events": 1,
+      "orb_count": 0,
+      "display_tick": 0,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 1,
+      "state_sha256": "9e0326c37c4686c8a3d0be9e8ccd1f613777f1c3122cef3e97e2975e51b311ce",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 1,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 2,
+      "state_sha256": "92cd9998feb097abea620c8947d8cc907db5101abeeaa05e3328ad989fe3437b",
+      "events": 3,
+      "orb_count": 0,
+      "display_tick": 2,
+      "hold_ticks": 4
+    },
+    {
+      "tick": 3,
+      "state_sha256": "92cd9998feb097abea620c8947d8cc907db5101abeeaa05e3328ad989fe3437b",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 7,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 4,
+      "state_sha256": "92cd9998feb097abea620c8947d8cc907db5101abeeaa05e3328ad989fe3437b",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 8,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 5,
+      "state_sha256": "92cd9998feb097abea620c8947d8cc907db5101abeeaa05e3328ad989fe3437b",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 9,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 6,
+      "state_sha256": "21313e53b3239afcf8031d729b7d479bf301faf2db344348341d238e1e635794",
+      "events": 3,
+      "orb_count": 1,
+      "display_tick": 10,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 7,
+      "state_sha256": "559599e2a1b59f9e95dc50f1bc25145cf50b917022a122dba866322f135035cd",
+      "events": 1,
+      "orb_count": 0,
+      "display_tick": 11,
+      "hold_ticks": 2
+    },
+    {
+      "tick": 8,
+      "state_sha256": "559599e2a1b59f9e95dc50f1bc25145cf50b917022a122dba866322f135035cd",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 14,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 9,
+      "state_sha256": "f3400dce18237dd13cad409174584f24ab7252506739d83cc156cf5805985b70",
+      "events": 4,
+      "orb_count": 0,
+      "display_tick": 15,
+      "hold_ticks": 2
+    },
+    {
+      "tick": 10,
+      "state_sha256": "f3400dce18237dd13cad409174584f24ab7252506739d83cc156cf5805985b70",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 18,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 11,
+      "state_sha256": "f3400dce18237dd13cad409174584f24ab7252506739d83cc156cf5805985b70",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 19,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 12,
+      "state_sha256": "f3400dce18237dd13cad409174584f24ab7252506739d83cc156cf5805985b70",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 20,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 13,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 3,
+      "orb_count": 0,
+      "display_tick": 21,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 14,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 22,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 15,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 23,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 16,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 24,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 17,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 25,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 18,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 26,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 19,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 27,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 20,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 28,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 21,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 29,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 22,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 30,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 23,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 31,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 24,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 32,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 25,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 33,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 26,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 34,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 27,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 35,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 28,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 36,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 29,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 37,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 30,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 38,
+      "hold_ticks": 0
+    },
+    {
+      "tick": 31,
+      "state_sha256": "db1eabfd6e0065741967d3a7769b33678edbbfaba2cd1089f0808ab36758ee8e",
+      "events": 0,
+      "orb_count": 0,
+      "display_tick": 39,
+      "hold_ticks": 0
+    }
+  ],
+  "limits": "simulation tick latency, scripted A/B not human playtest, haptics tested with injected browser function only"
+}

@@ -1,0 +1,76 @@
+{
+  "replay": {
+    "project": "demos/portable/ronda-neon-gerador/project.json",
+    "input": "demos/portable/ronda-neon-gerador/input.json",
+    "ticks": 192
+  },
+  "media": {
+    "chip": {
+      "path": "docs/evidence/studio-98-audio/ronda-loop.wav",
+      "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58"
+    },
+    "spoken": {
+      "path": "docs/evidence/studio-86-captures/line.wav",
+      "sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524"
+    },
+    "impact": {
+      "path": "docs/evidence/studio-99-audio/relay-impact.wav",
+      "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6"
+    },
+    "step": {
+      "path": "docs/evidence/studio-99-audio/grate-step.wav",
+      "sha256": "662f0407225b7ed204c2c5c36c32597c199758c3b488f03c6e814616b1a12ae9"
+    }
+  },
+  "profiles": {
+    "headphones": {
+      "music": 0.9,
+      "dialogue": 0.86,
+      "effects": 0.8,
+      "pan_width": 0.9,
+      "voice_eq": 2,
+      "target_lufs": [
+        -26,
+        -15
+      ]
+    },
+    "phone": {
+      "music": 0.68,
+      "dialogue": 0.92,
+      "effects": 0.68,
+      "pan_width": 0,
+      "voice_eq": 3,
+      "target_lufs": [
+        -26,
+        -15
+      ]
+    },
+    "dialogue-focus": {
+      "music": 0.5,
+      "dialogue": 1.0,
+      "effects": 0.54,
+      "pan_width": 0.3,
+      "voice_eq": 2.6,
+      "target_lufs": [
+        -27,
+        -15
+      ]
+    }
+  },
+  "locales": {
+    "en": {
+      "guard": "Follow the lights.",
+      "gate": "Gate mechanism engages",
+      "steps": "Steps on wet stone",
+      "exit": "Exit relay activates"
+    },
+    "pt-BR": {
+      "guard": "Siga as luzes.",
+      "gate": "Engrenagem do portão",
+      "steps": "Passos na pedra molhada",
+      "exit": "Relé da saída acionado"
+    }
+  },
+  "target_lufs": -20,
+  "peak_limit": -1.4
+}

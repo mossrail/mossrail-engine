@@ -1,0 +1,54 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; static ELF under Bubblewrap/seccomp; offline Chromium desktop and emulated touch",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "53759d722ffbf85099934439804a8340fae2e9637f386281c7de8909dca1b194"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-collab-handoff"
+      ],
+      "exit": 0,
+      "log_sha256": "0d84a848c35176ae301c64830aa7c58d96ee3694b788ee84d61e562217bb5f2d"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_collab_review.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "3ef6b1c8b785a31e6919fb6e1ffc7dd8d55ad36656dbbf22e1688335c3a5d1cf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    }
+  ],
+  "implemented": [
+    "offline embedded handoff with exact local scene bytes, explicit transform staging and inert result review",
+    "managed host file bridge, write opt-in, exact revision and shared approval constraints",
+    "actual simultaneous host contention, attributed journal writes, and offline Chromium stale-and-reprepare flow"
+  ],
+  "not_accepted": [
+    "live editor transport or authenticated imported receipts",
+    "managed Git branches and merging",
+    "external approval delivery and assisted rotation",
+    "full coverage of engine and host sandboxing"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "section": 167,
+  "expected_direction_passed": true,
+  "inversion_detected": true,
+  "intensity_and_warm_cool_detected": true,
+  "emissive_exempt": true
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "mossrail.gameplay-validation/v1",
+  "project": "project/project.json",
+  "level_rules": "level-rules.json",
+  "telemetry": "continuous/telemetry.json",
+  "checks": [
+    {
+      "kind": "spatial",
+      "id": "player-world-bounds",
+      "entity": "player",
+      "bounds": [0, 0, 384, 240],
+      "max_stationary_frames": 75,
+      "fall_velocity_threshold": 1,
+      "max_fall_frames": 5,
+      "max_collisions": 1
+    },
+    {
+      "kind": "lifecycle",
+      "id": "keeper-before-victory",
+      "minimum_goal_frame": 170,
+      "terminal": "victory",
+      "defeat_event": null,
+      "progress_events": ["interact", "goal"],
+      "transitions": [{"from": "interact", "to": "goal"}],
+      "max_event_repeats": [{"type": "interact", "max": 1}, {"type": "goal", "max": 1}],
+      "max_cycle_repeats": 1
+    },
+    {
+      "kind": "references",
+      "id": "keeper-narrative-reference",
+      "required_entities": ["player", "keeper"],
+      "narrative": [{"entity": "keeper", "event": "interact"}],
+      "objects": []
+    },
+    {
+      "kind": "save_equivalence",
+      "id": "resume-from-frame-100",
+      "resumed": "resumed/telemetry.json",
+      "start_frame": 100,
+      "continuous_ecs": "continuous/world.ecs.json",
+      "resumed_ecs": "resumed/world.ecs.json"
+    },
+    {
+      "kind": "invariant",
+      "id": "final-goal",
+      "rule": {"mode": "final", "path": ["goal"], "op": "eq", "value": true}
+    }
+  ]
+}

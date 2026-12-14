@@ -1,0 +1,867 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 62,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-design"
+      ],
+      "exit": 0,
+      "log_sha256": "aa605ee35e704532bd2036e516387caa3548c176e37ec0979e06e8d9f6af2eb8"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "--workspace",
+        ".",
+        "design",
+        "analyze",
+        "--spec",
+        "demos/portable/ronda-neon/game-design.json",
+        "--seed",
+        "100",
+        "--trials",
+        "256",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "743742fffc012d84249db91cbc13c0263180922d1d9642eb58d0949b136d8a60"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d2c34eb4e56cdd411303d1f49a5cead5c4da9a540442b3da3ad5612f6b9732d1"
+    },
+    {
+      "argv": [
+        "make",
+        "test-agent-metrics"
+      ],
+      "exit": 0,
+      "log_sha256": "16e67ca3b369c9d4751cac8530f46bac17f6f0ebcd8a02ef85eac7e84478bfd7"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Documentos, mecânicas, regras e objetivos",
+      "verification": "JSON v1 validado e legível, integrado ao CLI, com IDs e referências verificadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Progressão, dificuldade, tabelas e curvas",
+      "verification": "Degraus XP/rank e observações por dificuldade; distribuições de frequência e percentis reproduzíveis.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Simulação de economia, combate e recompensas",
+      "verification": "Modelo executável de turnos, probabilidade de acerto, recompensas ponderadas, saldo/compra, cenários com vitória e derrota medidos em ensaios.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Probabilidades, duração, distribuição e restrições",
+      "verification": "PPM, turnos, segundos simulados, p50/p95 e verificação de metas com falha testada no CLI.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Rastreabilidade de requisitos, implementação e testes",
+      "verification": "Cada objetivo remete a arquivos distintos com SHA-256; a bateria afirma interação e chegada da rota real de Ronda Neon em 200 quadros, não instala o modelo.",
+      "result": "pass"
+    }
+  ],
+  "game_design_report": {
+    "schema": "mossrail.game-design-report/v1",
+    "title": "Ronda Neon · rota verificada e hipóteses de balanceamento",
+    "source_sha256": "8a259df7b6e6373ff40e1f62e554acc7fed7c51b0a6e457b2f2f808119590b5f",
+    "seed": 100,
+    "trials": 256,
+    "passed": true,
+    "design": {
+      "mechanics": [
+        {
+          "id": "navigation",
+          "summary": "Movimento top-down pela rua e pelos corredores do mapa nativo."
+        },
+        {
+          "id": "keeper-dialogue",
+          "summary": "A ação de interação inicia a fala do guardião próximo."
+        },
+        {
+          "id": "exit-marker",
+          "summary": "O jogo sinaliza objetivo alcançado ao entrar na zona de saída."
+        },
+        {
+          "id": "optional-balance-study",
+          "summary": "Combate, recompensas, compras e XP abaixo são hipóteses de design para análise, não sistemas instalados em Ronda Neon."
+        }
+      ],
+      "rules": [
+        {
+          "id": "follow-route",
+          "mechanic": "navigation",
+          "summary": "A rota de teste se aproxima do guardião sem abandonar o mapa."
+        },
+        {
+          "id": "interact-near-keeper",
+          "mechanic": "keeper-dialogue",
+          "summary": "A entrada de interação produz um evento do guardião na rota gravada."
+        },
+        {
+          "id": "enter-goal-area",
+          "mechanic": "exit-marker",
+          "summary": "A rota termina ao atingir a saída a leste; a conversa na rota não é pré-requisito global da saída nativa."
+        }
+      ],
+      "objectives": [
+        {
+          "id": "approach",
+          "rule": "follow-route",
+          "summary": "Sair do ponto inicial e chegar perto do guardião."
+        },
+        {
+          "id": "listen",
+          "rule": "interact-near-keeper",
+          "summary": "Registrar o evento de interação e a progressão visível do diálogo."
+        },
+        {
+          "id": "finish-route",
+          "rule": "enter-goal-area",
+          "summary": "Alcançar a saída durante o replay determinístico de 200 quadros."
+        }
+      ],
+      "progression": [
+        {
+          "objective": "approach",
+          "rank": 1,
+          "unlock_xp": 0
+        },
+        {
+          "objective": "listen",
+          "rank": 2,
+          "unlock_xp": 10
+        },
+        {
+          "objective": "finish-route",
+          "rank": 3,
+          "unlock_xp": 30
+        }
+      ],
+      "difficulty": [
+        {
+          "id": "accessible",
+          "combat_pct": 80,
+          "reward_pct": 85
+        },
+        {
+          "id": "standard",
+          "combat_pct": 100,
+          "reward_pct": 100
+        },
+        {
+          "id": "challenge",
+          "combat_pct": 140,
+          "reward_pct": 130
+        }
+      ],
+      "restrictions": [
+        {
+          "id": "shop-reserve",
+          "metric": "money_median",
+          "min": 15,
+          "max": 52
+        },
+        {
+          "id": "win-rate",
+          "metric": "win_ppm",
+          "min": 700000,
+          "max": 1000000
+        },
+        {
+          "id": "reward-ceiling",
+          "metric": "reward_p95",
+          "min": 12,
+          "max": 44
+        },
+        {
+          "id": "combat-turn-window",
+          "metric": "turns_p95",
+          "min": 3,
+          "max": 10
+        },
+        {
+          "id": "combat-time-window",
+          "metric": "seconds_p95",
+          "min": 6,
+          "max": 20
+        }
+      ]
+    },
+    "model": {
+      "economy": {
+        "starting_money": 24,
+        "purchases": [
+          {
+            "id": "utility",
+            "price": 10,
+            "probability_ppm": 450000
+          },
+          {
+            "id": "reserve",
+            "price": 14,
+            "probability_ppm": 250000
+          }
+        ],
+        "rewards": [
+          {
+            "id": "standard-reward",
+            "amount": 12,
+            "weight": 75
+          },
+          {
+            "id": "bonus-reward",
+            "amount": 24,
+            "weight": 25
+          }
+        ]
+      },
+      "combat": {
+        "player_hp": 16,
+        "enemy_hp": 12,
+        "player_damage": 4,
+        "enemy_damage": 3,
+        "player_hit_ppm": 850000,
+        "enemy_hit_ppm": 550000,
+        "turn_limit": 12,
+        "seconds_per_turn": 2
+      }
+    },
+    "difficulty": [
+      {
+        "id": "accessible",
+        "combat_pct": 80,
+        "reward_pct": 85,
+        "wins": 256,
+        "losses": 0,
+        "metrics": {
+          "money_median": 34,
+          "reward_p95": 20,
+          "turns_p95": 5,
+          "seconds_p95": 10,
+          "win_ppm": 1000000
+        },
+        "tables": {
+          "money": {
+            "min": 10,
+            "p50": 34,
+            "p95": 44,
+            "max": 44,
+            "distribution": [
+              [
+                10,
+                28
+              ],
+              [
+                20,
+                29
+              ],
+              [
+                24,
+                63
+              ],
+              [
+                30,
+                7
+              ],
+              [
+                34,
+                92
+              ],
+              [
+                44,
+                37
+              ]
+            ]
+          },
+          "reward": {
+            "min": 10,
+            "p50": 10,
+            "p95": 20,
+            "max": 20,
+            "distribution": [
+              [
+                10,
+                193
+              ],
+              [
+                20,
+                63
+              ]
+            ]
+          },
+          "turns": {
+            "min": 3,
+            "p50": 3,
+            "p95": 5,
+            "max": 7,
+            "distribution": [
+              [
+                3,
+                159
+              ],
+              [
+                4,
+                71
+              ],
+              [
+                5,
+                18
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          "seconds": {
+            "min": 6,
+            "p50": 6,
+            "p95": 10,
+            "max": 14,
+            "distribution": [
+              [
+                6,
+                159
+              ],
+              [
+                8,
+                71
+              ],
+              [
+                10,
+                18
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                14,
+                1
+              ]
+            ]
+          }
+        },
+        "restrictions": [
+          {
+            "id": "shop-reserve",
+            "metric": "money_median",
+            "min": 15,
+            "max": 52,
+            "actual": 34,
+            "passed": true
+          },
+          {
+            "id": "win-rate",
+            "metric": "win_ppm",
+            "min": 700000,
+            "max": 1000000,
+            "actual": 1000000,
+            "passed": true
+          },
+          {
+            "id": "reward-ceiling",
+            "metric": "reward_p95",
+            "min": 12,
+            "max": 44,
+            "actual": 20,
+            "passed": true
+          },
+          {
+            "id": "combat-turn-window",
+            "metric": "turns_p95",
+            "min": 3,
+            "max": 10,
+            "actual": 5,
+            "passed": true
+          },
+          {
+            "id": "combat-time-window",
+            "metric": "seconds_p95",
+            "min": 6,
+            "max": 20,
+            "actual": 10,
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "standard",
+        "combat_pct": 100,
+        "reward_pct": 100,
+        "wins": 256,
+        "losses": 0,
+        "metrics": {
+          "money_median": 34,
+          "reward_p95": 24,
+          "turns_p95": 5,
+          "seconds_p95": 10,
+          "win_ppm": 1000000
+        },
+        "tables": {
+          "money": {
+            "min": 12,
+            "p50": 34,
+            "p95": 48,
+            "max": 48,
+            "distribution": [
+              [
+                12,
+                26
+              ],
+              [
+                22,
+                21
+              ],
+              [
+                24,
+                12
+              ],
+              [
+                26,
+                65
+              ],
+              [
+                34,
+                11
+              ],
+              [
+                36,
+                62
+              ],
+              [
+                38,
+                22
+              ],
+              [
+                48,
+                37
+              ]
+            ]
+          },
+          "reward": {
+            "min": 12,
+            "p50": 12,
+            "p95": 24,
+            "max": 24,
+            "distribution": [
+              [
+                12,
+                174
+              ],
+              [
+                24,
+                82
+              ]
+            ]
+          },
+          "turns": {
+            "min": 3,
+            "p50": 3,
+            "p95": 5,
+            "max": 6,
+            "distribution": [
+              [
+                3,
+                174
+              ],
+              [
+                4,
+                66
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          "seconds": {
+            "min": 6,
+            "p50": 6,
+            "p95": 10,
+            "max": 12,
+            "distribution": [
+              [
+                6,
+                174
+              ],
+              [
+                8,
+                66
+              ],
+              [
+                10,
+                13
+              ],
+              [
+                12,
+                3
+              ]
+            ]
+          }
+        },
+        "restrictions": [
+          {
+            "id": "shop-reserve",
+            "metric": "money_median",
+            "min": 15,
+            "max": 52,
+            "actual": 34,
+            "passed": true
+          },
+          {
+            "id": "win-rate",
+            "metric": "win_ppm",
+            "min": 700000,
+            "max": 1000000,
+            "actual": 1000000,
+            "passed": true
+          },
+          {
+            "id": "reward-ceiling",
+            "metric": "reward_p95",
+            "min": 12,
+            "max": 44,
+            "actual": 24,
+            "passed": true
+          },
+          {
+            "id": "combat-turn-window",
+            "metric": "turns_p95",
+            "min": 3,
+            "max": 10,
+            "actual": 5,
+            "passed": true
+          },
+          {
+            "id": "combat-time-window",
+            "metric": "seconds_p95",
+            "min": 6,
+            "max": 20,
+            "actual": 10,
+            "passed": true
+          }
+        ],
+        "passed": true
+      },
+      {
+        "id": "challenge",
+        "combat_pct": 140,
+        "reward_pct": 130,
+        "wins": 235,
+        "losses": 21,
+        "metrics": {
+          "money_median": 31,
+          "reward_p95": 31,
+          "turns_p95": 6,
+          "seconds_p95": 12,
+          "win_ppm": 917968
+        },
+        "tables": {
+          "money": {
+            "min": 0,
+            "p50": 31,
+            "p95": 55,
+            "max": 55,
+            "distribution": [
+              [
+                0,
+                2
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                14,
+                8
+              ],
+              [
+                15,
+                22
+              ],
+              [
+                24,
+                9
+              ],
+              [
+                25,
+                27
+              ],
+              [
+                29,
+                52
+              ],
+              [
+                31,
+                6
+              ],
+              [
+                39,
+                83
+              ],
+              [
+                41,
+                7
+              ],
+              [
+                45,
+                15
+              ],
+              [
+                55,
+                23
+              ]
+            ]
+          },
+          "reward": {
+            "min": 0,
+            "p50": 15,
+            "p95": 31,
+            "max": 31,
+            "distribution": [
+              [
+                0,
+                21
+              ],
+              [
+                15,
+                184
+              ],
+              [
+                31,
+                51
+              ]
+            ]
+          },
+          "turns": {
+            "min": 4,
+            "p50": 4,
+            "p95": 6,
+            "max": 9,
+            "distribution": [
+              [
+                4,
+                155
+              ],
+              [
+                5,
+                69
+              ],
+              [
+                6,
+                25
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          },
+          "seconds": {
+            "min": 8,
+            "p50": 8,
+            "p95": 12,
+            "max": 18,
+            "distribution": [
+              [
+                8,
+                155
+              ],
+              [
+                10,
+                69
+              ],
+              [
+                12,
+                25
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                18,
+                1
+              ]
+            ]
+          }
+        },
+        "restrictions": [
+          {
+            "id": "shop-reserve",
+            "metric": "money_median",
+            "min": 15,
+            "max": 52,
+            "actual": 31,
+            "passed": true
+          },
+          {
+            "id": "win-rate",
+            "metric": "win_ppm",
+            "min": 700000,
+            "max": 1000000,
+            "actual": 917968,
+            "passed": true
+          },
+          {
+            "id": "reward-ceiling",
+            "metric": "reward_p95",
+            "min": 12,
+            "max": 44,
+            "actual": 31,
+            "passed": true
+          },
+          {
+            "id": "combat-turn-window",
+            "metric": "turns_p95",
+            "min": 3,
+            "max": 10,
+            "actual": 6,
+            "passed": true
+          },
+          {
+            "id": "combat-time-window",
+            "metric": "seconds_p95",
+            "min": 6,
+            "max": 20,
+            "actual": 12,
+            "passed": true
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "curves": {
+      "progression": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          30
+        ]
+      ],
+      "difficulty": [
+        {
+          "id": "accessible",
+          "money_median": 34,
+          "reward_p95": 20,
+          "turns_p95": 5,
+          "seconds_p95": 10,
+          "win_ppm": 1000000
+        },
+        {
+          "id": "standard",
+          "money_median": 34,
+          "reward_p95": 24,
+          "turns_p95": 5,
+          "seconds_p95": 10,
+          "win_ppm": 1000000
+        },
+        {
+          "id": "challenge",
+          "money_median": 31,
+          "reward_p95": 31,
+          "turns_p95": 6,
+          "seconds_p95": 12,
+          "win_ppm": 917968
+        }
+      ]
+    },
+    "trace": [
+      {
+        "id": "route-approach",
+        "objective": "approach",
+        "implementation": {
+          "path": "demos/portable/ronda-neon/project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d"
+        },
+        "test": {
+          "path": "tests/test_mossrail_design_demo.py",
+          "sha256": "74ba73b043d9f5875df77b4795c6df0b0ec8808dd3f9c641a169fa9e6701a8dd"
+        }
+      },
+      {
+        "id": "route-dialogue",
+        "objective": "listen",
+        "implementation": {
+          "path": "demos/portable/ronda-neon/project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d"
+        },
+        "test": {
+          "path": "tests/test_mossrail_design_demo.py",
+          "sha256": "74ba73b043d9f5875df77b4795c6df0b0ec8808dd3f9c641a169fa9e6701a8dd"
+        }
+      },
+      {
+        "id": "route-finish",
+        "objective": "finish-route",
+        "implementation": {
+          "path": "demos/portable/ronda-neon/project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d"
+        },
+        "test": {
+          "path": "tests/test_mossrail_design_demo.py",
+          "sha256": "74ba73b043d9f5875df77b4795c6df0b0ec8808dd3f9c641a169fa9e6701a8dd"
+        }
+      }
+    ]
+  },
+  "scope": [
+    "Simulation measures declared design model, not installed balance or predictive player behavior.",
+    "Native Ronda Neon reference fixture is an independent 200-frame replay of traced navigation, dialogue and goal."
+  ]
+}

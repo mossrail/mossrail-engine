@@ -1,0 +1,14 @@
+{
+  "schema": "mossrail.agent-benchmark-cases/v1",
+  "cases": [
+    {"id":"platformer-2d","requirements":["movimento","colisões","inimigos","níveis","menus","saves"]},
+    {"id":"metroidvania","requirements":["mapa interconectado","habilidades","combate","progressão"]},
+    {"id":"rpg-3d","requirements":["NPCs","missões","inventário","animação","combate"]},
+    {"id":"fps-multiplayer","requirements":["rede","replicação","partidas","servidores"]},
+    {"id":"mundo-aberto","requirements":["streaming","terreno","navegação","otimização"]},
+    {"id":"estrategia","requirements":["multidões","pathfinding","economia","decisões"]},
+    {"id":"correcao-sem-regressoes","requirements":["projeto existente","correção reproduzível","sem regressões"]},
+    {"id":"polimento","requirements":["animação","áudio","UI","VFX","desempenho"]},
+    {"id":"exportacao-multiplataforma","requirements":["pacotes funcionais","execução nos alvos declarados","provas independentes por alvo"]}
+  ]
+}

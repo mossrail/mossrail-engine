@@ -1,0 +1,12 @@
+1
+00:00:00,140 --> 00:00:00,920
+A chuva encobriu os degraus.
+
+2
+00:00:01,140 --> 00:00:02,420
+Siga as luzes.
+
+3
+00:00:02,640 --> 00:00:03,670
+O portão leste está aberto.
+

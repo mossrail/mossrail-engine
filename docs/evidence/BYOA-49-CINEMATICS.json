@@ -1,0 +1,306 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 41,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-cinematic"
+      ],
+      "exit": 0,
+      "log_sha256": "35ecf0e1e787ec748195bcc9f7db501610c61a96ba07c2f6d93f9858e2c2f08d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/production.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "33c0d4d35ee3b613e8f58e28acc2579b0e732172e518ef7d3b4a19eebaf91a3d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "cinematic",
+        "render",
+        "--sequence",
+        "fixtures/cinematic/clareira-branches.json"
+      ],
+      "exit": 0,
+      "log_sha256": "2a74fd4868c3e83e6a79a9b97b7a6dbdb901ac7b14de04e7cc7f76b31ce59061"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "ce96b5babcdf2ebef552f8d17409740fc7fc8d6f617bc074c925f61fa3fd3e1f"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Timeline, sequencer, trilhas, quadros-chave, câmeras, personagens e objetos",
+      "verification": "Fonte 2D nativa com animação existente, relógio global estável, trilho de câmera interpolado, recorte temporal e prova renderizada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Áudio, eventos, VFX, diálogos e luzes",
+      "verification": "WAV existente mixado de múltiplas tomadas; marcas de eventos e diálogo/SRT; composição/exposição e fades calculados no PNG, aproveitando iluminação da cena sem criar arte.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Transições, rails, splines, foco/DOF, exposição, letterboxing, legendas e lip sync",
+      "verification": "Spline real e obturador de exposição por perfil, fade temporal e aplicação exata de barras, foco/desfoque 2D, legendas visíveis e track; amplitude medida controla Y de um nó de boca já existente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Interatividade, ramificação, skip, replay determinístico e exportação offline",
+      "verification": "Duas rotas por escolha explícita, saída PNG/WAV/SRT com bytes repetíveis, skip sem mídia, erro para escolhas ausentes/extra/ciclo. EDL/trailer anterior revalidado separadamente.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "schema": "mossrail.cinematic-report/v1",
+    "sequence_sha256": "c7c8e65240db8dfdb6de98738470b78a65461e90c27b6b2ef293e9f4e0f17950",
+    "scene_sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+    "timeline": {
+      "shots": [
+        {
+          "id": "abertura",
+          "start_ms": 0,
+          "frames": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "clareira",
+          "start_ms": 500,
+          "frames": [
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "shot": "abertura",
+          "time_ms": 0,
+          "local_ms": 0
+        },
+        {
+          "index": 1,
+          "shot": "abertura",
+          "time_ms": 250,
+          "local_ms": 250
+        },
+        {
+          "index": 2,
+          "shot": "clareira",
+          "time_ms": 500,
+          "local_ms": 0
+        },
+        {
+          "index": 3,
+          "shot": "clareira",
+          "time_ms": 750,
+          "local_ms": 250
+        },
+        {
+          "index": 4,
+          "shot": "clareira",
+          "time_ms": 1000,
+          "local_ms": 500
+        }
+      ],
+      "duration_ms": 1250,
+      "choices": {
+        "abertura": "clareira"
+      }
+    },
+    "events": [
+      {
+        "shot": "abertura",
+        "time_ms": 0,
+        "name": "abertura"
+      },
+      {
+        "shot": "clareira",
+        "time_ms": 800,
+        "name": "chegada-clareira"
+      }
+    ],
+    "skipped": false,
+    "frames": [
+      {
+        "index": 0,
+        "shot": "abertura",
+        "time_ms": 0,
+        "local_ms": 0,
+        "file": "frame-000.png",
+        "camera": {
+          "x": 240,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "lip_applied": false,
+        "width": 480,
+        "height": 270,
+        "sha256": "307eeeb5bee8a5424f906ba68ee2f7764fbc3d8b2b00c0d2817d3bad9b2cf93a",
+        "bytes": 1133,
+        "caption_applied": false
+      },
+      {
+        "index": 1,
+        "shot": "abertura",
+        "time_ms": 250,
+        "local_ms": 250,
+        "file": "frame-001.png",
+        "camera": {
+          "x": 244.0,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "lip_applied": false,
+        "width": 480,
+        "height": 270,
+        "sha256": "259b8bb388957efa4f13fcae56e60aae7a350d6575df815fa54e705576d5bb07",
+        "bytes": 33600,
+        "caption_applied": true
+      },
+      {
+        "index": 2,
+        "shot": "clareira",
+        "time_ms": 500,
+        "local_ms": 0,
+        "file": "frame-002.png",
+        "camera": {
+          "x": 248,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "lip_applied": false,
+        "width": 480,
+        "height": 270,
+        "sha256": "e852e4ba242362aab15c25f9c41262a8d43299c0881fd2509b8c7b9a578260a3",
+        "bytes": 32714,
+        "caption_applied": true
+      },
+      {
+        "index": 3,
+        "shot": "clareira",
+        "time_ms": 750,
+        "local_ms": 250,
+        "file": "frame-003.png",
+        "camera": {
+          "x": 240.44444444444443,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "lip_applied": false,
+        "width": 480,
+        "height": 270,
+        "sha256": "872c22084225d11689d050508f7df93da8e971421414d0061b7fc3a98268ae31",
+        "bytes": 32973,
+        "caption_applied": true
+      },
+      {
+        "index": 4,
+        "shot": "clareira",
+        "time_ms": 1000,
+        "local_ms": 500,
+        "file": "frame-004.png",
+        "camera": {
+          "x": 231.55555555555557,
+          "y": 134.4074074074074,
+          "width": 480,
+          "height": 270
+        },
+        "lip_applied": false,
+        "width": 480,
+        "height": 270,
+        "sha256": "c6cf05f511f01c64b545030f87220604bee0443171f86c114697456eaca2a912",
+        "bytes": 34173,
+        "caption_applied": true
+      }
+    ],
+    "audio": {
+      "file": "audio.wav",
+      "sha256": "b06e7943afbd5577787de02ade9a7f052ab9f84a37ec134dba15697e7364fc14",
+      "bytes": 60044,
+      "sample_rate": 24000,
+      "channels": 1,
+      "pcm_samples": 30000,
+      "duration_ms": 1250,
+      "clip_count": 2,
+      "clipped_samples": 0,
+      "cues": [
+        {
+          "index": 0,
+          "amplitude_ppm": 46691
+        },
+        {
+          "index": 1,
+          "amplitude_ppm": 35064
+        },
+        {
+          "index": 2,
+          "amplitude_ppm": 23345
+        },
+        {
+          "index": 3,
+          "amplitude_ppm": 21972
+        },
+        {
+          "index": 4,
+          "amplitude_ppm": 19683
+        }
+      ]
+    },
+    "subtitles": {
+      "file": "subtitles.srt",
+      "cues": [
+        {
+          "from_ms": 50,
+          "to_ms": 450,
+          "text": "Há dois caminhos à frente.",
+          "speaker": "Batedora",
+          "shot": "abertura"
+        },
+        {
+          "from_ms": 500,
+          "to_ms": 1200,
+          "text": "Pela clareira, seguimos a luz.",
+          "shot": "clareira"
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Offline authored branching montage, not an installed gameplay/player or on-canvas editor.",
+    "Screen-space 2D focus approximation is not depth-based lens simulation.",
+    "Lip cue uses audio peak and an existing node, not phoneme recognition or voice synthesis."
+  ]
+}

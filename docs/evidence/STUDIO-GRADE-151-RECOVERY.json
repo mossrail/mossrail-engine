@@ -1,0 +1,49 @@
+{
+  "section": 151,
+  "compared": {
+    "Blender": {
+      "reference_version": "Blender 4.3.2",
+      "status": "validated",
+      "operation": "triangle+UV import",
+      "time_ms": 1513.7,
+      "geometry": [
+        3,
+        1,
+        3
+      ]
+    },
+    "Pixelorama": {
+      "reference_version": "1.2.4",
+      "binary_release_sha256": "692473e44fe90ea02de49048343d6b3cb86749b7beb166286dbc3a308c568e0b",
+      "status": "validated",
+      "operation": "CLI PNG import/re-export",
+      "time_ms": 8000,
+      "exact_rgba": true,
+      "process_exit": 124
+    },
+    "Aseprite": {
+      "reference_version": "1.3.18.6 trial",
+      "status": "validated",
+      "operation": "read layer name from linked-cel ASE file; no trial save",
+      "native_codec_roundtrip": true,
+      "verified_external": true,
+      "time_ms": 28.7,
+      "process_exit": 0,
+      "diagnostic": "Save operation is not supported in trial version.\nGo to http://www.aseprite.org/download/ and get the full-version.Ronda"
+    },
+    "Krita": {
+      "reference_version": "krita 5.2.9",
+      "status": "validated",
+      "operation": "OpenRaster import to PNG",
+      "executed": true,
+      "exact_rgba": true,
+      "time_ms": 8323.8,
+      "process_exit": 0,
+      "diagnostic": "OpenRaster Image (name)\")\nQtSingleCoreApplication: listen on local socket failed, QLocalServer::listen: Unknown error 1\nkrita.general: Warning: some tiles have leaked:\nkrita.general: \tTiles in memory: 3 \n \tTotal tiles: 3"
+    }
+  },
+  "native_gap_closed": "ASE RGBA flat image and linked cels",
+  "matrix_version": "151.2",
+  "externally_validated": 4,
+  "previous_krita_appimage_attempt": "5.3.4.1: Qt offscreen not available in this environment. Debian 5.2.9 + authenticated loopback Xvfb was tested separately."
+}

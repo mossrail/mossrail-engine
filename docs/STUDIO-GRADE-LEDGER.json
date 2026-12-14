@@ -1,0 +1,4117 @@
+{
+  "schema": "mossrail.studio-grade-ledger/v1",
+  "range": [
+    76,
+    153
+  ],
+  "sections_total": 78,
+  "sections_complete": 78,
+  "historically_tested_inaccessible": 0,
+  "chapters": [
+    {
+      "section": 76,
+      "title": "Direção criativa e visão do jogo",
+      "requirements": [
+        {
+          "id": "SG-76.01",
+          "title": "Pilares de design.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.02",
+          "title": "público-alvo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.03",
+          "title": "fantasia central.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.04",
+          "title": "identidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.05",
+          "title": "referências autorizadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.06",
+          "title": "restrições de escopo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.07",
+          "title": "matriz de decisões.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.08",
+          "title": "registro de alternativas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.09",
+          "title": "critérios de sucesso.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        },
+        {
+          "id": "SG-76.10",
+          "title": "rastreabilidade entre visão e conteúdo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 77,
+      "title": "Bíblia artística e identidade visual",
+      "requirements": [
+        {
+          "id": "SG-77.01",
+          "title": "Paletas por bioma e personagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.02",
+          "title": "linguagem de formas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.03",
+          "title": "proporções.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.04",
+          "title": "densidade de detalhes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.05",
+          "title": "materiais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.06",
+          "title": "iluminação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.07",
+          "title": "contraste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.08",
+          "title": "silhuetas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.09",
+          "title": "escala.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.10",
+          "title": "regras de composição.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.11",
+          "title": "referências positivas e negativas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        },
+        {
+          "id": "SG-77.12",
+          "title": "versões de estilo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 78,
+      "title": "Concept art e geração de imagens",
+      "requirements": [
+        {
+          "id": "SG-78.01",
+          "title": "Adaptadores de geradores externos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.02",
+          "title": "referências de personagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.03",
+          "title": "vistas frontal lateral traseira.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.04",
+          "title": "folhas de expressão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.05",
+          "title": "variações de figurino.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.06",
+          "title": "concept de ambiente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.07",
+          "title": "máscaras.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.08",
+          "title": "edição regional.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.09",
+          "title": "registro de prompts.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.10",
+          "title": "seleção de candidatos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        },
+        {
+          "id": "SG-78.11",
+          "title": "importação de transparência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 79,
+      "title": "Pixel art profissional",
+      "requirements": [
+        {
+          "id": "SG-79.01",
+          "title": "Grade nativa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.02",
+          "title": "paleta bloqueada.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.03",
+          "title": "clusters.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.04",
+          "title": "rampas de cor.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.05",
+          "title": "hue shifting.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.06",
+          "title": "dithering controlado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.07",
+          "title": "contornos seletivos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.08",
+          "title": "transparência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.09",
+          "title": "camadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.10",
+          "title": "onion skin.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.11",
+          "title": "inspeção por pixel.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.12",
+          "title": "comparação com pack autorizado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.13",
+          "title": "recorte de regiões.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.14",
+          "title": "edição seletiva.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.15",
+          "title": "escala inteira.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        },
+        {
+          "id": "SG-79.16",
+          "title": "atlas sem bleeding.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 80,
+      "title": "Sprites e animação quadro a quadro",
+      "requirements": [
+        {
+          "id": "SG-80.01",
+          "title": "Spritesheets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.02",
+          "title": "pivôs estáveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.03",
+          "title": "alinhamento de pés.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.04",
+          "title": "poses direcionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.05",
+          "title": "ciclos idle walk run attack.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.06",
+          "title": "antecipação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.07",
+          "title": "follow-through.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.08",
+          "title": "smear frames.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.09",
+          "title": "timing.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.10",
+          "title": "exposição por quadro.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.11",
+          "title": "eventos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.12",
+          "title": "sombras.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.13",
+          "title": "equipamentos em camadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        },
+        {
+          "id": "SG-80.14",
+          "title": "variações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 81,
+      "title": "Tilesets e composição 2D/2.5D",
+      "requirements": [
+        {
+          "id": "SG-81.01",
+          "title": "Autotile.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.02",
+          "title": "bordas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.03",
+          "title": "cantos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.04",
+          "title": "transições.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.05",
+          "title": "terreno.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.06",
+          "title": "portas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.07",
+          "title": "telhados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.08",
+          "title": "copas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.09",
+          "title": "grades.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.10",
+          "title": "altura lógica.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.11",
+          "title": "oclusão independente de colisão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.12",
+          "title": "ordenação Y.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.13",
+          "title": "rampas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.14",
+          "title": "pontes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.15",
+          "title": "margens.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.16",
+          "title": "coordenadas compartilhadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        },
+        {
+          "id": "SG-81.17",
+          "title": "parallax.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 82,
+      "title": "Modelagem 3D e geometria",
+      "requirements": [
+        {
+          "id": "SG-82.01",
+          "title": "Blockout.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.02",
+          "title": "importação glTF/USD.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.03",
+          "title": "malhas modulares.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.04",
+          "title": "topologia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.05",
+          "title": "retopologia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.06",
+          "title": "normais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.07",
+          "title": "tangentes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.08",
+          "title": "UVs.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.09",
+          "title": "densidade texel.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.10",
+          "title": "LOD.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.11",
+          "title": "colisores.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.12",
+          "title": "unidades.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.13",
+          "title": "pivôs.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.14",
+          "title": "geometria não manifold.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.15",
+          "title": "simplificação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        },
+        {
+          "id": "SG-82.16",
+          "title": "baking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 83,
+      "title": "Personagens 3D e rigging",
+      "requirements": [
+        {
+          "id": "SG-83.01",
+          "title": "Esqueletos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.02",
+          "title": "hierarquia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.03",
+          "title": "skin weights.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.04",
+          "title": "limites articulares.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.05",
+          "title": "retargeting.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.06",
+          "title": "proporções.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.07",
+          "title": "blendshapes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.08",
+          "title": "expressões.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.09",
+          "title": "olhos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.10",
+          "title": "cabelo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.11",
+          "title": "roupa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.12",
+          "title": "acessórios.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.13",
+          "title": "deformações corretivas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.14",
+          "title": "sockets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        },
+        {
+          "id": "SG-83.15",
+          "title": "variantes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 84,
+      "title": "Materiais, texturas e superfícies",
+      "requirements": [
+        {
+          "id": "SG-84.01",
+          "title": "PBR.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.02",
+          "title": "mapas albedo normal roughness metallic AO.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.03",
+          "title": "materiais estilizados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.04",
+          "title": "decals.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.05",
+          "title": "trim sheets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.06",
+          "title": "atlas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.07",
+          "title": "texturas tileáveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.08",
+          "title": "baking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.09",
+          "title": "variação de desgaste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.10",
+          "title": "escala física.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.11",
+          "title": "gerenciamento de cor.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        },
+        {
+          "id": "SG-84.12",
+          "title": "compressão por plataforma.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 85,
+      "title": "Animação corporal avançada",
+      "requirements": [
+        {
+          "id": "SG-85.01",
+          "title": "IK.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.02",
+          "title": "FK.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.03",
+          "title": "foot locking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.04",
+          "title": "hand targets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.05",
+          "title": "root motion.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.06",
+          "title": "motion matching.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.07",
+          "title": "blend spaces.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.08",
+          "title": "transições.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.09",
+          "title": "peso.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.10",
+          "title": "centro de massa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.11",
+          "title": "antecipação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.12",
+          "title": "arcos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.13",
+          "title": "aceleração.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.14",
+          "title": "recuperação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.15",
+          "title": "ragdoll.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        },
+        {
+          "id": "SG-85.16",
+          "title": "interação com objetos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 86,
+      "title": "Atuação facial e personagens expressivos",
+      "requirements": [
+        {
+          "id": "SG-86.01",
+          "title": "Blendshapes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.02",
+          "title": "visemas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.03",
+          "title": "lip sync.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.04",
+          "title": "olhar.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.05",
+          "title": "piscadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.06",
+          "title": "microgestos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.07",
+          "title": "poses emocionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.08",
+          "title": "sincronização de fala.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.09",
+          "title": "camadas faciais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.10",
+          "title": "direção de atuação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        },
+        {
+          "id": "SG-86.11",
+          "title": "expressões por contexto.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 87,
+      "title": "Vestuário, cabelo e simulação secundária",
+      "requirements": [
+        {
+          "id": "SG-87.01",
+          "title": "Cloth constraints.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.02",
+          "title": "colisão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.03",
+          "title": "vento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.04",
+          "title": "cabelo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.05",
+          "title": "acessórios.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.06",
+          "title": "física secundária.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.07",
+          "title": "LOD de simulação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.08",
+          "title": "presets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.09",
+          "title": "baking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.10",
+          "title": "fallback mobile.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        },
+        {
+          "id": "SG-87.11",
+          "title": "estabilidade temporal.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 88,
+      "title": "Direção de iluminação e composição",
+      "requirements": [
+        {
+          "id": "SG-88.01",
+          "title": "Luz principal e preenchimento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.02",
+          "title": "temperatura.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.03",
+          "title": "exposição.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.04",
+          "title": "contraste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.05",
+          "title": "profundidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.06",
+          "title": "foco visual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.07",
+          "title": "volumetria.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.08",
+          "title": "composição por câmera.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.09",
+          "title": "silhueta.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.10",
+          "title": "continuidade entre cenas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        },
+        {
+          "id": "SG-88.11",
+          "title": "presets por clima.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 89,
+      "title": "VFX e linguagem de efeitos",
+      "requirements": [
+        {
+          "id": "SG-89.01",
+          "title": "Biblioteca de impactos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.02",
+          "title": "magia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.03",
+          "title": "fumaça.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.04",
+          "title": "fogo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.05",
+          "title": "água.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.06",
+          "title": "partículas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.07",
+          "title": "trails.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.08",
+          "title": "decals.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.09",
+          "title": "distorção.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.10",
+          "title": "sincronização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.11",
+          "title": "telegraph de ataques.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.12",
+          "title": "hierarquia de intensidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.13",
+          "title": "limites de flashes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        },
+        {
+          "id": "SG-89.14",
+          "title": "LOD.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 90,
+      "title": "Game feel e responsividade",
+      "requirements": [
+        {
+          "id": "SG-90.01",
+          "title": "Input buffering.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.02",
+          "title": "coyote time.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.03",
+          "title": "aceleração.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.04",
+          "title": "desaceleração.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.05",
+          "title": "curvas de movimento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.06",
+          "title": "hitstop.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.07",
+          "title": "feedback háptico.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.08",
+          "title": "shake.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.09",
+          "title": "squash and stretch.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.10",
+          "title": "feedback audiovisual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.11",
+          "title": "cancel windows.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        },
+        {
+          "id": "SG-90.12",
+          "title": "assistência configurável.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 91,
+      "title": "Design de combate e encontros",
+      "requirements": [
+        {
+          "id": "SG-91.01",
+          "title": "Arquétipos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.02",
+          "title": "telegraphs.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.03",
+          "title": "padrões.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.04",
+          "title": "janelas de reação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.05",
+          "title": "sinergias.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.06",
+          "title": "arenas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.07",
+          "title": "fases de chefes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.08",
+          "title": "variedade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.09",
+          "title": "recuperação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.10",
+          "title": "dificuldade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.11",
+          "title": "counterplay.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.12",
+          "title": "feedback.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        },
+        {
+          "id": "SG-91.13",
+          "title": "métricas de dano.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 92,
+      "title": "Level design e ritmo",
+      "requirements": [
+        {
+          "id": "SG-92.01",
+          "title": "Blockout.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.02",
+          "title": "caminhos principais e opcionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.03",
+          "title": "landmarks.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.04",
+          "title": "composição ambiental.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.05",
+          "title": "pontos de interesse.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.06",
+          "title": "curvas de intensidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.07",
+          "title": "descanso.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.08",
+          "title": "exploração.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.09",
+          "title": "segredos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.10",
+          "title": "tutoriais ambientais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.11",
+          "title": "visibilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        },
+        {
+          "id": "SG-92.12",
+          "title": "backtracking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 93,
+      "title": "Construção de mundos e storytelling ambiental",
+      "requirements": [
+        {
+          "id": "SG-93.01",
+          "title": "Biomas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.02",
+          "title": "ecologia coerente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.03",
+          "title": "arquitetura modular.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.04",
+          "title": "história de locais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.05",
+          "title": "distribuição contextual de props.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.06",
+          "title": "desgaste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.07",
+          "title": "rotinas NPC.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.08",
+          "title": "clima.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.09",
+          "title": "continuidade espacial.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.10",
+          "title": "streaming.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        },
+        {
+          "id": "SG-93.11",
+          "title": "persistência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 94,
+      "title": "Narrativa e construção de universo",
+      "requirements": [
+        {
+          "id": "SG-94.01",
+          "title": "Bíblia narrativa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.02",
+          "title": "cronologia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.03",
+          "title": "personagens.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.04",
+          "title": "motivações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.05",
+          "title": "relações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.06",
+          "title": "facções.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.07",
+          "title": "regras do universo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.08",
+          "title": "arcos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.09",
+          "title": "escolhas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.10",
+          "title": "consequências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.11",
+          "title": "estados de conhecimento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.12",
+          "title": "diálogos condicionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        },
+        {
+          "id": "SG-94.13",
+          "title": "localização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 95,
+      "title": "Design de progressão e economia",
+      "requirements": [
+        {
+          "id": "SG-95.01",
+          "title": "Curvas de experiência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.02",
+          "title": "recompensas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.03",
+          "title": "fontes e sumidouros.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.04",
+          "title": "crafting.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.05",
+          "title": "raridades.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.06",
+          "title": "desbloqueios.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.07",
+          "title": "pacing.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.08",
+          "title": "dificuldade adaptável.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.09",
+          "title": "simulação Monte Carlo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        },
+        {
+          "id": "SG-95.10",
+          "title": "análise de estratégias.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 96,
+      "title": "UI/UX e design system",
+      "requirements": [
+        {
+          "id": "SG-96.01",
+          "title": "Mockups gerados por imagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.02",
+          "title": "tokens de estilo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.03",
+          "title": "componentes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.04",
+          "title": "estados hover focus pressed disabled loading error.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.05",
+          "title": "hierarquia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.06",
+          "title": "responsividade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.07",
+          "title": "navegação por controle.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.08",
+          "title": "safe areas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.09",
+          "title": "acessibilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.10",
+          "title": "microanimações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        },
+        {
+          "id": "SG-96.11",
+          "title": "fluxos de erro.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 97,
+      "title": "Onboarding e experiência do jogador",
+      "requirements": [
+        {
+          "id": "SG-97.01",
+          "title": "Tutoriais contextuais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.02",
+          "title": "descoberta gradual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.03",
+          "title": "dicas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.04",
+          "title": "feedback de erro.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.05",
+          "title": "objetivos claros.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.06",
+          "title": "retomada de sessão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.07",
+          "title": "configurações iniciais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.08",
+          "title": "acessibilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        },
+        {
+          "id": "SG-97.09",
+          "title": "assistência opcional.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 98,
+      "title": "Composição musical e chiptune",
+      "requirements": [
+        {
+          "id": "SG-98.01",
+          "title": "Sequenciador textual/JSON.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.02",
+          "title": "instrumentos sintetizados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.03",
+          "title": "envelopes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.04",
+          "title": "padrões tracker.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.05",
+          "title": "harmonia.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.06",
+          "title": "motivos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.07",
+          "title": "variações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.08",
+          "title": "tempo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.09",
+          "title": "camadas adaptativas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.10",
+          "title": "transições.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.11",
+          "title": "loops.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        },
+        {
+          "id": "SG-98.12",
+          "title": "exportação MIDI/tracker quando aplicável.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 99,
+      "title": "Sound design e síntese procedural",
+      "requirements": [
+        {
+          "id": "SG-99.01",
+          "title": "Osciladores.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.02",
+          "title": "ruído.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.03",
+          "title": "filtros.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.04",
+          "title": "envelopes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.05",
+          "title": "modulação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.06",
+          "title": "bibliotecas de eventos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.07",
+          "title": "Foley importado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.08",
+          "title": "variações.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.09",
+          "title": "áudio espacial.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.10",
+          "title": "ambientes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.11",
+          "title": "impacto.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.12",
+          "title": "passos por superfície.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        },
+        {
+          "id": "SG-99.13",
+          "title": "sincronização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 100,
+      "title": "Mixagem, voz e acessibilidade sonora",
+      "requirements": [
+        {
+          "id": "SG-100.01",
+          "title": "Buses.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.02",
+          "title": "loudness.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.03",
+          "title": "headroom.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.04",
+          "title": "ducking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.05",
+          "title": "EQ.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.06",
+          "title": "compressão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.07",
+          "title": "prioridades.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.08",
+          "title": "diálogo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.09",
+          "title": "localização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.10",
+          "title": "legendas de sons.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.11",
+          "title": "perfis de volume.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        },
+        {
+          "id": "SG-100.12",
+          "title": "mix por dispositivo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 101,
+      "title": "Cinematografia e cutscenes",
+      "requirements": [
+        {
+          "id": "SG-101.01",
+          "title": "Storyboard gerado por imagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.02",
+          "title": "shot list.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.03",
+          "title": "blocking.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.04",
+          "title": "lentes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.05",
+          "title": "enquadramento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.06",
+          "title": "continuidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.07",
+          "title": "edição.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.08",
+          "title": "atuação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.09",
+          "title": "câmera.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.10",
+          "title": "iluminação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.11",
+          "title": "som.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.12",
+          "title": "legendas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.13",
+          "title": "transições.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.14",
+          "title": "timeline.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        },
+        {
+          "id": "SG-101.15",
+          "title": "skip seguro.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 102,
+      "title": "Trailers e apresentação comercial",
+      "requirements": [
+        {
+          "id": "SG-102.01",
+          "title": "Captura de gameplay real.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.02",
+          "title": "shot list.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.03",
+          "title": "montagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.04",
+          "title": "ritmo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.05",
+          "title": "sincronização musical.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.06",
+          "title": "títulos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.07",
+          "title": "logos e banners gerados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.08",
+          "title": "formatos por loja.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.09",
+          "title": "exportação de vídeo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        },
+        {
+          "id": "SG-102.10",
+          "title": "metadados localizados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 103,
+      "title": "Pipeline de assets em escala",
+      "requirements": [
+        {
+          "id": "SG-103.01",
+          "title": "Catálogo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.02",
+          "title": "busca semântica.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.03",
+          "title": "variantes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.04",
+          "title": "dependências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.05",
+          "title": "proveniência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.06",
+          "title": "licenças.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.07",
+          "title": "importação incremental.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.08",
+          "title": "cache.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.09",
+          "title": "deduplicação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.10",
+          "title": "versionamento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.11",
+          "title": "aprovação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.12",
+          "title": "orçamento por asset.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        },
+        {
+          "id": "SG-103.13",
+          "title": "empacotamento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 104,
+      "title": "Revisão artística e correção localizada",
+      "requirements": [
+        {
+          "id": "SG-104.01",
+          "title": "Comparação lado a lado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.02",
+          "title": "máscaras.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.03",
+          "title": "regiões de interesse.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.04",
+          "title": "zoom nativo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.05",
+          "title": "overlays.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.06",
+          "title": "métricas de cor.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.07",
+          "title": "silhueta.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.08",
+          "title": "profundidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.09",
+          "title": "histórico.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.10",
+          "title": "comentários.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        },
+        {
+          "id": "SG-104.11",
+          "title": "critérios por disciplina.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 105,
+      "title": "Consistência entre agentes e produção paralela",
+      "requirements": [
+        {
+          "id": "SG-105.01",
+          "title": "Bíblias versionadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.02",
+          "title": "contratos de tarefas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.03",
+          "title": "ownership.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.04",
+          "title": "branches.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.05",
+          "title": "locks seletivos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.06",
+          "title": "merge semântico.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.07",
+          "title": "filas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.08",
+          "title": "dependências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.09",
+          "title": "revisão cruzada.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.10",
+          "title": "snapshots.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        },
+        {
+          "id": "SG-105.11",
+          "title": "orçamento de recursos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 106,
+      "title": "Playtesting avançado",
+      "requirements": [
+        {
+          "id": "SG-106.01",
+          "title": "Perfis de jogador.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.02",
+          "title": "bots por regras.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.03",
+          "title": "exploração aleatória.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.04",
+          "title": "busca de estados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.05",
+          "title": "sessões gravadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.06",
+          "title": "seeds.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.07",
+          "title": "telemetria.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.08",
+          "title": "heatmaps.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.09",
+          "title": "análise de dificuldade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.10",
+          "title": "testes adversariais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        },
+        {
+          "id": "SG-106.11",
+          "title": "testes humanos quando disponíveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 107,
+      "title": "QA multidisciplinar",
+      "requirements": [
+        {
+          "id": "SG-107.01",
+          "title": "Matrizes de teste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.02",
+          "title": "invariantes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.03",
+          "title": "regressão visual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.04",
+          "title": "áudio.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.05",
+          "title": "narrativa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.06",
+          "title": "física.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.07",
+          "title": "rede.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.08",
+          "title": "saves.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.09",
+          "title": "acessibilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.10",
+          "title": "localização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.11",
+          "title": "testes de longa duração.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.12",
+          "title": "severidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        },
+        {
+          "id": "SG-107.13",
+          "title": "triagem.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 108,
+      "title": "Performance de produção",
+      "requirements": [
+        {
+          "id": "SG-108.01",
+          "title": "Orçamentos CPU GPU RAM VRAM disco rede.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.02",
+          "title": "frame pacing.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.03",
+          "title": "percentis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.04",
+          "title": "streaming.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.05",
+          "title": "profiling por cena.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.06",
+          "title": "stress.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.07",
+          "title": "dispositivos modestos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.08",
+          "title": "qualidade adaptativa.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        },
+        {
+          "id": "SG-108.09",
+          "title": "comparação entre builds.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 109,
+      "title": "Manutenção, mods e conteúdo pós-lançamento",
+      "requirements": [
+        {
+          "id": "SG-109.01",
+          "title": "Migração de saves.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.02",
+          "title": "compatibilidade de schemas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.03",
+          "title": "mods sandboxed.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.04",
+          "title": "APIs versionadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.05",
+          "title": "patches.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.06",
+          "title": "DLC.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.07",
+          "title": "rollback.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.08",
+          "title": "testes de atualização.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        },
+        {
+          "id": "SG-109.09",
+          "title": "descontinuação documentada.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 110,
+      "title": "Operação comercial e serviços online",
+      "requirements": [
+        {
+          "id": "SG-110.01",
+          "title": "Servidores dedicados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.02",
+          "title": "observabilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.03",
+          "title": "backups.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.04",
+          "title": "recuperação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.05",
+          "title": "privacidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.06",
+          "title": "consentimento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.07",
+          "title": "moderação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.08",
+          "title": "segurança.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.09",
+          "title": "incidentes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.10",
+          "title": "deploy gradual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.11",
+          "title": "adaptadores de lojas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        },
+        {
+          "id": "SG-110.12",
+          "title": "suporte ao jogador.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 111,
+      "title": "Ecossistema e ferramentas externas",
+      "requirements": [
+        {
+          "id": "SG-111.01",
+          "title": "SDK.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.02",
+          "title": "plugins.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.03",
+          "title": "contratos de importação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.04",
+          "title": "Blender headless.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.05",
+          "title": "ferramentas de áudio.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.06",
+          "title": "geradores de imagem externos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.07",
+          "title": "integração Git.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.08",
+          "title": "exemplos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.09",
+          "title": "compatibilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.10",
+          "title": "licenças.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        },
+        {
+          "id": "SG-111.11",
+          "title": "testes de plugins.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 112,
+      "title": "Produção e governança de estúdio",
+      "requirements": [
+        {
+          "id": "SG-112.01",
+          "title": "Milestones.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.02",
+          "title": "backlog.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.03",
+          "title": "dependências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.04",
+          "title": "critérios de aceitação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.05",
+          "title": "orçamento.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.06",
+          "title": "riscos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.07",
+          "title": "decisões.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.08",
+          "title": "rastreabilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.09",
+          "title": "revisão por disciplina.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.10",
+          "title": "relatório de progresso.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        },
+        {
+          "id": "SG-112.11",
+          "title": "gestão de escopo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 113,
+      "title": "Validação comparativa e certificação Studio Grade",
+      "requirements": [
+        {
+          "id": "SG-113.01",
+          "title": "Projetos de referência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.02",
+          "title": "benchmarks controlados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.03",
+          "title": "avaliações cegas quando viáveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.04",
+          "title": "métricas técnicas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.05",
+          "title": "custo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.06",
+          "title": "tokens.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.07",
+          "title": "tempo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.08",
+          "title": "intervenções humanas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.09",
+          "title": "qualidade artística.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.10",
+          "title": "diversão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        },
+        {
+          "id": "SG-113.11",
+          "title": "estabilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 114,
+      "title": "Arquitetura do Creative Studio",
+      "requirements": [
+        {
+          "id": "CS-114.01",
+          "title": "MossCanvas, MossGraph e registro de documentos tipados.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.02",
+          "title": "núcleo independente do editor.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.03",
+          "title": "workspaces 2D, 3D e híbridos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.04",
+          "title": "comandos transacionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.05",
+          "title": "undo/redo por deltas e snapshots.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.06",
+          "title": "avaliação incremental de dependências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        },
+        {
+          "id": "CS-114.07",
+          "title": "execução CPU/GPU headless.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 115,
+      "title": "Editor unificado",
+      "requirements": [
+        {
+          "id": "CS-115.01",
+          "title": "Docking, hierarquia, inspector, viewport, timeline, navegador de assets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.02",
+          "title": "múltiplos documentos e monitores.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.03",
+          "title": "atalhos configuráveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.04",
+          "title": "ferramentas contextuais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.05",
+          "title": "gizmos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.06",
+          "title": "referência visual gerada por IA.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        },
+        {
+          "id": "CS-115.07",
+          "title": "estados hover, foco, seleção e desabilitado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 116,
+      "title": "Canvas raster e camadas",
+      "requirements": [
+        {
+          "id": "CS-116.01",
+          "title": "Tiles esparsos com copy-on-write.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.02",
+          "title": "RGBA linear e indexado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.03",
+          "title": "grupos, máscaras, clipping, alpha lock, blend modes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.04",
+          "title": "camadas de ajuste e referência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.05",
+          "title": "composição Porter-Duff.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.06",
+          "title": "cache de regiões sujas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        },
+        {
+          "id": "CS-116.07",
+          "title": "profundidades 8/16/32 bits.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 117,
+      "title": "Motor de pincéis MossBrush",
+      "requirements": [
+        {
+          "id": "CS-117.01",
+          "title": "Amostragem de traços, interpolação, estabilização, pressão, inclinação, velocidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-117-RECOVERY.json"
+        },
+        {
+          "id": "CS-117.02",
+          "title": "espaçamento, jitter determinístico, textura, rotação, simetria.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-117-RECOVERY.json"
+        },
+        {
+          "id": "CS-117.03",
+          "title": "pincéis pixel, tinta, aquarela, mistura e borracha.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-117-RECOVERY.json"
+        },
+        {
+          "id": "CS-117.04",
+          "title": "presets e curvas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-117-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 118,
+      "title": "Pixel art MossPixel",
+      "requirements": [
+        {
+          "id": "CS-118.01",
+          "title": "Lápis pixel-perfect, linhas Bresenham, círculos midpoint, polígonos, flood fill contíguo e global.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-118-RECOVERY.json"
+        },
+        {
+          "id": "CS-118.02",
+          "title": "remoção de pixels duplos em diagonais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-118-RECOVERY.json"
+        },
+        {
+          "id": "CS-118.03",
+          "title": "espelhamento, wrap, seleção e edição por coordenadas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-118-RECOVERY.json"
+        },
+        {
+          "id": "CS-118.04",
+          "title": "clusters, outlines, AA seletivo e dithering ordenado/erro difundido.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-118-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 119,
+      "title": "Paletas MossColor",
+      "requirements": [
+        {
+          "id": "CS-119.01",
+          "title": "Modo indexado, transparência, remapeamento, ramps, hue shifting.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json"
+        },
+        {
+          "id": "CS-119.02",
+          "title": "quantização median cut, k-means e octree.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json"
+        },
+        {
+          "id": "CS-119.03",
+          "title": "distância perceptual Lab/OKLab.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json"
+        },
+        {
+          "id": "CS-119.04",
+          "title": "ICC, gamut e conversões sRGB/linear.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json"
+        },
+        {
+          "id": "CS-119.05",
+          "title": "bloqueio de cores e análise de contraste.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 120,
+      "title": "Seleções e transformações",
+      "requirements": [
+        {
+          "id": "CS-120.01",
+          "title": "Seleção retangular, elíptica, laço, varinha, por cor e canal.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        },
+        {
+          "id": "CS-120.02",
+          "title": "máscaras suaves.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        },
+        {
+          "id": "CS-120.03",
+          "title": "operações booleanas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        },
+        {
+          "id": "CS-120.04",
+          "title": "feather, expansão e erosão.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        },
+        {
+          "id": "CS-120.05",
+          "title": "rotação, escala, perspectiva, warp e liquify.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        },
+        {
+          "id": "CS-120.06",
+          "title": "nearest, bilinear, bicubic, Lanczos e algoritmos pixel-aware.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 121,
+      "title": "Pintura e filtros MossPaint",
+      "requirements": [
+        {
+          "id": "CS-121.01",
+          "title": "Curvas, níveis, exposição, balanço, gradientes, blur separável, sharpen, convolução, morfologia, redução de ruído.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json"
+        },
+        {
+          "id": "CS-121.02",
+          "title": "filtros não destrutivos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json"
+        },
+        {
+          "id": "CS-121.03",
+          "title": "clonagem e healing localizado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json"
+        },
+        {
+          "id": "CS-121.04",
+          "title": "composição HDR.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json"
+        },
+        {
+          "id": "CS-121.05",
+          "title": "soft proof.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 122,
+      "title": "Arte vetorial MossVector",
+      "requirements": [
+        {
+          "id": "CS-122.01",
+          "title": "Curvas Bézier, paths, nós, handles, strokes, preenchimentos, gradientes, operações booleanas, offsets, tesselação e rasterização antialias.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-122-RECOVERY.json"
+        },
+        {
+          "id": "CS-122.02",
+          "title": "texto em caminho.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-122-RECOVERY.json"
+        },
+        {
+          "id": "CS-122.03",
+          "title": "importação/exportação SVG compatível.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-122-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 123,
+      "title": "Animação raster 2D",
+      "requirements": [
+        {
+          "id": "CS-123.01",
+          "title": "Cels vinculadas, frames, tags, duração variável, onion skin, loops, ping-pong, timeline, keyframes, curvas e eventos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-123-RECOVERY.json"
+        },
+        {
+          "id": "CS-123.02",
+          "title": "sincronização de áudio.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-123-RECOVERY.json"
+        },
+        {
+          "id": "CS-123.03",
+          "title": "edição em lote.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-123-RECOVERY.json"
+        },
+        {
+          "id": "CS-123.04",
+          "title": "GIF/APNG e spritesheets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-123-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 124,
+      "title": "Tilesets MossTile",
+      "requirements": [
+        {
+          "id": "CS-124.01",
+          "title": "Tiles quadrados, hexagonais e isométricos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-124-RECOVERY.json"
+        },
+        {
+          "id": "CS-124.02",
+          "title": "atlas, Wang tiles, bitmask, regras de terreno, autotiling, tiles animados, colisão, navegação, oclusão por altura.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-124-RECOVERY.json"
+        },
+        {
+          "id": "CS-124.03",
+          "title": "preview de repetição e bordas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-124-RECOVERY.json"
+        },
+        {
+          "id": "CS-124.04",
+          "title": "edição mapa e tile no mesmo plano.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-124-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 125,
+      "title": "Rigging 2D",
+      "requirements": [
+        {
+          "id": "CS-125.01",
+          "title": "Separação de partes, pivôs, hierarquia, pesos, malhas deformáveis, IK/FK, constraints, deformação por ossos, interpolação, troca de sprites, expressões e poses direcionais.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-125-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 126,
+      "title": "Atlas e spritesheets",
+      "requirements": [
+        {
+          "id": "CS-126.01",
+          "title": "Packing MaxRects e skyline, padding, extrusão, trim, pivôs, regiões, rotação opcional, metadados, exportação determinística.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-126-RECOVERY.json"
+        },
+        {
+          "id": "CS-126.02",
+          "title": "slicing automático e manual.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-126-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 127,
+      "title": "Modelagem MossMesh",
+      "requirements": [
+        {
+          "id": "CS-127.01",
+          "title": "Half-edge ou estrutura equivalente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-127-RECOVERY.json"
+        },
+        {
+          "id": "CS-127.02",
+          "title": "vértices, arestas, faces, atributos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-127-RECOVERY.json"
+        },
+        {
+          "id": "CS-127.03",
+          "title": "extrude, inset, bevel, bridge, merge, dissolve, knife, loop cut, triangulação, subdivisão Catmull-Clark.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-127-RECOVERY.json"
+        },
+        {
+          "id": "CS-127.04",
+          "title": "seleção topológica e snapping.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-127-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 128,
+      "title": "Modificadores não destrutivos",
+      "requirements": [
+        {
+          "id": "CS-128.01",
+          "title": "Mirror, array, solidify, bevel, subdivision, lattice, bend, twist, shrinkwrap, decimate.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-128-RECOVERY.json"
+        },
+        {
+          "id": "CS-128.02",
+          "title": "pilha ordenada e cache.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-128-RECOVERY.json"
+        },
+        {
+          "id": "CS-128.03",
+          "title": "aplicação seletiva e edição da fonte.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-128-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 129,
+      "title": "Booleanas e geometria robusta",
+      "requirements": [
+        {
+          "id": "CS-129.01",
+          "title": "CSG união, diferença e interseção.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-129-RECOVERY.json"
+        },
+        {
+          "id": "CS-129.02",
+          "title": "predicados robustos, BVH, detecção de auto-interseção.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-129-RECOVERY.json"
+        },
+        {
+          "id": "CS-129.03",
+          "title": "reparo de malha, soldagem, preenchimento de buracos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-129-RECOVERY.json"
+        },
+        {
+          "id": "CS-129.04",
+          "title": "tolerâncias explícitas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-129-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 130,
+      "title": "Escultura MossSculpt",
+      "requirements": [
+        {
+          "id": "CS-130.01",
+          "title": "Pincéis draw, clay, smooth, inflate, crease, grab, flatten, pinch.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-130-RECOVERY.json"
+        },
+        {
+          "id": "CS-130.02",
+          "title": "simetria, máscaras, multiresolução, remeshing voxel e topologia dinâmica.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-130-RECOVERY.json"
+        },
+        {
+          "id": "CS-130.03",
+          "title": "aceleração espacial e undo localizado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-130-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 131,
+      "title": "Retopologia e simplificação",
+      "requirements": [
+        {
+          "id": "CS-131.01",
+          "title": "Quadric error metrics, preservação de bordas e atributos, remesh isotrópico, projeção na superfície, guias de edge loops e retopologia assistida.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-131-RECOVERY.json"
+        },
+        {
+          "id": "CS-131.02",
+          "title": "LODs.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-131-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 132,
+      "title": "MossUV",
+      "requirements": [
+        {
+          "id": "CS-132.01",
+          "title": "Seams, unwrap LSCM/ABF ou equivalente, projeções, relaxamento, packing de ilhas, texel density, UDIM, múltiplos canais, detecção de overlap e distorção.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-132-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 133,
+      "title": "MossTexture",
+      "requirements": [
+        {
+          "id": "CS-133.01",
+          "title": "Pintura sobre malha, projeção triplanar, canais PBR, máscaras por curvatura e material, layers e stencils, texturas geradas por IA, seam painting e mipmaps.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-133-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 134,
+      "title": "MossBake",
+      "requirements": [
+        {
+          "id": "CS-134.01",
+          "title": "Baking high-to-low de normal, AO, curvature, position, ID, thickness e iluminação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-134-RECOVERY.json"
+        },
+        {
+          "id": "CS-134.02",
+          "title": "cage, ray casting BVH, dilatação e tangent space consistente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-134-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 135,
+      "title": "MossRig",
+      "requirements": [
+        {
+          "id": "CS-135.01",
+          "title": "Esqueletos, bone roll, constraints, IK CCD/FABRIK, FK, skinning linear e dual quaternion, weight painting, normalização e limites de influência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-135-RECOVERY.json"
+        },
+        {
+          "id": "CS-135.02",
+          "title": "retarget e rigs reutilizáveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-135-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 136,
+      "title": "MossMotion 3D",
+      "requirements": [
+        {
+          "id": "CS-136.01",
+          "title": "Dope sheet, graph editor, NLA, curvas Bézier, quaternion slerp, blending, root motion, morph targets, drivers, eventos, mocap e retarget.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-136-RECOVERY.json"
+        },
+        {
+          "id": "CS-136.02",
+          "title": "compressão de clips.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-136-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 137,
+      "title": "MossGeometry e MossGraph",
+      "requirements": [
+        {
+          "id": "CS-137.01",
+          "title": "Grafo tipado de geometria procedural.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-137-RECOVERY.json"
+        },
+        {
+          "id": "CS-137.02",
+          "title": "instancing, scattering, curvas, superfícies, atributos, campos, noise, operações de malha e volumes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-137-RECOVERY.json"
+        },
+        {
+          "id": "CS-137.03",
+          "title": "avaliação lazy, cache, seeds, subgrafos e custom nodes.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-137-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 138,
+      "title": "MossVoxel",
+      "requirements": [
+        {
+          "id": "CS-138.01",
+          "title": "Grades densas/esparsas, SDF, operações volumétricas, marching cubes ou dual contouring, remesh e conversão malha-volume.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-138-RECOVERY.json"
+        },
+        {
+          "id": "CS-138.02",
+          "title": "níveis de resolução.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-138-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 139,
+      "title": "MossSim",
+      "requirements": [
+        {
+          "id": "CS-139.01",
+          "title": "Cloth, cabelo, partículas, corpos rígidos e soft bodies.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-139-RECOVERY.json"
+        },
+        {
+          "id": "CS-139.02",
+          "title": "PBD/XPBD, constraints, colisão, cache de simulação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-139-RECOVERY.json"
+        },
+        {
+          "id": "CS-139.03",
+          "title": "fluidos, fumaça e fogo com solvers apropriados e controle de estabilidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-139-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 140,
+      "title": "MossRender artístico",
+      "requirements": [
+        {
+          "id": "CS-140.01",
+          "title": "Viewport raster PBR, iluminação, sombras, câmeras, render passes, transparência, composição, HDR e render offscreen.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-140-RECOVERY.json"
+        },
+        {
+          "id": "CS-140.02",
+          "title": "path tracing progressivo opcional por perfil.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-140-RECOVERY.json"
+        },
+        {
+          "id": "CS-140.03",
+          "title": "BVH, amostragem e denoise.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-140-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 141,
+      "title": "Compositor e pós-produção",
+      "requirements": [
+        {
+          "id": "CS-141.01",
+          "title": "Grafo de passes, máscaras, depth, normals, object IDs, correção de cor, bloom, DOF, motion blur, composição de imagens e vídeo, exportação de sequências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-141-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 142,
+      "title": "Studio híbrido 2.5D",
+      "requirements": [
+        {
+          "id": "CS-142.01",
+          "title": "Camadas 3D em documentos 2D, câmeras ortográficas, sprites em mundo 3D, billboards, parallax, depth maps, iluminação e oclusão por altura.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-142-RECOVERY.json"
+        },
+        {
+          "id": "CS-142.02",
+          "title": "escala nativa e pixel snapping.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-142-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 143,
+      "title": "Conversão entre 2D e 3D",
+      "requirements": [
+        {
+          "id": "CS-143.01",
+          "title": "Render de modelos em spritesheets multidirecionais, normal/depth maps, quantização de paleta e contorno.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-143-RECOVERY.json"
+        },
+        {
+          "id": "CS-143.02",
+          "title": "extrusão de silhuetas e reconstrução assistida por múltiplas referências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-143-RECOVERY.json"
+        },
+        {
+          "id": "CS-143.03",
+          "title": "declarar ambiguidades de geometria oculta.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-143-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 144,
+      "title": "MossVision e revisão localizada",
+      "requirements": [
+        {
+          "id": "CS-144.01",
+          "title": "Diff pixel a pixel, mapas de erro, análise de paleta, silhueta, bordas, alpha, proporções, UVs, topologia, poses e contatos.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-144-RECOVERY.json"
+        },
+        {
+          "id": "CS-144.02",
+          "title": "comparação em contexto.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-144-RECOVERY.json"
+        },
+        {
+          "id": "CS-144.03",
+          "title": "máscaras de reparo, proteção de regiões e histórico.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-144-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 145,
+      "title": "Integração com geração de imagens",
+      "requirements": [
+        {
+          "id": "CS-145.01",
+          "title": "Adaptadores para ferramentas do agente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-145-RECOVERY.json"
+        },
+        {
+          "id": "CS-145.02",
+          "title": "referências de frente/lado/costas, concept art, UI, logos, banners, sprites, texturas.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-145-RECOVERY.json"
+        },
+        {
+          "id": "CS-145.03",
+          "title": "máscaras, edição regional, importação, segmentação e preparação de assets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-145-RECOVERY.json"
+        },
+        {
+          "id": "CS-145.04",
+          "title": "guardar originais e proveniência.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-145-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 146,
+      "title": "Formatos nativos e interoperabilidade",
+      "requirements": [
+        {
+          "id": "CS-146.01",
+          "title": "Documento versionado com camadas, cels, meshes, rigs, grafos, materiais e referências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-146-RECOVERY.json"
+        },
+        {
+          "id": "CS-146.02",
+          "title": "blobs por hash, migrações, salvamento atômico e recuperação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-146-RECOVERY.json"
+        },
+        {
+          "id": "CS-146.03",
+          "title": "PNG, OpenRaster, SVG, glTF, OBJ, formatos de paleta e spritesheets.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-146-RECOVERY.json"
+        },
+        {
+          "id": "CS-146.04",
+          "title": "formatos de referência quando legal e tecnicamente viável.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-146-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 147,
+      "title": "API artística para agentes",
+      "requirements": [
+        {
+          "id": "CS-147.01",
+          "title": "Operações por pixel, região, vértice, osso, frame e camada.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-147-RECOVERY.json"
+        },
+        {
+          "id": "CS-147.02",
+          "title": "seleção por IDs estáveis.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-147-RECOVERY.json"
+        },
+        {
+          "id": "CS-147.03",
+          "title": "queries espaciais, batch, dry-run, schemas, erros, previews, transações, locks e diffs.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-147-RECOVERY.json"
+        },
+        {
+          "id": "CS-147.04",
+          "title": "CLI/SDK e MCP opcional.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-147-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 148,
+      "title": "Algoritmos e bibliotecas nativas",
+      "requirements": [
+        {
+          "id": "CS-148.01",
+          "title": "MossMesh, MossSculpt, MossPixel, MossPaint, MossVector, MossColor, MossTexture, MossRig, MossMotion, MossTile, MossGeometry, MossRender, MossSim, MossCanvas, MossVision, MossBrush, MossUV, MossBake, MossVoxel e MossGraph.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-148-RECOVERY.json"
+        },
+        {
+          "id": "CS-148.02",
+          "title": "contratos modulares, SIMD, jobs, CPU fallback e kernels GPU.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-148-RECOVERY.json"
+        },
+        {
+          "id": "CS-148.03",
+          "title": "implementações próprias e documentação matemática.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-148-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 149,
+      "title": "Integração direta com jogos",
+      "requirements": [
+        {
+          "id": "CS-149.01",
+          "title": "Importação incremental, IDs persistentes, hot reload, dependências, presets por plataforma, baking, compressão, LOD, colisores e preview em cena real.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-149-RECOVERY.json"
+        },
+        {
+          "id": "CS-149.02",
+          "title": "separar fonte editável de runtime.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-149-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 150,
+      "title": "Desempenho e documentos grandes",
+      "requirements": [
+        {
+          "id": "CS-150.01",
+          "title": "Tiles esparsos, streaming, cache LRU, BVH, processamento em lote, paralelismo, memória limitada, cancelamento, progresso e checkpoints.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-150-RECOVERY.json"
+        },
+        {
+          "id": "CS-150.02",
+          "title": "perfis CPU/GPU e headless Debian.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-150-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 151,
+      "title": "Paridade com quatro referências",
+      "requirements": [
+        {
+          "id": "CS-151.01",
+          "title": "Matriz versionada Blender, Aseprite, Krita e Pixelorama por operação, formato, fluxo e qualidade.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-151-RECOVERY.json"
+        },
+        {
+          "id": "CS-151.02",
+          "title": "classificar ausente/parcial/validado.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-151-RECOVERY.json"
+        },
+        {
+          "id": "CS-151.03",
+          "title": "registrar versões, diferenças e evidências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-151-RECOVERY.json"
+        },
+        {
+          "id": "CS-151.04",
+          "title": "implementar lacunas nativamente.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-151-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 152,
+      "title": "Validação de produção Creative Studio",
+      "requirements": [
+        {
+          "id": "CS-152.01",
+          "title": "Projetos de referência: personagem pixel art animado, tileset RPG, ilustração multicamadas, personagem 3D rigado e texturizado, cenário procedural, sequência híbrida 2.5D.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-152-RECOVERY.json"
+        },
+        {
+          "id": "CS-152.02",
+          "title": "geração inicial por ferramenta de imagem e refinamento nativo.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-152-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "section": 153,
+      "title": "Governança e entrega do Creative Studio",
+      "requirements": [
+        {
+          "id": "CS-153.01",
+          "title": "Roadmap por dependências.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-153-RECOVERY.json"
+        },
+        {
+          "id": "CS-153.02",
+          "title": "núcleo documental e raster, pixel art e tiles, geometria e UV, rig e animação, simulação e render, integração híbrida.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-153-RECOVERY.json"
+        },
+        {
+          "id": "CS-153.03",
+          "title": "documentação AGENTS.md, exemplos executáveis, testes e licenças.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-153-RECOVERY.json"
+        },
+        {
+          "id": "CS-153.04",
+          "title": "critérios de aceite por operação.",
+          "status": "validated",
+          "evidence": "docs/evidence/STUDIO-GRADE-153-RECOVERY.json"
+        }
+      ],
+      "status": "complete"
+    }
+  ],
+  "requirements_total": 593
+}

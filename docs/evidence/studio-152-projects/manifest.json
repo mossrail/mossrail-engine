@@ -1,0 +1,308 @@
+{
+  "schema": "mossrail.production-proof/v1",
+  "lanes": {
+    "pixel-animation": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 2696.6,
+      "scope": "Personagem jogador: bake da animação em PNG indexado, não redesenho.",
+      "quality": {
+        "changed_pixels": 50620,
+        "game_frames": 200,
+        "goal_tick": 178,
+        "ecs_exact": true
+      },
+      "interventions": [
+        "Bake por vizinho mais próximo para 14×30 e cores da paleta nativa."
+      ],
+      "limitations": [
+        "Alpha binário e contagens visuais sprite_overlap diferentes em 16 quadros."
+      ],
+      "failures": [],
+      "sources": [
+        {
+          "path": "fixtures/studio-grade/sprite-replay/cels-imagegen.png",
+          "sha256": "61a9f60e3edd255e8a500c258f5119a2aa141e4c10de3a08177c9ade3f82b641"
+        },
+        {
+          "path": "docs/evidence/studio-123-animation/ronda-animation.zip",
+          "sha256": "44b6cb706228b83a23ac9aaa5dedf4c68033b35b570c596b9235f939715b58d9"
+        }
+      ],
+      "receipt": {
+        "path": "pixel-animation/receipt.json",
+        "sha256": "745e240506613f7da0477e0f44bce2326b5aeff6ec7cd5254aa491ba55f747b0"
+      },
+      "recipe": {
+        "path": "pixel-animation/reproduce.py",
+        "sha256": "63653d39cb696f9af52ebcee9e2cfbc68aea09e8b6eb8ba0a44930b5d63617a7"
+      },
+      "artifacts": []
+    },
+    "rpg-tileset": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 623,
+      "scope": "Mapa RPG jogável a partir de saída MossTile; ponte explícita de grade quadrada.",
+      "quality": {
+        "goal_before_after": 75,
+        "blocked_x": 92,
+        "collision_records": 71,
+        "covered_pixels": 116,
+        "seam_mismatches_per_phase": 0
+      },
+      "interventions": [
+        "Mapear terreno MossTile em sólidos nativos e corrigir apenas pixels de borda."
+      ],
+      "limitations": [
+        "Motivos repetitivos e contraste escuro no fixture; não grade de qualidade artística."
+      ],
+      "failures": [
+        "Ferramenta externa de timing ausente; medição feita pelo relógio monotônico do processo."
+      ],
+      "sources": [
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+          "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+        }
+      ],
+      "receipt": {
+        "path": "rpg-tileset/receipt.json",
+        "sha256": "9099feddeb8e0a33342512dbb66f4fec7477bdbbfdb969bfcc45695e0592c2ae"
+      },
+      "recipe": {
+        "path": "rpg-tileset/reproduce.py",
+        "sha256": "59d2a37a75f088253501f9ad09592b76d68770ef496c6fbc14da36dc50eed636"
+      },
+      "artifacts": [
+        {
+          "path": "rpg-tileset/cover.png",
+          "sha256": "e1c0d2edcd03a6c8c7d08bdc575a9cdc9784fc54a18cfea595ace761ad72d657"
+        },
+        {
+          "path": "rpg-tileset/blocked.png",
+          "sha256": "e856d63a6c4ffe841f82e621bdf1953d432c9ff71c89dffe366de49f3cb52056"
+        }
+      ]
+    },
+    "multilayer-illustration": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 601,
+      "scope": "Composição MossCanvas/OpenRaster em camada de jogo.",
+      "quality": {
+        "layers": 3,
+        "game_frames": 200,
+        "native_changed_pixels": 5588,
+        "goal_tick": 178,
+        "rgba_exact_between_formats": true,
+        "palette_rmse": 3.9381768184841364
+      },
+      "interventions": [
+        "Recortar sem redimensionar o cenário e compor dois personagens existentes."
+      ],
+      "limitations": [
+        "O jogo usa paleta indexada; não há nota humana."
+      ],
+      "failures": [
+        "Primeira tentativa requereu hitbox no sprite; asset não interativo recebeu caixa 1×1."
+      ],
+      "sources": [
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/original/personagens-imagegen.png",
+          "sha256": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193"
+        },
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/original/rua-imagegen.png",
+          "sha256": "ed08c3e7e475daa2ea56d08c8507fbb6807baa8882beb6fbd2cd07c495bd5b56"
+        }
+      ],
+      "receipt": {
+        "path": "multilayer-illustration/receipt.json",
+        "sha256": "8c3e2df09e2ea9e11580e85a2e36bb19085c636016dad40e0fe599dadeb87090"
+      },
+      "recipe": {
+        "path": "multilayer-illustration/reproduce.py",
+        "sha256": "3bacaea6caa82877cb9dd19e4c60b95bcc90c94581c4a547f6db6cf66f6980e9"
+      },
+      "artifacts": [
+        {
+          "path": "multilayer-illustration/illustration.ora",
+          "sha256": "40b7a78172f356255ef3e3681f1773cbfd367691b77c7e0533f392ec6fc7dbb9"
+        },
+        {
+          "path": "multilayer-illustration/illustration.png",
+          "sha256": "afc2546d4fa2dbd4c87fa907f697e8c5950455865a26fa80507cbf89b0485a21"
+        }
+      ]
+    },
+    "textured-rig": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 2323,
+      "scope": "GLB texturizado válido no Blender e convertido em cinco sprites temporizados no jogo.",
+      "quality": {
+        "source_joints": 10,
+        "native_frames_per_replay": 200,
+        "poses": 5,
+        "pose_pixel_changes": [
+          72,
+          121,
+          134,
+          131
+        ],
+        "texture_on_off_differences": 487,
+        "goal_tick": 178
+      },
+      "interventions": [
+        "Exportar GLB de rig reutilizado com textura ImageGen; ajustar câmera ortográfica e luz; bake 40×40."
+      ],
+      "limitations": [
+        "Não é animação esquelética GLB ao vivo no runtime; proxy low-poly."
+      ],
+      "failures": [
+        "Avisos visuais do sprite mudam; gameplay/ECS preservados."
+      ],
+      "sources": [
+        {
+          "path": "fixtures/studio-grade/material/materials-imagegen.png",
+          "sha256": "ec843b632e5726c103aee51fc4afc62cf225bfd8f99b3faf05767701bde05b2d"
+        }
+      ],
+      "receipt": {
+        "path": "textured-rig/receipt.json",
+        "sha256": "24297a59e7f64901843f1a74cb9548e8c8c8a7e03e4892e8f382e06d9e724932"
+      },
+      "recipe": {
+        "path": "textured-rig/reproduce.py",
+        "sha256": "70e1a42888188b5188c4cb3a733923be32d70234d722984f79033bbaa28eabf9"
+      },
+      "artifacts": [
+        {
+          "path": "textured-rig/courier-textured-rig.glb",
+          "sha256": "9bc0195edd95322e282070eead48f94b03077f3d45b6973c236368e3900e5ad3"
+        },
+        {
+          "path": "textured-rig/courier-frame-20.png",
+          "sha256": "8655f4ae454888af9cd011b0db92b4c68ffa0f4d04ff27a5286c71fec749c9af"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "textured-rig/courier-textured-rig.glb",
+          "sha256": "9bc0195edd95322e282070eead48f94b03077f3d45b6973c236368e3900e5ad3",
+          "filename": "courier-textured-rig.glb"
+        },
+        {
+          "path": "textured-rig/render.py",
+          "sha256": "3035a47a0e4ec85634adecf0c5bfb572818507d22a4ec77255d8271b7beded13",
+          "filename": "render.py"
+        },
+        {
+          "path": "textured-rig/native_sprite_replay.py",
+          "sha256": "73f6a1286eda2e6d912ce69fbb8ef2d7d419f73b5f2bc34b3200769fd87375ec",
+          "filename": "native_sprite_replay.py"
+        }
+      ]
+    },
+    "procedural": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 686.14,
+      "scope": "MossGeometry gera relevo, convertido em tiles de colisão em jogo nativo.",
+      "quality": {
+        "triangles": 242,
+        "repeat_seed": 109,
+        "repeat_pixels_exact": true,
+        "alternate_seed": 110,
+        "added_tiles": 14,
+        "avatar_x": [
+          220,
+          172
+        ]
+      },
+      "interventions": [
+        "Escolher um limiar de altura e retirar um NPC apenas do trecho de controle."
+      ],
+      "limitations": [
+        "Recorte de 90 quadros; arte de cenário existente."
+      ],
+      "failures": [],
+      "sources": [
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+          "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+        }
+      ],
+      "receipt": {
+        "path": "procedural/receipt.json",
+        "sha256": "36e0b64684b82704a0b9c587e375e3cf8f630368ce24ebab7af101a33aaf1c91"
+      },
+      "recipe": {
+        "path": "procedural/reproduce.py",
+        "sha256": "b852b85f8400ae395dbadfa7285fdc8bfc934959486e9574686b718200a0aa20"
+      },
+      "artifacts": [
+        {
+          "path": "procedural/seed109.png",
+          "sha256": "c8bf2e4fc77810cf59335c8f1422b0c7df45760b7b556e271ff3da8f4692a597"
+        },
+        {
+          "path": "procedural/seed110.png",
+          "sha256": "da43f126468b0a64e726f5845f89dccde78a56bee38a39063e2cc100d960264c"
+        }
+      ]
+    },
+    "hybrid-sequence": {
+      "isolated_agent_execution": true,
+      "game_export": "native-replay",
+      "elapsed_ms": 1342,
+      "scope": "Cena 2.5D convertida em cels temporizadas para jogo nativo.",
+      "quality": {
+        "frames": 12,
+        "cover_visibility": [
+          232,
+          95,
+          232
+        ],
+        "changed_pixels_vs_frozen": 139,
+        "telemetry_equal": true
+      },
+      "interventions": [
+        "Compor cobertura, câmera e trajetória; exportar cels de seis ticks."
+      ],
+      "limitations": [
+        "Sequência raster, não simulação 3D jogável."
+      ],
+      "failures": [],
+      "sources": [
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+          "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+        },
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+          "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+        },
+        {
+          "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+          "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+        }
+      ],
+      "receipt": {
+        "path": "hybrid-sequence/receipt.json",
+        "sha256": "ce00b25b53aa406f3398cac4678e655af2c057dcb9313edfefb4c0abfc8b49bb"
+      },
+      "recipe": {
+        "path": "hybrid-sequence/reproduce.py",
+        "sha256": "55d4d015badc2f3810ffeed8e3260002ec7e9db3d78e45314179a0dc78ad5af3"
+      },
+      "artifacts": [
+        {
+          "path": "hybrid-sequence/animation.apng",
+          "sha256": "77cc4655a326890d95c9b7126bd8f5727f201d334dfdf32926f16a6dc8819854"
+        }
+      ]
+    }
+  }
+}

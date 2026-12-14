@@ -1,0 +1,58 @@
+{
+  "roots": [
+    "root"
+  ],
+  "nodes": [
+    {
+      "id": "root",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 2.1,
+      "error": 0.8,
+      "children": [
+        "detail_a",
+        "detail_b"
+      ],
+      "page": {
+        "path": "fixtures/render3d/maquette-mesh-page.json",
+        "sha256": "e8aaa86feb0035a53c2fc968ab010791fbc5d298e10b64774fc40fe13532efa2",
+        "bytes": 129
+      }
+    },
+    {
+      "id": "detail_a",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 2.1,
+      "error": 0.04,
+      "children": [],
+      "page": {
+        "path": "fixtures/render3d/maquette-virtual-detail-0.json",
+        "sha256": "679a17aeaf5cf3a500511a9da9c8630638afe28a3cc774b5e40d16a72c8f9edb",
+        "bytes": 251
+      }
+    },
+    {
+      "id": "detail_b",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 2.1,
+      "error": 0.04,
+      "children": [],
+      "page": {
+        "path": "fixtures/render3d/maquette-virtual-detail-1.json",
+        "sha256": "05923b3623913679e6d68d2cbeb368bcc2b0fb9982ff1c20b42d0ea0b87851d7",
+        "bytes": 249
+      }
+    }
+  ]
+}

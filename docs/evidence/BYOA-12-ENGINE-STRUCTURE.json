@@ -1,0 +1,66 @@
+{
+  "section": 70,
+  "scope": "Estrutura adaptável de repositório da seção 70; não certifica a funcionalidade interna de todos os namespaces.",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Os sete documentos e vinte namespaces da seção 70 estão presentes no checkout e no pacote extraído.",
+    "O catálogo canônico aponta para arquivos e entradas reais, preserva caminhos legados e identifica fronteiras reservadas.",
+    "O pacote passa a verificação SHA-256, preserva o plano de build e as fontes nativas verificadas, inicia MCP pelos caminhos novo e legado e executa o replay nativo de 200 quadros."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_engine_layout.py",
+        "--source-release"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_engine_layout_cli.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_engine_layout_bootstrap.py",
+        "--compiled-reference",
+        "../Mossrail_BYOA_11_Checkpoint_Fonte.tar.gz",
+        "build/engine"
+      ],
+      "exit": 0
+    }
+  ],
+  "structural": {
+    "catalog_sha256": "e0d06773c691863962dabd6f1a1d781f9e29dd5aa67076d07b3186d66583b817",
+    "documents": 7,
+    "namespaces": 20,
+    "reserved_namespaces": [
+      "plugins"
+    ],
+    "scope": "source_release_extracted",
+    "section": 70,
+    "subsystems_certified": false,
+    "unique_catalog_files": 111
+  },
+  "verified_source_bootstrap": {
+    "canonical_mcp_equals_legacy": true,
+    "catalog_sha256": "e0d06773c691863962dabd6f1a1d781f9e29dd5aa67076d07b3186d66583b817",
+    "cold_source_build": false,
+    "engine_sha256": "39b993ea24f314cbd1951f8788e589858c2958fd18ef729e8175ddd93c54085d",
+    "goal": true,
+    "manifest_sha256_checked": true,
+    "matched_verified_binary_and_source_plan": true,
+    "native_replay_frames": 200,
+    "section": 70
+  },
+  "legacy_compatibility": "Fontes e endereços anteriores preservados.",
+  "limitations": [
+    "plugins namespace is reserved, not an implemented plugin manager",
+    "layout does not imply all subsystem feature requirements are complete",
+    "tested local source package, not marketplace distribution or hosted CI"
+  ]
+}

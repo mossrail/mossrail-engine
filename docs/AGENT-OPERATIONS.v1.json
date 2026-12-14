@@ -1,0 +1,975 @@
+{
+  "bounds": {
+    "model_required": false,
+    "rpc_batch_items": 16,
+    "rpc_line_bytes": 524288
+  },
+  "cli_workflows": {
+    "collab native-check": {
+      "argv": [
+        "collab",
+        "native-check"
+      ],
+      "cost_pt": "Depende dos bytes e limites do escopo declarado.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Três operações fixas em Linux x86-64; sem fallback se o isolamento falhar.",
+      "side_effect_pt": "Executa apenas a operação nativa autenticada pelo hash, sob limites e sandbox.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_bounded_engine.py"
+      ]
+    },
+    "collab review": {
+      "argv": [
+        "collab",
+        "review"
+      ],
+      "cost_pt": "Depende dos bytes e limites do escopo declarado.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Caminhos explícitos, commit SHA-1 e objetos soltos; não executa Git.",
+      "side_effect_pt": "Compara somente leitura a objetos Git locais verificados.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_collab_git.py"
+      ]
+    },
+    "context delta": {
+      "argv": [
+        "context",
+        "delta"
+      ],
+      "cost_pt": "Compara projeções dos dois grafos nativos por identidade, seleção e campos.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 60 linhas e 96 KiB no relatório; exige revisão base disponível.",
+      "side_effect_pt": "Lê duas revisões, incluindo snapshot retido, sem aplicar alterações ou consertar journal.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_context_delta.py"
+      ]
+    },
+    "context gather": {
+      "argv": [
+        "context",
+        "gather"
+      ],
+      "cost_pt": "Verifica hashes dos documentos selecionados e agrega códigos/severidade por log; custo depende dos bytes lidos.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 12 operações; 512–65.536 bytes de resposta. Cada log tem até 256 KiB e 4.096 linhas.",
+      "side_effect_pt": "Lê descoberta seletiva, trechos de documentação pinada e diagnósticos JSONL agrupados; não executa as ferramentas listadas.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_context_gather.py"
+      ]
+    },
+    "context index": {
+      "argv": [
+        "context",
+        "index"
+      ],
+      "cost_pt": "Relê e hasheia fontes; cache pode poupar parsing de projeções idênticas, não a leitura para verificar hashes.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Cache opt-in de até 256 entradas e 4 MiB; descarta cache incompatível.",
+      "side_effect_pt": "Padrão somente leitura. --cache cria/atualiza cache privado de projeções em .mossrail/project-index-cache-v1.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_index_cache.py"
+      ]
+    },
+    "context query": {
+      "argv": [
+        "context",
+        "query"
+      ],
+      "cost_pt": "Resolve o grafo inteiro no C++, seleciona os campos e corta a página pelo limite UTF-8 sem repetir o resolve.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "1–100 linhas; 384 a 65.536 bytes por resposta, 8.192 por padrão.",
+      "side_effect_pt": "Só lê e devolve vetores com cabeçalho de campos e cursor; não cria estado de paginação.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_compact_query.py"
+      ]
+    },
+    "context semantic": {
+      "argv": [
+        "context",
+        "semantic"
+      ],
+      "cost_pt": "Hasheia fontes explicitamente selecionadas; em uma sessão reutiliza projeções locais e religa símbolos.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 100 linhas, 128 KiB de resposta e 15 s de espera explícita.",
+      "side_effect_pt": "Somente leitura; não executa fontes do projeto e não grava cache persistente.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_semantic.py"
+      ]
+    },
+    "context summary": {
+      "argv": [
+        "context",
+        "summary"
+      ],
+      "cost_pt": "Resolve o grafo completo e computa contagens das subárvores antes da seleção e paginação.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 60 linhas, profundidade 0–8, relatório até 96 KiB.",
+      "side_effect_pt": "Lê a revisão fixa e devolve um resumo hierárquico, sem alterar a cena.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_context_delta.py"
+      ]
+    },
+    "docs index": {
+      "argv": [
+        "docs",
+        "index"
+      ],
+      "cost_pt": "Lê e calcula SHA-256 dos documentos versionados registrados.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Escopo limitado ao conjunto registrado no índice.",
+      "side_effect_pt": "Leitura do catálogo, guias e índice; a rota não escreve, inclusive com --check.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_docs_index.py"
+      ]
+    },
+    "level check": {
+      "argv": [
+        "level",
+        "check"
+      ],
+      "cost_pt": "Busca no mapa e, com regras opcionais, explora estados de missão com orçamento.",
+      "entrypoint": "./mossrail",
+      "limit_pt": null,
+      "side_effect_pt": "Só lê projeto e regras; diagnóstico de jogo não altera cenário.",
+      "source": [
+        "tools/mossrail_level_check.py"
+      ]
+    },
+    "mcp": {
+      "argv": [
+        "mcp"
+      ],
+      "cost_pt": "Custo depende da ferramenta; nenhuma API de IA é necessária.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Mesmo limite de 512 KiB do loop stdio.",
+      "side_effect_pt": "Stdio opcional, sem sockets. Só expõe ferramentas; escrita requer --allow-write.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_mcp.py"
+      ]
+    },
+    "native.terrain-preview": {
+      "argv": [
+        "workshop",
+        "maquette"
+      ],
+      "cost_pt": "Triangulação já vem no documento; rasterização depende de faces, vistas e resolução.",
+      "entrypoint": "build/engine",
+      "limit_pt": "Até 384 triângulos, 16 vistas e 128×128 por vista.",
+      "side_effect_pt": "Renderiza maquete em uma pasta nova de saída, gera PNGs de prova.",
+      "source": [
+        "author/maquette.cpp"
+      ]
+    },
+    "prefab materialize": {
+      "argv": [
+        "prefab",
+        "materialize"
+      ],
+      "cost_pt": "Resolve fontes pinadas e remapeia IDs das instâncias.",
+      "entrypoint": "./mossrail",
+      "limit_pt": null,
+      "side_effect_pt": "Materializa o resultado para inspeção via stdout; não aplica ao projeto.",
+      "source": [
+        "tools/mossrail_linked_prefabs.py"
+      ]
+    },
+    "prefab pin": {
+      "argv": [
+        "prefab",
+        "pin"
+      ],
+      "cost_pt": "Carrega e valida o grafo referenciado e calcula hash.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "O formato é o prefab local pinado, não um URL.",
+      "side_effect_pt": "Somente lê e devolve a referência fixada; não insere instância.",
+      "source": [
+        "tools/mossrail_linked_prefabs.py"
+      ]
+    },
+    "prefab repin": {
+      "argv": [
+        "prefab",
+        "repin"
+      ],
+      "cost_pt": "Lê candidato e valida a troca de pin local.",
+      "entrypoint": "./mossrail",
+      "limit_pt": null,
+      "side_effect_pt": "Devolve referência atualizada após comparar o SHA anterior; não sobrescreve fonte.",
+      "source": [
+        "tools/mossrail_linked_prefabs.py"
+      ]
+    },
+    "prefab validate": {
+      "argv": [
+        "prefab",
+        "validate"
+      ],
+      "cost_pt": "Reabre as fontes pinadas e confere os grafos e SHA-256.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Lotes limitados pelo manifesto.",
+      "side_effect_pt": "Só lê e valida o manifesto e as referências.",
+      "source": [
+        "tools/mossrail_linked_prefabs.py"
+      ]
+    },
+    "project check": {
+      "argv": [
+        "project",
+        "check"
+      ],
+      "cost_pt": "Varre os arquivos necessários e confere tamanhos e SHA-256.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 4.096 arquivos e 256 MiB.",
+      "side_effect_pt": "Somente leitura; status 3 pode indicar drift.",
+      "source": [
+        "tools/mossrail_project_kit.py"
+      ]
+    },
+    "project init": {
+      "argv": [
+        "project",
+        "init"
+      ],
+      "cost_pt": "Copia e hasheia os arquivos da fonte verificada.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 4.096 arquivos e 256 MiB de fontes.",
+      "side_effect_pt": "Escreve projeto e lock novos a partir de fonte local; o destino precisa estar vazio.",
+      "source": [
+        "tools/mossrail_project_kit.py"
+      ]
+    },
+    "project migrate": {
+      "argv": [
+        "project",
+        "migrate"
+      ],
+      "cost_pt": "Varre e hasheia arquivos do projeto para gerar o lock.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Faça em cópia quando não quiser alterar o legado.",
+      "side_effect_pt": "Cria a estrutura e os metadados do Kit na raiz fornecida.",
+      "source": [
+        "tools/mossrail_project_kit.py"
+      ]
+    },
+    "project seal": {
+      "argv": [
+        "project",
+        "seal"
+      ],
+      "cost_pt": "Releitura do conjunto de arquivos e comparação de hashes.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 4.096 arquivos e 256 MiB.",
+      "side_effect_pt": "Substitui o lock do projeto.",
+      "source": [
+        "tools/mossrail_project_kit.py"
+      ]
+    },
+    "replay capture": {
+      "argv": [
+        "replay",
+        "capture"
+      ],
+      "cost_pt": "Copia o Kit e binário local confiáveis, simula ticks nativos e valida a saída.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "1–3.600 ticks; execução limitada a 30 s.",
+      "side_effect_pt": "Cria cápsula com entrada, baseline privada e hashes. Não sobrescreve e não envia.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/replay_capsule.py"
+      ]
+    },
+    "replay compare": {
+      "argv": [
+        "replay",
+        "compare"
+      ],
+      "cost_pt": "Lê duas telemetrias e compara metadados e ticks.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 16 MiB por trace e 100.000 ticks.",
+      "side_effect_pt": "Somente leitura e relatório; sem executar engine local.",
+      "source": [
+        "tools/replay_compare.py"
+      ]
+    },
+    "replay crash": {
+      "argv": [
+        "replay",
+        "crash"
+      ],
+      "cost_pt": "Simula ticks e observa código de saída ou sinal, com coleta limitada de eventos.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 3.600 ticks e timeout de 100 a 60.000 ms.",
+      "side_effect_pt": "Executa a engine local confiável e cria recibo sanitizado; não gera core/crash dump.",
+      "source": [
+        "tools/replay_crash.py"
+      ]
+    },
+    "replay reproduce": {
+      "argv": [
+        "replay",
+        "reproduce"
+      ],
+      "cost_pt": "Verifica pins, executa novo replay e compara por tick e ECS.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "1–3.600 ticks; execução limitada a 30 s.",
+      "side_effect_pt": "Usa cópia temporária, sem alterar projeto ou cápsula.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/replay_capsule.py"
+      ]
+    },
+    "replay reproduce-crash": {
+      "argv": [
+        "replay",
+        "reproduce-crash"
+      ],
+      "cost_pt": "Verifica pins, simula novamente e compara a classe da falha.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 3.600 ticks e timeout de 100 a 60.000 ms.",
+      "side_effect_pt": "Reexecuta em ambiente temporário sem alterar o recibo privado.",
+      "source": [
+        "tools/replay_crash.py"
+      ]
+    },
+    "replay reproduce-share": {
+      "argv": [
+        "replay",
+        "reproduce-share"
+      ],
+      "cost_pt": "Executa até todos os ticks solicitados e compara apenas hashes esperados.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "1–3.600 ticks; o share não contém projeto executável.",
+      "side_effect_pt": "Roda engine confiável fornecida contra cópia temporária do Kit pinado.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_replay_share.py",
+        "tools/replay_capsule.py"
+      ]
+    },
+    "replay share": {
+      "argv": [
+        "replay",
+        "share"
+      ],
+      "cost_pt": "Valida cápsula/controles, serializa a allowlist e calcula hashes.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Arquivo final até 516 KiB e 3.600 ticks.",
+      "side_effect_pt": "Cria JSON de reprodução mínima independente; não inclui baseline bruto nem envia.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_replay_share.py"
+      ]
+    },
+    "replay travel": {
+      "argv": [
+        "replay",
+        "travel"
+      ],
+      "cost_pt": "Reexecuta trechos do jogo entre posições do cursor; checkpoints reduzem trabalho repetido.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 96 visitas e 18.000 ticks simulados no plano.",
+      "side_effect_pt": "Usa checkpoints/snapshots privados temporários e emite relatório.",
+      "source": [
+        "tools/mossrail_replay_time_travel.py"
+      ]
+    },
+    "replay unpack-share": {
+      "argv": [
+        "replay",
+        "unpack-share"
+      ],
+      "cost_pt": "Mesmo custo da verificação, mais serialização e gravação da entrada.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Arquivo até 516 KiB.",
+      "side_effect_pt": "Cria um novo JSON de controles apenas, sem sobrescrever.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_replay_share.py"
+      ]
+    },
+    "replay verify-share": {
+      "argv": [
+        "replay",
+        "verify-share"
+      ],
+      "cost_pt": "Valida formato canônico, controle e hashes.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Arquivo até 516 KiB.",
+      "side_effect_pt": "Lê e valida o JSON mínimo sem reproduzir nada.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_replay_share.py"
+      ]
+    },
+    "rpc": {
+      "argv": [
+        "rpc"
+      ],
+      "cost_pt": "Custo depende do método; pedidos em lote não formam transação.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 16 itens por lote e 512 KiB por linha.",
+      "side_effect_pt": "Stdio sem sockets. Read-only por padrão; --allow-write habilita alterações autorizadas.",
+      "source": [
+        "tools/mossrail_agent.py"
+      ]
+    },
+    "visual-script diff": {
+      "argv": [
+        "visual-script",
+        "diff"
+      ],
+      "cost_pt": "Analisa e compara dois grafos completos.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 256 KiB por documento lido.",
+      "side_effect_pt": "Só lê os dois grafos; não aplica alteração.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_visual_script.py"
+      ]
+    },
+    "visual-script inspect": {
+      "argv": [
+        "visual-script",
+        "inspect"
+      ],
+      "cost_pt": "Analisa estrutura completa, entradas, nós e ramificações.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 256 KiB por documento lido.",
+      "side_effect_pt": "Só lê e descreve grafo tipado.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_visual_script.py"
+      ]
+    },
+    "visual-script run": {
+      "argv": [
+        "visual-script",
+        "run"
+      ],
+      "cost_pt": "Avalia nós até o orçamento de passos; trace custa espaço proporcional à seleção.",
+      "entrypoint": "./mossrail",
+      "limit_pt": "Até 256 KiB por documento lido.",
+      "side_effect_pt": "Executa a semântica declarativa em memória; não grava jogo.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_visual_script.py"
+      ]
+    }
+  },
+  "deprecations": {
+    "formally_deprecated_in_scope": [],
+    "scope_pt": "Este registro não identifica APIs formalmente obsoletas na superfície coberta. A lista vazia não promete compatibilidade futura nem cobre extensões de terceiros.",
+    "supported_alternatives": [
+      {
+        "alternative_argv": [
+          "export"
+        ],
+        "alternative_entrypoint": "tools/replay_capsule.py",
+        "prefer": [
+          "replay",
+          "capture"
+        ],
+        "why_pt": "Wrapper estável para descobrir opções pelo CLI principal; o script direto continua útil para testes locais."
+      },
+      {
+        "alternative_argv": [
+          "export"
+        ],
+        "alternative_entrypoint": "tools/mossrail_replay_share.py",
+        "prefer": [
+          "replay",
+          "share"
+        ],
+        "why_pt": "Wrapper para exportar dados mínimos; o script direto oferece o mesmo formato sem inicializar uma sessão RPC."
+      },
+      {
+        "alternative_argv": [
+          "rpc"
+        ],
+        "alternative_entrypoint": "./mossrail",
+        "prefer": [
+          "scene",
+          "apply",
+          "--dry-run"
+        ],
+        "why_pt": "A CLI permite planejar uma edição por revisão; para integração, use scene.apply com dry_run:true por RPC read-only."
+      }
+    ]
+  },
+  "diagnostics": {
+    "GOAP_SCHEMA": {
+      "cause_pt": "Domínio, fatos ou pedido GOAP não seguem o schema.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Corrija o campo apontado em location; não aumente orçamento para tratar schema.",
+      "source": "tools/game_goap.py"
+    },
+    "MR_ARGUMENT": {
+      "cause_pt": "Parâmetro ou dado incompatível com o comando.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Releia parâmetros obrigatórios em capabilities e valide o JSON.",
+      "source": "tools/mossrail_agent.py"
+    },
+    "MR_BUSY": {
+      "cause_pt": "Outro escritor impede o lock desta cena.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 3,
+      "recovery_pt": "Aguarde o escritor terminar; não apague lock ou journal à força.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_CONFLICT": {
+      "cause_pt": "A revisão não coincide com os bytes atuais.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 3,
+      "recovery_pt": "Leia a revisão atual, revise as operações e faça dry-run antes de confirmar.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_CONTEXT_BUDGET": {
+      "cause_pt": "As operações somadas excedem o limite de bytes do lote.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Peça menos documentos, linhas ou resultados em cada lote.",
+      "source": "tools/mossrail_context_gather.py"
+    },
+    "MR_CONTEXT_CURSOR": {
+      "cause_pt": "O cursor do resumo/delta não corresponde à revisão, seleção ou projeção.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Reutilize os mesmos parâmetros e revisões, ou inicie uma página nova sem cursor.",
+      "source": "tools/mossrail_context_delta.py"
+    },
+    "MR_CONTEXT_DOC": {
+      "cause_pt": "Documento fora da allowlist, índice desatualizado ou trecho fora do documento.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Verifique o índice e o caminho/linha registrados; regenere o índice de uma fonte revisada.",
+      "source": "tools/mossrail_context_gather.py"
+    },
+    "MR_CURSOR_LIMIT": {
+      "cause_pt": "Requisição excede a janela/budget de cursor, simulação ou relatório.",
+      "channel": "stdout.diagnostic",
+      "cli_exit": 2,
+      "recovery_pt": "Peça menos visitas e campos, ou diminua as janelas de simulação.",
+      "source": "tools/mossrail_replay_time_travel.py"
+    },
+    "MR_ECS_TOPOLOGY": {
+      "cause_pt": "O snapshot não tem exatamente o conjunto de IDs da cena.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Use operações explícitas para add/remove/rename antes do plano ECS.",
+      "source": "tools/mossrail_ecs_plan.py"
+    },
+    "MR_ENGINE_MISSING": {
+      "cause_pt": "Executável C++ confiável ausente ou inacessível.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 4,
+      "recovery_pt": "Compile make ou indique --engine de um binário local confiável.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_ENGINE_TIMEOUT": {
+      "cause_pt": "Validação/prova excedeu seu prazo.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 4,
+      "recovery_pt": "Reduza a cena ou o tamanho do probe e verifique o ambiente.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_PATH": {
+      "cause_pt": "Caminho não é relativo/confiável, ou arquivo não regular.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Escolha caminho regular sob o workspace; não contorne com travessia ou link.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_PERMISSION": {
+      "cause_pt": "Tentativa de escrita em uma sessão read-only.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Use dry-run. Habilite a escrita só quando o usuário autorizar.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_QUERY_BUDGET": {
+      "cause_pt": "Limite inválido ou a primeira linha da página não cabe.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Reduza campos ou eleve max_bytes dentro da faixa permitida.",
+      "source": "tools/mossrail_compact_query.py"
+    },
+    "MR_QUERY_CURSOR": {
+      "cause_pt": "Token inválido, fora de faixa ou vinculado a outra seleção.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Repita a mesma consulta ou reinicie sem cursor; não modifique o token manualmente.",
+      "source": "tools/mossrail_compact_query.py"
+    },
+    "MR_RECOVERY_CONFLICT": {
+      "cause_pt": "O estado atual não encaixa no recibo de recuperação.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 3,
+      "recovery_pt": "Preserve uma cópia da cena e do journal para comparação; não reexecute às cegas.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_REPLAY_SHARE_DIGEST": {
+      "cause_pt": "Share alterado, serialização não canônica ou SHA independente divergente.",
+      "channel": "stdout.diagnostic",
+      "cli_exit": 2,
+      "recovery_pt": "Obtenha novamente o arquivo confiável; não recalcule hash para aceitar adulteração.",
+      "source": "tools/mossrail_replay_share.py"
+    },
+    "MR_REVISION_NOT_RETAINED": {
+      "cause_pt": "A revisão base não está mais disponível no journal.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Use revisão retida ou compare backups externos de forma explícita.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_SCENE_GRAPH": {
+      "cause_pt": "O processo C++ rejeitou o grafo autoral.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Inspecione o path/campo retornado e conserte árvore, transformações ou demais dados.",
+      "source": "tools/mossrail_document.py"
+    },
+    "MR_SCENE_REFERENCE": {
+      "cause_pt": "Sprite ou trilha aponta para ID ausente.",
+      "channel": "stderr.diagnostics[]",
+      "cli_exit": 2,
+      "recovery_pt": "Atualize as referências ao renomear; valide a cena antes de persistir.",
+      "source": "tools/mossrail_document.py"
+    }
+  },
+  "discovery_protocol": "1.0",
+  "rpc_methods": {
+    "mossrail.capabilities": {
+      "cli": [
+        "capabilities"
+      ],
+      "cost_pt": "Serializa os métodos e módulos registrados sem carregar cena.",
+      "effect": "read",
+      "limit_pt": null,
+      "parameters": [],
+      "required": [],
+      "side_effect_pt": "Nenhuma gravação; descoberta da sessão.",
+      "source": [
+        "tools/mossrail_agent.py"
+      ]
+    },
+    "npc.apply_action": {
+      "cli": [
+        "npc",
+        "apply-action"
+      ],
+      "cost_pt": "Valida domínio e estado, testa precondições e calcula efeitos booleanos.",
+      "effect": "read",
+      "limit_pt": "Até 256 KiB por requisição e 32 fatos.",
+      "parameters": [
+        "request"
+      ],
+      "required": [
+        "request"
+      ],
+      "side_effect_pt": "Devolve os fatos resultantes; não executa ação no mundo nem persiste.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/game_goap.py"
+      ]
+    },
+    "npc.plan": {
+      "cli": [
+        "npc",
+        "plan"
+      ],
+      "cost_pt": "Expansão de estados × ações aplicáveis e fronteira de menor custo.",
+      "effect": "read",
+      "limit_pt": "Até 256 KiB por requisição; máximos de 65.536 expansões e estados e 64 ações.",
+      "parameters": [
+        "request"
+      ],
+      "required": [
+        "request"
+      ],
+      "side_effect_pt": "Não altera estado nem grava; gera plano declarativo.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/game_goap.py"
+      ]
+    },
+    "scene.apply": {
+      "cli": [
+        "scene",
+        "apply"
+      ],
+      "cost_pt": "Lê, hasheia e valida a cena; pode validar antes e depois do lote. Gravação usa fsync e snapshot dos bytes anteriores.",
+      "effect": "write",
+      "limit_pt": "Até 256 operações; 8 MiB de cena; até 256 snapshots ou 64 MiB por journal.",
+      "parameters": [
+        "path",
+        "expected_revision",
+        "operations",
+        "actor",
+        "dry_run"
+      ],
+      "required": [
+        "path",
+        "expected_revision",
+        "operations"
+      ],
+      "side_effect_pt": "Dry-run não cria journal ou pasta. Sem dry-run: Lock exclusivo; pode criar o diretório e o lock do journal antes de concluir. Pode completar uma recuperação anterior. Em sucesso com alteração, grava snapshot, recibo e cena por substituição atômica.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.audit": {
+      "cli": [
+        "scene",
+        "audit"
+      ],
+      "cost_pt": "Recalcula hashes da cena e snapshots para revisar continuidade; pode competir com um escritor.",
+      "effect": "read",
+      "limit_pt": "Até 100 lacunas por página. Varre o journal retido (256 cópias/64 MiB).",
+      "parameters": [
+        "path",
+        "expected_revision",
+        "limit",
+        "offset"
+      ],
+      "required": [
+        "path",
+        "expected_revision"
+      ],
+      "side_effect_pt": "Lock compartilhado somente leitura; sem criar journal.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py",
+        "tools/mossrail_scene_audit.py"
+      ]
+    },
+    "scene.diff": {
+      "cli": [
+        "scene",
+        "diff"
+      ],
+      "cost_pt": "Processa os dois grafos e produz projeções comparáveis. Paginação não evita validação dos dois grafos.",
+      "effect": "read",
+      "limit_pt": "Até 100 linhas por página; pode exigir uma base ainda retida no journal.",
+      "parameters": [
+        "path",
+        "base_revision",
+        "expected_revision",
+        "contains",
+        "kind",
+        "fields",
+        "limit",
+        "offset"
+      ],
+      "required": [
+        "path",
+        "base_revision",
+        "expected_revision"
+      ],
+      "side_effect_pt": "Lê cena e snapshot local; não conserta pendências.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py",
+        "tools/mossrail_scene_audit.py"
+      ]
+    },
+    "scene.ecs_plan": {
+      "cli": [
+        "scene",
+        "ecs-plan"
+      ],
+      "cost_pt": "Valida a cena e compara o snapshot ECS autoral com o conjunto completo de IDs.",
+      "effect": "read",
+      "limit_pt": "No máximo 256 operações geradas; não cria ou remove IDs.",
+      "parameters": [
+        "path",
+        "snapshot",
+        "expected_revision"
+      ],
+      "required": [
+        "path",
+        "snapshot",
+        "expected_revision"
+      ],
+      "side_effect_pt": "Devolve operações sugeridas sem persistir.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py",
+        "tools/mossrail_ecs_plan.py"
+      ]
+    },
+    "scene.history": {
+      "cli": [
+        "scene",
+        "history"
+      ],
+      "cost_pt": "Ordena os nomes dos recibos, lê apenas a página pedida.",
+      "effect": "read",
+      "limit_pt": "Até 100 registros por página.",
+      "parameters": [
+        "path",
+        "limit",
+        "offset"
+      ],
+      "required": [
+        "path"
+      ],
+      "side_effect_pt": "Somente leitura; mostra recibos locais e indicador de pendência.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.inspect": {
+      "cli": [
+        "inspect"
+      ],
+      "cost_pt": "Valida o grafo inteiro no motor nativo; custo depende dos nós, relações e bytes do arquivo.",
+      "effect": "read",
+      "limit_pt": "Até 8 MiB por cena; subprocesso de validação limitado a 10 s.",
+      "parameters": [
+        "path"
+      ],
+      "required": [
+        "path"
+      ],
+      "side_effect_pt": "Leitura da cena e validação nativa. Sem journal.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.physics_preview": {
+      "cli": [
+        "scene",
+        "physics-preview"
+      ],
+      "cost_pt": "Resolve o grafo, extrai AABBs estáticas e roda um replay rígido curto.",
+      "effect": "read",
+      "limit_pt": "Até 63 colisores estáticos; timeout do probe de 10 s.",
+      "parameters": [
+        "path",
+        "expected_revision",
+        "probe"
+      ],
+      "required": [
+        "path",
+        "expected_revision",
+        "probe"
+      ],
+      "side_effect_pt": "Prova de física nativa com arquivos temporários; sem alterar cena.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py",
+        "tools/mossrail_physics_preview.py"
+      ]
+    },
+    "scene.query": {
+      "cli": [
+        "query"
+      ],
+      "cost_pt": "Valida o grafo inteiro no motor nativo; custo depende dos nós, relações e bytes do arquivo. Paginar limita a saída, não o custo de resolver o grafo.",
+      "effect": "read",
+      "limit_pt": "Até 100 linhas por página; até 8 MiB de cena.",
+      "parameters": [
+        "path",
+        "contains",
+        "parent",
+        "roots",
+        "has",
+        "fields",
+        "limit",
+        "offset",
+        "expected_revision"
+      ],
+      "required": [
+        "path"
+      ],
+      "side_effect_pt": "Sem gravação; pagina os nós em ordem estável.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.revert": {
+      "cli": [
+        "scene",
+        "revert"
+      ],
+      "cost_pt": "Lê e valida recibo, bytes preservados e cena atual, compara hashes e grava uma nova transação.",
+      "effect": "write",
+      "limit_pt": "Limites do journal idênticos a scene.apply.",
+      "parameters": [
+        "path",
+        "expected_revision",
+        "transaction",
+        "actor"
+      ],
+      "required": [
+        "path",
+        "expected_revision",
+        "transaction"
+      ],
+      "side_effect_pt": "Lock exclusivo; pode criar o diretório e o lock do journal antes de concluir. Pode completar uma recuperação anterior. Em sucesso com alteração, grava snapshot, recibo e cena por substituição atômica. Só restaura uma revisão/recibo aplicável.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.validate": {
+      "cli": [
+        "validate"
+      ],
+      "cost_pt": "Valida o grafo inteiro no motor nativo; custo depende dos nós, relações e bytes do arquivo.",
+      "effect": "read",
+      "limit_pt": "Limite de entrada de 8 MiB; timeout nativo de 10 s.",
+      "parameters": [
+        "path"
+      ],
+      "required": [
+        "path"
+      ],
+      "side_effect_pt": "Sem gravação; usa o mesmo pipeline de inspeção.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    },
+    "scene.watch": {
+      "cli": [
+        "scene",
+        "watch"
+      ],
+      "cost_pt": "Relê e hasheia a cena enquanto espera mudança; não agenda trabalho em background.",
+      "effect": "read",
+      "limit_pt": "Janela de espera configurável de 0 a 5.000 ms, sem meta de desempenho.",
+      "parameters": [
+        "path",
+        "after_revision",
+        "timeout_ms"
+      ],
+      "required": [
+        "path",
+        "after_revision"
+      ],
+      "side_effect_pt": "Polling síncrono sem monitor residente; não grava.",
+      "source": [
+        "tools/mossrail_agent.py",
+        "tools/mossrail_document.py"
+      ]
+    }
+  },
+  "schema": "mossrail.agent-operations/v1"
+}

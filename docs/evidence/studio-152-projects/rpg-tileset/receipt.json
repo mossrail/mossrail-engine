@@ -1,0 +1,235 @@
+{
+  "engine_sha256": "3e75de43e7dc70d571429df03eb8bd571b542f75f6deef04e8a155dab3655ae3",
+  "source_atlas_sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+  "runs": [
+    {
+      "name": "open",
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--frames",
+        "120",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/open",
+        "--scale",
+        "1"
+      ],
+      "duration_ms": 72,
+      "exit": 0
+    },
+    {
+      "name": "blocked",
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--frames",
+        "120",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/blocked",
+        "--scale",
+        "1"
+      ],
+      "duration_ms": 83,
+      "exit": 0
+    },
+    {
+      "name": "restored",
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--frames",
+        "120",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/restored",
+        "--scale",
+        "1"
+      ],
+      "duration_ms": 72,
+      "exit": 0
+    },
+    {
+      "name": "with-cover",
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--frames",
+        "120",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/with-cover",
+        "--scale",
+        "1",
+        "--visual-frame",
+        "40"
+      ],
+      "duration_ms": 72,
+      "exit": 0
+    },
+    {
+      "name": "without-cover",
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--frames",
+        "120",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--out",
+        "<workspace-de-teste>/without-cover",
+        "--scale",
+        "1",
+        "--visual-frame",
+        "40"
+      ],
+      "duration_ms": 70,
+      "exit": 0
+    }
+  ],
+  "gameplay": {
+    "open": {
+      "goal_events": [
+        75
+      ],
+      "final_goal": true,
+      "last_position": [
+        156,
+        48
+      ],
+      "collision_count": 30
+    },
+    "blocked": {
+      "goal_events": [],
+      "final_goal": false,
+      "last_position": [
+        92,
+        48
+      ],
+      "collision_count": 71
+    },
+    "restored": {
+      "goal_events": [
+        75
+      ],
+      "final_goal": true,
+      "last_position": [
+        156,
+        48
+      ],
+      "collision_count": 30
+    }
+  },
+  "occlusion": {
+    "frame": 40,
+    "with_cover": {
+      "clipped_pixels": 0,
+      "covered_by_other_sprites": 116,
+      "drawn_pixels_in_canvas": 232,
+      "filtered_by_fog_of_war": false,
+      "id": "player",
+      "screen_pivot": [
+        80,
+        48
+      ],
+      "topmost_rect": [
+        73,
+        19,
+        87,
+        32
+      ],
+      "topmost_sprite_pixels": 116,
+      "world_pivot": [
+        80,
+        48
+      ]
+    },
+    "without_cover": {
+      "clipped_pixels": 0,
+      "covered_by_other_sprites": 0,
+      "drawn_pixels_in_canvas": 232,
+      "filtered_by_fog_of_war": false,
+      "id": "player",
+      "screen_pivot": [
+        80,
+        48
+      ],
+      "topmost_rect": [
+        73,
+        19,
+        87,
+        49
+      ],
+      "topmost_sprite_pixels": 232,
+      "world_pivot": [
+        80,
+        48
+      ]
+    },
+    "identical_native_player_paths": true
+  },
+  "source_tile_px": 32,
+  "native_collision_tile_px": 16,
+  "mode": "explicit offline square projection, not a runtime or all-modes adapter",
+  "palette_note": "bounded native indexed projection; shared edges preserved exactly in game after quantization, edited color quantized; decoded RGBA interiors remain exact in repair evidence; not promised for indexed game.",
+  "seams": {
+    "open": {
+      "rgba_ring_changed_pixels": 496,
+      "rgba_unchanged_interior_pixels": 3600,
+      "rgba_interior_changed_pixels": 0,
+      "seam_pairs": 1024,
+      "seam_mismatches": 0
+    },
+    "blocked": {
+      "rgba_ring_changed_pixels": 496,
+      "rgba_unchanged_interior_pixels": 3600,
+      "rgba_interior_changed_pixels": 0,
+      "seam_pairs": 1024,
+      "seam_mismatches": 0
+    },
+    "restored": {
+      "rgba_ring_changed_pixels": 496,
+      "rgba_unchanged_interior_pixels": 3600,
+      "rgba_interior_changed_pixels": 0,
+      "seam_pairs": 1024,
+      "seam_mismatches": 0
+    }
+  },
+  "edited_atlas_texel": [
+    [
+      "wet",
+      [
+        16,
+        16
+      ]
+    ]
+  ],
+  "native_edited_screen_pixels": [
+    [
+      16,
+      48
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      112,
+      48
+    ],
+    [
+      144,
+      48
+    ]
+  ]
+}

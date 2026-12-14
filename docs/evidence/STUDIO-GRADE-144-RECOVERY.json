@@ -1,0 +1,11 @@
+{
+  "section": 144,
+  "protected_changes_retained_zero": true,
+  "unaltered_pixels": 91641,
+  "changed_pixels": 48,
+  "winding_conflicts": 3,
+  "uv_overlaps": 1,
+  "detected_contact_slip": 0.14,
+  "history_tamper_refused": true,
+  "context_pixels": 276480
+}

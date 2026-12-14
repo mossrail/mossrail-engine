@@ -1,0 +1,10 @@
+{
+  "bodies": [
+    {"id":1,"box":[12,10,12,12],"mass":2,"friction":0.5},
+    {"id":2,"box":[0,120,220,12],"mass":0,"friction":0.6}
+  ],
+  "config":{"gravity":[0,980],"hz":60,"substeps":4},
+  "ticks":120,
+  "sample_every":20,
+  "actions":[{"tick":40,"id":1,"impulse":[55,-180]}]
+}

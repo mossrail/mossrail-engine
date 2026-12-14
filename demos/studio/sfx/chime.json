@@ -1,0 +1,10 @@
+{
+  "wave": "square",
+  "freq_start": 520,
+  "freq_end": 780,
+  "attack": 0.006,
+  "decay": 0.15,
+  "sustain": 0.12,
+  "release": 0.09,
+  "gain": 0.21
+}

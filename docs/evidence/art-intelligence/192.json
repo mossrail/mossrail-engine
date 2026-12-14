@@ -1,0 +1,94 @@
+{
+  "section": 192,
+  "measurements": [
+    {
+      "id": "a-first",
+      "key": "f7f1bea69b09ae1695a026db907ba6a65ab7788a9df22a7b7d039b2d75074680",
+      "hit": false,
+      "optimized": {
+        "wall_ns": 50836716,
+        "cpu_ns": 243185346,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 1496,
+        "mean_oklab_loss": 0.0652753892194114
+      },
+      "dense": {
+        "wall_ns": 41348811,
+        "cpu_ns": 64545225,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 92160,
+        "mean_oklab_loss": 0.0652753892194114,
+        "exact_rgba": true
+      },
+      "region": [
+        8,
+        8,
+        64,
+        64
+      ],
+      "rgba_sha256": "027ea59375a4b79fedbf11f92fc4c5312eae7a67ed6b21a29aafc1be2d035f68"
+    },
+    {
+      "id": "b-repeat",
+      "key": "f7f1bea69b09ae1695a026db907ba6a65ab7788a9df22a7b7d039b2d75074680",
+      "hit": true,
+      "optimized": {
+        "wall_ns": 3421897,
+        "cpu_ns": 11421202,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 0,
+        "mean_oklab_loss": 0.0652753892194114
+      },
+      "dense": {
+        "wall_ns": 19905402,
+        "cpu_ns": 59902522,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 92160,
+        "mean_oklab_loss": 0.0652753892194114,
+        "exact_rgba": true
+      },
+      "region": [
+        8,
+        8,
+        64,
+        64
+      ],
+      "rgba_sha256": "027ea59375a4b79fedbf11f92fc4c5312eae7a67ed6b21a29aafc1be2d035f68"
+    },
+    {
+      "id": "c-different",
+      "key": "207ba846f46ec6139dffcf932283941cf6c609c79ebf7e8e5b5033376e55b7a7",
+      "hit": false,
+      "optimized": {
+        "wall_ns": 46473129,
+        "cpu_ns": 142346170,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 1533,
+        "mean_oklab_loss": 0.06557643354592564
+      },
+      "dense": {
+        "wall_ns": 18982100,
+        "cpu_ns": 54254108,
+        "gpu_ns": null,
+        "energy_joules": null,
+        "samples": 92160,
+        "mean_oklab_loss": 0.06557643354592564,
+        "exact_rgba": true
+      },
+      "region": [
+        9,
+        8,
+        64,
+        64
+      ],
+      "rgba_sha256": "4f32ff046aef87423a9c36d1eaf635d106e9d8af41be20828e850c6ccf3d0727"
+    }
+  ],
+  "identical_with_cache": true,
+  "bounded_batch": true
+}

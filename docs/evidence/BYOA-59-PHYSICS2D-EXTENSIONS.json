@@ -1,0 +1,110 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 20,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-rigid-extensions"
+      ],
+      "exit": 0,
+      "log_sha256": "72a4a53db6369d926661aaa716435d96b2c0d05e3fe402d93d91b24dc987fa43"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/physics_query_godot.py",
+        "build/engine",
+        "godot"
+      ],
+      "exit": 0,
+      "log_sha256": "b85fc1250d86f45ddd83630b5db9542f5e706b8df6f0376a169c11093d0b353d"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "rigid-shape-2d",
+        "fixtures/rigid-extensions/sensors-force.json"
+      ],
+      "exit": 0,
+      "log_sha256": "19dc0a3849386d68a440d19ffa18df59bf804c589e4dc3f5d7cdc0ee9462c4a6"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "rigid-shape-2d",
+        "fixtures/rigid-extensions/platforms.json"
+      ],
+      "exit": 0,
+      "log_sha256": "a2702e1733508d0a5fabbb54df90fbac2f792fcfb492716b10e368b6d52e642f"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "rigid-shape-2d",
+        "fixtures/rigid-extensions/convex-joints.json"
+      ],
+      "exit": 0,
+      "log_sha256": "97d8ccc1a842e1a55952f5cc694966db14c20f10122fe78dd17cccde39a2511e"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_rigid_shape_debug.py",
+        "<native-trace>",
+        "--tick",
+        "50",
+        "--out",
+        "<new-json>",
+        "--svg",
+        "<new-svg>"
+      ],
+      "exit": 0,
+      "log_sha256": "a85ce5deb186d4d5225da9c66e1ddb6e40af10243717239b2d6477b56dba1d4a"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Corpos estáticos, dinâmicos e cinemáticos e as quatro formas",
+      "verification": "Solver nativo exercita caixas, círculos, convexos e peças compostas, incluindo inércia analítica; kinematic mass-0 move segundo velocidade e empurra outro corpo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Triggers, sensores, raycasts, shape casts e CCD",
+      "verification": "Sensor real begin/end sem impulso, raycast e shape cast AABB; CCD clássico comprovado contra obstáculo de 0,2 px a 12.000 px/s. O solver convexo usa subpassos discretos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Fricção, restituição, gravidade, forças, impulsos, juntas, molas, cordas e plataformas",
+      "verification": "Testes legados e novos mostram frenagem, giros e forças por tick, mola amortecida, corda sem empurrar, plataforma cinemática e face de mão única.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Character controllers, camadas, máscaras, eventos e debug",
+      "verification": "Controlador nativo pousa e é transportado no runtime legado; máscaras, ordem de eventos, leitura SVG dos contatos e consenso de 15 consultas AABB em Godot local verificados.",
+      "result": "pass"
+    }
+  ],
+  "sensor_transitions": [
+    {
+      "a": 1,
+      "b": 2,
+      "tick": 26,
+      "type": "begin"
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "tick": 55,
+      "type": "end"
+    }
+  ],
+  "limits": [
+    "Continuous CCD and shape cast cover translated AABBs only. Advanced convex and compound shape solver uses discrete substeps.",
+    "Godot comparison covers only the 15 shared AABB queries; no universal comparison or physical handset.",
+    "No editor redesign, asset publication, or new game art. Runtime controllers and shaped CPU solver are distinct interfaces."
+  ]
+}

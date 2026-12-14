@@ -1,0 +1,38 @@
+{
+  "schema": "mossrail.balance/v1",
+  "combat": {
+    "base": {"player_hp": 32, "enemy_hp": 48, "player_damage": 6, "enemy_damage": 12, "player_hit_ppm": 650000, "enemy_hit_ppm": 800000, "turn_limit": 12, "seconds_per_turn": 1},
+    "arena_ticks_per_turn": 9,
+    "powers": [
+      {"id": "lanca", "damage_formula": [24, 2], "hit_curve": [[1, 630000], [2, 660000], [4, 725000]], "guard_formula": [0, 0]},
+      {"id": "escudo", "damage_formula": [15, 2], "hit_curve": [[1, 810000], [2, 830000], [4, 875000]], "guard_formula": [6, 0]}
+    ]
+  },
+  "progression": {
+    "rank_xp": [0, 28, 70, 130],
+    "win_xp": [18, 3],
+    "loss_xp": [4, 1],
+    "round_limit": 20
+  },
+  "economy": {
+    "starting_money": 18,
+    "win_reward": 15,
+    "loss_reward": 4,
+    "prices": [
+      {"id": "metal", "buy": 9, "sell": 5},
+      {"id": "fio", "buy": 6, "sell": 3},
+      {"id": "selo", "buy": 22, "sell": 12}
+    ],
+    "recipes": [
+      {"id": "forjar-selo", "price": 3, "inputs": {"metal": 1, "fio": 1}, "output": {"selo": 1}}
+    ]
+  },
+  "loot": {
+    "entries": [{"id": "metal", "weight": 5}, {"id": "fio", "weight": 7}, {"id": "selo", "weight": 1}]
+  },
+  "strategies": [
+    {"id": "assalto", "power": "lanca", "craft": null, "auto_buy": false, "sell_loot": true},
+    {"id": "vigilia", "power": "escudo", "craft": "forjar-selo", "auto_buy": true, "sell_loot": false}
+  ],
+  "limits": {"min_win_ppm": 800000, "max_goal_p95_round": 12, "min_goal_ppm": 980000, "min_wallet_p50": 65, "max_p95_ticks": 54}
+}

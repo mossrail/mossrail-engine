@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "mission": {
+    "facts": ["seal", "trinket"],
+    "goal_requires": [],
+    "doors": [
+      {"at": [88, 24], "requires": ["seal"]}
+    ],
+    "actions": [
+      {"id": "take-seal", "at": [40, 24], "requires": [], "grant": ["seal"]},
+      {"id": "trade-seal", "at": [56, 56], "requires": ["seal"], "consume": ["seal"], "grant": ["trinket"]}
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "mossrail.component-plan/v1",
+  "instances": [
+    {"id":"hiker","kind":"character"},
+    {"id":"follow","kind":"camera","needs":["hiker"]},
+    {"id":"satchel","kind":"inventory"},
+    {"id":"navigation","kind":"menu"},
+    {"id":"savepoint","kind":"checkpoint","needs":["satchel"]},
+    {"id":"parcel","kind":"quest"},
+    {"id":"score","kind":"progression","needs":["parcel"]}
+  ],
+  "transactions": [
+    {"ops":[
+      {"id":"satchel","action":"add","args":{"items":{"letter":1}}},
+      {"id":"navigation","action":"open","args":{"id":"route"}},
+      {"id":"parcel","action":"accept","args":{"id":"delivery","objectives":["carry","deliver"]}},
+      {"id":"hiker","action":"move","args":{"x":10,"z":7}},
+      {"id":"follow","action":"follow","args":{"target":"hiker","mode":"top"}}
+    ]},
+    {"ops":[
+      {"id":"parcel","action":"advance","args":{"id":"delivery","objective":"carry"}},
+      {"id":"hiker","action":"move","args":{"x":23,"z":12}},
+      {"id":"follow","action":"update","args":{}},
+      {"id":"satchel","action":"remove","args":{"items":{"letter":1}}},
+      {"id":"parcel","action":"advance","args":{"id":"delivery","objective":"deliver"}},
+      {"id":"parcel","action":"complete","args":{"id":"delivery"}},
+      {"id":"score","action":"grant_xp","args":{"quest_component":"parcel","quest":"delivery","amount":100}},
+      {"id":"savepoint","action":"capture","args":{"target":"satchel"}},
+      {"id":"navigation","action":"back","args":{}}
+    ]}
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 6,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "method_count": 14,
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-api"
+      ],
+      "exit": 0,
+      "log_sha256": "15f0473d7779e469a66249e41ea67f95f103c8ca9380628526d3e9f6b4970309"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_interface_catalog.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "01181957d561314e70a469bd1d330e72b993875a4734e4bd585e4e431a419f8a"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_managed_session.py"
+      ],
+      "exit": 0,
+      "log_sha256": "64003a62656580a092e5de5507503a92977d8dd624c25ef3a3ba078427c7367c"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_managed_approvals.py"
+      ],
+      "exit": 0,
+      "log_sha256": "65f5cfdffbcf6723c32e4de4f3445dd9305c7648a739853e0a7d9dfcde34c890"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_agent_workflow.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "60e9e0674e5642dc85c20303703d816ebbed043467fe6dcbbcf9a54ac449d0e7"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "api",
+        "describe"
+      ],
+      "exit": 0,
+      "log_sha256": "961cae0d60a66fa20dbae93ed88f4776b2b7e45991663cb3b818ebcfc4340e96"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "SDK, API local, IPC, JSON-RPC, MCP por stdio e eventos de edição",
+      "verification": "Cliente oficial Python por stdio e por descritor Linux UNIX conectado passado ao processo servidor; watch informa o hash real da nova revisão. MCP stdio legado executado no teste de workflow.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Descoberta de capacidades, tipos, componentes, sistemas, recursos e contratos",
+      "verification": "Catálogo v1 lista os 14 métodos reais, seus efeitos e referências aos schemas de parâmetros/retorno; recursos, catálogo de interfaces e guia ECS são referenciados sem virar métodos fictícios.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Validação, versionamento, permissões granulares, isolamento, concorrência, conflitos e cancelamento",
+      "verification": "Sessões locais de processos distintos com allowlist e credenciais do par. Dois escritores disputam a mesma revisão, um governa o estado, o outro não escreve; revisão vencida rejeitada, autor fixo e cancelamento não emitem evento falso. ACL/approvals do stdio exercitados separadamente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "MCP opcional, arquivos e terminal suficientes",
+      "verification": "O teste roda via CLI, JSON-RPC stdio e UNIX real sem conexão MCP, conta, chave, rede externa ou modelo; verificações MCP continuam em teste de compatibilidade.",
+      "result": "pass"
+    }
+  ],
+  "limits": [
+    "Validated UNIX IPC crosses real process boundary on inherited connected UNIX stream. Filesystem pathname listener smoke is skipped where allocating named UNIX socket is denied by the sandbox.",
+    "Revision observation is bounded and can coalesce, not a persistent event queue or hard real-time deadline.",
+    "Cancellation is cooperative; a timed-out write can still have committed. Same UID is not authority isolation from direct filesystem access."
+  ]
+}

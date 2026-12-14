@@ -1,0 +1,27 @@
+{
+  "api": 1,
+  "id": "ronda-toolchain",
+  "version": "1.0.0",
+  "engine_compat": "mossrail-import-v1",
+  "code_license": "MIT",
+  "inputs": {
+    "image-png-v1": {
+      "path": "fixtures/studio-grade/trailer/title-imagegen.png",
+      "sha256": "e90b8cfbcedebf950e0aab6c488621efcf70f8f3af96e7d1eaa63707aa4b671f",
+      "license": "LicenseRef-Mossrail-Private-Generated",
+      "origin": "ImageGen Ronda Neon title; local verification"
+    },
+    "audio-wav-v1": {
+      "path": "docs/evidence/studio-98-audio/ronda-loop.wav",
+      "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58",
+      "license": "LicenseRef-Mossrail-Private-Generated",
+      "origin": "Mossrail procedural Ronda Neon soundtrack; local verification"
+    },
+    "blender-recipe-v1": {
+      "path": "fixtures/studio-grade/extension/geometry-recipe.json",
+      "sha256": "e9d7666a8d114d19e12a63f0625e3b60bdcfdb2ef236ec1def79cfaf97d2abfb",
+      "license": "MIT",
+      "origin": "Mossrail authored declarative mesh recipe"
+    }
+  }
+}

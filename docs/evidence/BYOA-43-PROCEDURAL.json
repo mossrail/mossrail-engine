@@ -1,0 +1,117 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 33,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-procedural"
+      ],
+      "exit": 0,
+      "log_sha256": "d81d170a9dc5d4587ba9db861ceeb4e92cca9002bd066ee8cfad7a07ba0448b4"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "procedural",
+        "generate",
+        "--plan",
+        "fixtures/procedural/lab.json",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "6e5ef41e602a4c1a5e94e710c5e141d5f4b120d0cc0b955f4d0eeb2febc1847d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "procedural",
+        "generate",
+        "--plan",
+        "fixtures/procedural/lab.json",
+        "--region",
+        "20",
+        "7",
+        "6",
+        "6",
+        "--variant",
+        "4190",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "f98f9a4c68a9fa5c5ec3fe109f2e8225a6d7e2fb9690ab769465b400f99b438f"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "e5e59b27bd11f788504f6d608f44713cc9de80be1357c7060062bde113b6f6f4"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Terrenos, mapas, níveis, dungeons, cavernas, cidades/estruturas, biomas, texturas e materiais",
+      "verification": "Campos Perlin/Simplex/Voronoi, cavernas celulares, salas BSP, tiles urbanos autoráveis por adjacências WFC; mapas, materiais/biomas e textura numérica com preview nativo de geometria, sem arte final.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Vegetação, encontros, loot e missões por regras",
+      "verification": "L-system de vegetação limitado, marcadores determinísticos sobre células transitáveis, encontros, loot e grafo acíclico objetivo→recurso.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Algoritmos, grafos e restrições",
+      "verification": "Testes independentes e dispatch real dos seis geradores; WFC valida todas as adjacências/pinos, regras impossíveis e limites; rotas e distribuição medidas sobre a saída.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Seeds, validação, regeneração seletiva, preview, distribuição e diversidade",
+      "verification": "Mesmo input reproduz saída, nova seed varia; regeneração local mantém 732 células externas, posições e âncoras; preview nativo e recusa comprovada de região que fecha a rota.",
+      "result": "pass"
+    }
+  ],
+  "proof": {
+    "base_steps": 45,
+    "base_cells": 166,
+    "source_sha256": "62a56b2c0fd6bd4aa083429ed398534dddeaa74b31456e6329eb3cef03e66486",
+    "seed": 4189,
+    "region": {
+      "region": [
+        20,
+        7,
+        6,
+        6
+      ],
+      "variant_seed": 4190,
+      "changed_cells": 24,
+      "outside_cells": 732,
+      "outside_sha256": "0a066a70a86ba318cfc121a1879debf419464061ce68c25c542e3501f87a76ae"
+    },
+    "ecology_counts": {
+      "vegetation": 3,
+      "sites": 6,
+      "quests": 2
+    }
+  },
+  "limits": [
+    "2D bounded authoring pipeline; generated texture field is numeric data, not final visual art.",
+    "City layouts need authored WFC catalogs; tile adjacency does not impose specific architecture.",
+    "Quest and ecology output is a rules/placement result, not automatic gameplay wiring."
+  ]
+}

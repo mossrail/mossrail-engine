@@ -1,0 +1,35 @@
+{
+  "job": {
+    "id": "ronda-neon-concept-sheet",
+    "provider": "imagegen",
+    "operation": "generate",
+    "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+    "reference": null,
+    "deliverable": "sheet-3x3"
+  },
+  "candidates": [
+    {
+      "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+      "id": "sheet-a",
+      "artifact": {
+        "path": "fixtures/studio-grade/concept/sheet-a-imagegen.png",
+        "sha256": "993a621b0c4cef49f0105058583cefd488f106fd7110afe09d5e94dbdc430707"
+      },
+      "receipt": "ImageGen, execução independente A; prompt integral no trabalho."
+    },
+    {
+      "job_sha256": "fadf9ce8ca42f67c6fd050eac473fa8d89abab33a9609348561d22bc5bc782d8",
+      "id": "sheet-b",
+      "artifact": {
+        "path": "fixtures/studio-grade/concept/sheet-b-imagegen.png",
+        "sha256": "049c034ba23b8236867e9d8004647e3cc9ae2820cfdaf530c3afcc2aa4e29389"
+      },
+      "receipt": "ImageGen, execução independente B; prompt integral no trabalho."
+    }
+  ],
+  "selection": {
+    "id": "sheet-a",
+    "reviewer": "Dot — revisão de concept art",
+    "reason": "Cachecol creme, satchel e casaco se mantêm legíveis nas três vistas; as nove figuras permanecem separadas e o perfil apoia o pé na altura das demais vistas. Na opção B, o chão e partículas aderem aos figurinos de chuva e inverno; A deixa a silhueta mais isolada para recorte."
+  }
+}

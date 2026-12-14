@@ -1,0 +1,12 @@
+/* Uses existing editor theme variables; no new imagery. */
+.ms-arrange-dialog{box-sizing:border-box;width:min(34rem,calc(100vw - 20px));max-width:100%;max-height:calc(100dvh - 20px);margin:auto;padding:12px;
+ background:var(--panel,#1d1d2e);color:var(--ink,#eceaf8);border:1px solid var(--line-2,#393653);border-radius:6px;overflow:auto}
+.ms-arrange-dialog::backdrop{background:#0f0e19c9}
+.ms-arrange-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.ms-arrange-top h2{font-size:1rem}
+.ms-arrange-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-block:8px}
+.ms-arrange-grid button,.ms-arrange-top button{min-height:44px;white-space:normal;overflow-wrap:anywhere}
+.ms-arrange-grid button{display:grid;text-align:left;gap:2px;align-content:center}
+.ms-arrange-grid small,#ms-arrange-selection{color:var(--muted,#a8a4bf)}
+#ms-arrange-feedback{min-height:1.3em;overflow-wrap:anywhere}
+@media(max-width:350px){.ms-arrange-grid{grid-template-columns:1fr}}

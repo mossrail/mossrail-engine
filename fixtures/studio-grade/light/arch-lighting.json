@@ -1,0 +1,180 @@
+{
+  "geometry": "fixtures/studio-grade/geometry/courtyard-arch.json",
+  "size": [
+    144,
+    104
+  ],
+  "instances": [
+    [
+      0,
+      -0.72,
+      -5.6
+    ],
+    [
+      2.34,
+      -0.65,
+      -10
+    ],
+    [
+      -2.5,
+      -0.58,
+      -10.8
+    ]
+  ],
+  "material": {
+    "base": [
+      0.21,
+      0.38,
+      0.44
+    ],
+    "metalness": 0.16,
+    "roughness": 0.43
+  },
+  "focal_point": [
+    0,
+    1.5,
+    -5.45
+  ],
+  "cameras": {
+    "frontal": {
+      "eye": [
+        0,
+        0.58,
+        0
+      ],
+      "target": [
+        0,
+        0.57,
+        -6
+      ],
+      "fov": 47
+    },
+    "oblique": {
+      "eye": [
+        2.1,
+        0.84,
+        -0.1
+      ],
+      "target": [
+        -0.35,
+        0.5,
+        -7
+      ],
+      "fov": 47
+    }
+  },
+  "weather": {
+    "clear": {
+      "clock": "07:15",
+      "key": {
+        "kelvin": 4100,
+        "direction": [
+          -0.36,
+          0.8,
+          0.64
+        ],
+        "strength": 6
+      },
+      "fill": {
+        "kelvin": 9200,
+        "direction": [
+          0.5,
+          0.38,
+          0.52
+        ],
+        "strength": 2.3
+      },
+      "grade": {
+        "blend": 0.27,
+        "kelvin": 5500,
+        "exposure_stops": 0.35,
+        "contrast": 1.08,
+        "luminance_midpoint": 0.25
+      },
+      "volume": [],
+      "background": [
+        0.026,
+        0.052,
+        0.083,
+        1
+      ]
+    },
+    "rain": {
+      "clock": "19:40",
+      "key": {
+        "kelvin": 2500,
+        "direction": [
+          0.47,
+          0.2,
+          0.7
+        ],
+        "strength": 8.5
+      },
+      "fill": {
+        "kelvin": 12500,
+        "direction": [
+          -0.7,
+          0.37,
+          0.55
+        ],
+        "strength": 3.0
+      },
+      "grade": {
+        "blend": 0.36,
+        "kelvin": 6900,
+        "exposure_stops": 0.3,
+        "contrast": 1.13,
+        "luminance_midpoint": 0.25
+      },
+      "background": [
+        0.017,
+        0.028,
+        0.063,
+        1
+      ],
+      "volume": [
+        {
+          "id": "low-mist",
+          "min": [
+            -4,
+            -1,
+            -13
+          ],
+          "max": [
+            5,
+            1.2,
+            -4.2
+          ],
+          "extinction": 0.13,
+          "scatter": [
+            0.16,
+            0.25,
+            0.42
+          ]
+        }
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "clear-front",
+      "camera": "frontal",
+      "weather": "clear"
+    },
+    {
+      "id": "clear-oblique",
+      "camera": "oblique",
+      "weather": "clear"
+    },
+    {
+      "id": "rain-oblique",
+      "camera": "oblique",
+      "weather": "rain"
+    },
+    {
+      "id": "rain-front",
+      "camera": "frontal",
+      "weather": "rain"
+    }
+  ]
+}

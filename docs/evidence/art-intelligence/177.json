@@ -1,0 +1,19 @@
+{
+  "section": 177,
+  "detected": [
+    {
+      "region": "torso",
+      "frame": 4,
+      "kind": "landmark-jump",
+      "px": 8.0
+    },
+    {
+      "region": "torso",
+      "frame": 2,
+      "kind": "luma-flicker",
+      "delta": 0.6648407029327146
+    }
+  ],
+  "intentional_smear_ignored": 5,
+  "native_aligned_translation_control": true
+}

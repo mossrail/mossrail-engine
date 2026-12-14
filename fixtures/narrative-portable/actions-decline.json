@@ -1,0 +1,15 @@
+[
+  {
+    "frame": 19,
+    "action": {
+      "type": "choose",
+      "choice": "decline"
+    }
+  },
+  {
+    "frame": 21,
+    "action": {
+      "type": "close_dialogue"
+    }
+  }
+]

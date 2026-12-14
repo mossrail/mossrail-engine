@@ -1,0 +1,191 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 11,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-gameplay-simulation"
+      ],
+      "exit": 0,
+      "log_sha256": "4e06179a7ec97d6284222971f128ec8d1bae8e1fb95555365c847df8b2f1a1ed"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "simulate",
+        "gameplay",
+        "--plan",
+        "plano.json",
+        "--project",
+        "ronda"
+      ],
+      "exit": 0,
+      "log_sha256": "b31cc7e5c8f2440a2287a85236881cea5bbb769e72eef5e38321cde1ad594716"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "simulate",
+        "gameplay",
+        "--plan",
+        "plano.json",
+        "--project",
+        "ronda"
+      ],
+      "exit": 0,
+      "log_sha256": "3d961a8a7d751d381598afe7dfa313b5806dcf588992f5c140970a964b3d2dc2"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Simulação de teclado, mouse, controle, toque e dispositivos virtuais",
+      "verification": "Cinco dispositivos distintos normalizaram os mesmos nove inputs da Ronda e reproduziram as mesmas 200 linhas do runtime no teste integrado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Quadro a quadro, avanço/retrocesso, acelerado/lento e pausa",
+      "verification": "Visitas individuais acessam exatamente o tick solicitado, avançam ou duplicam frames sem mudar o estado simulado e carregam hash e eventos reais.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Sementes, estado, entidades, eventos, replay e checkpoint",
+      "verification": "Seed nativa fixada pelo projeto e seed de entrega explícita; trace inteiro e ECS bruto final coincidem após retomar no tick 100 com máscara de input salva.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Múltiplas faixas no headless, latência e perda de pacotes",
+      "verification": "Dois replays isolados sob uma mesma pista; rotina reproduz perda, atraso e descarte de pacotes antigos. Ronda alcança objetivo no tick 178 sem perda e não alcança com a perturbação do exemplo.",
+      "result": "pass"
+    }
+  ],
+  "example": {
+    "frames": 200,
+    "race": {
+      "probe": {
+        "events": {
+          "goal": 0,
+          "coin": 0,
+          "jump": 0
+        },
+        "goal": false,
+        "first_goal_tick": null,
+        "frames": 200
+      },
+      "script": {
+        "events": {
+          "goal": 1,
+          "coin": 0,
+          "jump": 0
+        },
+        "goal": true,
+        "first_goal_tick": 178,
+        "frames": 200
+      }
+    },
+    "network": {
+      "probe": {
+        "sent": 8,
+        "delivered": 8,
+        "lost": 0,
+        "late": 0,
+        "stale": 0,
+        "mean_latency": 0.0
+      },
+      "script": {
+        "sent": 9,
+        "delivered": 9,
+        "lost": 0,
+        "late": 0,
+        "stale": 0,
+        "mean_latency": 0.0
+      }
+    },
+    "resumes": {
+      "probe": {
+        "split_tick": 100,
+        "next_frame": 100,
+        "resumed_from": "primary",
+        "frames_equal": true,
+        "ecs_equal": true,
+        "held_mask": 0
+      },
+      "script": {
+        "split_tick": 100,
+        "next_frame": 100,
+        "resumed_from": "primary",
+        "frames_equal": true,
+        "ecs_equal": true,
+        "held_mask": 6
+      }
+    }
+  },
+  "perturbed_example": {
+    "frames": 200,
+    "race": {
+      "probe": {
+        "events": {
+          "goal": 0,
+          "coin": 0,
+          "jump": 0
+        },
+        "goal": false,
+        "first_goal_tick": null,
+        "frames": 200
+      },
+      "script": {
+        "events": {
+          "goal": 0,
+          "coin": 0,
+          "jump": 0
+        },
+        "goal": false,
+        "first_goal_tick": null,
+        "frames": 200
+      }
+    },
+    "network": {
+      "probe": {
+        "sent": 8,
+        "delivered": 5,
+        "lost": 2,
+        "late": 0,
+        "stale": 1,
+        "mean_latency": 2.4
+      },
+      "script": {
+        "sent": 9,
+        "delivered": 6,
+        "lost": 3,
+        "late": 0,
+        "stale": 0,
+        "mean_latency": 1.5
+      }
+    },
+    "resumes": {
+      "probe": {
+        "split_tick": 100,
+        "next_frame": 100,
+        "resumed_from": "primary",
+        "frames_equal": true,
+        "ecs_equal": true,
+        "held_mask": 0
+      },
+      "script": {
+        "split_tick": 100,
+        "next_frame": 100,
+        "resumed_from": "primary",
+        "frames_equal": true,
+        "ecs_equal": true,
+        "held_mask": 6
+      }
+    }
+  },
+  "limits": [
+    "Each lane has its own native single-player state. Ghost positions are comparisons and are not authoritative multiplayer collision/replication.",
+    "Virtual inputs do not operate OS devices; playback controls visits, not engine wall-clock rate.",
+    "Offline synthetic packet scheduler does not open sockets or measure network/service latency."
+  ]
+}

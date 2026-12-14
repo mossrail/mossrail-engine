@@ -1,0 +1,77 @@
+{
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "input": "demos/portable/ronda-neon-gerador/input.json",
+  "title_card": {
+    "path": "fixtures/studio-grade/trailer/title-imagegen.png",
+    "sha256": "e90b8cfbcedebf950e0aab6c488621efcf70f8f3af96e7d1eaa63707aa4b671f"
+  },
+  "music": {
+    "path": "docs/evidence/studio-98-audio/ronda-loop.wav",
+    "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58"
+  },
+  "bpm": 120,
+  "shots": [
+    {
+      "id": "marca",
+      "kind": "title",
+      "duration": 15,
+      "start_game_tick": null,
+      "description": "Cartela de abertura"
+    },
+    {
+      "id": "rua",
+      "kind": "gameplay",
+      "duration": 30,
+      "start_game_tick": 0,
+      "description": "Chegada à rua"
+    },
+    {
+      "id": "guarda",
+      "kind": "gameplay",
+      "duration": 30,
+      "start_game_tick": 42,
+      "description": "Encontro com o guarda"
+    },
+    {
+      "id": "travessia",
+      "kind": "gameplay",
+      "duration": 30,
+      "start_game_tick": 88,
+      "description": "Travessia sob a chuva"
+    },
+    {
+      "id": "portao",
+      "kind": "gameplay",
+      "duration": 30,
+      "start_game_tick": 132,
+      "description": "Chegada ao portão"
+    },
+    {
+      "id": "fim",
+      "kind": "title",
+      "duration": 15,
+      "start_game_tick": null,
+      "description": "Cartela de encerramento"
+    }
+  ],
+  "locales": {
+    "pt-BR": {
+      "title": "Ronda Neon",
+      "description": "Atravesse uma rua chuvosa, fale com o guarda e encontre o portão de saída."
+    },
+    "en": {
+      "title": "Ronda Neon",
+      "description": "Cross a rain-soaked street, speak with the guard and find the exit gate."
+    }
+  },
+  "profiles": {
+    "store-hd": [
+      1920,
+      1080
+    ],
+    "compact-hd": [
+      1280,
+      720
+    ]
+  }
+}

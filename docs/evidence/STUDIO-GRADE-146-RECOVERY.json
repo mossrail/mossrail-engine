@@ -1,0 +1,18 @@
+{
+  "section": 146,
+  "formats": [
+    "png",
+    "ora",
+    "svg",
+    "gltf",
+    "obj",
+    "gpl",
+    "spritesheet"
+  ],
+  "native_sections": 7,
+  "layers_roundtripped": 3,
+  "migrated_from": 1,
+  "recover_hash": "fbac64283246b14c7db0c71cea60a6dbfcba1515f3d959c3e70c0ad36c812d76",
+  "single_writer_won": true,
+  "corrupt_revision_refused": true
+}

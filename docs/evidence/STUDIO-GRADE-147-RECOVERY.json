@@ -1,0 +1,9 @@
+{
+  "section": 147,
+  "stable_id_edits": 10,
+  "workbench_rgba_parity": true,
+  "atomic_failed_batch": true,
+  "conflict": true,
+  "rollback": "1b0c121d7cafd6f7d84aedb0a4a50d7c2e079422a6289af4d4d56ebccd0d8bbc",
+  "dry_run_no_blobs": true
+}

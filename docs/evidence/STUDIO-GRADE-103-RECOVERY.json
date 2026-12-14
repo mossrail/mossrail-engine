@@ -1,0 +1,16 @@
+{
+  "section": 103,
+  "passed": true,
+  "reconstructed_on_verified_original_base": true,
+  "assets": 192,
+  "cache_misses_after_edit": [
+    "item-007",
+    "item-008"
+  ],
+  "warm_hits": 192,
+  "stable_ids": 192,
+  "unique_bundle_objects": 191,
+  "package_sha256": "7e7c5ab207c12ed11eac11e20f9757f18fc5695868384b6c636b157e09fdc1ce",
+  "approval_waits_for_new_source_pin": true,
+  "provenance_scope": "declared licenses, not independent rights verification"
+}

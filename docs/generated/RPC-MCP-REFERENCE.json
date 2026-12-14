@@ -1,0 +1,2617 @@
+{
+  "schema": "mossrail.agent-rpc-mcp-reference/v1",
+  "scope": "implemented-and-discovered",
+  "sessions": {
+    "opt_in_write": {
+      "initialize": {
+        "capabilities": {
+          "tools": {
+            "listChanged": false
+          }
+        },
+        "instructions": "Use inspect to get the exact scene revision before planning edits.",
+        "protocolVersion": "2025-11-25",
+        "serverInfo": {
+          "name": "mossrail",
+          "title": "Mossrail Engine",
+          "version": "0.1.0"
+        }
+      },
+      "rpc": {
+        "docs": "docs/AGENT-SURFACE.md",
+        "max_rpc_batch": 16,
+        "max_rpc_bytes": 524288,
+        "methods": {
+          "mossrail.capabilities": {
+            "effect": "read",
+            "parameters": [],
+            "required": []
+          },
+          "npc.apply_action": {
+            "effect": "read",
+            "parameters": [
+              "request"
+            ],
+            "required": [
+              "request"
+            ]
+          },
+          "npc.plan": {
+            "effect": "read",
+            "parameters": [
+              "request"
+            ],
+            "required": [
+              "request"
+            ]
+          },
+          "scene.apply": {
+            "effect": "write",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "operations",
+              "actor",
+              "dry_run"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "operations"
+            ]
+          },
+          "scene.audit": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path",
+              "expected_revision"
+            ]
+          },
+          "scene.diff": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "base_revision",
+              "expected_revision",
+              "contains",
+              "kind",
+              "fields",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path",
+              "base_revision",
+              "expected_revision"
+            ]
+          },
+          "scene.ecs_plan": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ],
+            "required": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ]
+          },
+          "scene.history": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.inspect": {
+            "effect": "read",
+            "parameters": [
+              "path"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.physics_preview": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "probe"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "probe"
+            ]
+          },
+          "scene.query": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "contains",
+              "parent",
+              "roots",
+              "has",
+              "fields",
+              "limit",
+              "offset",
+              "expected_revision"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.revert": {
+            "effect": "write",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "transaction",
+              "actor"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "transaction"
+            ]
+          },
+          "scene.validate": {
+            "effect": "read",
+            "parameters": [
+              "path"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.watch": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "after_revision",
+              "timeout_ms"
+            ],
+            "required": [
+              "path",
+              "after_revision"
+            ]
+          }
+        },
+        "model_required": false,
+        "modules": {
+          "acceptance_evidence": {
+            "docs": "docs/mossrail_acceptance_evidence.md",
+            "entrypoint": "python3 tools/mossrail_acceptance_evidence.py"
+          },
+          "agent_api": {
+            "docs": "docs/SDK-AGENTES-LOCAL.md",
+            "entrypoint": "./mossrail api describe"
+          },
+          "agent_benchmark": {
+            "docs": "docs/BENCHMARK-AGENTES.md",
+            "entrypoint": "./mossrail agent-benchmark cases"
+          },
+          "agent_docs": {
+            "docs": "docs/REFERENCIA-AGENTES.md",
+            "entrypoint": "./mossrail docs index"
+          },
+          "agent_monitor": {
+            "docs": "docs/MONITORAMENTO-AGENTES.md",
+            "entrypoint": "./mossrail monitor status --help"
+          },
+          "anchored_world": {
+            "docs": "docs/MUNDOS-ADITIVOS.md",
+            "entrypoint": "python3 tools/mossrail_anchored_world.py --help"
+          },
+          "animation3d_flow": {
+            "docs": "docs/ANIMACAO-3D-FLUXOS.md",
+            "entrypoint": "./mossrail animation3d run"
+          },
+          "animation_2d": {
+            "docs": "docs/ANIMACAO-2D-NATIVA.md",
+            "entrypoint": "build/engine animation-2d --help"
+          },
+          "architecture": {
+            "docs": "docs/ARQUITETURA-VERIFICAVEL.md",
+            "entrypoint": "./mossrail architecture verify"
+          },
+          "arena_gameplay": {
+            "docs": "docs/ARENA-COMBATE.md",
+            "entrypoint": "./mossrail arena run"
+          },
+          "art_check": {
+            "docs": "docs/ART-CONSISTENCY.md",
+            "entrypoint": "python3 tools/mossrail_art_check.py --root PROJECT --manifest MANIFEST"
+          },
+          "art_direction": {
+            "docs": "docs/DIRECAO-ARTISTICA.md",
+            "entrypoint": "./mossrail art-direction render --help"
+          },
+          "art_workflow": {
+            "docs": "docs/OFICINA-ARTE-INTEROP.md",
+            "entrypoint": "./mossrail art-workflow sprites"
+          },
+          "asset_build": {
+            "docs": "docs/PIPELINE-ASSETS.md",
+            "entrypoint": "./mossrail asset-build"
+          },
+          "asset_inventory": {
+            "docs": "docs/MOSSRAIL-ASSET-INVENTORY.md",
+            "entrypoint": "python3 tools/asset_inventory.py"
+          },
+          "balance_lab": {
+            "docs": "docs/LAB-BALANCEAMENTO.md",
+            "entrypoint": "./mossrail balance run"
+          },
+          "build_system": {
+            "docs": "docs/SISTEMA-DE-BUILD.md",
+            "entrypoint": "./mossrail build-system run"
+          },
+          "camera_director": {
+            "docs": "docs/CAMERAS-DE-GAMEPLAY.md",
+            "entrypoint": "python3 tools/mossrail_camera.py --help"
+          },
+          "cinematic": {
+            "docs": "docs/SEQUENCIADOR-CINEMATICO.md",
+            "entrypoint": "./mossrail cinematic render --help"
+          },
+          "cli_operations": {
+            "docs": "docs/CLI-OPERACOES.md",
+            "entrypoint": "./mossrail tool list"
+          },
+          "combat_rules": {
+            "docs": "docs/COMBAT-RULES.md",
+            "entrypoint": "python3 tools/combat_rules.py"
+          },
+          "components": {
+            "docs": "docs/COMPONENTES-REUTILIZAVEIS.md",
+            "entrypoint": "./mossrail components run"
+          },
+          "context": {
+            "docs": "docs/CONTEXTO-AGENTES.md",
+            "entrypoint": "./mossrail context --help"
+          },
+          "controller_course": {
+            "docs": "docs/CONTROLADORES.md",
+            "entrypoint": "./mossrail controller run"
+          },
+          "diagnostics": {
+            "docs": "docs/DIAGNOSTICO-ESTRUTURADO.md",
+            "entrypoint": "./mossrail diagnostics report --help"
+          },
+          "ecs": {
+            "docs": "docs/ECS.md",
+            "entrypoint": "build/engine ecs apply"
+          },
+          "ecs_flow": {
+            "docs": "docs/ECS-FLUXOS.md",
+            "entrypoint": "./mossrail ecs-flow run"
+          },
+          "editor_workbench": {
+            "docs": "docs/EDITOR-INTERFACE.md",
+            "entrypoint": "make test-editor-workbench PORTABLE_BUILD=DIR"
+          },
+          "engine_layout": {
+            "docs": "docs/ENGINE-LAYOUT.md",
+            "entrypoint": "./scripts/check-engine-layout --namespace runtime"
+          },
+          "foundation": {
+            "docs": "docs/FUNDACAO-AI-NATIVE.md",
+            "entrypoint": "./mossrail foundation verify"
+          },
+          "game_design": {
+            "docs": "docs/GAME-DESIGN.md",
+            "entrypoint": "./mossrail design analyze --spec FILE --seed SEED --trials N"
+          },
+          "game_inventory": {
+            "docs": "docs/GAME-INVENTORY.md",
+            "entrypoint": "node tools/game-inventory-cli.cjs"
+          },
+          "game_ui": {
+            "docs": "docs/INTERFACE-JOGOS.md",
+            "entrypoint": "./mossrail game-ui render"
+          },
+          "gameplay_check": {
+            "docs": "docs/GAMEPLAY-CHECK.md",
+            "entrypoint": "python3 tools/gameplay_check.py"
+          },
+          "gameplay_framework": {
+            "docs": "docs/GAMEPLAY-FRAMEWORK-NATIVO.md",
+            "entrypoint": "build/engine gameplay-framework --help"
+          },
+          "gameplay_simulation": {
+            "docs": "docs/SIMULACAO-GAMEPLAY.md",
+            "entrypoint": "./mossrail simulate gameplay"
+          },
+          "gameplay_validation": {
+            "docs": "docs/VALIDACAO-GAMEPLAY.md",
+            "entrypoint": "./mossrail gameplay validate --help"
+          },
+          "genre_starters": {
+            "docs": "docs/TEMPLATES-GENEROS.md",
+            "entrypoint": "./mossrail genres catalog"
+          },
+          "governance": {
+            "docs": "docs/GOVERNANCA-LOCAL.md",
+            "entrypoint": "./mossrail governance verify"
+          },
+          "level_blockout": {
+            "docs": "docs/LEVEL-BLOCKOUT.md",
+            "entrypoint": "./mossrail level blockout --help"
+          },
+          "level_check": {
+            "docs": "docs/LEVEL-DESIGN-CHECK.md",
+            "entrypoint": "./mossrail level check --project PATH"
+          },
+          "lighting_bake": {
+            "docs": "docs/ILUMINACAO-3D.md",
+            "entrypoint": "./mossrail lighting bake"
+          },
+          "loot_balance": {
+            "docs": "docs/LOOT-BALANCE.md",
+            "entrypoint": "python3 tools/loot_balance.py"
+          },
+          "material_pipeline": {
+            "docs": "docs/SHADERS-MATERIAIS.md",
+            "entrypoint": "./mossrail material build"
+          },
+          "mission_softlock_search": {
+            "docs": "docs/LEVEL-DESIGN-CHECK.md",
+            "entrypoint": "./mossrail level check --project PATH --rules RULES"
+          },
+          "native_benchmark": {
+            "docs": "docs/NATIVE-BENCHMARK.md",
+            "entrypoint": "python3 tools/native_benchmark.py --engine build/engine"
+          },
+          "native_checkpoints": {
+            "docs": "docs/PERSISTENCIA-NATIVA.md",
+            "entrypoint": "build/engine --project PROJECT --headless 1 --save-root DIR --save-slot NAME"
+          },
+          "native_kernel": {
+            "docs": "docs/NUCLEO-NATIVO.md",
+            "entrypoint": "./mossrail kernel replay"
+          },
+          "native_localization": {
+            "docs": "docs/localization_native.md",
+            "entrypoint": "build/engine localization --help"
+          },
+          "native_visual_graph": {
+            "docs": "docs/VISUAL-GRAPH-NATIVE.md",
+            "entrypoint": "build/engine --project PROJECT --visual-graph GRAPH"
+          },
+          "npc_goap": {
+            "docs": "docs/GAME-GOAP.md",
+            "entrypoint": "./mossrail npc plan"
+          },
+          "npc_simulation": {
+            "docs": "docs/IA-GAMEPLAY.md",
+            "entrypoint": "./mossrail npc simulate --help"
+          },
+          "open_world": {
+            "docs": "docs/MUNDOS-ABERTOS.md",
+            "entrypoint": "./mossrail world-stream run"
+          },
+          "optimization": {
+            "docs": "docs/OTIMIZACAO-LOCAL.md",
+            "entrypoint": "./mossrail optimize compare"
+          },
+          "physics_2d_extensions": {
+            "docs": "docs/FISICA-2D-EXTENSOES.md",
+            "entrypoint": "build/engine rigid-shape-2d --help"
+          },
+          "pixelorama": {
+            "docs": "docs/PIXELORAMA.md",
+            "entrypoint": "./mossrail pixelorama import"
+          },
+          "platform_routes": {
+            "docs": "docs/PLATAFORMAS.md",
+            "entrypoint": "./mossrail platforms catalog"
+          },
+          "playtest_metrics": {
+            "docs": "docs/PLAYTEST-METRICS.md",
+            "entrypoint": "python3 tools/playtest_metrics.py"
+          },
+          "portable_accessibility": {
+            "docs": "docs/ACESSIBILIDADE-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_accessibility.py --help"
+          },
+          "portable_localization": {
+            "docs": "docs/LOCALIZACAO-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_localization.py --help"
+          },
+          "portable_narrative": {
+            "docs": "docs/MISSOES-NARRATIVA-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_narrative.py --help"
+          },
+          "portable_playtest": {
+            "docs": "docs/PLAYTEST-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_playtest.py --help"
+          },
+          "procedural_world": {
+            "docs": "docs/GERACAO-PROCEDURAL.md",
+            "entrypoint": "./mossrail procedural generate --help"
+          },
+          "production": {
+            "docs": "docs/PRODUCTION.md",
+            "entrypoint": "python3 tools/mossrail_production.py --plan PLAN status"
+          },
+          "production_cycle": {
+            "docs": "docs/CICLO-DE-PRODUCAO.md",
+            "entrypoint": "./mossrail cycle review --help"
+          },
+          "production_metrics": {
+            "docs": "docs/METRICAS-DE-PRODUCAO.md",
+            "entrypoint": "./mossrail metrics report --events FILE"
+          },
+          "project_index": {
+            "docs": "docs/mossrail_project_index.md",
+            "entrypoint": "python3 tools/mossrail_project_index.py"
+          },
+          "project_kit": {
+            "docs": "docs/PROJECT-KIT.md",
+            "entrypoint": "./mossrail --workspace PROJECT project check --strict"
+          },
+          "quest_graph": {
+            "docs": "docs/QUEST-GRAPH.md",
+            "entrypoint": "node tools/quest-run.cjs"
+          },
+          "quest_inventory_bridge": {
+            "docs": "docs/GAMEPLAY-QUEST-INVENTORY.md",
+            "entrypoint": "tools/gameplay-quest-inventory.js"
+          },
+          "quest_inventory_portable": {
+            "docs": "docs/PORTABLE-GAMEPLAY-BRIDGE.md",
+            "entrypoint": "python3 tools/mossrail_gameplay_portable.py"
+          },
+          "release_readiness": {
+            "docs": "docs/RELEASE-READINESS.md",
+            "entrypoint": "python3 tools/mossrail_release_readiness.py --require-complete"
+          },
+          "render2d": {
+            "docs": "docs/RENDERIZACAO-2D.md",
+            "entrypoint": "./mossrail render2d render"
+          },
+          "render3d_visibility": {
+            "docs": "docs/RENDERIZACAO-3D.md",
+            "entrypoint": "./mossrail render3d visibility"
+          },
+          "replay_capsule": {
+            "docs": "docs/REPLAY-CAPSULE.md",
+            "entrypoint": "./mossrail replay capture --help"
+          },
+          "replay_compare": {
+            "docs": "docs/REPLAY-COMPARE.md",
+            "entrypoint": "python3 tools/replay_compare.py"
+          },
+          "replay_tools": {
+            "docs": "docs/REPLAY-WORKFLOW.md",
+            "entrypoint": "./mossrail replay --help"
+          },
+          "runtime_inspection": {
+            "docs": "docs/ECS.md",
+            "entrypoint": "build/engine --project PROJECT --headless 1 --ecs 1"
+          },
+          "runtime_profiler": {
+            "docs": "docs/PROFILER-RUNTIME.md",
+            "entrypoint": "./mossrail profiler capture"
+          },
+          "scene_bundle": {
+            "docs": "docs/SCENE-BUNDLE.md",
+            "entrypoint": "python3 tools/scene_bundle.py"
+          },
+          "scene_bundle_verify": {
+            "docs": "docs/SCENE-BUNDLE-VERIFY.md",
+            "entrypoint": "python3 tools/scene_bundle_verify.py"
+          },
+          "scene_capture": {
+            "docs": "SCENE-VISUAL.md",
+            "entrypoint": "build/engine scene-visual render"
+          },
+          "scene_dependencies": {
+            "docs": "docs/SCENE-DEPENDENCIES.md",
+            "entrypoint": "python3 tools/scene_dependencies.py"
+          },
+          "semantic_index": {
+            "docs": "docs/CONTEXTO-SEMANTICO.md",
+            "entrypoint": "./mossrail context semantic --help"
+          },
+          "spatial_audio_mix": {
+            "docs": "docs/MIXAGEM-ESPACIAL.md",
+            "entrypoint": "python3 tools/mossrail_audio_mix.py --help"
+          },
+          "specialized_tools": {
+            "docs": "docs/FERRAMENTAS-ESPECIALIZADAS.md",
+            "entrypoint": "./mossrail specialized catalog"
+          },
+          "test_framework": {
+            "docs": "docs/FRAMEWORK-TESTES.md",
+            "entrypoint": "./mossrail test-framework run"
+          },
+          "versioned_persistence": {
+            "docs": "docs/PERSISTENCIA-VERSIONADA.md",
+            "entrypoint": "python3 tools/mossrail_save.py --help"
+          },
+          "vfx_particle_graph": {
+            "docs": "docs/PARTICULAS-VFX.md",
+            "entrypoint": "./mossrail vfx run"
+          },
+          "visual_diff": {
+            "docs": "docs/VISUAL-DIFF.md",
+            "entrypoint": "python3 tools/mossrail_visual_diff.py --help"
+          },
+          "visual_feedback": {
+            "docs": "docs/FEEDBACK-VISUAL.md",
+            "entrypoint": "./mossrail feedback --help"
+          },
+          "visual_probe": {
+            "docs": "docs/VISUAL-PROBE.md",
+            "entrypoint": "build/engine --project PROJECT --frames COUNT --visual-frame INDEX --out OUTPUT"
+          },
+          "visual_profiles": {
+            "docs": "docs/PERFIS-VISUAIS.md",
+            "entrypoint": "./mossrail visual-script profile --help"
+          },
+          "visual_quality": {
+            "docs": "docs/VISUAL-QUALITY.md",
+            "entrypoint": "make test-visual-quality PORTABLE_BUILD=DIR"
+          },
+          "visual_script": {
+            "docs": "docs/VISUAL-SCRIPT.md",
+            "entrypoint": "./mossrail visual-script inspect GRAPH"
+          },
+          "visual_script_web": {
+            "docs": "docs/VISUAL-SCRIPT-WEB.md",
+            "entrypoint": "python3 tools/portable_runtime/package_visual_script.py"
+          },
+          "world_navigation": {
+            "docs": "docs/NAVEGACAO-MUNDOS.md",
+            "entrypoint": "python3 tools/mossrail_navigation_world.py --help"
+          }
+        },
+        "protocol": "1.0",
+        "scene_schema": 1,
+        "session_write_enabled": true,
+        "transaction_schema": "schemas/agent-scene-operations.schema.json",
+        "transport": [
+          "cli",
+          "jsonrpc-stdio",
+          "mcp-stdio-2025-11-25"
+        ]
+      },
+      "tools": [
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Compute a bounded deterministic Boolean NPC plan from declarative facts, without execution or file writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "request": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "request"
+            ],
+            "type": "object"
+          },
+          "name": "npc_plan"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Predict one declared action against refreshed facts; no world or file writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "request": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "request"
+            ],
+            "type": "object"
+          },
+          "name": "npc_apply_action"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Discover the current local scene commands, field limits, and protocol.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {},
+            "required": [],
+            "type": "object"
+          },
+          "name": "mossrail_capabilities"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Get a compact scene summary and its exact SHA-256 revision, without embedded art.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_inspect"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Filter and page nodes; returns only selected fields (no art blobs).",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "contains": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "fields": {
+                "items": {
+                  "enum": [
+                    "id",
+                    "parent",
+                    "local",
+                    "world",
+                    "has_sprite",
+                    "has_motion",
+                    "collider2d",
+                    "collider2d_world"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "has": {
+                "enum": [
+                  "sprite",
+                  "motion",
+                  "collider2d"
+                ]
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 16384,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "parent": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "roots": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_query"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Check the native version-1 scene graph and its node-keyed sprite/track references.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_validate"
+        },
+        {
+          "annotations": {
+            "destructiveHint": true,
+            "readOnlyHint": false
+          },
+          "description": "Validate a batch of scene edits; requires exact scene revision. Use dry_run first.",
+          "inputSchema": {
+            "$defs": {
+              "collider2d": {
+                "additionalProperties": false,
+                "properties": {
+                  "box": {
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "prefixItems": [
+                      {
+                        "maximum": 1000000000,
+                        "minimum": -1000000000,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000000,
+                        "minimum": -1000000000,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000,
+                        "minimum": 0.001,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000,
+                        "minimum": 0.001,
+                        "type": "number"
+                      }
+                    ],
+                    "type": "array"
+                  },
+                  "layer": {
+                    "maximum": 4294967295,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "mask": {
+                    "maximum": 4294967295,
+                    "minimum": 0,
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "box"
+                ],
+                "type": [
+                  "object",
+                  "null"
+                ]
+              },
+              "id": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": "string"
+              },
+              "local": {
+                "additionalProperties": false,
+                "properties": {
+                  "position": {
+                    "$ref": "#/$defs/pair"
+                  },
+                  "rotation_degrees": {
+                    "maximum": 1000000000,
+                    "minimum": -1000000000,
+                    "type": "number"
+                  },
+                  "scale": {
+                    "$ref": "#/$defs/pair"
+                  }
+                },
+                "type": "object"
+              },
+              "pair": {
+                "items": {
+                  "maximum": 1000000000,
+                  "minimum": -1000000000,
+                  "type": "number"
+                },
+                "maxItems": 2,
+                "minItems": 2,
+                "type": "array"
+              },
+              "parent": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "properties": {
+              "actor": {
+                "maxLength": 96,
+                "type": "string"
+              },
+              "dry_run": {
+                "type": "boolean"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "operations": {
+                "items": {
+                  "oneOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "local": {
+                          "$ref": "#/$defs/local"
+                        },
+                        "op": {
+                          "const": "add"
+                        },
+                        "parent": {
+                          "$ref": "#/$defs/parent"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "local": {
+                          "$ref": "#/$defs/local"
+                        },
+                        "op": {
+                          "const": "set_local"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "local"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "collider": {
+                          "$ref": "#/$defs/collider2d"
+                        },
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "set_collider2d"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "collider"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "reparent"
+                        },
+                        "parent": {
+                          "$ref": "#/$defs/parent"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "parent"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "new_id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "rename"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "new_id"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cascade": {
+                          "type": "boolean"
+                        },
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "remove"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "maxItems": 256,
+                "minItems": 1,
+                "type": "array"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision",
+              "operations"
+            ],
+            "type": "object"
+          },
+          "name": "scene_apply"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Preview local transform and parent edits from an ECS authoring snapshot; never writes the scene.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "snapshot": {
+                "description": "Workspace-relative authoring ECS snapshot.",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_ecs_plan"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Replay one native rigid-2d probe against this exact scene revision; never writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "probe": {
+                "additionalProperties": false,
+                "properties": {
+                  "box": {
+                    "items": {
+                      "type": "number"
+                    },
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "type": "array"
+                  },
+                  "layer": {
+                    "maximum": 4294967295,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "mask": {
+                    "maximum": 4294967295,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "ticks": {
+                    "maximum": 120,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "velocity": {
+                    "items": {
+                      "type": "number"
+                    },
+                    "maxItems": 2,
+                    "minItems": 2,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "box",
+                  "velocity"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision",
+              "probe"
+            ],
+            "type": "object"
+          },
+          "name": "scene_physics_preview"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Compare a retained revision to the current scene; returns paged node changes without embedded media.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "base_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "contains": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "fields": {
+                "items": {
+                  "enum": [
+                    "parent",
+                    "local",
+                    "world",
+                    "collider2d",
+                    "collider2d_world",
+                    "sprite_digest",
+                    "track_digest",
+                    "other_digest"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "kind": {
+                "enum": [
+                  "added",
+                  "removed",
+                  "changed"
+                ]
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 32768,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "base_revision",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_diff"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Wait up to five seconds for the current scene bytes to change after a revision.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "after_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "timeout_ms": {
+                "maximum": 5000,
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "after_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_watch"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Read-only scene journal verification: retained snapshot hashes, history gaps, tip mismatch and pending status.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 256,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_audit"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "List compact committed receipts and whether interrupted work is pending.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 16384,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_history"
+        },
+        {
+          "annotations": {
+            "destructiveHint": true,
+            "readOnlyHint": false
+          },
+          "description": "Restore one committed change if its exact result is still current. This creates a new receipt.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "actor": {
+                "maxLength": 96,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "transaction": {
+                "pattern": "^[0-9]{20}-[a-f0-9]{16}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision",
+              "transaction"
+            ],
+            "type": "object"
+          },
+          "name": "scene_revert"
+        }
+      ]
+    },
+    "read_only": {
+      "initialize": {
+        "capabilities": {
+          "tools": {
+            "listChanged": false
+          }
+        },
+        "instructions": "Use inspect to get the exact scene revision before planning edits.",
+        "protocolVersion": "2025-11-25",
+        "serverInfo": {
+          "name": "mossrail",
+          "title": "Mossrail Engine",
+          "version": "0.1.0"
+        }
+      },
+      "rpc": {
+        "docs": "docs/AGENT-SURFACE.md",
+        "max_rpc_batch": 16,
+        "max_rpc_bytes": 524288,
+        "methods": {
+          "mossrail.capabilities": {
+            "effect": "read",
+            "parameters": [],
+            "required": []
+          },
+          "npc.apply_action": {
+            "effect": "read",
+            "parameters": [
+              "request"
+            ],
+            "required": [
+              "request"
+            ]
+          },
+          "npc.plan": {
+            "effect": "read",
+            "parameters": [
+              "request"
+            ],
+            "required": [
+              "request"
+            ]
+          },
+          "scene.apply": {
+            "effect": "write",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "operations",
+              "actor",
+              "dry_run"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "operations"
+            ]
+          },
+          "scene.audit": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path",
+              "expected_revision"
+            ]
+          },
+          "scene.diff": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "base_revision",
+              "expected_revision",
+              "contains",
+              "kind",
+              "fields",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path",
+              "base_revision",
+              "expected_revision"
+            ]
+          },
+          "scene.ecs_plan": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ],
+            "required": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ]
+          },
+          "scene.history": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "limit",
+              "offset"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.inspect": {
+            "effect": "read",
+            "parameters": [
+              "path"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.physics_preview": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "probe"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "probe"
+            ]
+          },
+          "scene.query": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "contains",
+              "parent",
+              "roots",
+              "has",
+              "fields",
+              "limit",
+              "offset",
+              "expected_revision"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.revert": {
+            "effect": "write",
+            "parameters": [
+              "path",
+              "expected_revision",
+              "transaction",
+              "actor"
+            ],
+            "required": [
+              "path",
+              "expected_revision",
+              "transaction"
+            ]
+          },
+          "scene.validate": {
+            "effect": "read",
+            "parameters": [
+              "path"
+            ],
+            "required": [
+              "path"
+            ]
+          },
+          "scene.watch": {
+            "effect": "read",
+            "parameters": [
+              "path",
+              "after_revision",
+              "timeout_ms"
+            ],
+            "required": [
+              "path",
+              "after_revision"
+            ]
+          }
+        },
+        "model_required": false,
+        "modules": {
+          "acceptance_evidence": {
+            "docs": "docs/mossrail_acceptance_evidence.md",
+            "entrypoint": "python3 tools/mossrail_acceptance_evidence.py"
+          },
+          "agent_api": {
+            "docs": "docs/SDK-AGENTES-LOCAL.md",
+            "entrypoint": "./mossrail api describe"
+          },
+          "agent_benchmark": {
+            "docs": "docs/BENCHMARK-AGENTES.md",
+            "entrypoint": "./mossrail agent-benchmark cases"
+          },
+          "agent_docs": {
+            "docs": "docs/REFERENCIA-AGENTES.md",
+            "entrypoint": "./mossrail docs index"
+          },
+          "agent_monitor": {
+            "docs": "docs/MONITORAMENTO-AGENTES.md",
+            "entrypoint": "./mossrail monitor status --help"
+          },
+          "anchored_world": {
+            "docs": "docs/MUNDOS-ADITIVOS.md",
+            "entrypoint": "python3 tools/mossrail_anchored_world.py --help"
+          },
+          "animation3d_flow": {
+            "docs": "docs/ANIMACAO-3D-FLUXOS.md",
+            "entrypoint": "./mossrail animation3d run"
+          },
+          "animation_2d": {
+            "docs": "docs/ANIMACAO-2D-NATIVA.md",
+            "entrypoint": "build/engine animation-2d --help"
+          },
+          "architecture": {
+            "docs": "docs/ARQUITETURA-VERIFICAVEL.md",
+            "entrypoint": "./mossrail architecture verify"
+          },
+          "arena_gameplay": {
+            "docs": "docs/ARENA-COMBATE.md",
+            "entrypoint": "./mossrail arena run"
+          },
+          "art_check": {
+            "docs": "docs/ART-CONSISTENCY.md",
+            "entrypoint": "python3 tools/mossrail_art_check.py --root PROJECT --manifest MANIFEST"
+          },
+          "art_direction": {
+            "docs": "docs/DIRECAO-ARTISTICA.md",
+            "entrypoint": "./mossrail art-direction render --help"
+          },
+          "art_workflow": {
+            "docs": "docs/OFICINA-ARTE-INTEROP.md",
+            "entrypoint": "./mossrail art-workflow sprites"
+          },
+          "asset_build": {
+            "docs": "docs/PIPELINE-ASSETS.md",
+            "entrypoint": "./mossrail asset-build"
+          },
+          "asset_inventory": {
+            "docs": "docs/MOSSRAIL-ASSET-INVENTORY.md",
+            "entrypoint": "python3 tools/asset_inventory.py"
+          },
+          "balance_lab": {
+            "docs": "docs/LAB-BALANCEAMENTO.md",
+            "entrypoint": "./mossrail balance run"
+          },
+          "build_system": {
+            "docs": "docs/SISTEMA-DE-BUILD.md",
+            "entrypoint": "./mossrail build-system run"
+          },
+          "camera_director": {
+            "docs": "docs/CAMERAS-DE-GAMEPLAY.md",
+            "entrypoint": "python3 tools/mossrail_camera.py --help"
+          },
+          "cinematic": {
+            "docs": "docs/SEQUENCIADOR-CINEMATICO.md",
+            "entrypoint": "./mossrail cinematic render --help"
+          },
+          "cli_operations": {
+            "docs": "docs/CLI-OPERACOES.md",
+            "entrypoint": "./mossrail tool list"
+          },
+          "combat_rules": {
+            "docs": "docs/COMBAT-RULES.md",
+            "entrypoint": "python3 tools/combat_rules.py"
+          },
+          "components": {
+            "docs": "docs/COMPONENTES-REUTILIZAVEIS.md",
+            "entrypoint": "./mossrail components run"
+          },
+          "context": {
+            "docs": "docs/CONTEXTO-AGENTES.md",
+            "entrypoint": "./mossrail context --help"
+          },
+          "controller_course": {
+            "docs": "docs/CONTROLADORES.md",
+            "entrypoint": "./mossrail controller run"
+          },
+          "diagnostics": {
+            "docs": "docs/DIAGNOSTICO-ESTRUTURADO.md",
+            "entrypoint": "./mossrail diagnostics report --help"
+          },
+          "ecs": {
+            "docs": "docs/ECS.md",
+            "entrypoint": "build/engine ecs apply"
+          },
+          "ecs_flow": {
+            "docs": "docs/ECS-FLUXOS.md",
+            "entrypoint": "./mossrail ecs-flow run"
+          },
+          "editor_workbench": {
+            "docs": "docs/EDITOR-INTERFACE.md",
+            "entrypoint": "make test-editor-workbench PORTABLE_BUILD=DIR"
+          },
+          "engine_layout": {
+            "docs": "docs/ENGINE-LAYOUT.md",
+            "entrypoint": "./scripts/check-engine-layout --namespace runtime"
+          },
+          "foundation": {
+            "docs": "docs/FUNDACAO-AI-NATIVE.md",
+            "entrypoint": "./mossrail foundation verify"
+          },
+          "game_design": {
+            "docs": "docs/GAME-DESIGN.md",
+            "entrypoint": "./mossrail design analyze --spec FILE --seed SEED --trials N"
+          },
+          "game_inventory": {
+            "docs": "docs/GAME-INVENTORY.md",
+            "entrypoint": "node tools/game-inventory-cli.cjs"
+          },
+          "game_ui": {
+            "docs": "docs/INTERFACE-JOGOS.md",
+            "entrypoint": "./mossrail game-ui render"
+          },
+          "gameplay_check": {
+            "docs": "docs/GAMEPLAY-CHECK.md",
+            "entrypoint": "python3 tools/gameplay_check.py"
+          },
+          "gameplay_framework": {
+            "docs": "docs/GAMEPLAY-FRAMEWORK-NATIVO.md",
+            "entrypoint": "build/engine gameplay-framework --help"
+          },
+          "gameplay_simulation": {
+            "docs": "docs/SIMULACAO-GAMEPLAY.md",
+            "entrypoint": "./mossrail simulate gameplay"
+          },
+          "gameplay_validation": {
+            "docs": "docs/VALIDACAO-GAMEPLAY.md",
+            "entrypoint": "./mossrail gameplay validate --help"
+          },
+          "genre_starters": {
+            "docs": "docs/TEMPLATES-GENEROS.md",
+            "entrypoint": "./mossrail genres catalog"
+          },
+          "governance": {
+            "docs": "docs/GOVERNANCA-LOCAL.md",
+            "entrypoint": "./mossrail governance verify"
+          },
+          "level_blockout": {
+            "docs": "docs/LEVEL-BLOCKOUT.md",
+            "entrypoint": "./mossrail level blockout --help"
+          },
+          "level_check": {
+            "docs": "docs/LEVEL-DESIGN-CHECK.md",
+            "entrypoint": "./mossrail level check --project PATH"
+          },
+          "lighting_bake": {
+            "docs": "docs/ILUMINACAO-3D.md",
+            "entrypoint": "./mossrail lighting bake"
+          },
+          "loot_balance": {
+            "docs": "docs/LOOT-BALANCE.md",
+            "entrypoint": "python3 tools/loot_balance.py"
+          },
+          "material_pipeline": {
+            "docs": "docs/SHADERS-MATERIAIS.md",
+            "entrypoint": "./mossrail material build"
+          },
+          "mission_softlock_search": {
+            "docs": "docs/LEVEL-DESIGN-CHECK.md",
+            "entrypoint": "./mossrail level check --project PATH --rules RULES"
+          },
+          "native_benchmark": {
+            "docs": "docs/NATIVE-BENCHMARK.md",
+            "entrypoint": "python3 tools/native_benchmark.py --engine build/engine"
+          },
+          "native_checkpoints": {
+            "docs": "docs/PERSISTENCIA-NATIVA.md",
+            "entrypoint": "build/engine --project PROJECT --headless 1 --save-root DIR --save-slot NAME"
+          },
+          "native_kernel": {
+            "docs": "docs/NUCLEO-NATIVO.md",
+            "entrypoint": "./mossrail kernel replay"
+          },
+          "native_localization": {
+            "docs": "docs/localization_native.md",
+            "entrypoint": "build/engine localization --help"
+          },
+          "native_visual_graph": {
+            "docs": "docs/VISUAL-GRAPH-NATIVE.md",
+            "entrypoint": "build/engine --project PROJECT --visual-graph GRAPH"
+          },
+          "npc_goap": {
+            "docs": "docs/GAME-GOAP.md",
+            "entrypoint": "./mossrail npc plan"
+          },
+          "npc_simulation": {
+            "docs": "docs/IA-GAMEPLAY.md",
+            "entrypoint": "./mossrail npc simulate --help"
+          },
+          "open_world": {
+            "docs": "docs/MUNDOS-ABERTOS.md",
+            "entrypoint": "./mossrail world-stream run"
+          },
+          "optimization": {
+            "docs": "docs/OTIMIZACAO-LOCAL.md",
+            "entrypoint": "./mossrail optimize compare"
+          },
+          "physics_2d_extensions": {
+            "docs": "docs/FISICA-2D-EXTENSOES.md",
+            "entrypoint": "build/engine rigid-shape-2d --help"
+          },
+          "pixelorama": {
+            "docs": "docs/PIXELORAMA.md",
+            "entrypoint": "./mossrail pixelorama import"
+          },
+          "platform_routes": {
+            "docs": "docs/PLATAFORMAS.md",
+            "entrypoint": "./mossrail platforms catalog"
+          },
+          "playtest_metrics": {
+            "docs": "docs/PLAYTEST-METRICS.md",
+            "entrypoint": "python3 tools/playtest_metrics.py"
+          },
+          "portable_accessibility": {
+            "docs": "docs/ACESSIBILIDADE-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_accessibility.py --help"
+          },
+          "portable_localization": {
+            "docs": "docs/LOCALIZACAO-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_localization.py --help"
+          },
+          "portable_narrative": {
+            "docs": "docs/MISSOES-NARRATIVA-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_narrative.py --help"
+          },
+          "portable_playtest": {
+            "docs": "docs/PLAYTEST-PORTATIL.md",
+            "entrypoint": "python3 tools/portable_runtime/package_playtest.py --help"
+          },
+          "procedural_world": {
+            "docs": "docs/GERACAO-PROCEDURAL.md",
+            "entrypoint": "./mossrail procedural generate --help"
+          },
+          "production": {
+            "docs": "docs/PRODUCTION.md",
+            "entrypoint": "python3 tools/mossrail_production.py --plan PLAN status"
+          },
+          "production_cycle": {
+            "docs": "docs/CICLO-DE-PRODUCAO.md",
+            "entrypoint": "./mossrail cycle review --help"
+          },
+          "production_metrics": {
+            "docs": "docs/METRICAS-DE-PRODUCAO.md",
+            "entrypoint": "./mossrail metrics report --events FILE"
+          },
+          "project_index": {
+            "docs": "docs/mossrail_project_index.md",
+            "entrypoint": "python3 tools/mossrail_project_index.py"
+          },
+          "project_kit": {
+            "docs": "docs/PROJECT-KIT.md",
+            "entrypoint": "./mossrail --workspace PROJECT project check --strict"
+          },
+          "quest_graph": {
+            "docs": "docs/QUEST-GRAPH.md",
+            "entrypoint": "node tools/quest-run.cjs"
+          },
+          "quest_inventory_bridge": {
+            "docs": "docs/GAMEPLAY-QUEST-INVENTORY.md",
+            "entrypoint": "tools/gameplay-quest-inventory.js"
+          },
+          "quest_inventory_portable": {
+            "docs": "docs/PORTABLE-GAMEPLAY-BRIDGE.md",
+            "entrypoint": "python3 tools/mossrail_gameplay_portable.py"
+          },
+          "release_readiness": {
+            "docs": "docs/RELEASE-READINESS.md",
+            "entrypoint": "python3 tools/mossrail_release_readiness.py --require-complete"
+          },
+          "render2d": {
+            "docs": "docs/RENDERIZACAO-2D.md",
+            "entrypoint": "./mossrail render2d render"
+          },
+          "render3d_visibility": {
+            "docs": "docs/RENDERIZACAO-3D.md",
+            "entrypoint": "./mossrail render3d visibility"
+          },
+          "replay_capsule": {
+            "docs": "docs/REPLAY-CAPSULE.md",
+            "entrypoint": "./mossrail replay capture --help"
+          },
+          "replay_compare": {
+            "docs": "docs/REPLAY-COMPARE.md",
+            "entrypoint": "python3 tools/replay_compare.py"
+          },
+          "replay_tools": {
+            "docs": "docs/REPLAY-WORKFLOW.md",
+            "entrypoint": "./mossrail replay --help"
+          },
+          "runtime_inspection": {
+            "docs": "docs/ECS.md",
+            "entrypoint": "build/engine --project PROJECT --headless 1 --ecs 1"
+          },
+          "runtime_profiler": {
+            "docs": "docs/PROFILER-RUNTIME.md",
+            "entrypoint": "./mossrail profiler capture"
+          },
+          "scene_bundle": {
+            "docs": "docs/SCENE-BUNDLE.md",
+            "entrypoint": "python3 tools/scene_bundle.py"
+          },
+          "scene_bundle_verify": {
+            "docs": "docs/SCENE-BUNDLE-VERIFY.md",
+            "entrypoint": "python3 tools/scene_bundle_verify.py"
+          },
+          "scene_capture": {
+            "docs": "SCENE-VISUAL.md",
+            "entrypoint": "build/engine scene-visual render"
+          },
+          "scene_dependencies": {
+            "docs": "docs/SCENE-DEPENDENCIES.md",
+            "entrypoint": "python3 tools/scene_dependencies.py"
+          },
+          "semantic_index": {
+            "docs": "docs/CONTEXTO-SEMANTICO.md",
+            "entrypoint": "./mossrail context semantic --help"
+          },
+          "spatial_audio_mix": {
+            "docs": "docs/MIXAGEM-ESPACIAL.md",
+            "entrypoint": "python3 tools/mossrail_audio_mix.py --help"
+          },
+          "specialized_tools": {
+            "docs": "docs/FERRAMENTAS-ESPECIALIZADAS.md",
+            "entrypoint": "./mossrail specialized catalog"
+          },
+          "test_framework": {
+            "docs": "docs/FRAMEWORK-TESTES.md",
+            "entrypoint": "./mossrail test-framework run"
+          },
+          "versioned_persistence": {
+            "docs": "docs/PERSISTENCIA-VERSIONADA.md",
+            "entrypoint": "python3 tools/mossrail_save.py --help"
+          },
+          "vfx_particle_graph": {
+            "docs": "docs/PARTICULAS-VFX.md",
+            "entrypoint": "./mossrail vfx run"
+          },
+          "visual_diff": {
+            "docs": "docs/VISUAL-DIFF.md",
+            "entrypoint": "python3 tools/mossrail_visual_diff.py --help"
+          },
+          "visual_feedback": {
+            "docs": "docs/FEEDBACK-VISUAL.md",
+            "entrypoint": "./mossrail feedback --help"
+          },
+          "visual_probe": {
+            "docs": "docs/VISUAL-PROBE.md",
+            "entrypoint": "build/engine --project PROJECT --frames COUNT --visual-frame INDEX --out OUTPUT"
+          },
+          "visual_profiles": {
+            "docs": "docs/PERFIS-VISUAIS.md",
+            "entrypoint": "./mossrail visual-script profile --help"
+          },
+          "visual_quality": {
+            "docs": "docs/VISUAL-QUALITY.md",
+            "entrypoint": "make test-visual-quality PORTABLE_BUILD=DIR"
+          },
+          "visual_script": {
+            "docs": "docs/VISUAL-SCRIPT.md",
+            "entrypoint": "./mossrail visual-script inspect GRAPH"
+          },
+          "visual_script_web": {
+            "docs": "docs/VISUAL-SCRIPT-WEB.md",
+            "entrypoint": "python3 tools/portable_runtime/package_visual_script.py"
+          },
+          "world_navigation": {
+            "docs": "docs/NAVEGACAO-MUNDOS.md",
+            "entrypoint": "python3 tools/mossrail_navigation_world.py --help"
+          }
+        },
+        "protocol": "1.0",
+        "scene_schema": 1,
+        "session_write_enabled": false,
+        "transaction_schema": "schemas/agent-scene-operations.schema.json",
+        "transport": [
+          "cli",
+          "jsonrpc-stdio",
+          "mcp-stdio-2025-11-25"
+        ]
+      },
+      "tools": [
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Compute a bounded deterministic Boolean NPC plan from declarative facts, without execution or file writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "request": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "request"
+            ],
+            "type": "object"
+          },
+          "name": "npc_plan"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Predict one declared action against refreshed facts; no world or file writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "request": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "request"
+            ],
+            "type": "object"
+          },
+          "name": "npc_apply_action"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Discover the current local scene commands, field limits, and protocol.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {},
+            "required": [],
+            "type": "object"
+          },
+          "name": "mossrail_capabilities"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Get a compact scene summary and its exact SHA-256 revision, without embedded art.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_inspect"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Filter and page nodes; returns only selected fields (no art blobs).",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "contains": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "fields": {
+                "items": {
+                  "enum": [
+                    "id",
+                    "parent",
+                    "local",
+                    "world",
+                    "has_sprite",
+                    "has_motion",
+                    "collider2d",
+                    "collider2d_world"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "has": {
+                "enum": [
+                  "sprite",
+                  "motion",
+                  "collider2d"
+                ]
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 16384,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "parent": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "roots": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_query"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Check the native version-1 scene graph and its node-keyed sprite/track references.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_validate"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Validate a scene edit plan without writing any project file.",
+          "inputSchema": {
+            "$defs": {
+              "collider2d": {
+                "additionalProperties": false,
+                "properties": {
+                  "box": {
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "prefixItems": [
+                      {
+                        "maximum": 1000000000,
+                        "minimum": -1000000000,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000000,
+                        "minimum": -1000000000,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000,
+                        "minimum": 0.001,
+                        "type": "number"
+                      },
+                      {
+                        "maximum": 1000000,
+                        "minimum": 0.001,
+                        "type": "number"
+                      }
+                    ],
+                    "type": "array"
+                  },
+                  "layer": {
+                    "maximum": 4294967295,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "mask": {
+                    "maximum": 4294967295,
+                    "minimum": 0,
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "box"
+                ],
+                "type": [
+                  "object",
+                  "null"
+                ]
+              },
+              "id": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": "string"
+              },
+              "local": {
+                "additionalProperties": false,
+                "properties": {
+                  "position": {
+                    "$ref": "#/$defs/pair"
+                  },
+                  "rotation_degrees": {
+                    "maximum": 1000000000,
+                    "minimum": -1000000000,
+                    "type": "number"
+                  },
+                  "scale": {
+                    "$ref": "#/$defs/pair"
+                  }
+                },
+                "type": "object"
+              },
+              "pair": {
+                "items": {
+                  "maximum": 1000000000,
+                  "minimum": -1000000000,
+                  "type": "number"
+                },
+                "maxItems": 2,
+                "minItems": 2,
+                "type": "array"
+              },
+              "parent": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "properties": {
+              "actor": {
+                "maxLength": 96,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "operations": {
+                "items": {
+                  "oneOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "local": {
+                          "$ref": "#/$defs/local"
+                        },
+                        "op": {
+                          "const": "add"
+                        },
+                        "parent": {
+                          "$ref": "#/$defs/parent"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "local": {
+                          "$ref": "#/$defs/local"
+                        },
+                        "op": {
+                          "const": "set_local"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "local"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "collider": {
+                          "$ref": "#/$defs/collider2d"
+                        },
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "set_collider2d"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "collider"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "reparent"
+                        },
+                        "parent": {
+                          "$ref": "#/$defs/parent"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "parent"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "new_id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "rename"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id",
+                        "new_id"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "cascade": {
+                          "type": "boolean"
+                        },
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        },
+                        "op": {
+                          "const": "remove"
+                        }
+                      },
+                      "required": [
+                        "op",
+                        "id"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "maxItems": 256,
+                "minItems": 1,
+                "type": "array"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision",
+              "operations"
+            ],
+            "type": "object"
+          },
+          "name": "scene_plan"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Preview local transform and parent edits from an ECS authoring snapshot; never writes the scene.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "snapshot": {
+                "description": "Workspace-relative authoring ECS snapshot.",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "snapshot",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_ecs_plan"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Replay one native rigid-2d probe against this exact scene revision; never writes.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "probe": {
+                "additionalProperties": false,
+                "properties": {
+                  "box": {
+                    "items": {
+                      "type": "number"
+                    },
+                    "maxItems": 4,
+                    "minItems": 4,
+                    "type": "array"
+                  },
+                  "layer": {
+                    "maximum": 4294967295,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "mask": {
+                    "maximum": 4294967295,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "ticks": {
+                    "maximum": 120,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "velocity": {
+                    "items": {
+                      "type": "number"
+                    },
+                    "maxItems": 2,
+                    "minItems": 2,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "box",
+                  "velocity"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision",
+              "probe"
+            ],
+            "type": "object"
+          },
+          "name": "scene_physics_preview"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Compare a retained revision to the current scene; returns paged node changes without embedded media.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "base_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "contains": {
+                "maxLength": 128,
+                "type": "string"
+              },
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "fields": {
+                "items": {
+                  "enum": [
+                    "parent",
+                    "local",
+                    "world",
+                    "collider2d",
+                    "collider2d_world",
+                    "sprite_digest",
+                    "track_digest",
+                    "other_digest"
+                  ]
+                },
+                "minItems": 1,
+                "type": "array",
+                "uniqueItems": true
+              },
+              "kind": {
+                "enum": [
+                  "added",
+                  "removed",
+                  "changed"
+                ]
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 32768,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "base_revision",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_diff"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Wait up to five seconds for the current scene bytes to change after a revision.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "after_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              },
+              "timeout_ms": {
+                "maximum": 5000,
+                "minimum": 0,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "after_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_watch"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "Read-only scene journal verification: retained snapshot hashes, history gaps, tip mismatch and pending status.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "expected_revision": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 256,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "expected_revision"
+            ],
+            "type": "object"
+          },
+          "name": "scene_audit"
+        },
+        {
+          "annotations": {
+            "readOnlyHint": true
+          },
+          "description": "List compact committed receipts and whether interrupted work is pending.",
+          "inputSchema": {
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "offset": {
+                "maximum": 16384,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "description": "Relative path within the pinned workspace",
+                "maxLength": 512,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "name": "scene_history"
+        }
+      ]
+    }
+  }
+}

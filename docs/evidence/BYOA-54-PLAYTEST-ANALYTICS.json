@@ -1,0 +1,79 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 67,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "3763a09220754edb979bcb843ffaf15f9b34e63c2827a964c3da48757fd1c946",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-portable-playtest",
+        "PORTABLE_BUILD=../runtime06-web"
+      ],
+      "exit": 0,
+      "log_sha256": "9fd35792ccdc28c32745dc010394071424623eb670ff1b771bba697f7e0713c3"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_playtest_cohorts.py",
+        "--ack-consent",
+        "--out",
+        "<json>",
+        "--csv",
+        "<csv>",
+        "<six-native-sessions>"
+      ],
+      "exit": 0,
+      "log_sha256": "a2b9ed9fcaeba49d902d39f31089eed9eec3aa94f109e1333f78efe15dbc6306"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/portable_runtime/package_playtest.py",
+        "../runtime06-web",
+        "--out",
+        "<new-html>"
+      ],
+      "exit": 0,
+      "log_sha256": "6856f285578acc3a76108033d6ba55ed647532b3464534c1d0bb92f829623225"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Sessões, tempo, conclusão, abandono e eventos por partida e nível",
+      "verification": "Player portátil real: experiência A usa teclado e abandono explícito; experiência B chega ao objetivo nativo de Ronda Neon. Parar e abandonar têm resultados distintos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Mortes, habilidades e itens",
+      "verification": "Converte sinais reais do Gameplay Framework de derrota/respawn e habilidade usada/recusada; contadores de eventos como coleta usam categorias permitidas, sem payload.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Mapas de calor, caminhos, desempenho, estabilidade e feedback",
+      "verification": "Células de 64 px e arestas vizinhas agregadas; teste real de cadência no navegador, erros sem mensagens e nota local opcional. Amostras ausentes não são inventadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Comparação, A/B, exportação, consentimento, privacidade e telemetria opcional",
+      "verification": "Consentimento por sessão, teste A/B de orientação, escolha explícita de baixar/apagar, sem storage/HTTP. Comparação descritiva e saída JSON/CSV suprimem contribuições escassas.",
+      "result": "pass"
+    }
+  ],
+  "native_fixture_comparison": {
+    "completion_ppm_B_minus_A": -333334,
+    "abandonment_ppm_B_minus_A": 0
+  },
+  "wasm": {
+    "index_sha256": "25154a00ab6fe04be42e86c9187d4d2ed52f5d6a7bfc239de7d85c1ee52f5463",
+    "ok": true,
+    "wasm_sha256": "929311cff54cccce4481d618089abc8a5d840790f6437ca240a9353dc41db5c8"
+  },
+  "limits": [
+    "Offline; one local scene and player. No human data, attribution or causal conclusions.",
+    "A/B changes the advisory text, not the underlying simulation. Browser cadence is not hardware performance.",
+    "Explicit abandonment only; no request to submit private data, and k=3 is not an anonymity guarantee."
+  ]
+}

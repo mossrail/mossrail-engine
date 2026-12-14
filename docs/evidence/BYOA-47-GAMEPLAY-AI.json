@@ -1,0 +1,534 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 30,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5ee983401e74ebff7ab66d8b193629774390f33840099a320a789a5603fe9a36",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-npc-sim"
+      ],
+      "exit": 0,
+      "log_sha256": "b276c876f5076a7d011b355987ed46a9e21b44324a886e9de4e85eb602c13e9a"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "npc",
+        "simulate",
+        "--scenario",
+        "fixtures/npc-simulation/watchpost.json",
+        "--require-goal"
+      ],
+      "exit": 0,
+      "log_sha256": "9ebf6a36a17613844bd9cac953493cb8f6f45f1caa25a5a1a9abfca2f25d0ccf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "fd5db33e6928fc5647c10fc689db36b46fbe2b376c8a9c34541111601cfeeec0"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "FSM/HFSM, behavior trees, utility, GOAP, blackboards e decision trees",
+      "verification": "Quatro controladores reais e distintos alimentados por blackboards; máquina hierárquica retém estado e planejador GOAP real gera busca/consumo de suprimento com efeito condicionado à chegada.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Steering, visão, audição, memória, ameaças e alvos",
+      "verification": "Grade fictícia com A* e colisão, linha de visão nativa-equivalente, som por distância/ruído, ameaça identificada por estímulo e relações, memória expira sem vazar posição atual.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Patrulha, perseguição, fuga, busca, cobertura, grupos, formações, planejamento e debug",
+      "verification": "Comandos são executados na simulação headless; escolta segue posição real do guia, caminhos respeitam ocupação, busca/vista/cobertura têm debug; metas alcançáveis e inalcançáveis testadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Rotinas, agendamento, necessidades, relacionamentos e reações",
+      "verification": "Janelas recorrentes, fome/fadiga/descanso, consumo uma vez após chegar, prioridade por relação e reação a estímulos; saída por tick permite inspecionar motivos.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "scenario_sha256": "6edef2f2f731d4b65cde7dede3e1399dcc05fab0f219bdbfceacaee5e8364269",
+    "goal": {
+      "agent": "guide",
+      "at": [
+        9,
+        1
+      ],
+      "reached": true,
+      "first_tick": 6
+    },
+    "first_tick": {
+      "tick": 0,
+      "actors": [
+        {
+          "id": "guide",
+          "before": [
+            2,
+            1
+          ],
+          "after": [
+            3,
+            1
+          ],
+          "senses": {
+            "tick": 0,
+            "visible": [],
+            "heard": [],
+            "target": null,
+            "threat": null,
+            "memory": {}
+          },
+          "board": {
+            "threat": false,
+            "visible_target": false,
+            "heard_target": false,
+            "remembered_target": false,
+            "supply_positions": [],
+            "hunger": 0,
+            "fatigue": 0,
+            "need_food": false,
+            "scheduled_rest": false
+          },
+          "decision": {
+            "state": "routine.patrol",
+            "mode": "hfsm",
+            "intent": "patrol",
+            "reason": "routine_default",
+            "debug": {
+              "domain": "routine",
+              "prior_state": null,
+              "transition": true
+            },
+            "selected_intent": "patrol"
+          },
+          "movement": {
+            "next": [
+              3,
+              1
+            ],
+            "target": [
+              9,
+              1
+            ],
+            "path_remaining": 6,
+            "reason": "path",
+            "blocked": false
+          },
+          "needs": {
+            "tick": 0,
+            "hunger": 0,
+            "fatigue": 0,
+            "cooldown": 0,
+            "performed": null
+          },
+          "goap": {
+            "initial": {
+              "supply_available": false,
+              "has_supply": false,
+              "fed": true,
+              "rested": true
+            },
+            "goal": {},
+            "version": 1,
+            "status": "ok",
+            "metrics": {
+              "expanded": 0,
+              "discovered": 1,
+              "actions_evaluated": 0
+            },
+            "actions": [],
+            "cost": 0,
+            "final": {
+              "fed": true,
+              "has_supply": false,
+              "rested": true,
+              "supply_available": false
+            }
+          }
+        },
+        {
+          "id": "listener",
+          "before": [
+            2,
+            4
+          ],
+          "after": [
+            3,
+            4
+          ],
+          "senses": {
+            "tick": 0,
+            "visible": [],
+            "heard": [
+              "bell"
+            ],
+            "target": {
+              "id": "bell",
+              "at": [
+                6,
+                4
+              ],
+              "noise": 5,
+              "kind": "neutral"
+            },
+            "threat": null,
+            "memory": {
+              "bell": {
+                "id": "bell",
+                "at": [
+                  6,
+                  4
+                ],
+                "sense": "hearing",
+                "tick": 0
+              }
+            }
+          },
+          "board": {
+            "threat": false,
+            "visible_target": false,
+            "heard_target": true,
+            "remembered_target": false,
+            "supply_positions": [],
+            "hunger": 0,
+            "fatigue": 0,
+            "need_food": false,
+            "scheduled_rest": false
+          },
+          "decision": {
+            "state": "engagement.search",
+            "mode": "decision-tree",
+            "intent": "search",
+            "reason": "boolean_leaf",
+            "debug": {
+              "path": [
+                {
+                  "flag": "threat",
+                  "value": false
+                },
+                {
+                  "flag": "visible_target",
+                  "value": false
+                },
+                {
+                  "flag": "heard_target",
+                  "value": true
+                }
+              ]
+            },
+            "selected_intent": "search"
+          },
+          "movement": {
+            "next": [
+              3,
+              4
+            ],
+            "target": [
+              6,
+              4
+            ],
+            "path_remaining": 7,
+            "reason": "path",
+            "blocked": false
+          },
+          "needs": {
+            "tick": 0,
+            "hunger": 0,
+            "fatigue": 0,
+            "cooldown": 0,
+            "performed": null
+          },
+          "goap": {
+            "initial": {
+              "supply_available": false,
+              "has_supply": false,
+              "fed": true,
+              "rested": true
+            },
+            "goal": {},
+            "version": 1,
+            "status": "ok",
+            "metrics": {
+              "expanded": 0,
+              "discovered": 1,
+              "actions_evaluated": 0
+            },
+            "actions": [],
+            "cost": 0,
+            "final": {
+              "fed": true,
+              "has_supply": false,
+              "rested": true,
+              "supply_available": false
+            }
+          }
+        },
+        {
+          "id": "sentry",
+          "before": [
+            10,
+            5
+          ],
+          "after": [
+            10,
+            4
+          ],
+          "senses": {
+            "tick": 0,
+            "visible": [
+              "bell"
+            ],
+            "heard": [
+              "bell"
+            ],
+            "target": {
+              "id": "bell",
+              "at": [
+                6,
+                4
+              ],
+              "noise": 5,
+              "kind": "neutral"
+            },
+            "threat": null,
+            "memory": {
+              "bell": {
+                "id": "bell",
+                "at": [
+                  6,
+                  4
+                ],
+                "sense": "both",
+                "tick": 0
+              }
+            }
+          },
+          "board": {
+            "threat": false,
+            "visible_target": true,
+            "heard_target": true,
+            "remembered_target": false,
+            "supply_positions": [],
+            "hunger": 0,
+            "fatigue": 0,
+            "need_food": false,
+            "scheduled_rest": false
+          },
+          "decision": {
+            "state": "engagement.chase",
+            "mode": "utility",
+            "intent": "chase",
+            "reason": "highest_available_score",
+            "debug": {
+              "scores": {
+                "flee": null,
+                "cover": null,
+                "chase": 110,
+                "search": 80.0,
+                "rest": 0,
+                "forage": null,
+                "patrol": 25,
+                "form": null
+              },
+              "tie_break": "declared_action_order"
+            },
+            "selected_intent": "chase"
+          },
+          "movement": {
+            "next": [
+              10,
+              4
+            ],
+            "target": [
+              6,
+              4
+            ],
+            "path_remaining": 4,
+            "reason": "path",
+            "blocked": false
+          },
+          "needs": {
+            "tick": 0,
+            "hunger": 0,
+            "fatigue": 0,
+            "cooldown": 0,
+            "performed": null
+          },
+          "goap": {
+            "initial": {
+              "supply_available": false,
+              "has_supply": false,
+              "fed": true,
+              "rested": true
+            },
+            "goal": {},
+            "version": 1,
+            "status": "ok",
+            "metrics": {
+              "expanded": 0,
+              "discovered": 1,
+              "actions_evaluated": 0
+            },
+            "actions": [],
+            "cost": 0,
+            "final": {
+              "fed": true,
+              "has_supply": false,
+              "rested": true,
+              "supply_available": false
+            }
+          }
+        },
+        {
+          "id": "escort",
+          "before": [
+            1,
+            2
+          ],
+          "after": [
+            2,
+            2
+          ],
+          "senses": {
+            "tick": 0,
+            "visible": [],
+            "heard": [],
+            "target": null,
+            "threat": null,
+            "memory": {}
+          },
+          "board": {
+            "threat": false,
+            "visible_target": false,
+            "heard_target": false,
+            "remembered_target": false,
+            "supply_positions": [],
+            "hunger": 0,
+            "fatigue": 0,
+            "need_food": false,
+            "scheduled_rest": false
+          },
+          "decision": {
+            "state": "routine.patrol",
+            "mode": "behavior-tree",
+            "intent": "patrol",
+            "reason": "first_successful_sequence",
+            "debug": {
+              "selector": "priority",
+              "tried": [
+                {
+                  "sequence": "cover",
+                  "failed_guard": "threat"
+                },
+                {
+                  "sequence": "flee",
+                  "failed_guard": "threat"
+                },
+                {
+                  "sequence": "rest",
+                  "failed_guard": "scheduled_rest"
+                },
+                {
+                  "sequence": "chase",
+                  "failed_guard": "visible_target"
+                },
+                {
+                  "sequence": "search",
+                  "failed_guard": "heard_target"
+                },
+                {
+                  "sequence": "form",
+                  "failed_guard": "remembered_target"
+                },
+                {
+                  "sequence": "search",
+                  "failed_guard": "remembered_target"
+                },
+                {
+                  "sequence": "forage",
+                  "failed_guard": "need_food"
+                },
+                {
+                  "sequence": "patrol",
+                  "failed_guard": null
+                }
+              ]
+            },
+            "selected_intent": "form"
+          },
+          "movement": {
+            "next": [
+              2,
+              2
+            ],
+            "target": [
+              2,
+              2
+            ],
+            "path_remaining": 0,
+            "reason": "path",
+            "blocked": false
+          },
+          "needs": {
+            "tick": 0,
+            "hunger": 0,
+            "fatigue": 0,
+            "cooldown": 0,
+            "performed": null
+          },
+          "goap": {
+            "initial": {
+              "supply_available": false,
+              "has_supply": false,
+              "fed": true,
+              "rested": true
+            },
+            "goal": {},
+            "version": 1,
+            "status": "ok",
+            "metrics": {
+              "expanded": 0,
+              "discovered": 1,
+              "actions_evaluated": 0
+            },
+            "actions": [],
+            "cost": 0,
+            "final": {
+              "fed": true,
+              "has_supply": false,
+              "rested": true,
+              "supply_available": false
+            }
+          }
+        }
+      ],
+      "consumed_supplies": []
+    },
+    "mem_after_ttl": {}
+  },
+  "limits": [
+    "Deterministic fictional 2D grid with four documented controllers; not an NPC runtime wired into every game.",
+    "GOAP receipt records a plan; actual simulated movement/contact is required before needs change."
+  ]
+}

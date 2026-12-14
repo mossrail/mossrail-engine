@@ -1,0 +1,23 @@
+{
+  "schema": "mossrail.texture-pages/v1",
+  "width": 72,
+  "height": 36,
+  "page_size": 36,
+  "levels": 1,
+  "pages": [
+    {
+      "mip": 0,
+      "x": 0,
+      "y": 0,
+      "path": "fixtures/workshop/courier-front.png",
+      "sha256": "3e7e2edf20093ff7cdd2111be658581ddf4f2b9aac46bf89e60916c06b65a967"
+    },
+    {
+      "mip": 0,
+      "x": 1,
+      "y": 0,
+      "path": "fixtures/workshop/courier-side.png",
+      "sha256": "d9d4c735cd71b78dd5f78ba4f48622483a1982225357eb9e7a14f189315a9cc6"
+    }
+  ]
+}

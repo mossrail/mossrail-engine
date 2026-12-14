@@ -1,0 +1,25 @@
+{
+  "namespace": "plugins",
+  "maturity": "reserved",
+  "paths": [
+    "MOSSRAIL_SPECIFICATION.md",
+    "SECURITY.md",
+    "docs/AGENT-SURFACE.md"
+  ],
+  "entrypoints": [
+    {
+      "path": "MOSSRAIL_SPECIFICATION.md",
+      "kind": "document",
+      "usage": "Tópico 47 descreve o contrato de plugins pretendido, não uma API implantada."
+    },
+    {
+      "path": "SECURITY.md",
+      "kind": "document",
+      "usage": "Fronteiras de confiança; nenhum carregador geral de plugins é anunciado."
+    }
+  ],
+  "limits": [
+    "Namespace reservado: não existe runtime de plugins, ABI, instalação, registro, resolução de dependências ou carregamento dinâmico.",
+    "Integrações opcionais via CLI/MCP não são plugins nativos."
+  ]
+}

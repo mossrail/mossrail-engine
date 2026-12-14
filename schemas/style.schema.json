@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:authoring:style:1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "sample": {
+      "type": "string",
+      "minLength": 1
+    },
+    "font": {
+      "type": "string",
+      "minLength": 1
+    },
+    "icons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "maxItems": 12
+    },
+    "art": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "maxItems": 12
+    },
+    "profile": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "version",
+    "sample",
+    "font",
+    "icons",
+    "art"
+  ]
+}

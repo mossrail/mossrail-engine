@@ -1,0 +1,47 @@
+{
+  "section": 71,
+  "scope": "Estrutura dos jogos conforme lista normativa, não distribuição, execução de scripts ou migração de saves.",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Estrutura de topo, arquivos de design e categorias de assets da seção 71 presentes na migração e na inicialização.",
+    "Manifesto e lock funcionais: normalizar, criar de uma semente selada, verificar drift e preservar documentos existentes.",
+    "Integração com ponto de entrada nativo: validar e reproduzir 200 quadros pelo manifesto e manter formatos legados."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_project_kit.py",
+        "build/engine"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/native_project_manifest.py",
+        "build/engine"
+      ],
+      "exit": 0
+    }
+  ],
+  "observations": {
+    "top_level_paths_checked": 23,
+    "design_files_checked": 5,
+    "asset_categories_checked": 9,
+    "normalized_existing_and_initialized_new": true,
+    "legacy_files_preserved": true,
+    "sources_from_a_verified_seed": true,
+    "native_replay_frames_exact": 200,
+    "native_ecs_final_exact": true,
+    "fixture": "demos/portable/ronda-neon/project.json"
+  },
+  "engine_sha256": "d43a2429074a4a2b6cc151379b7fc344228fb93fc8cfd2ab4008b08e2e7e760c",
+  "not_claimed": [
+    "automatic runtime verification of the lock",
+    "OS distribution",
+    "cloud dependency resolution",
+    "save migration",
+    "hostile concurrent file mutations"
+  ]
+}

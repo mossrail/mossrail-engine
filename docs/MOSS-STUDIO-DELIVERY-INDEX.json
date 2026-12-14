@@ -1,0 +1,4020 @@
+{
+  "schema": "mossrail.studio-delivery/v1",
+  "phases": [
+    {
+      "id": "studio-preproduction",
+      "chapters": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "after": []
+    },
+    {
+      "id": "studio-characters-world",
+      "chapters": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "after": [
+        "studio-preproduction"
+      ]
+    },
+    {
+      "id": "studio-production-controls",
+      "chapters": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "after": [
+        "studio-characters-world"
+      ]
+    },
+    {
+      "id": "creative-document-raster",
+      "chapters": [
+        114,
+        115,
+        116,
+        117,
+        119,
+        120,
+        121,
+        122,
+        146
+      ],
+      "after": [
+        "studio-preproduction"
+      ]
+    },
+    {
+      "id": "creative-pixel-tiles",
+      "chapters": [
+        118,
+        123,
+        124,
+        126
+      ],
+      "after": [
+        "creative-document-raster"
+      ]
+    },
+    {
+      "id": "creative-geometry-uv",
+      "chapters": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        137,
+        138
+      ],
+      "after": [
+        "creative-document-raster"
+      ]
+    },
+    {
+      "id": "creative-rig-motion",
+      "chapters": [
+        125,
+        135,
+        136
+      ],
+      "after": [
+        "creative-pixel-tiles",
+        "creative-geometry-uv"
+      ]
+    },
+    {
+      "id": "creative-sim-render",
+      "chapters": [
+        139,
+        140,
+        141
+      ],
+      "after": [
+        "creative-rig-motion"
+      ]
+    },
+    {
+      "id": "creative-hybrid-integration",
+      "chapters": [
+        142,
+        143,
+        144,
+        145,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "after": [
+        "studio-production-controls",
+        "creative-sim-render"
+      ]
+    },
+    {
+      "id": "creative-delivery",
+      "chapters": [
+        153
+      ],
+      "after": [
+        "creative-hybrid-integration"
+      ]
+    }
+  ],
+  "chapters": {
+    "76": {
+      "api": "tools/mossrail_studio_vision.py",
+      "test": "tests/acceptance_studio_vision.py",
+      "documentation": "docs/STUDIO-VISION.md",
+      "criterion": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados.",
+      "evidence": "docs/evidence/STUDIO-GRADE-76-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "d7b5bc4b7a7075d144e129057eea36a6cb1bfaf67b95fdecf83e85ba8a551366",
+      "operations": [
+        {
+          "id": "SG-76.01",
+          "scope": "Pilares de design.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.02",
+          "scope": "público-alvo.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.03",
+          "scope": "fantasia central.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.04",
+          "scope": "identidade.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.05",
+          "scope": "referências autorizadas.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.06",
+          "scope": "restrições de escopo.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.07",
+          "scope": "matriz de decisões.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.08",
+          "scope": "registro de alternativas.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.09",
+          "scope": "critérios de sucesso.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        },
+        {
+          "id": "SG-76.10",
+          "scope": "rastreabilidade entre visão e conteúdo.",
+          "acceptance": "Detectar divergências entre requisitos, cenas e mecânicas; revisar uma vertical slice contra os pilares aprovados."
+        }
+      ]
+    },
+    "77": {
+      "api": "tools/mossrail_studio_art_bible.py",
+      "test": "tests/acceptance_studio_art_bible.py",
+      "documentation": "docs/STUDIO-ART-BIBLE.md",
+      "criterion": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente.",
+      "evidence": "docs/evidence/STUDIO-GRADE-77-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/art-bible-viajante-concept-imagegen.png"
+      ],
+      "evidence_sha256": "bd825eca1a4a1a99f36eb08c7b0f0e0de748ae8ab85c8b2885c309b25d3d89e4",
+      "operations": [
+        {
+          "id": "SG-77.01",
+          "scope": "Paletas por bioma e personagem.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.02",
+          "scope": "linguagem de formas.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.03",
+          "scope": "proporções.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.04",
+          "scope": "densidade de detalhes.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.05",
+          "scope": "materiais.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.06",
+          "scope": "iluminação.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.07",
+          "scope": "contraste.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.08",
+          "scope": "silhuetas.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.09",
+          "scope": "escala.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.10",
+          "scope": "regras de composição.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.11",
+          "scope": "referências positivas e negativas.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        },
+        {
+          "id": "SG-77.12",
+          "scope": "versões de estilo.",
+          "acceptance": "Comparar assets novos com referências aprovadas e registrar exceções justificadas; revisão visual pelo agente."
+        }
+      ]
+    },
+    "78": {
+      "api": "tools/mossrail_studio_concept.py",
+      "test": "tests/acceptance_studio_concept.py",
+      "documentation": "docs/STUDIO-CONCEPT-ART.md",
+      "criterion": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-78-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/concept/sheet-a-imagegen.png"
+      ],
+      "evidence_sha256": "b2dd302d2ec6fd587362cd8e31392c20a4a2b3fabf50584b5e20acd8df3abd2d",
+      "operations": [
+        {
+          "id": "SG-78.01",
+          "scope": "Adaptadores de geradores externos.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.02",
+          "scope": "referências de personagem.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.03",
+          "scope": "vistas frontal lateral traseira.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.04",
+          "scope": "folhas de expressão.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.05",
+          "scope": "variações de figurino.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.06",
+          "scope": "concept de ambiente.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.07",
+          "scope": "máscaras.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.08",
+          "scope": "edição regional.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.09",
+          "scope": "registro de prompts.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.10",
+          "scope": "seleção de candidatos.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        },
+        {
+          "id": "SG-78.11",
+          "scope": "importação de transparência.",
+          "acceptance": "Gerar e importar candidatos reais, manter consistência entre vistas e preservar áreas não editadas."
+        }
+      ]
+    },
+    "79": {
+      "api": "tools/mossrail_studio_pixel.py",
+      "test": "tests/acceptance_studio_pixel.py",
+      "documentation": "docs/STUDIO-PIXEL-ART.md",
+      "criterion": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada.",
+      "evidence": "docs/evidence/STUDIO-GRADE-79-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "6c68b444c1d7fbb2edc9c259d63e9252aa67c1f3745f69b3a0907df81b166fbf",
+      "operations": [
+        {
+          "id": "SG-79.01",
+          "scope": "Grade nativa.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.02",
+          "scope": "paleta bloqueada.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.03",
+          "scope": "clusters.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.04",
+          "scope": "rampas de cor.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.05",
+          "scope": "hue shifting.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.06",
+          "scope": "dithering controlado.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.07",
+          "scope": "contornos seletivos.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.08",
+          "scope": "transparência.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.09",
+          "scope": "camadas.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.10",
+          "scope": "onion skin.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.11",
+          "scope": "inspeção por pixel.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.12",
+          "scope": "comparação com pack autorizado.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.13",
+          "scope": "recorte de regiões.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.14",
+          "scope": "edição seletiva.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.15",
+          "scope": "escala inteira.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        },
+        {
+          "id": "SG-79.16",
+          "scope": "atlas sem bleeding.",
+          "acceptance": "Validar pixels fora da paleta, alinhamento, transparência e ausência de alterações fora da máscara; capturar em escala nativa e ampliada."
+        }
+      ]
+    },
+    "80": {
+      "api": "tools/mossrail_studio_sprite_replay.py",
+      "test": "tests/acceptance_studio_sprite_replay.py",
+      "documentation": "docs/STUDIO-SPRITE-REPLAY.md",
+      "criterion": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop.",
+      "evidence": "docs/evidence/STUDIO-GRADE-80-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/sprite-replay/cels-imagegen.png"
+      ],
+      "evidence_sha256": "34043e0e07064f9ebdf5280b197758a6c9307ad0d88ef8b27fd494a4a1dfd6fe",
+      "operations": [
+        {
+          "id": "SG-80.01",
+          "scope": "Spritesheets.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.02",
+          "scope": "pivôs estáveis.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.03",
+          "scope": "alinhamento de pés.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.04",
+          "scope": "poses direcionais.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.05",
+          "scope": "ciclos idle walk run attack.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.06",
+          "scope": "antecipação.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.07",
+          "scope": "follow-through.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.08",
+          "scope": "smear frames.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.09",
+          "scope": "timing.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.10",
+          "scope": "exposição por quadro.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.11",
+          "scope": "eventos.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.12",
+          "scope": "sombras.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.13",
+          "scope": "equipamentos em camadas.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        },
+        {
+          "id": "SG-80.14",
+          "scope": "variações.",
+          "acceptance": "Reproduzir ciclos no cenário real, medir deslizamento dos pés, saltos de pivô e continuidade de loop."
+        }
+      ]
+    },
+    "81": {
+      "api": "tools/mossrail_studio_tiles.py",
+      "test": "tests/acceptance_studio_tiles.py",
+      "documentation": "docs/STUDIO-TILE-COMPOSITION.md",
+      "criterion": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar.",
+      "evidence": "docs/evidence/STUDIO-GRADE-81-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/tiles/props-imagegen.png"
+      ],
+      "evidence_sha256": "98f14f5ef780a357b61d3a2a94e8bd484113c4eea3e2e32f307fbbaf13137fbe",
+      "operations": [
+        {
+          "id": "SG-81.01",
+          "scope": "Autotile.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.02",
+          "scope": "bordas.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.03",
+          "scope": "cantos.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.04",
+          "scope": "transições.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.05",
+          "scope": "terreno.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.06",
+          "scope": "portas.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.07",
+          "scope": "telhados.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.08",
+          "scope": "copas.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.09",
+          "scope": "grades.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.10",
+          "scope": "altura lógica.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.11",
+          "scope": "oclusão independente de colisão.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.12",
+          "scope": "ordenação Y.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.13",
+          "scope": "rampas.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.14",
+          "scope": "pontes.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.15",
+          "scope": "margens.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.16",
+          "scope": "coordenadas compartilhadas.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        },
+        {
+          "id": "SG-81.17",
+          "scope": "parallax.",
+          "acceptance": "Testar passagem sob copas e telhados, colisões de portas, costuras entre tiles e consistência de escala com avatar."
+        }
+      ]
+    },
+    "82": {
+      "api": "tools/mossrail_studio_geometry.py",
+      "test": "tests/acceptance_studio_geometry.py",
+      "documentation": "docs/STUDIO-GEOMETRY.md",
+      "criterion": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime.",
+      "evidence": "docs/evidence/STUDIO-GRADE-82-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "2dcc6fc86cc6f1ab7a088980dbf52e7156f7418abc39b4c16e00059de9467acc",
+      "operations": [
+        {
+          "id": "SG-82.01",
+          "scope": "Blockout.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.02",
+          "scope": "importação glTF/USD.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.03",
+          "scope": "malhas modulares.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.04",
+          "scope": "topologia.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.05",
+          "scope": "retopologia.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.06",
+          "scope": "normais.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.07",
+          "scope": "tangentes.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.08",
+          "scope": "UVs.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.09",
+          "scope": "densidade texel.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.10",
+          "scope": "LOD.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.11",
+          "scope": "colisores.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.12",
+          "scope": "unidades.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.13",
+          "scope": "pivôs.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.14",
+          "scope": "geometria não manifold.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.15",
+          "scope": "simplificação.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        },
+        {
+          "id": "SG-82.16",
+          "scope": "baking.",
+          "acceptance": "Validar malhas, UVs e orçamento de triângulos; renderizar turntable e testar importação em runtime."
+        }
+      ]
+    },
+    "83": {
+      "api": "tools/mossrail_studio_rig.py",
+      "test": "tests/acceptance_studio_rig.py",
+      "documentation": "docs/STUDIO-CHARACTER-RIG.md",
+      "criterion": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta.",
+      "evidence": "docs/evidence/STUDIO-GRADE-83-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "5ba3ba212ba99848d8e3e2b5130112ed4923d0e53167acf9cffc6d10f949f117",
+      "operations": [
+        {
+          "id": "SG-83.01",
+          "scope": "Esqueletos.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.02",
+          "scope": "hierarquia.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.03",
+          "scope": "skin weights.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.04",
+          "scope": "limites articulares.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.05",
+          "scope": "retargeting.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.06",
+          "scope": "proporções.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.07",
+          "scope": "blendshapes.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.08",
+          "scope": "expressões.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.09",
+          "scope": "olhos.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.10",
+          "scope": "cabelo.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.11",
+          "scope": "roupa.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.12",
+          "scope": "acessórios.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.13",
+          "scope": "deformações corretivas.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.14",
+          "scope": "sockets.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        },
+        {
+          "id": "SG-83.15",
+          "scope": "variantes.",
+          "acceptance": "Testar poses extremas, deformação, interpenetração e consistência entre LODs; revisão de silhueta."
+        }
+      ]
+    },
+    "84": {
+      "api": "tools/mossrail_studio_material.py",
+      "test": "tests/acceptance_studio_material.py",
+      "documentation": "docs/STUDIO-MATERIALS.md",
+      "criterion": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe.",
+      "evidence": "docs/evidence/STUDIO-GRADE-84-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/material/materials-imagegen.png"
+      ],
+      "evidence_sha256": "55c14e293a017a35c675b7e8ce271e2369562426a5d888e48de8a46aebea67a5",
+      "operations": [
+        {
+          "id": "SG-84.01",
+          "scope": "PBR.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.02",
+          "scope": "mapas albedo normal roughness metallic AO.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.03",
+          "scope": "materiais estilizados.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.04",
+          "scope": "decals.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.05",
+          "scope": "trim sheets.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.06",
+          "scope": "atlas.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.07",
+          "scope": "texturas tileáveis.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.08",
+          "scope": "baking.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.09",
+          "scope": "variação de desgaste.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.10",
+          "scope": "escala física.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.11",
+          "scope": "gerenciamento de cor.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        },
+        {
+          "id": "SG-84.12",
+          "scope": "compressão por plataforma.",
+          "acceptance": "Comparar materiais sob várias luzes; detectar costuras, mapas inválidos e perda excessiva de detalhe."
+        }
+      ]
+    },
+    "85": {
+      "api": "tools/mossrail_studio_motion.py",
+      "test": "tests/acceptance_studio_motion.py",
+      "documentation": "docs/STUDIO-BODY-MOTION.md",
+      "criterion": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay.",
+      "evidence": "docs/evidence/STUDIO-GRADE-85-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "bbc82104aeb23d81b5cda86d6cad41f8466ce312bb48523e2f2830f9c72d8b87",
+      "operations": [
+        {
+          "id": "SG-85.01",
+          "scope": "IK.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.02",
+          "scope": "FK.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.03",
+          "scope": "foot locking.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.04",
+          "scope": "hand targets.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.05",
+          "scope": "root motion.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.06",
+          "scope": "motion matching.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.07",
+          "scope": "blend spaces.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.08",
+          "scope": "transições.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.09",
+          "scope": "peso.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.10",
+          "scope": "centro de massa.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.11",
+          "scope": "antecipação.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.12",
+          "scope": "arcos.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.13",
+          "scope": "aceleração.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.14",
+          "scope": "recuperação.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.15",
+          "scope": "ragdoll.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        },
+        {
+          "id": "SG-85.16",
+          "scope": "interação com objetos.",
+          "acceptance": "Medir foot sliding, penetração, alcance, continuidade de velocidade e revisar clipes em contexto de gameplay."
+        }
+      ]
+    },
+    "86": {
+      "api": "tools/mossrail_studio_face.py",
+      "test": "tests/acceptance_studio_face.py",
+      "documentation": "docs/STUDIO-FACIAL-PERFORMANCE.md",
+      "criterion": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up.",
+      "evidence": "docs/evidence/STUDIO-GRADE-86-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "696143bbc15e11930c40002460e7eb0e5f39b104134130204ca828ae2efd3f98",
+      "operations": [
+        {
+          "id": "SG-86.01",
+          "scope": "Blendshapes.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.02",
+          "scope": "visemas.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.03",
+          "scope": "lip sync.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.04",
+          "scope": "olhar.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.05",
+          "scope": "piscadas.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.06",
+          "scope": "microgestos.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.07",
+          "scope": "poses emocionais.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.08",
+          "scope": "sincronização de fala.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.09",
+          "scope": "camadas faciais.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.10",
+          "scope": "direção de atuação.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        },
+        {
+          "id": "SG-86.11",
+          "scope": "expressões por contexto.",
+          "acceptance": "Revisar sincronização audiovisual, continuidade emocional e deformações em close-up."
+        }
+      ]
+    },
+    "87": {
+      "api": "tools/mossrail_studio_secondary.py",
+      "test": "tests/acceptance_studio_secondary.py",
+      "documentation": "docs/STUDIO-SECONDARY-MOTION.md",
+      "criterion": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem.",
+      "evidence": "docs/evidence/STUDIO-GRADE-87-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "0ddb6aead87b5f409ccef7c7b0853a161ef26c779cf05daee3de7256b6b3f4af",
+      "operations": [
+        {
+          "id": "SG-87.01",
+          "scope": "Cloth constraints.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.02",
+          "scope": "colisão.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.03",
+          "scope": "vento.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.04",
+          "scope": "cabelo.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.05",
+          "scope": "acessórios.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.06",
+          "scope": "física secundária.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.07",
+          "scope": "LOD de simulação.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.08",
+          "scope": "presets.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.09",
+          "scope": "baking.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.10",
+          "scope": "fallback mobile.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        },
+        {
+          "id": "SG-87.11",
+          "scope": "estabilidade temporal.",
+          "acceptance": "Executar movimentos extremos e verificar clipping, explosões numéricas e custo por personagem."
+        }
+      ]
+    },
+    "88": {
+      "api": "tools/mossrail_studio_light.py",
+      "test": "tests/acceptance_studio_light.py",
+      "documentation": "docs/STUDIO-LIGHT-DIRECTION.md",
+      "criterion": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual.",
+      "evidence": "docs/evidence/STUDIO-GRADE-88-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "d5e66ccc4fd9597c3f5545ce75aa60a65489b9b7bfeef40c28c0f2c0d8e28157",
+      "operations": [
+        {
+          "id": "SG-88.01",
+          "scope": "Luz principal e preenchimento.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.02",
+          "scope": "temperatura.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.03",
+          "scope": "exposição.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.04",
+          "scope": "contraste.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.05",
+          "scope": "profundidade.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.06",
+          "scope": "foco visual.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.07",
+          "scope": "volumetria.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.08",
+          "scope": "composição por câmera.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.09",
+          "scope": "silhueta.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.10",
+          "scope": "continuidade entre cenas.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        },
+        {
+          "id": "SG-88.11",
+          "scope": "presets por clima.",
+          "acceptance": "Capturar cenas em horários e câmeras diferentes; verificar legibilidade, exposição e continuidade visual."
+        }
+      ]
+    },
+    "89": {
+      "api": "tools/mossrail_studio_vfx_combat.py",
+      "test": "tests/acceptance_studio_vfx_combat.py",
+      "documentation": "docs/STUDIO-COMBAT-VFX.md",
+      "criterion": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU.",
+      "evidence": "docs/evidence/STUDIO-GRADE-89-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/vfx/effects-imagegen.png"
+      ],
+      "evidence_sha256": "cfb56c13ffc3977ddbb4f11d1c55a118bf52d0cb903f610815fbbd51836dc5b8",
+      "operations": [
+        {
+          "id": "SG-89.01",
+          "scope": "Biblioteca de impactos.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.02",
+          "scope": "magia.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.03",
+          "scope": "fumaça.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.04",
+          "scope": "fogo.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.05",
+          "scope": "água.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.06",
+          "scope": "partículas.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.07",
+          "scope": "trails.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.08",
+          "scope": "decals.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.09",
+          "scope": "distorção.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.10",
+          "scope": "sincronização.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.11",
+          "scope": "telegraph de ataques.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.12",
+          "scope": "hierarquia de intensidade.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.13",
+          "scope": "limites de flashes.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        },
+        {
+          "id": "SG-89.14",
+          "scope": "LOD.",
+          "acceptance": "Testar efeitos em combate real, visibilidade de ameaças, acessibilidade e orçamento GPU."
+        }
+      ]
+    },
+    "90": {
+      "api": "tools/mossrail_studio_feel.py",
+      "test": "tests/acceptance_studio_feel.py",
+      "documentation": "docs/STUDIO-GAME-FEEL.md",
+      "criterion": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest.",
+      "evidence": "docs/evidence/STUDIO-GRADE-90-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "300520ea635f0dec1f63f709940af90627936670950f05910b7782c1fe04f6e3",
+      "operations": [
+        {
+          "id": "SG-90.01",
+          "scope": "Input buffering.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.02",
+          "scope": "coyote time.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.03",
+          "scope": "aceleração.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.04",
+          "scope": "desaceleração.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.05",
+          "scope": "curvas de movimento.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.06",
+          "scope": "hitstop.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.07",
+          "scope": "feedback háptico.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.08",
+          "scope": "shake.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.09",
+          "scope": "squash and stretch.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.10",
+          "scope": "feedback audiovisual.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.11",
+          "scope": "cancel windows.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        },
+        {
+          "id": "SG-90.12",
+          "scope": "assistência configurável.",
+          "acceptance": "Medir latência input-to-action e consistência de comandos; comparar variantes por playtest."
+        }
+      ]
+    },
+    "91": {
+      "api": "tools/mossrail_studio_encounter.py",
+      "test": "tests/acceptance_studio_encounter.py",
+      "documentation": "docs/STUDIO-ENCOUNTERS.md",
+      "criterion": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo.",
+      "evidence": "docs/evidence/STUDIO-GRADE-91-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "951c4f13957f68a56682ceea6ee3bb0bba5f01c95f121f65b3edc01d743a06c4",
+      "operations": [
+        {
+          "id": "SG-91.01",
+          "scope": "Arquétipos.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.02",
+          "scope": "telegraphs.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.03",
+          "scope": "padrões.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.04",
+          "scope": "janelas de reação.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.05",
+          "scope": "sinergias.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.06",
+          "scope": "arenas.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.07",
+          "scope": "fases de chefes.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.08",
+          "scope": "variedade.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.09",
+          "scope": "recuperação.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.10",
+          "scope": "dificuldade.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.11",
+          "scope": "counterplay.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.12",
+          "scope": "feedback.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        },
+        {
+          "id": "SG-91.13",
+          "scope": "métricas de dano.",
+          "acceptance": "Simular estratégias e testar encontros com perfis variados; verificar ataques inevitáveis e estratégias dominantes conforme regras do jogo."
+        }
+      ]
+    },
+    "92": {
+      "api": "tools/mossrail_studio_pacing.py",
+      "test": "tests/acceptance_studio_pacing.py",
+      "documentation": "docs/STUDIO-LEVEL-PACING.md",
+      "criterion": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais.",
+      "evidence": "docs/evidence/STUDIO-GRADE-92-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "c4f9214248d43a7c89c46ced61e3e05ef39fa923f6e529a357d2cd99176155ce",
+      "operations": [
+        {
+          "id": "SG-92.01",
+          "scope": "Blockout.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.02",
+          "scope": "caminhos principais e opcionais.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.03",
+          "scope": "landmarks.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.04",
+          "scope": "composição ambiental.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.05",
+          "scope": "pontos de interesse.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.06",
+          "scope": "curvas de intensidade.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.07",
+          "scope": "descanso.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.08",
+          "scope": "exploração.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.09",
+          "scope": "segredos.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.10",
+          "scope": "tutoriais ambientais.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.11",
+          "scope": "visibilidade.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        },
+        {
+          "id": "SG-92.12",
+          "scope": "backtracking.",
+          "acceptance": "Testar alcançabilidade, duração, rotas alternativas e distribuição de encontros; revisar ritmo com sessões reais."
+        }
+      ]
+    },
+    "93": {
+      "api": "tools/mossrail_studio_world_story.py",
+      "test": "tests/acceptance_studio_world_story.py",
+      "documentation": "docs/STUDIO-ENVIRONMENT-STORY.md",
+      "criterion": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos.",
+      "evidence": "docs/evidence/STUDIO-GRADE-93-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "eb30ef7fa764a0df707c6343e66b0329157e9b802184625d5a593d5fd8289b2e",
+      "operations": [
+        {
+          "id": "SG-93.01",
+          "scope": "Biomas.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.02",
+          "scope": "ecologia coerente.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.03",
+          "scope": "arquitetura modular.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.04",
+          "scope": "história de locais.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.05",
+          "scope": "distribuição contextual de props.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.06",
+          "scope": "desgaste.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.07",
+          "scope": "rotinas NPC.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.08",
+          "scope": "clima.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.09",
+          "scope": "continuidade espacial.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.10",
+          "scope": "streaming.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        },
+        {
+          "id": "SG-93.11",
+          "scope": "persistência.",
+          "acceptance": "Verificar coerência de escala, regras ambientais, transições de biomas e estabilidade em percursos longos."
+        }
+      ]
+    },
+    "94": {
+      "api": "tools/mossrail_studio_narrative.py",
+      "test": "tests/acceptance_studio_narrative.py",
+      "documentation": "docs/STUDIO-NARRATIVE-BIBLE.md",
+      "criterion": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária.",
+      "evidence": "docs/evidence/STUDIO-GRADE-94-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "e9184f242d836122ba0302681349ad107c91159a68c73252133afdbb88c22163",
+      "operations": [
+        {
+          "id": "SG-94.01",
+          "scope": "Bíblia narrativa.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.02",
+          "scope": "cronologia.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.03",
+          "scope": "personagens.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.04",
+          "scope": "motivações.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.05",
+          "scope": "relações.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.06",
+          "scope": "facções.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.07",
+          "scope": "regras do universo.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.08",
+          "scope": "arcos.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.09",
+          "scope": "escolhas.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.10",
+          "scope": "consequências.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.11",
+          "scope": "estados de conhecimento.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.12",
+          "scope": "diálogos condicionais.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        },
+        {
+          "id": "SG-94.13",
+          "scope": "localização.",
+          "acceptance": "Detectar contradições de flags e cronologia; testar caminhos narrativos e revisar coerência literária."
+        }
+      ]
+    },
+    "95": {
+      "api": "tools/mossrail_studio_economy.py",
+      "test": "tests/acceptance_studio_economy.py",
+      "documentation": "docs/STUDIO-ECONOMY.md",
+      "criterion": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições.",
+      "evidence": "docs/evidence/STUDIO-GRADE-95-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "5d883ca0d81a35979fe096266432f89ca7003e14c150497583d667765a8b1bf0",
+      "operations": [
+        {
+          "id": "SG-95.01",
+          "scope": "Curvas de experiência.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.02",
+          "scope": "recompensas.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.03",
+          "scope": "fontes e sumidouros.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.04",
+          "scope": "crafting.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.05",
+          "scope": "raridades.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.06",
+          "scope": "desbloqueios.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.07",
+          "scope": "pacing.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.08",
+          "scope": "dificuldade adaptável.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.09",
+          "scope": "simulação Monte Carlo.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        },
+        {
+          "id": "SG-95.10",
+          "scope": "análise de estratégias.",
+          "acceptance": "Testar progressão completa, inflação, recursos insuficientes e recompensas duplicadas; comparar distribuições."
+        }
+      ]
+    },
+    "96": {
+      "api": "tools/mossrail_studio_ui_benchmark.py",
+      "test": "tests/acceptance_studio_ui.cjs",
+      "documentation": "docs/STUDIO-RONDA-UI.md",
+      "criterion": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado.",
+      "evidence": "docs/evidence/STUDIO-GRADE-96-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/interface/posto-preview.png"
+      ],
+      "evidence_sha256": "34f260061267303ba4a82668cb4ab06f7a0118cf20c408ed76e3346ca8100277",
+      "operations": [
+        {
+          "id": "SG-96.01",
+          "scope": "Mockups gerados por imagem.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.02",
+          "scope": "tokens de estilo.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.03",
+          "scope": "componentes.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.04",
+          "scope": "estados hover focus pressed disabled loading error.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.05",
+          "scope": "hierarquia.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.06",
+          "scope": "responsividade.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.07",
+          "scope": "navegação por controle.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.08",
+          "scope": "safe areas.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.09",
+          "scope": "acessibilidade.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.10",
+          "scope": "microanimações.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        },
+        {
+          "id": "SG-96.11",
+          "scope": "fluxos de erro.",
+          "acceptance": "Comparar implementação com mockups, testar todas as interações e resoluções; verificar contraste e texto cortado."
+        }
+      ]
+    },
+    "97": {
+      "api": "tools/mossrail_studio_onboarding.py",
+      "test": "tests/acceptance_studio_onboarding.py",
+      "documentation": "docs/STUDIO-FIRST-SESSION.md",
+      "criterion": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa.",
+      "evidence": "docs/evidence/STUDIO-GRADE-97-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "2218e53717eddf9244e40a9a8efe662a598ffa80b0f77aadce2d9fa6a6f4e8a1",
+      "operations": [
+        {
+          "id": "SG-97.01",
+          "scope": "Tutoriais contextuais.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.02",
+          "scope": "descoberta gradual.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.03",
+          "scope": "dicas.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.04",
+          "scope": "feedback de erro.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.05",
+          "scope": "objetivos claros.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.06",
+          "scope": "retomada de sessão.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.07",
+          "scope": "configurações iniciais.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.08",
+          "scope": "acessibilidade.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        },
+        {
+          "id": "SG-97.09",
+          "scope": "assistência opcional.",
+          "acceptance": "Testar primeira sessão sem conhecimento prévio; medir abandono, compreensão e tempo até primeira ação significativa."
+        }
+      ]
+    },
+    "98": {
+      "api": "tools/mossrail_studio_chiptune.py",
+      "test": "tests/acceptance_studio_music.py",
+      "documentation": "docs/STUDIO-CHIPTUNE.md",
+      "criterion": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa.",
+      "evidence": "docs/evidence/STUDIO-GRADE-98-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "f76a69dcf002540afffc234490c16fa4637d4f80eb1e27fbe80664b4f91fab63",
+      "operations": [
+        {
+          "id": "SG-98.01",
+          "scope": "Sequenciador textual/JSON.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.02",
+          "scope": "instrumentos sintetizados.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.03",
+          "scope": "envelopes.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.04",
+          "scope": "padrões tracker.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.05",
+          "scope": "harmonia.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.06",
+          "scope": "motivos.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.07",
+          "scope": "variações.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.08",
+          "scope": "tempo.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.09",
+          "scope": "camadas adaptativas.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.10",
+          "scope": "transições.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.11",
+          "scope": "loops.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        },
+        {
+          "id": "SG-98.12",
+          "scope": "exportação MIDI/tracker quando aplicável.",
+          "acceptance": "Renderizar offline sem placa de som; testar loops sem cliques, transições e variedade musical; revisão auditiva externa."
+        }
+      ]
+    },
+    "99": {
+      "api": "tools/mossrail_studio_sfx.py",
+      "test": "tests/acceptance_studio_sfx.py",
+      "documentation": "docs/STUDIO-SOUND-DESIGN.md",
+      "criterion": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som.",
+      "evidence": "docs/evidence/STUDIO-GRADE-99-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "6e0b8cb1840dfda77ae68ec6ff2e2a6029a8eb5eb388ca94f18bd9235a14f142",
+      "operations": [
+        {
+          "id": "SG-99.01",
+          "scope": "Osciladores.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.02",
+          "scope": "ruído.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.03",
+          "scope": "filtros.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.04",
+          "scope": "envelopes.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.05",
+          "scope": "modulação.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.06",
+          "scope": "bibliotecas de eventos.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.07",
+          "scope": "Foley importado.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.08",
+          "scope": "variações.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.09",
+          "scope": "áudio espacial.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.10",
+          "scope": "ambientes.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.11",
+          "scope": "impacto.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.12",
+          "scope": "passos por superfície.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        },
+        {
+          "id": "SG-99.13",
+          "scope": "sincronização.",
+          "acceptance": "Renderizar amostras e espectrogramas; testar repetição, clipping e correspondência entre ação e som."
+        }
+      ]
+    },
+    "100": {
+      "api": "tools/mossrail_studio_mix.py",
+      "test": "tests/acceptance_studio_mix.py",
+      "documentation": "docs/STUDIO-AUDIO-ACCESS.md",
+      "criterion": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-100-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "0a9054969017c79b3abf70918541df9a7e0e10d814928f9fde83d1a33f79ad55",
+      "operations": [
+        {
+          "id": "SG-100.01",
+          "scope": "Buses.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.02",
+          "scope": "loudness.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.03",
+          "scope": "headroom.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.04",
+          "scope": "ducking.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.05",
+          "scope": "EQ.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.06",
+          "scope": "compressão.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.07",
+          "scope": "prioridades.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.08",
+          "scope": "diálogo.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.09",
+          "scope": "localização.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.10",
+          "scope": "legendas de sons.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.11",
+          "scope": "perfis de volume.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        },
+        {
+          "id": "SG-100.12",
+          "scope": "mix por dispositivo.",
+          "acceptance": "Medir picos e loudness conforme perfil do projeto; verificar inteligibilidade e ausência de clipping em cenas densas."
+        }
+      ]
+    },
+    "101": {
+      "api": "tools/mossrail_studio_cinema.py",
+      "test": "tests/acceptance_studio_cinema.py",
+      "documentation": "docs/STUDIO-CINEMA.md",
+      "criterion": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena.",
+      "evidence": "docs/evidence/STUDIO-GRADE-101-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/cinema/ronda-storyboard-imagegen.png"
+      ],
+      "evidence_sha256": "1b95553dec28f92dbf263e61dfd81d9d60bf8d05b1122e7ec2cea6e00994a467",
+      "operations": [
+        {
+          "id": "SG-101.01",
+          "scope": "Storyboard gerado por imagem.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.02",
+          "scope": "shot list.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.03",
+          "scope": "blocking.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.04",
+          "scope": "lentes.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.05",
+          "scope": "enquadramento.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.06",
+          "scope": "continuidade.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.07",
+          "scope": "edição.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.08",
+          "scope": "atuação.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.09",
+          "scope": "câmera.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.10",
+          "scope": "iluminação.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.11",
+          "scope": "som.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.12",
+          "scope": "legendas.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.13",
+          "scope": "transições.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.14",
+          "scope": "timeline.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        },
+        {
+          "id": "SG-101.15",
+          "scope": "skip seguro.",
+          "acceptance": "Renderizar animatic e sequência final; validar continuidade, sincronização e estado do jogo após pular cena."
+        }
+      ]
+    },
+    "102": {
+      "api": "tools/mossrail_studio_store_trailer.py",
+      "test": "tests/acceptance_studio_store_trailer.py",
+      "documentation": "docs/STUDIO-STORE-TRAILER.md",
+      "criterion": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade.",
+      "evidence": "docs/evidence/STUDIO-GRADE-102-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/trailer/title-imagegen.png"
+      ],
+      "evidence_sha256": "8ff68e3decdfc76c6622d481d6f34219fff5cafcaaabd87d55de13b2a8caf8ec",
+      "operations": [
+        {
+          "id": "SG-102.01",
+          "scope": "Captura de gameplay real.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.02",
+          "scope": "shot list.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.03",
+          "scope": "montagem.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.04",
+          "scope": "ritmo.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.05",
+          "scope": "sincronização musical.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.06",
+          "scope": "títulos.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.07",
+          "scope": "logos e banners gerados.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.08",
+          "scope": "formatos por loja.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.09",
+          "scope": "exportação de vídeo.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        },
+        {
+          "id": "SG-102.10",
+          "scope": "metadados localizados.",
+          "acceptance": "Verificar que trailer representa gameplay real; testar codecs, proporções, áudio e legibilidade."
+        }
+      ]
+    },
+    "103": {
+      "api": "tools/mossrail_studio_asset_pipeline.py",
+      "test": "tests/acceptance_studio_asset_pipeline.py",
+      "documentation": "docs/STUDIO-ASSET-PIPELINE.md",
+      "criterion": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade.",
+      "evidence": "docs/evidence/STUDIO-GRADE-103-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "020e2b8146af75bcb67b53161c82b5137786ee4b3a3056355407e8e32fd0bead",
+      "operations": [
+        {
+          "id": "SG-103.01",
+          "scope": "Catálogo.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.02",
+          "scope": "busca semântica.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.03",
+          "scope": "variantes.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.04",
+          "scope": "dependências.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.05",
+          "scope": "proveniência.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.06",
+          "scope": "licenças.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.07",
+          "scope": "importação incremental.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.08",
+          "scope": "cache.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.09",
+          "scope": "deduplicação.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.10",
+          "scope": "versionamento.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.11",
+          "scope": "aprovação.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.12",
+          "scope": "orçamento por asset.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        },
+        {
+          "id": "SG-103.13",
+          "scope": "empacotamento.",
+          "acceptance": "Importar lote grande, modificar um asset e verificar rebuild seletivo, referências estáveis e rastreabilidade."
+        }
+      ]
+    },
+    "104": {
+      "api": "tools/mossrail_studio_local_review.py",
+      "test": "tests/acceptance_studio_local_review.py",
+      "documentation": "docs/STUDIO-LOCAL-ART-REVIEW.md",
+      "criterion": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente.",
+      "evidence": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/local-review/before.png",
+        "fixtures/studio-grade/local-review/proposal.png"
+      ],
+      "evidence_sha256": "bb219c30ef5ed9e34bbf356bf4f9a47c1e6dc28c5b7c0f1ac3c693ad3306afc8",
+      "operations": [
+        {
+          "id": "SG-104.01",
+          "scope": "Comparação lado a lado.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.02",
+          "scope": "máscaras.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.03",
+          "scope": "regiões de interesse.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.04",
+          "scope": "zoom nativo.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.05",
+          "scope": "overlays.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.06",
+          "scope": "métricas de cor.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.07",
+          "scope": "silhueta.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.08",
+          "scope": "profundidade.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.09",
+          "scope": "histórico.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.10",
+          "scope": "comentários.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        },
+        {
+          "id": "SG-104.11",
+          "scope": "critérios por disciplina.",
+          "acceptance": "Corrigir defeito localizado sem alterar regiões protegidas; guardar evidências antes/depois e revisão do agente."
+        }
+      ]
+    },
+    "105": {
+      "api": "tools/mossrail_studio_parallel.py",
+      "test": "tests/acceptance_studio_parallel.py",
+      "documentation": "docs/STUDIO-PARALLEL-PRODUCTION.md",
+      "criterion": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido.",
+      "evidence": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "cee3c61c7b2577560fd3180c8483dd40c54cabac26de6aa07f46b6427c97808f",
+      "operations": [
+        {
+          "id": "SG-105.01",
+          "scope": "Bíblias versionadas.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.02",
+          "scope": "contratos de tarefas.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.03",
+          "scope": "ownership.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.04",
+          "scope": "branches.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.05",
+          "scope": "locks seletivos.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.06",
+          "scope": "merge semântico.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.07",
+          "scope": "filas.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.08",
+          "scope": "dependências.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.09",
+          "scope": "revisão cruzada.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.10",
+          "scope": "snapshots.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        },
+        {
+          "id": "SG-105.11",
+          "scope": "orçamento de recursos.",
+          "acceptance": "Executar tarefas paralelas em cenas e assets compartilhados; detectar conflitos e restaurar alterações sem perder trabalho válido."
+        }
+      ]
+    },
+    "106": {
+      "api": "tools/mossrail_studio_playtest.py",
+      "test": "tests/acceptance_studio_playtest.py",
+      "documentation": "docs/STUDIO-ADVANCED-PLAYTEST.md",
+      "criterion": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "16c5b3a2f817054e47aedeecaf5ba153cd9fc26feda11b67b7f99ffa5673818e",
+      "operations": [
+        {
+          "id": "SG-106.01",
+          "scope": "Perfis de jogador.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.02",
+          "scope": "bots por regras.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.03",
+          "scope": "exploração aleatória.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.04",
+          "scope": "busca de estados.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.05",
+          "scope": "sessões gravadas.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.06",
+          "scope": "seeds.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.07",
+          "scope": "telemetria.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.08",
+          "scope": "heatmaps.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.09",
+          "scope": "análise de dificuldade.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.10",
+          "scope": "testes adversariais.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        },
+        {
+          "id": "SG-106.11",
+          "scope": "testes humanos quando disponíveis.",
+          "acceptance": "Reproduzir falhas por seed/input; comparar perfis; distinguir métricas de diversão de avaliações subjetivas."
+        }
+      ]
+    },
+    "107": {
+      "api": "tools/mossrail_studio_qa.py",
+      "test": "tests/acceptance_studio_qa.py",
+      "documentation": "docs/STUDIO-MULTIDISCIPLINARY-QA.md",
+      "criterion": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções.",
+      "evidence": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "3685c702f2413c7459b628a252194932b9df695764fdad7e79ba750564b71007",
+      "operations": [
+        {
+          "id": "SG-107.01",
+          "scope": "Matrizes de teste.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.02",
+          "scope": "invariantes.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.03",
+          "scope": "regressão visual.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.04",
+          "scope": "áudio.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.05",
+          "scope": "narrativa.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.06",
+          "scope": "física.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.07",
+          "scope": "rede.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.08",
+          "scope": "saves.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.09",
+          "scope": "acessibilidade.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.10",
+          "scope": "localização.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.11",
+          "scope": "testes de longa duração.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.12",
+          "scope": "severidade.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        },
+        {
+          "id": "SG-107.13",
+          "scope": "triagem.",
+          "acceptance": "Executar suíte em builds reais; impedir aprovação com falhas críticas abertas e registrar exceções."
+        }
+      ]
+    },
+    "108": {
+      "api": "tools/mossrail_studio_perf.py",
+      "test": "tests/acceptance_studio_perf.py",
+      "documentation": "docs/STUDIO-PRODUCTION-PERFORMANCE.md",
+      "criterion": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões.",
+      "evidence": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "9f7e46ba9b5e213fefcbc4f2744d6c1d95625e363bb27fef56d602bfee1eadaf",
+      "operations": [
+        {
+          "id": "SG-108.01",
+          "scope": "Orçamentos CPU GPU RAM VRAM disco rede.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.02",
+          "scope": "frame pacing.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.03",
+          "scope": "percentis.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.04",
+          "scope": "streaming.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.05",
+          "scope": "profiling por cena.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.06",
+          "scope": "stress.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.07",
+          "scope": "dispositivos modestos.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.08",
+          "scope": "qualidade adaptativa.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        },
+        {
+          "id": "SG-108.09",
+          "scope": "comparação entre builds.",
+          "acceptance": "Medir p50/p95/p99 de frame time em hardware definido; validar limites do projeto e regressões."
+        }
+      ]
+    },
+    "109": {
+      "api": "tools/mossrail_studio_maintenance.py",
+      "test": "tests/acceptance_studio_maintenance.py",
+      "documentation": "docs/STUDIO-POST-LAUNCH-MAINTENANCE.md",
+      "criterion": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha.",
+      "evidence": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "c759f7baccdb69c028147256044f235cceb2f8be7c4b3968e556add604758642",
+      "operations": [
+        {
+          "id": "SG-109.01",
+          "scope": "Migração de saves.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.02",
+          "scope": "compatibilidade de schemas.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.03",
+          "scope": "mods sandboxed.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.04",
+          "scope": "APIs versionadas.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.05",
+          "scope": "patches.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.06",
+          "scope": "DLC.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.07",
+          "scope": "rollback.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.08",
+          "scope": "testes de atualização.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        },
+        {
+          "id": "SG-109.09",
+          "scope": "descontinuação documentada.",
+          "acceptance": "Atualizar build anterior com saves e mods de referência; verificar integridade e recuperação após falha."
+        }
+      ]
+    },
+    "110": {
+      "api": "tools/mossrail_studio_online.py",
+      "test": "tests/acceptance_studio_online.py",
+      "documentation": "docs/STUDIO-ONLINE-OPERATIONS.md",
+      "criterion": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis.",
+      "evidence": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "53eefb784367c74ec6d7c7fa76bf698b243c57547618bfa79eff13ace3ceccd9",
+      "operations": [
+        {
+          "id": "SG-110.01",
+          "scope": "Servidores dedicados.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.02",
+          "scope": "observabilidade.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.03",
+          "scope": "backups.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.04",
+          "scope": "recuperação.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.05",
+          "scope": "privacidade.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.06",
+          "scope": "consentimento.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.07",
+          "scope": "moderação.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.08",
+          "scope": "segurança.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.09",
+          "scope": "incidentes.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.10",
+          "scope": "deploy gradual.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.11",
+          "scope": "adaptadores de lojas.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        },
+        {
+          "id": "SG-110.12",
+          "scope": "suporte ao jogador.",
+          "acceptance": "Simular indisponibilidade, reconexão, restauração e rollback de release; validar permissões e dados sensíveis."
+        }
+      ]
+    },
+    "111": {
+      "api": "tools/mossrail_studio_extension.py",
+      "test": "tests/acceptance_studio_extension.py",
+      "documentation": "docs/STUDIO-ECOSYSTEM-EXTENSIONS.md",
+      "criterion": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto.",
+      "evidence": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "33cba61347d038d2aaa7e65e922916db05616ae2f35663a62e9fe077f4f7d57f",
+      "operations": [
+        {
+          "id": "SG-111.01",
+          "scope": "SDK.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.02",
+          "scope": "plugins.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.03",
+          "scope": "contratos de importação.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.04",
+          "scope": "Blender headless.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.05",
+          "scope": "ferramentas de áudio.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.06",
+          "scope": "geradores de imagem externos.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.07",
+          "scope": "integração Git.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.08",
+          "scope": "exemplos.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.09",
+          "scope": "compatibilidade.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.10",
+          "scope": "licenças.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        },
+        {
+          "id": "SG-111.11",
+          "scope": "testes de plugins.",
+          "acceptance": "Instalar extensão em projeto limpo, executar sem GUI e verificar que falhas do plugin não corrompem o projeto."
+        }
+      ]
+    },
+    "112": {
+      "api": "tools/mossrail_studio_governance.py",
+      "test": "tests/acceptance_studio_governance.py",
+      "documentation": "docs/STUDIO-PRODUCTION-GOVERNANCE.md",
+      "criterion": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-112-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "26229603c0345257773799a887f3271712e39c436deb1b56f529576cc207bff5",
+      "operations": [
+        {
+          "id": "SG-112.01",
+          "scope": "Milestones.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.02",
+          "scope": "backlog.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.03",
+          "scope": "dependências.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.04",
+          "scope": "critérios de aceitação.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.05",
+          "scope": "orçamento.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.06",
+          "scope": "riscos.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.07",
+          "scope": "decisões.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.08",
+          "scope": "rastreabilidade.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.09",
+          "scope": "revisão por disciplina.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.10",
+          "scope": "relatório de progresso.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        },
+        {
+          "id": "SG-112.11",
+          "scope": "gestão de escopo.",
+          "acceptance": "Gerar relatório verificável de requisitos com links para código, testes e artefatos; não contar stubs como entregas."
+        }
+      ]
+    },
+    "113": {
+      "api": "tools/mossrail_studio_certification.py",
+      "test": "tests/acceptance_studio_certification.py",
+      "documentation": "docs/STUDIO-CONTROLLED-CERTIFICATION.md",
+      "criterion": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações.",
+      "evidence": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "e97f510eef2b44d3d0d88244671d33cd2960d848b332e6ac41e9eb1cd05daed4",
+      "operations": [
+        {
+          "id": "SG-113.01",
+          "scope": "Projetos de referência.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.02",
+          "scope": "benchmarks controlados.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.03",
+          "scope": "avaliações cegas quando viáveis.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.04",
+          "scope": "métricas técnicas.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.05",
+          "scope": "custo.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.06",
+          "scope": "tokens.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.07",
+          "scope": "tempo.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.08",
+          "scope": "intervenções humanas.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.09",
+          "scope": "qualidade artística.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.10",
+          "scope": "diversão.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        },
+        {
+          "id": "SG-113.11",
+          "scope": "estabilidade.",
+          "acceptance": "Comparar projetos equivalentes com mesmas restrições e registrar metodologia, resultados brutos e limitações."
+        }
+      ]
+    },
+    "114": {
+      "api": "tools/creative-studio/cli.cjs",
+      "test": "tests/acceptance_creative_core.cjs",
+      "documentation": "docs/CREATIVE-CORE-ARCHITECTURE.md",
+      "criterion": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render.",
+      "evidence": "docs/evidence/STUDIO-GRADE-114-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "5b589d2f4211196c95ca914b19ca67b414ccb507eda8b32163362788e764d07c",
+      "operations": [
+        {
+          "id": "CS-114.01",
+          "scope": "MossCanvas, MossGraph e registro de documentos tipados.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.02",
+          "scope": "núcleo independente do editor.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.03",
+          "scope": "workspaces 2D, 3D e híbridos.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.04",
+          "scope": "comandos transacionais.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.05",
+          "scope": "undo/redo por deltas e snapshots.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.06",
+          "scope": "avaliação incremental de dependências.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        },
+        {
+          "id": "CS-114.07",
+          "scope": "execução CPU/GPU headless.",
+          "acceptance": "Editar o mesmo documento por CLI e GUI e comparar estado serializado e render."
+        }
+      ]
+    },
+    "115": {
+      "api": "tools/creative-studio/workbench.html",
+      "test": "tests/acceptance_creative_editor.cjs",
+      "documentation": "docs/CREATIVE-UNIFIED-EDITOR.md",
+      "criterion": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual.",
+      "evidence": "docs/evidence/STUDIO-GRADE-115-RECOVERY.json",
+      "reference_images": [
+        "fixtures/studio-grade/unified-editor/user-reference.png",
+        "tools/creative-studio/reference-forest.png"
+      ],
+      "evidence_sha256": "e2e2027592f49a0aee1fb8dddd1350376417bf80fb345785aa8301b15d4b6c7d",
+      "operations": [
+        {
+          "id": "CS-115.01",
+          "scope": "Docking, hierarquia, inspector, viewport, timeline, navegador de assets.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.02",
+          "scope": "múltiplos documentos e monitores.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.03",
+          "scope": "atalhos configuráveis.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.04",
+          "scope": "ferramentas contextuais.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.05",
+          "scope": "gizmos.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.06",
+          "scope": "referência visual gerada por IA.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        },
+        {
+          "id": "CS-115.07",
+          "scope": "estados hover, foco, seleção e desabilitado.",
+          "acceptance": "Executar fluxos completos em cada workspace e verificar interação, acessibilidade e fidelidade visual."
+        }
+      ]
+    },
+    "116": {
+      "api": "tools/mossrail_creative_raster.py",
+      "test": "tests/acceptance_creative_raster.py",
+      "documentation": "docs/CREATIVE-SPARSE-RASTER.md",
+      "criterion": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir.",
+      "evidence": "docs/evidence/STUDIO-GRADE-116-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "0a13017d234eaf9b4d84616831353f56aa48027917bf7945a5eb075a269f8169",
+      "operations": [
+        {
+          "id": "CS-116.01",
+          "scope": "Tiles esparsos com copy-on-write.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.02",
+          "scope": "RGBA linear e indexado.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.03",
+          "scope": "grupos, máscaras, clipping, alpha lock, blend modes.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.04",
+          "scope": "camadas de ajuste e referência.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.05",
+          "scope": "composição Porter-Duff.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.06",
+          "scope": "cache de regiões sujas.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        },
+        {
+          "id": "CS-116.07",
+          "scope": "profundidades 8/16/32 bits.",
+          "acceptance": "Comparar composição com fixtures analíticas, preservar camadas ao salvar e reabrir."
+        }
+      ]
+    },
+    "117": {
+      "api": "tools/mossrail_creative_brush.py",
+      "test": "tests/acceptance_creative_brush.py",
+      "documentation": "docs/CREATIVE-MOSSBRUSH.md",
+      "criterion": "Reproduzir traços gravados, medir latência e verificar limites de memória em telas grandes.",
+      "evidence": "docs/evidence/STUDIO-GRADE-117-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "38bc8b012dceca006231a349048376ac5c3146eb4289badfafd61f1a4674d6f0",
+      "operations": [
+        {
+          "id": "CS-117.01",
+          "scope": "Amostragem de traços, interpolação, estabilização, pressão, inclinação, velocidade.",
+          "acceptance": "Reproduzir traços gravados, medir latência e verificar limites de memória em telas grandes."
+        },
+        {
+          "id": "CS-117.02",
+          "scope": "espaçamento, jitter determinístico, textura, rotação, simetria.",
+          "acceptance": "Reproduzir traços gravados, medir latência e verificar limites de memória em telas grandes."
+        },
+        {
+          "id": "CS-117.03",
+          "scope": "pincéis pixel, tinta, aquarela, mistura e borracha.",
+          "acceptance": "Reproduzir traços gravados, medir latência e verificar limites de memória em telas grandes."
+        },
+        {
+          "id": "CS-117.04",
+          "scope": "presets e curvas.",
+          "acceptance": "Reproduzir traços gravados, medir latência e verificar limites de memória em telas grandes."
+        }
+      ]
+    },
+    "118": {
+      "api": "tools/mossrail_creative_pixel.py",
+      "test": "tests/acceptance_creative_pixel.py",
+      "documentation": "docs/CREATIVE-MOSSPIXEL.md",
+      "criterion": "Validar cada pixel de fixtures e impedir alterações fora da seleção.",
+      "evidence": "docs/evidence/STUDIO-GRADE-118-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "b6148023bd986d8649e2619ab01d4e13c3a1cc3b20815cb94527ad61e9828417",
+      "operations": [
+        {
+          "id": "CS-118.01",
+          "scope": "Lápis pixel-perfect, linhas Bresenham, círculos midpoint, polígonos, flood fill contíguo e global.",
+          "acceptance": "Validar cada pixel de fixtures e impedir alterações fora da seleção."
+        },
+        {
+          "id": "CS-118.02",
+          "scope": "remoção de pixels duplos em diagonais.",
+          "acceptance": "Validar cada pixel de fixtures e impedir alterações fora da seleção."
+        },
+        {
+          "id": "CS-118.03",
+          "scope": "espelhamento, wrap, seleção e edição por coordenadas.",
+          "acceptance": "Validar cada pixel de fixtures e impedir alterações fora da seleção."
+        },
+        {
+          "id": "CS-118.04",
+          "scope": "clusters, outlines, AA seletivo e dithering ordenado/erro difundido.",
+          "acceptance": "Validar cada pixel de fixtures e impedir alterações fora da seleção."
+        }
+      ]
+    },
+    "119": {
+      "api": "tools/mossrail_creative_color.py",
+      "test": "tests/acceptance_creative_color.py",
+      "documentation": "docs/CREATIVE-MOSSCOLOR.md",
+      "criterion": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-119-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "eda162314b1f593b856e7dbceb1c794237ac960ec420c532ae2a5857f8a9e05b",
+      "operations": [
+        {
+          "id": "CS-119.01",
+          "scope": "Modo indexado, transparência, remapeamento, ramps, hue shifting.",
+          "acceptance": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas."
+        },
+        {
+          "id": "CS-119.02",
+          "scope": "quantização median cut, k-means e octree.",
+          "acceptance": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas."
+        },
+        {
+          "id": "CS-119.03",
+          "scope": "distância perceptual Lab/OKLab.",
+          "acceptance": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas."
+        },
+        {
+          "id": "CS-119.04",
+          "scope": "ICC, gamut e conversões sRGB/linear.",
+          "acceptance": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas."
+        },
+        {
+          "id": "CS-119.05",
+          "scope": "bloqueio de cores e análise de contraste.",
+          "acceptance": "Verificar round-trip de índices, tolerância de cor e ausência de cores proibidas."
+        }
+      ]
+    },
+    "120": {
+      "api": "tools/mossrail_creative_selection.py",
+      "test": "tests/acceptance_creative_selection.py",
+      "documentation": "docs/CREATIVE-MOSSSELECTION.md",
+      "criterion": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região.",
+      "evidence": "docs/evidence/STUDIO-GRADE-120-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "7be5412efe144c1ca16b8a133956ab9d57e3841cd16da4ca0f91864e3e9ebb0b",
+      "operations": [
+        {
+          "id": "CS-120.01",
+          "scope": "Seleção retangular, elíptica, laço, varinha, por cor e canal.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        },
+        {
+          "id": "CS-120.02",
+          "scope": "máscaras suaves.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        },
+        {
+          "id": "CS-120.03",
+          "scope": "operações booleanas.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        },
+        {
+          "id": "CS-120.04",
+          "scope": "feather, expansão e erosão.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        },
+        {
+          "id": "CS-120.05",
+          "scope": "rotação, escala, perspectiva, warp e liquify.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        },
+        {
+          "id": "CS-120.06",
+          "scope": "nearest, bilinear, bicubic, Lanczos e algoritmos pixel-aware.",
+          "acceptance": "Testar bordas, alpha, reversibilidade e preservação de pixels fora da região."
+        }
+      ]
+    },
+    "121": {
+      "api": "tools/mossrail_creative_paint.py",
+      "test": "tests/acceptance_creative_paint.py",
+      "documentation": "docs/CREATIVE-MOSSPAINT.md",
+      "criterion": "Comparar kernels com resultados de referência e preservar fonte editável.",
+      "evidence": "docs/evidence/STUDIO-GRADE-121-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "637e701ee2bf1333c924824d7463b6690385fb49861b8c0848f67219acaa4c87",
+      "operations": [
+        {
+          "id": "CS-121.01",
+          "scope": "Curvas, níveis, exposição, balanço, gradientes, blur separável, sharpen, convolução, morfologia, redução de ruído.",
+          "acceptance": "Comparar kernels com resultados de referência e preservar fonte editável."
+        },
+        {
+          "id": "CS-121.02",
+          "scope": "filtros não destrutivos.",
+          "acceptance": "Comparar kernels com resultados de referência e preservar fonte editável."
+        },
+        {
+          "id": "CS-121.03",
+          "scope": "clonagem e healing localizado.",
+          "acceptance": "Comparar kernels com resultados de referência e preservar fonte editável."
+        },
+        {
+          "id": "CS-121.04",
+          "scope": "composição HDR.",
+          "acceptance": "Comparar kernels com resultados de referência e preservar fonte editável."
+        },
+        {
+          "id": "CS-121.05",
+          "scope": "soft proof.",
+          "acceptance": "Comparar kernels com resultados de referência e preservar fonte editável."
+        }
+      ]
+    },
+    "122": {
+      "api": "tools/mossrail_creative_vector.py",
+      "test": "tests/acceptance_creative_vector.py",
+      "documentation": "docs/CREATIVE-MOSSVECTOR.md",
+      "criterion": "Validar curvas, winding, interseções e exportação; usar vetor como ferramenta técnica, não substituto improvisado de arte gerada.",
+      "evidence": "docs/evidence/STUDIO-GRADE-122-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "1a5b8dd908e104e5af8a5cf4a770d456e353db1ca14659d8b78025089d7ac5df",
+      "operations": [
+        {
+          "id": "CS-122.01",
+          "scope": "Curvas Bézier, paths, nós, handles, strokes, preenchimentos, gradientes, operações booleanas, offsets, tesselação e rasterização antialias.",
+          "acceptance": "Validar curvas, winding, interseções e exportação; usar vetor como ferramenta técnica, não substituto improvisado de arte gerada."
+        },
+        {
+          "id": "CS-122.02",
+          "scope": "texto em caminho.",
+          "acceptance": "Validar curvas, winding, interseções e exportação; usar vetor como ferramenta técnica, não substituto improvisado de arte gerada."
+        },
+        {
+          "id": "CS-122.03",
+          "scope": "importação/exportação SVG compatível.",
+          "acceptance": "Validar curvas, winding, interseções e exportação; usar vetor como ferramenta técnica, não substituto improvisado de arte gerada."
+        }
+      ]
+    },
+    "123": {
+      "api": "tools/mossrail_creative_animation.py",
+      "test": "tests/acceptance_creative_animation.py",
+      "documentation": "docs/CREATIVE-RASTER-ANIMATION.md",
+      "criterion": "Exportar animação com tempos corretos e verificar continuidade e frames compartilhados.",
+      "evidence": "docs/evidence/STUDIO-GRADE-123-RECOVERY.json",
+      "reference_images": [
+        "docs/evidence/studio-123-animation/spritesheet.png"
+      ],
+      "evidence_sha256": "a5a324e6bda789f5a83e0d33ba25529b4352ee6d88be82acfe3edd352462f222",
+      "operations": [
+        {
+          "id": "CS-123.01",
+          "scope": "Cels vinculadas, frames, tags, duração variável, onion skin, loops, ping-pong, timeline, keyframes, curvas e eventos.",
+          "acceptance": "Exportar animação com tempos corretos e verificar continuidade e frames compartilhados."
+        },
+        {
+          "id": "CS-123.02",
+          "scope": "sincronização de áudio.",
+          "acceptance": "Exportar animação com tempos corretos e verificar continuidade e frames compartilhados."
+        },
+        {
+          "id": "CS-123.03",
+          "scope": "edição em lote.",
+          "acceptance": "Exportar animação com tempos corretos e verificar continuidade e frames compartilhados."
+        },
+        {
+          "id": "CS-123.04",
+          "scope": "GIF/APNG e spritesheets.",
+          "acceptance": "Exportar animação com tempos corretos e verificar continuidade e frames compartilhados."
+        }
+      ]
+    },
+    "124": {
+      "api": "tools/mossrail_creative_tile.py",
+      "test": "tests/acceptance_creative_tile.py",
+      "documentation": "docs/CREATIVE-MOSSTILE.md",
+      "criterion": "Validar todas as combinações de vizinhança, seams e alinhamento de colisões.",
+      "evidence": "docs/evidence/STUDIO-GRADE-124-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "5362a392bbde6a4ea3104660294503d6106a99667a89cc3e2a658298e5a681bb",
+      "operations": [
+        {
+          "id": "CS-124.01",
+          "scope": "Tiles quadrados, hexagonais e isométricos.",
+          "acceptance": "Validar todas as combinações de vizinhança, seams e alinhamento de colisões."
+        },
+        {
+          "id": "CS-124.02",
+          "scope": "atlas, Wang tiles, bitmask, regras de terreno, autotiling, tiles animados, colisão, navegação, oclusão por altura.",
+          "acceptance": "Validar todas as combinações de vizinhança, seams e alinhamento de colisões."
+        },
+        {
+          "id": "CS-124.03",
+          "scope": "preview de repetição e bordas.",
+          "acceptance": "Validar todas as combinações de vizinhança, seams e alinhamento de colisões."
+        },
+        {
+          "id": "CS-124.04",
+          "scope": "edição mapa e tile no mesmo plano.",
+          "acceptance": "Validar todas as combinações de vizinhança, seams e alinhamento de colisões."
+        }
+      ]
+    },
+    "125": {
+      "api": "tools/mossrail_creative_rig2d.py",
+      "test": "tests/acceptance_creative_rig2d.py",
+      "documentation": "docs/CREATIVE-RIG2D.md",
+      "criterion": "Medir deformação, deslizamento de pés, continuidade e exportação para runtime.",
+      "evidence": "docs/evidence/STUDIO-GRADE-125-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "bcf10bc4349e23cd391bf29b5c45e5558e3ef35ce5849fd7f3ad194246146013",
+      "operations": [
+        {
+          "id": "CS-125.01",
+          "scope": "Separação de partes, pivôs, hierarquia, pesos, malhas deformáveis, IK/FK, constraints, deformação por ossos, interpolação, troca de sprites, expressões e poses direcionais.",
+          "acceptance": "Medir deformação, deslizamento de pés, continuidade e exportação para runtime."
+        }
+      ]
+    },
+    "126": {
+      "api": "tools/mossrail_creative_atlas.py",
+      "test": "tests/acceptance_creative_atlas.py",
+      "documentation": "docs/CREATIVE-ATLAS-PACKING.md",
+      "criterion": "Reconstruir sprites originais sem bleeding e comparar hashes em builds repetidos.",
+      "evidence": "docs/evidence/STUDIO-GRADE-126-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "f7bbbc7e5b9d5be74da1bcfdf3eecc558ffbad73b02bdd8a1e7dffd866c1f6f9",
+      "operations": [
+        {
+          "id": "CS-126.01",
+          "scope": "Packing MaxRects e skyline, padding, extrusão, trim, pivôs, regiões, rotação opcional, metadados, exportação determinística.",
+          "acceptance": "Reconstruir sprites originais sem bleeding e comparar hashes em builds repetidos."
+        },
+        {
+          "id": "CS-126.02",
+          "scope": "slicing automático e manual.",
+          "acceptance": "Reconstruir sprites originais sem bleeding e comparar hashes em builds repetidos."
+        }
+      ]
+    },
+    "127": {
+      "api": "tools/mossrail_creative_mesh.py",
+      "test": "tests/acceptance_creative_mesh.py",
+      "documentation": "docs/CREATIVE-MOSSMESH.md",
+      "criterion": "Verificar manifold, orientação, degenerações, UVs e invariantes após operações.",
+      "evidence": "docs/evidence/STUDIO-GRADE-127-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "b2fcce3639499a511feed418ff8b15535557fc7ec13f0303345667689574f621",
+      "operations": [
+        {
+          "id": "CS-127.01",
+          "scope": "Half-edge ou estrutura equivalente.",
+          "acceptance": "Verificar manifold, orientação, degenerações, UVs e invariantes após operações."
+        },
+        {
+          "id": "CS-127.02",
+          "scope": "vértices, arestas, faces, atributos.",
+          "acceptance": "Verificar manifold, orientação, degenerações, UVs e invariantes após operações."
+        },
+        {
+          "id": "CS-127.03",
+          "scope": "extrude, inset, bevel, bridge, merge, dissolve, knife, loop cut, triangulação, subdivisão Catmull-Clark.",
+          "acceptance": "Verificar manifold, orientação, degenerações, UVs e invariantes após operações."
+        },
+        {
+          "id": "CS-127.04",
+          "scope": "seleção topológica e snapping.",
+          "acceptance": "Verificar manifold, orientação, degenerações, UVs e invariantes após operações."
+        }
+      ]
+    },
+    "128": {
+      "api": "tools/mossrail_creative_modifiers.py",
+      "test": "tests/acceptance_creative_modifiers.py",
+      "documentation": "docs/CREATIVE-MESH-MODIFIERS.md",
+      "criterion": "Comparar avaliação incremental e completa e validar dependências sem ciclos.",
+      "evidence": "docs/evidence/STUDIO-GRADE-128-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "0a8e1fd40aeae6394d32228477686ef066706929bcb201a2951b2113383f66d9",
+      "operations": [
+        {
+          "id": "CS-128.01",
+          "scope": "Mirror, array, solidify, bevel, subdivision, lattice, bend, twist, shrinkwrap, decimate.",
+          "acceptance": "Comparar avaliação incremental e completa e validar dependências sem ciclos."
+        },
+        {
+          "id": "CS-128.02",
+          "scope": "pilha ordenada e cache.",
+          "acceptance": "Comparar avaliação incremental e completa e validar dependências sem ciclos."
+        },
+        {
+          "id": "CS-128.03",
+          "scope": "aplicação seletiva e edição da fonte.",
+          "acceptance": "Comparar avaliação incremental e completa e validar dependências sem ciclos."
+        }
+      ]
+    },
+    "129": {
+      "api": "tools/mossrail_creative_csg.py",
+      "test": "tests/acceptance_creative_csg.py",
+      "documentation": "docs/CREATIVE-PRECISE-GEOMETRY.md",
+      "criterion": "Testar superfícies coplanares, objetos quase coincidentes e entradas degeneradas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-129-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "5815977f2fd56f4f34895ffb736f45888c2c44dfd8ad7eb6f3a040e6db216785",
+      "operations": [
+        {
+          "id": "CS-129.01",
+          "scope": "CSG união, diferença e interseção.",
+          "acceptance": "Testar superfícies coplanares, objetos quase coincidentes e entradas degeneradas."
+        },
+        {
+          "id": "CS-129.02",
+          "scope": "predicados robustos, BVH, detecção de auto-interseção.",
+          "acceptance": "Testar superfícies coplanares, objetos quase coincidentes e entradas degeneradas."
+        },
+        {
+          "id": "CS-129.03",
+          "scope": "reparo de malha, soldagem, preenchimento de buracos.",
+          "acceptance": "Testar superfícies coplanares, objetos quase coincidentes e entradas degeneradas."
+        },
+        {
+          "id": "CS-129.04",
+          "scope": "tolerâncias explícitas.",
+          "acceptance": "Testar superfícies coplanares, objetos quase coincidentes e entradas degeneradas."
+        }
+      ]
+    },
+    "130": {
+      "api": "tools/mossrail_creative_sculpt.py",
+      "test": "tests/acceptance_creative_sculpt.py",
+      "documentation": "docs/CREATIVE-MOSSSCULPT.md",
+      "criterion": "Esculpir malha densa, medir memória e latência e preservar regiões mascaradas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-130-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "32a224c40c4dd91019cdf4fd26fe35ef00c6202b4b2e66949fb4ae8610753a2c",
+      "operations": [
+        {
+          "id": "CS-130.01",
+          "scope": "Pincéis draw, clay, smooth, inflate, crease, grab, flatten, pinch.",
+          "acceptance": "Esculpir malha densa, medir memória e latência e preservar regiões mascaradas."
+        },
+        {
+          "id": "CS-130.02",
+          "scope": "simetria, máscaras, multiresolução, remeshing voxel e topologia dinâmica.",
+          "acceptance": "Esculpir malha densa, medir memória e latência e preservar regiões mascaradas."
+        },
+        {
+          "id": "CS-130.03",
+          "scope": "aceleração espacial e undo localizado.",
+          "acceptance": "Esculpir malha densa, medir memória e latência e preservar regiões mascaradas."
+        }
+      ]
+    },
+    "131": {
+      "api": "tools/mossrail_creative_retopology.py",
+      "test": "tests/acceptance_creative_retopology.py",
+      "documentation": "docs/CREATIVE-RETOPOLOGY.md",
+      "criterion": "Medir erro geométrico, silhueta, qualidade de triângulos e deformação em poses.",
+      "evidence": "docs/evidence/STUDIO-GRADE-131-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "d6623f486ec35c83e91127fe8b749f3f25c2fd51a28c70dd1af48a9babed31b5",
+      "operations": [
+        {
+          "id": "CS-131.01",
+          "scope": "Quadric error metrics, preservação de bordas e atributos, remesh isotrópico, projeção na superfície, guias de edge loops e retopologia assistida.",
+          "acceptance": "Medir erro geométrico, silhueta, qualidade de triângulos e deformação em poses."
+        },
+        {
+          "id": "CS-131.02",
+          "scope": "LODs.",
+          "acceptance": "Medir erro geométrico, silhueta, qualidade de triângulos e deformação em poses."
+        }
+      ]
+    },
+    "132": {
+      "api": "tools/mossrail_creative_uv.py",
+      "test": "tests/acceptance_creative_uv.py",
+      "documentation": "docs/CREATIVE-MOSSUV.md",
+      "criterion": "Medir distorção e ocupação; garantir ausência de overlaps não autorizados.",
+      "evidence": "docs/evidence/STUDIO-GRADE-132-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "865fa6aec0e7290949aa0f3cdba6aecfbc75be1bc03f18327a6769c145e70566",
+      "operations": [
+        {
+          "id": "CS-132.01",
+          "scope": "Seams, unwrap LSCM/ABF ou equivalente, projeções, relaxamento, packing de ilhas, texel density, UDIM, múltiplos canais, detecção de overlap e distorção.",
+          "acceptance": "Medir distorção e ocupação; garantir ausência de overlaps não autorizados."
+        }
+      ]
+    },
+    "133": {
+      "api": "tools/mossrail_creative_texture.py",
+      "test": "tests/acceptance_creative_texture.py",
+      "documentation": "docs/CREATIVE-MOSSTEXTURE.md",
+      "criterion": "Renderizar material sob iluminação variada e validar continuidade nas costuras.",
+      "evidence": "docs/evidence/STUDIO-GRADE-133-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "59d3467322e9e81cf41228c616048f79112ed3f3fa9d1ec62af6c6ce82d12d6d",
+      "operations": [
+        {
+          "id": "CS-133.01",
+          "scope": "Pintura sobre malha, projeção triplanar, canais PBR, máscaras por curvatura e material, layers e stencils, texturas geradas por IA, seam painting e mipmaps.",
+          "acceptance": "Renderizar material sob iluminação variada e validar continuidade nas costuras."
+        }
+      ]
+    },
+    "134": {
+      "api": "tools/mossrail_creative_bake.py",
+      "test": "tests/acceptance_creative_bake.py",
+      "documentation": "docs/CREATIVE-MOSSBAKE.md",
+      "criterion": "Comparar mapas em malhas de referência e verificar artefatos de projeção.",
+      "evidence": "docs/evidence/STUDIO-GRADE-134-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "e633f8acf3b3150e2027ca326b7bd50e3bc1a3a5f53aef7d4fd0bb00b772f4b7",
+      "operations": [
+        {
+          "id": "CS-134.01",
+          "scope": "Baking high-to-low de normal, AO, curvature, position, ID, thickness e iluminação.",
+          "acceptance": "Comparar mapas em malhas de referência e verificar artefatos de projeção."
+        },
+        {
+          "id": "CS-134.02",
+          "scope": "cage, ray casting BVH, dilatação e tangent space consistente.",
+          "acceptance": "Comparar mapas em malhas de referência e verificar artefatos de projeção."
+        }
+      ]
+    },
+    "135": {
+      "api": "tools/mossrail_creative_rig3d.py",
+      "test": "tests/acceptance_creative_rig3d.py",
+      "documentation": "docs/MOSS-RIG-3D.md",
+      "criterion": "Testar poses extremas, pesos válidos, deformação e exportação sem perda.",
+      "evidence": "docs/evidence/STUDIO-GRADE-135-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "721f5eec774f0b845923e2cd19e5d7f4e23ee8c279726b0ace42bb387cb0b7f3",
+      "operations": [
+        {
+          "id": "CS-135.01",
+          "scope": "Esqueletos, bone roll, constraints, IK CCD/FABRIK, FK, skinning linear e dual quaternion, weight painting, normalização e limites de influência.",
+          "acceptance": "Testar poses extremas, pesos válidos, deformação e exportação sem perda."
+        },
+        {
+          "id": "CS-135.02",
+          "scope": "retarget e rigs reutilizáveis.",
+          "acceptance": "Testar poses extremas, pesos válidos, deformação e exportação sem perda."
+        }
+      ]
+    },
+    "136": {
+      "api": "tools/mossrail_creative_motion3d.py",
+      "test": "tests/acceptance_creative_motion3d.py",
+      "documentation": "docs/MOSS-MOTION-3D.md",
+      "criterion": "Comparar poses amostradas, contato dos pés e continuidade de loops.",
+      "evidence": "docs/evidence/STUDIO-GRADE-136-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "dd2b694fb036e4985d8b90e14f0625a390ca7235add2bccfc21160a4be06cabd",
+      "operations": [
+        {
+          "id": "CS-136.01",
+          "scope": "Dope sheet, graph editor, NLA, curvas Bézier, quaternion slerp, blending, root motion, morph targets, drivers, eventos, mocap e retarget.",
+          "acceptance": "Comparar poses amostradas, contato dos pés e continuidade de loops."
+        },
+        {
+          "id": "CS-136.02",
+          "scope": "compressão de clips.",
+          "acceptance": "Comparar poses amostradas, contato dos pés e continuidade de loops."
+        }
+      ]
+    },
+    "137": {
+      "api": "tools/mossrail_creative_geometry.py",
+      "test": "tests/acceptance_creative_geometry.py",
+      "documentation": "docs/MOSS-GEOMETRY.md",
+      "criterion": "Reproduzir cenas por seed e detectar ciclos, tipos inválidos e explosão de recursos.",
+      "evidence": "docs/evidence/STUDIO-GRADE-137-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "46fc3981b76ec336cd42c6ef82e5c2231b6b4e94cb4b88dac3bc5a4e9b50a20b",
+      "operations": [
+        {
+          "id": "CS-137.01",
+          "scope": "Grafo tipado de geometria procedural.",
+          "acceptance": "Reproduzir cenas por seed e detectar ciclos, tipos inválidos e explosão de recursos."
+        },
+        {
+          "id": "CS-137.02",
+          "scope": "instancing, scattering, curvas, superfícies, atributos, campos, noise, operações de malha e volumes.",
+          "acceptance": "Reproduzir cenas por seed e detectar ciclos, tipos inválidos e explosão de recursos."
+        },
+        {
+          "id": "CS-137.03",
+          "scope": "avaliação lazy, cache, seeds, subgrafos e custom nodes.",
+          "acceptance": "Reproduzir cenas por seed e detectar ciclos, tipos inválidos e explosão de recursos."
+        }
+      ]
+    },
+    "138": {
+      "api": "tools/mossrail_creative_voxel.py",
+      "test": "tests/acceptance_creative_voxel.py",
+      "documentation": "docs/MOSS-VOXEL.md",
+      "criterion": "Medir erro de superfície, memória e consistência de fronteiras entre chunks.",
+      "evidence": "docs/evidence/STUDIO-GRADE-138-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "ac7c8a67605c8e05688ddb215b36e921a5a58083a78e87008efcc3a831b63501",
+      "operations": [
+        {
+          "id": "CS-138.01",
+          "scope": "Grades densas/esparsas, SDF, operações volumétricas, marching cubes ou dual contouring, remesh e conversão malha-volume.",
+          "acceptance": "Medir erro de superfície, memória e consistência de fronteiras entre chunks."
+        },
+        {
+          "id": "CS-138.02",
+          "scope": "níveis de resolução.",
+          "acceptance": "Medir erro de superfície, memória e consistência de fronteiras entre chunks."
+        }
+      ]
+    },
+    "139": {
+      "api": "tools/mossrail_creative_sim.py",
+      "test": "tests/acceptance_creative_sim.py",
+      "documentation": "docs/MOSS-SIM.md",
+      "criterion": "Testar conservação aproximada, estabilidade temporal, penetração e reprodutibilidade declarada.",
+      "evidence": "docs/evidence/STUDIO-GRADE-139-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "3764a61dc01267958f49a4dd6989fe4c5ea81f91e3c11ca28e28e6d4596611f8",
+      "operations": [
+        {
+          "id": "CS-139.01",
+          "scope": "Cloth, cabelo, partículas, corpos rígidos e soft bodies.",
+          "acceptance": "Testar conservação aproximada, estabilidade temporal, penetração e reprodutibilidade declarada."
+        },
+        {
+          "id": "CS-139.02",
+          "scope": "PBD/XPBD, constraints, colisão, cache de simulação.",
+          "acceptance": "Testar conservação aproximada, estabilidade temporal, penetração e reprodutibilidade declarada."
+        },
+        {
+          "id": "CS-139.03",
+          "scope": "fluidos, fumaça e fogo com solvers apropriados e controle de estabilidade.",
+          "acceptance": "Testar conservação aproximada, estabilidade temporal, penetração e reprodutibilidade declarada."
+        }
+      ]
+    },
+    "140": {
+      "api": "tools/mossrail_creative_render.py",
+      "test": "tests/acceptance_creative_render.py",
+      "documentation": "docs/MOSS-RENDER.md",
+      "criterion": "Comparar cenas de referência e registrar qualidade, tempo, VRAM e backend.",
+      "evidence": "docs/evidence/STUDIO-GRADE-140-RECOVERY.json",
+      "reference_images": [
+        "docs/evidence/studio-140-render/refine.png"
+      ],
+      "evidence_sha256": "893b9fd3368232a815eed2ecf19b401e26c1e1a7cdc6290e306d102d0da94de6",
+      "operations": [
+        {
+          "id": "CS-140.01",
+          "scope": "Viewport raster PBR, iluminação, sombras, câmeras, render passes, transparência, composição, HDR e render offscreen.",
+          "acceptance": "Comparar cenas de referência e registrar qualidade, tempo, VRAM e backend."
+        },
+        {
+          "id": "CS-140.02",
+          "scope": "path tracing progressivo opcional por perfil.",
+          "acceptance": "Comparar cenas de referência e registrar qualidade, tempo, VRAM e backend."
+        },
+        {
+          "id": "CS-140.03",
+          "scope": "BVH, amostragem e denoise.",
+          "acceptance": "Comparar cenas de referência e registrar qualidade, tempo, VRAM e backend."
+        }
+      ]
+    },
+    "141": {
+      "api": "tools/mossrail_creative_compositor.py",
+      "test": "tests/acceptance_creative_compositor.py",
+      "documentation": "docs/MOSS-COMPOSITOR.md",
+      "criterion": "Validar passes isolados, alpha e consistência de cor entre preview e exportação.",
+      "evidence": "docs/evidence/STUDIO-GRADE-141-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "6817cd599d457bec363933479fe2f8ebd162ba6a4e92c771fa0580c5e271c721",
+      "operations": [
+        {
+          "id": "CS-141.01",
+          "scope": "Grafo de passes, máscaras, depth, normals, object IDs, correção de cor, bloom, DOF, motion blur, composição de imagens e vídeo, exportação de sequências.",
+          "acceptance": "Validar passes isolados, alpha e consistência de cor entre preview e exportação."
+        }
+      ]
+    },
+    "142": {
+      "api": "tools/mossrail_creative_hybrid.py",
+      "test": "tests/acceptance_creative_hybrid.py",
+      "documentation": "docs/MOSS-HYBRID-25D.md",
+      "criterion": "Validar ordenação, passagem sob coberturas, sombras e estabilidade de pixels em movimento.",
+      "evidence": "docs/evidence/STUDIO-GRADE-142-RECOVERY.json",
+      "reference_images": [
+        "docs/evidence/studio-142-hybrid.png"
+      ],
+      "evidence_sha256": "da537d63ed7fc17906ad95b18c1e271d0634d7f0149f3934a874f8f7a2253cbb",
+      "operations": [
+        {
+          "id": "CS-142.01",
+          "scope": "Camadas 3D em documentos 2D, câmeras ortográficas, sprites em mundo 3D, billboards, parallax, depth maps, iluminação e oclusão por altura.",
+          "acceptance": "Validar ordenação, passagem sob coberturas, sombras e estabilidade de pixels em movimento."
+        },
+        {
+          "id": "CS-142.02",
+          "scope": "escala nativa e pixel snapping.",
+          "acceptance": "Validar ordenação, passagem sob coberturas, sombras e estabilidade de pixels em movimento."
+        }
+      ]
+    },
+    "143": {
+      "api": "tools/mossrail_creative_convert.py",
+      "test": "tests/acceptance_creative_convert.py",
+      "documentation": "docs/MOSS-CONVERT.md",
+      "criterion": "Comparar projeções com referências, pivôs e consistência temporal; não prometer reconstrução exata de imagem única.",
+      "evidence": "docs/evidence/STUDIO-GRADE-143-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "eb530e08b84ef92f4ae0beeb37c68c10b90e062b07266c1e171e28b5c5803baf",
+      "operations": [
+        {
+          "id": "CS-143.01",
+          "scope": "Render de modelos em spritesheets multidirecionais, normal/depth maps, quantização de paleta e contorno.",
+          "acceptance": "Comparar projeções com referências, pivôs e consistência temporal; não prometer reconstrução exata de imagem única."
+        },
+        {
+          "id": "CS-143.02",
+          "scope": "extrusão de silhuetas e reconstrução assistida por múltiplas referências.",
+          "acceptance": "Comparar projeções com referências, pivôs e consistência temporal; não prometer reconstrução exata de imagem única."
+        },
+        {
+          "id": "CS-143.03",
+          "scope": "declarar ambiguidades de geometria oculta.",
+          "acceptance": "Comparar projeções com referências, pivôs e consistência temporal; não prometer reconstrução exata de imagem única."
+        }
+      ]
+    },
+    "144": {
+      "api": "tools/mossrail_creative_vision.py",
+      "test": "tests/acceptance_creative_vision.py",
+      "documentation": "docs/MOSS-VISION.md",
+      "criterion": "Detectar defeitos inseridos em fixtures e demonstrar que reparos não alteram áreas protegidas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-144-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "718b0754f39fd6c179ee0e296671747c32fcc8e11b21140f93ade686aaf11314",
+      "operations": [
+        {
+          "id": "CS-144.01",
+          "scope": "Diff pixel a pixel, mapas de erro, análise de paleta, silhueta, bordas, alpha, proporções, UVs, topologia, poses e contatos.",
+          "acceptance": "Detectar defeitos inseridos em fixtures e demonstrar que reparos não alteram áreas protegidas."
+        },
+        {
+          "id": "CS-144.02",
+          "scope": "comparação em contexto.",
+          "acceptance": "Detectar defeitos inseridos em fixtures e demonstrar que reparos não alteram áreas protegidas."
+        },
+        {
+          "id": "CS-144.03",
+          "scope": "máscaras de reparo, proteção de regiões e histórico.",
+          "acceptance": "Detectar defeitos inseridos em fixtures e demonstrar que reparos não alteram áreas protegidas."
+        }
+      ]
+    },
+    "145": {
+      "api": "tools/mossrail_creative_image_bridge.py",
+      "test": "tests/acceptance_creative_image_bridge.py",
+      "documentation": "docs/MOSS-IMAGE-BRIDGE.md",
+      "criterion": "Demonstrar pipeline de imagem gerada até asset editável e runtime; bloquear substituição silenciosa por desenho improvisado.",
+      "evidence": "docs/evidence/STUDIO-GRADE-145-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "1671c1c1b65f40bca28deff53ee981d37f05aeb0e33590e2757dd5a117a1fb55",
+      "operations": [
+        {
+          "id": "CS-145.01",
+          "scope": "Adaptadores para ferramentas do agente.",
+          "acceptance": "Demonstrar pipeline de imagem gerada até asset editável e runtime; bloquear substituição silenciosa por desenho improvisado."
+        },
+        {
+          "id": "CS-145.02",
+          "scope": "referências de frente/lado/costas, concept art, UI, logos, banners, sprites, texturas.",
+          "acceptance": "Demonstrar pipeline de imagem gerada até asset editável e runtime; bloquear substituição silenciosa por desenho improvisado."
+        },
+        {
+          "id": "CS-145.03",
+          "scope": "máscaras, edição regional, importação, segmentação e preparação de assets.",
+          "acceptance": "Demonstrar pipeline de imagem gerada até asset editável e runtime; bloquear substituição silenciosa por desenho improvisado."
+        },
+        {
+          "id": "CS-145.04",
+          "scope": "guardar originais e proveniência.",
+          "acceptance": "Demonstrar pipeline de imagem gerada até asset editável e runtime; bloquear substituição silenciosa por desenho improvisado."
+        }
+      ]
+    },
+    "146": {
+      "api": "tools/mossrail_creative_document.py",
+      "test": "tests/acceptance_creative_document.py",
+      "documentation": "docs/MOSS-DOCUMENT.md",
+      "criterion": "Round-trip com fixtures, relatório explícito de perdas e recuperação após interrupção.",
+      "evidence": "docs/evidence/STUDIO-GRADE-146-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "778160f275c8a496296f5b3cc96633e9e99a61e5099c849ecb48fc8b0d67ca8f",
+      "operations": [
+        {
+          "id": "CS-146.01",
+          "scope": "Documento versionado com camadas, cels, meshes, rigs, grafos, materiais e referências.",
+          "acceptance": "Round-trip com fixtures, relatório explícito de perdas e recuperação após interrupção."
+        },
+        {
+          "id": "CS-146.02",
+          "scope": "blobs por hash, migrações, salvamento atômico e recuperação.",
+          "acceptance": "Round-trip com fixtures, relatório explícito de perdas e recuperação após interrupção."
+        },
+        {
+          "id": "CS-146.03",
+          "scope": "PNG, OpenRaster, SVG, glTF, OBJ, formatos de paleta e spritesheets.",
+          "acceptance": "Round-trip com fixtures, relatório explícito de perdas e recuperação após interrupção."
+        },
+        {
+          "id": "CS-146.04",
+          "scope": "formatos de referência quando legal e tecnicamente viável.",
+          "acceptance": "Round-trip com fixtures, relatório explícito de perdas e recuperação após interrupção."
+        }
+      ]
+    },
+    "147": {
+      "api": "tools/mossrail_creative_api.py",
+      "test": "tests/acceptance_creative_api.py",
+      "documentation": "docs/MOSS-ART-API.md",
+      "criterion": "Criar e editar assets sem GUI, testar conflitos e rollback e verificar paridade com editor.",
+      "evidence": "docs/evidence/STUDIO-GRADE-147-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "45d59920b33bcfaa8cf70da28d931bf0cd8269a8abb9c27403fda80f56df61f1",
+      "operations": [
+        {
+          "id": "CS-147.01",
+          "scope": "Operações por pixel, região, vértice, osso, frame e camada.",
+          "acceptance": "Criar e editar assets sem GUI, testar conflitos e rollback e verificar paridade com editor."
+        },
+        {
+          "id": "CS-147.02",
+          "scope": "seleção por IDs estáveis.",
+          "acceptance": "Criar e editar assets sem GUI, testar conflitos e rollback e verificar paridade com editor."
+        },
+        {
+          "id": "CS-147.03",
+          "scope": "queries espaciais, batch, dry-run, schemas, erros, previews, transações, locks e diffs.",
+          "acceptance": "Criar e editar assets sem GUI, testar conflitos e rollback e verificar paridade com editor."
+        },
+        {
+          "id": "CS-147.04",
+          "scope": "CLI/SDK e MCP opcional.",
+          "acceptance": "Criar e editar assets sem GUI, testar conflitos e rollback e verificar paridade com editor."
+        }
+      ]
+    },
+    "148": {
+      "api": "tools/mossrail_creative_native.py",
+      "test": "tests/acceptance_creative_native.py",
+      "documentation": "docs/MOSS-NATIVE-MODULES.md",
+      "criterion": "Testes unitários, propriedades, fuzzing, benchmarks e revisão de licenças por biblioteca; evitar dependência obrigatória dos quatro editores.",
+      "evidence": "docs/evidence/STUDIO-GRADE-148-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "6895659580c115b4cfea3d8a7fc05cbad4ea49c7ba047c9909ef9dc426c6332f",
+      "operations": [
+        {
+          "id": "CS-148.01",
+          "scope": "MossMesh, MossSculpt, MossPixel, MossPaint, MossVector, MossColor, MossTexture, MossRig, MossMotion, MossTile, MossGeometry, MossRender, MossSim, MossCanvas, MossVision, MossBrush, MossUV, MossBake, MossVoxel e MossGraph.",
+          "acceptance": "Testes unitários, propriedades, fuzzing, benchmarks e revisão de licenças por biblioteca; evitar dependência obrigatória dos quatro editores."
+        },
+        {
+          "id": "CS-148.02",
+          "scope": "contratos modulares, SIMD, jobs, CPU fallback e kernels GPU.",
+          "acceptance": "Testes unitários, propriedades, fuzzing, benchmarks e revisão de licenças por biblioteca; evitar dependência obrigatória dos quatro editores."
+        },
+        {
+          "id": "CS-148.03",
+          "scope": "implementações próprias e documentação matemática.",
+          "acceptance": "Testes unitários, propriedades, fuzzing, benchmarks e revisão de licenças por biblioteca; evitar dependência obrigatória dos quatro editores."
+        }
+      ]
+    },
+    "149": {
+      "api": "tools/mossrail_creative_game_link.py",
+      "test": "tests/acceptance_creative_game_link.py",
+      "documentation": "docs/MOSS-GAME-LINK.md",
+      "criterion": "Modificar asset no Studio e observar atualização no jogo sem perder referências ou saves.",
+      "evidence": "docs/evidence/STUDIO-GRADE-149-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "e189c93f631f35e4679d522da7142033478f9f025f69faa2bb30a5274d361f3e",
+      "operations": [
+        {
+          "id": "CS-149.01",
+          "scope": "Importação incremental, IDs persistentes, hot reload, dependências, presets por plataforma, baking, compressão, LOD, colisores e preview em cena real.",
+          "acceptance": "Modificar asset no Studio e observar atualização no jogo sem perder referências ou saves."
+        },
+        {
+          "id": "CS-149.02",
+          "scope": "separar fonte editável de runtime.",
+          "acceptance": "Modificar asset no Studio e observar atualização no jogo sem perder referências ou saves."
+        }
+      ]
+    },
+    "150": {
+      "api": "tools/mossrail_creative_perf.py",
+      "test": "tests/acceptance_creative_perf.py",
+      "documentation": "docs/MOSS-LARGE-PROFILES.md",
+      "criterion": "Medir tempo, RAM, VRAM e latência em documentos raster grandes, animações longas e malhas densas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-150-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "d6e75f655f9c6e8d6f4bff5ed23af5b349575693554ae56799675a109802d1d6",
+      "operations": [
+        {
+          "id": "CS-150.01",
+          "scope": "Tiles esparsos, streaming, cache LRU, BVH, processamento em lote, paralelismo, memória limitada, cancelamento, progresso e checkpoints.",
+          "acceptance": "Medir tempo, RAM, VRAM e latência em documentos raster grandes, animações longas e malhas densas."
+        },
+        {
+          "id": "CS-150.02",
+          "scope": "perfis CPU/GPU e headless Debian.",
+          "acceptance": "Medir tempo, RAM, VRAM e latência em documentos raster grandes, animações longas e malhas densas."
+        }
+      ]
+    },
+    "151": {
+      "api": "tools/mossrail_creative_ase.py",
+      "test": "tests/acceptance_creative_parity.py",
+      "documentation": "docs/MOSS-REFERENCE-PARITY.md",
+      "criterion": "Executar tarefas equivalentes em versões declaradas e publicar resultados sem afirmar paridade por contagem de botões.",
+      "evidence": "docs/evidence/STUDIO-GRADE-151-RECOVERY.json",
+      "reference_images": [],
+      "evidence_sha256": "f4f129d3c942e2064fe4cc4b2454c0ca924b9ab74924e57ddf441e6edf2d4165",
+      "operations": [
+        {
+          "id": "CS-151.01",
+          "scope": "Matriz versionada Blender, Aseprite, Krita e Pixelorama por operação, formato, fluxo e qualidade.",
+          "acceptance": "Executar tarefas equivalentes em versões declaradas e publicar resultados sem afirmar paridade por contagem de botões."
+        },
+        {
+          "id": "CS-151.02",
+          "scope": "classificar ausente/parcial/validado.",
+          "acceptance": "Executar tarefas equivalentes em versões declaradas e publicar resultados sem afirmar paridade por contagem de botões."
+        },
+        {
+          "id": "CS-151.03",
+          "scope": "registrar versões, diferenças e evidências.",
+          "acceptance": "Executar tarefas equivalentes em versões declaradas e publicar resultados sem afirmar paridade por contagem de botões."
+        },
+        {
+          "id": "CS-151.04",
+          "scope": "implementar lacunas nativamente.",
+          "acceptance": "Executar tarefas equivalentes em versões declaradas e publicar resultados sem afirmar paridade por contagem de botões."
+        }
+      ]
+    },
+    "152": {
+      "api": "tools/studio_production_gate.py",
+      "test": "tools/studio_production_gate.py",
+      "documentation": "docs/MOSS-PRODUCTION-REFERENCES.md",
+      "criterion": "Agente externo conclui cada projeto em ambiente limpo, exporta para jogo e registra intervenções, qualidade, tempo e falhas.",
+      "evidence": "docs/evidence/STUDIO-GRADE-152-RECOVERY.json",
+      "reference_images": [
+        "docs/evidence/studio-152-projects/procedural/seed110.png",
+        "docs/evidence/studio-152-projects/textured-rig/courier-frame-20.png"
+      ],
+      "evidence_sha256": "2b5bdd436d11f1dba61471e8520892ac3badc0936cf61797b324e04bfe8ca2a7",
+      "operations": [
+        {
+          "id": "CS-152.01",
+          "scope": "Projetos de referência: personagem pixel art animado, tileset RPG, ilustração multicamadas, personagem 3D rigado e texturizado, cenário procedural, sequência híbrida 2.5D.",
+          "acceptance": "Agente externo conclui cada projeto em ambiente limpo, exporta para jogo e registra intervenções, qualidade, tempo e falhas."
+        },
+        {
+          "id": "CS-152.02",
+          "scope": "geração inicial por ferramenta de imagem e refinamento nativo.",
+          "acceptance": "Agente externo conclui cada projeto em ambiente limpo, exporta para jogo e registra intervenções, qualidade, tempo e falhas."
+        }
+      ]
+    },
+    "153": {
+      "api": "tools/studio_source_bundle.py",
+      "test": "tools/studio_delivery_check.py",
+      "documentation": "docs/MOSS-STUDIO-DELIVERY.md",
+      "criterion": "Nenhum requisito validado sem código real, teste reproduzível, API acessível, documentação e evidência visual quando pertinente.",
+      "evidence": "docs/evidence/STUDIO-GRADE-153-RECOVERY.json",
+      "reference_images": [],
+      "operations": [
+        {
+          "id": "CS-153.01",
+          "scope": "Roadmap por dependências.",
+          "acceptance": "Nenhum requisito validado sem código real, teste reproduzível, API acessível, documentação e evidência visual quando pertinente."
+        },
+        {
+          "id": "CS-153.02",
+          "scope": "núcleo documental e raster, pixel art e tiles, geometria e UV, rig e animação, simulação e render, integração híbrida.",
+          "acceptance": "Nenhum requisito validado sem código real, teste reproduzível, API acessível, documentação e evidência visual quando pertinente."
+        },
+        {
+          "id": "CS-153.03",
+          "scope": "documentação AGENTS.md, exemplos executáveis, testes e licenças.",
+          "acceptance": "Nenhum requisito validado sem código real, teste reproduzível, API acessível, documentação e evidência visual quando pertinente."
+        },
+        {
+          "id": "CS-153.04",
+          "scope": "critérios de aceite por operação.",
+          "acceptance": "Nenhum requisito validado sem código real, teste reproduzível, API acessível, documentação e evidência visual quando pertinente."
+        }
+      ]
+    }
+  }
+}

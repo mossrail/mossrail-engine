@@ -1,0 +1,34 @@
+{
+  "section": 48,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "scope": "Interface principal funcional do editor local suportado; não é redesenho integral de arte, shell do sistema ou garantia de hardware.",
+  "clauses": [
+    "O editor reúne Cena, Prévia e Game View com um build WASM executável, hierarquia, inspetor, assets e console.",
+    "Toolbar, menus, busca, abas, paleta, atalhos e terminal de comandos do editor acionam funções reais.",
+    "Painéis encaixam ou flutuam, com layouts, workspaces e temas recuperáveis e um espelho de Palco para outra janela.",
+    "Multisseleção e multiedição funcionam no inspetor e na hierarquia, com drag/drop, contexto e transações reversíveis.",
+    "Undo/redo, histórico visível, autosave validado e recuperação de dados corrompidos funcionam na interface integrada."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "make",
+        "test-editor-workbench",
+        "PORTABLE_BUILD=RondaNeonWeb"
+      ],
+      "exit": 0,
+      "environment": [
+        "CHROMIUM=executável verificado"
+      ]
+    }
+  ],
+  "integrated_report": "BYOA-15-EDITOR-WORKBENCH.json",
+  "integrated_report_sha256": "bc425dc17981b01224e463a2d36033318e9508a63cf2c8aac9383acb2ee2782e",
+  "limitations": [
+    "Game View imports an existing local portable build; not live compilation of edited scenes",
+    "Editor command terminal is an allowlist, not an OS shell",
+    "Second window mirrors the stage read-only; no physical display hardware qualification",
+    "Mobile layout tested in Chromium emulation, not physical Android",
+    "Source artwork and original non-floating visual identity preserved"
+  ]
+}

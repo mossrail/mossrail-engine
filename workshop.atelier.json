@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "oficios-da-margem",
+  "brief": "fixtures/workshop/BRIEF.md",
+  "roles": {
+    "arte": "agents/ARTE.md",
+    "qa": "agents/QA.md",
+    "animacao": "agents/ANIMACAO.md",
+    "interface": "agents/INTERFACE.md"
+  },
+  "require_choices": true,
+  "steps": [
+    {"id": "alternativas", "kind": "choices", "role": "arte",
+     "file": "fixtures/workshop/direction.review.json"},
+    {"id": "lino", "kind": "character", "role": "animacao",
+     "file": "fixtures/workshop/lino.review.json", "needs": ["alternativas"]},
+    {"id": "olaria", "kind": "rig_scene", "role": "qa", "tick": 23,
+     "file": "fixtures/workshop/kiln.scene.json", "needs": ["alternativas","lino"]},
+    {"id": "moinho", "kind": "rig_scene", "role": "qa", "tick": 23,
+     "file": "fixtures/workshop/mill.scene.json", "needs": ["alternativas","lino"]},
+    {"id": "menu", "kind": "ui", "role": "interface", "view": "menu",
+     "file": "fixtures/workshop/courier.interface.json", "needs": ["alternativas"]}
+  ]
+}

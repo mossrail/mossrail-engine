@@ -1,0 +1,25 @@
+{
+  "schema": "mossrail.procedural-world/v1",
+  "width": 32,
+  "height": 24,
+  "seed": 4189,
+  "tile_px": 8,
+  "algorithm": "bsp",
+  "options": {"depth": 2},
+  "walkable": ["."],
+  "ecology": {
+    "vegetation_count": 3,
+    "encounter_count": 2,
+    "loot_count": 4,
+    "quest_count": 2,
+    "grammar": {
+      "axiom": "F",
+      "rules": {"F": "F[+F]F[-F]F"},
+      "iterations": 2
+    }
+  },
+  "spawn": null,
+  "goal": null,
+  "minimum_walkable": 45,
+  "maximum_walkable": 700
+}

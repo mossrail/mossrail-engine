@@ -1,0 +1,604 @@
+{
+  "schema": "mossrail.studio-economy/v1",
+  "economy_probe": {
+    "schema": "mossrail.studio-economy-run/v1",
+    "seed": 17,
+    "wallet": 35,
+    "xp": 180,
+    "level": 3,
+    "inventory": {
+      "copper": 3,
+      "prism": 4,
+      "relay-kit": 1
+    },
+    "rarities": {
+      "common": 5,
+      "rare": 5
+    },
+    "crafted": [
+      "repair-relay"
+    ],
+    "unlock_tick": 240,
+    "elapsed_ticks": 480,
+    "coin_received": 50,
+    "coin_spent": 16,
+    "next_tier": 3,
+    "attempts": [
+      {
+        "id": "first-short",
+        "status": "loss",
+        "tick": 40,
+        "level": 0,
+        "drop": null,
+        "craft": "insufficient",
+        "tier_used": 1,
+        "next_tier": 1,
+        "cooldown": 0
+      },
+      {
+        "id": "second-short",
+        "status": "loss",
+        "tick": 80,
+        "level": 0,
+        "drop": null,
+        "craft": null,
+        "tier_used": 1,
+        "next_tier": 0,
+        "cooldown": 1
+      },
+      {
+        "id": "relay-delivery-0",
+        "status": "win",
+        "tick": 120,
+        "level": 1,
+        "drop": "prism",
+        "craft": "level",
+        "tier_used": 0,
+        "next_tier": 0,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-1",
+        "status": "win",
+        "tick": 160,
+        "level": 1,
+        "drop": "copper",
+        "craft": "level",
+        "tier_used": 0,
+        "next_tier": 0,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-2",
+        "status": "win",
+        "tick": 200,
+        "level": 2,
+        "drop": "prism",
+        "craft": "insufficient",
+        "tier_used": 0,
+        "next_tier": 1,
+        "cooldown": 1
+      },
+      {
+        "id": "relay-delivery-3",
+        "status": "win",
+        "tick": 240,
+        "level": 2,
+        "drop": "copper",
+        "craft": "applied",
+        "tier_used": 1,
+        "next_tier": 1,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-4",
+        "status": "win",
+        "tick": 280,
+        "level": 3,
+        "drop": "prism",
+        "craft": "duplicate",
+        "tier_used": 1,
+        "next_tier": 1,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-5",
+        "status": "win",
+        "tick": 320,
+        "level": 3,
+        "drop": "copper",
+        "craft": "duplicate",
+        "tier_used": 1,
+        "next_tier": 2,
+        "cooldown": 1
+      },
+      {
+        "id": "relay-delivery-6",
+        "status": "win",
+        "tick": 360,
+        "level": 3,
+        "drop": "prism",
+        "craft": "duplicate",
+        "tier_used": 2,
+        "next_tier": 2,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-7",
+        "status": "win",
+        "tick": 400,
+        "level": 3,
+        "drop": "copper",
+        "craft": "duplicate",
+        "tier_used": 2,
+        "next_tier": 2,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-8",
+        "status": "win",
+        "tick": 440,
+        "level": 3,
+        "drop": "prism",
+        "craft": "duplicate",
+        "tier_used": 2,
+        "next_tier": 3,
+        "cooldown": 1
+      },
+      {
+        "id": "relay-delivery-9",
+        "status": "win",
+        "tick": 480,
+        "level": 3,
+        "drop": "copper",
+        "craft": "duplicate",
+        "tier_used": 3,
+        "next_tier": 3,
+        "cooldown": 0
+      },
+      {
+        "id": "relay-delivery-3",
+        "status": "duplicate",
+        "tick": 480,
+        "craft": null
+      }
+    ],
+    "ledger": [
+      {
+        "tick": 120,
+        "id": "relay-delivery-0",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "prism": 1
+        }
+      },
+      {
+        "tick": 160,
+        "id": "relay-delivery-1",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "copper": 1
+        }
+      },
+      {
+        "tick": 200,
+        "id": "relay-delivery-2",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "prism": 1
+        }
+      },
+      {
+        "tick": 240,
+        "id": "relay-delivery-3",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "copper": 1
+        }
+      },
+      {
+        "tick": 240,
+        "id": "repair-relay",
+        "action": "craft",
+        "coin_delta": -16,
+        "xp_delta": 0,
+        "item_delta": {
+          "copper": -2,
+          "prism": -1,
+          "relay-kit": 1
+        }
+      },
+      {
+        "tick": 280,
+        "id": "relay-delivery-4",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "prism": 1
+        }
+      },
+      {
+        "tick": 320,
+        "id": "relay-delivery-5",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "copper": 1
+        }
+      },
+      {
+        "tick": 360,
+        "id": "relay-delivery-6",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "prism": 1
+        }
+      },
+      {
+        "tick": 400,
+        "id": "relay-delivery-7",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "copper": 1
+        }
+      },
+      {
+        "tick": 440,
+        "id": "relay-delivery-8",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "prism": 1
+        }
+      },
+      {
+        "tick": 480,
+        "id": "relay-delivery-9",
+        "action": "reward",
+        "coin_delta": 5,
+        "xp_delta": 18,
+        "item_delta": {
+          "copper": 1
+        }
+      }
+    ]
+  },
+  "matched_monte_carlo": {
+    "schema": "mossrail.studio-economy-sample/v1",
+    "seed_count": 64,
+    "simulations": 128,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "strategies": {
+      "careful": {
+        "sample_count": 64,
+        "statuses": {
+          "completed": 51,
+          "unreached": 0,
+          "censored": 13
+        },
+        "completion_lower_ppm": 796875,
+        "completion_upper_ppm": 1000000,
+        "completion_observed_ppm": 1000000,
+        "completed_tick": {
+          "n": 51,
+          "min": 180,
+          "p10": 180,
+          "p50": 300,
+          "p90": 360,
+          "max": 420
+        },
+        "unreached_tick": null,
+        "censored_tick": {
+          "n": 13,
+          "min": 420,
+          "p10": 420,
+          "p50": 420,
+          "p90": 420,
+          "max": 420
+        },
+        "wallet_end_uncensored": {
+          "n": 51,
+          "min": 0,
+          "p10": 5,
+          "p50": 10,
+          "p90": 20,
+          "max": 20
+        },
+        "xp_uncensored": {
+          "n": 51,
+          "min": 48,
+          "p10": 64,
+          "p50": 80,
+          "p90": 112,
+          "max": 112
+        },
+        "wallet_zero_uncensored": 1,
+        "net_flow_uncensored": {
+          "n": 51,
+          "min": -1,
+          "p10": 4,
+          "p50": 9,
+          "p90": 19,
+          "max": 19
+        },
+        "aggregate_flows_uncensored": {
+          "wallet_start": 51,
+          "wallet_end": 595,
+          "sources": 1360,
+          "sinks": 816,
+          "net": 544,
+          "source_to_sink_ppm": 1666666
+        }
+      },
+      "rushing": {
+        "sample_count": 64,
+        "statuses": {
+          "completed": 36,
+          "unreached": 0,
+          "censored": 28
+        },
+        "completion_lower_ppm": 562500,
+        "completion_upper_ppm": 1000000,
+        "completion_observed_ppm": 1000000,
+        "completed_tick": {
+          "n": 36,
+          "min": 102,
+          "p10": 102,
+          "p50": 170,
+          "p90": 238,
+          "max": 272
+        },
+        "unreached_tick": null,
+        "censored_tick": {
+          "n": 28,
+          "min": 272,
+          "p10": 272,
+          "p50": 272,
+          "p90": 272,
+          "max": 272
+        },
+        "wallet_end_uncensored": {
+          "n": 36,
+          "min": 6,
+          "p10": 13,
+          "p50": 20,
+          "p90": 27,
+          "max": 27
+        },
+        "xp_uncensored": {
+          "n": 36,
+          "min": 57,
+          "p10": 76,
+          "p50": 95,
+          "p90": 114,
+          "max": 114
+        },
+        "wallet_zero_uncensored": 0,
+        "net_flow_uncensored": {
+          "n": 36,
+          "min": 5,
+          "p10": 12,
+          "p50": 19,
+          "p90": 26,
+          "max": 26
+        },
+        "aggregate_flows_uncensored": {
+          "wallet_start": 36,
+          "wallet_end": 664,
+          "sources": 1204,
+          "sinks": 576,
+          "net": 628,
+          "source_to_sink_ppm": 2090277
+        }
+      }
+    },
+    "pairwise": [
+      {
+        "a": "careful",
+        "b": "rushing",
+        "uncensored_pairs": 34,
+        "pairs_with_censoring": 30,
+        "both_completed": 34,
+        "a_only_completed": 0,
+        "b_only_completed": 0,
+        "both_unreached": 0,
+        "tick_delta_b_minus_a_both_completed": {
+          "n": 34,
+          "min": -182,
+          "p10": -156,
+          "p50": -104,
+          "p90": -44,
+          "max": 58
+        },
+        "wallet_start_mismatches_uncensored": 0,
+        "wallet_delta_b_minus_a_matched_start": {
+          "n": 34,
+          "min": -2,
+          "p10": 0,
+          "p50": 7,
+          "p90": 12,
+          "max": 17
+        },
+        "net_flow_delta_b_minus_a_matched_start": {
+          "n": 34,
+          "min": -2,
+          "p10": 0,
+          "p50": 7,
+          "p90": 12,
+          "max": 17
+        }
+      }
+    ],
+    "scope": "descriptive matched outcomes; modeled wallet supply, no price-inflation or global optimum claim"
+  },
+  "progression_runtime": {
+    "native_sha256": "93ec77ef9cb99311c4e4afcfb093913691037498fa6e83a41c0b77e73f179f7c",
+    "result": {
+      "faction": "watch",
+      "level": 3,
+      "perks": [
+        "bright-light",
+        "night-patrol"
+      ],
+      "relationships": {
+        "keeper": 3
+      },
+      "reputation": {
+        "watch": 5
+      },
+      "skill_points": 1,
+      "skills": [
+        "focus"
+      ],
+      "team": "east-watch",
+      "xp": 30
+    },
+    "rules": {
+      "checkpoint": false,
+      "elapsed": 178,
+      "life_state": "alive",
+      "lives": 3,
+      "mode": "objective",
+      "objectives": {
+        "exit": {
+          "complete": true,
+          "count": 1,
+          "required": 1
+        }
+      },
+      "phase": "won",
+      "respawn": false,
+      "respawn_in": null,
+      "score": 0,
+      "timer_remaining": null
+    },
+    "signals": [
+      {
+        "frame": 19,
+        "signals": [
+          {
+            "id": "briefing",
+            "type": "progression_grant"
+          }
+        ]
+      },
+      {
+        "frame": 20,
+        "signals": [
+          {
+            "skill": "focus",
+            "type": "progression_skill_unlocked"
+          }
+        ]
+      },
+      {
+        "frame": 178,
+        "signals": [
+          {
+            "id": "arrival",
+            "type": "progression_grant"
+          }
+        ]
+      }
+    ]
+  },
+  "adaptive_inputs_by_policy": {
+    "careful": {
+      "win_ppm": 820000,
+      "rounds": 7,
+      "ticks": 60,
+      "xp": 16,
+      "coin": 5,
+      "tier_bias_ppm": 35000
+    },
+    "rushing": {
+      "win_ppm": 570000,
+      "rounds": 8,
+      "ticks": 34,
+      "xp": 19,
+      "coin": 7,
+      "tier_bias_ppm": 55000
+    }
+  },
+  "scope": "Offline design test, authored rates, no real user telemetry or pricing market."
+}

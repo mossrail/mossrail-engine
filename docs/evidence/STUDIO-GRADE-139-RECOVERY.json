@@ -1,0 +1,13 @@
+{
+  "section": 139,
+  "frames": 48,
+  "contacts": 667,
+  "liquid_error": 1.5286407930887459e-16,
+  "soft_volume_error": 0.004917165081604179,
+  "edge_error": 0.0011150616157517557,
+  "solid_penetration": 0,
+  "fuel_consumed": 6.669056919648874,
+  "cache_checksum_match": true,
+  "rigid_shape_exact_to": 1e-08,
+  "scope": "CPU XPBD 3D; Eulerian periodic 2D media"
+}

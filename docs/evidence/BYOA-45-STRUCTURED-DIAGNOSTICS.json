@@ -1,0 +1,570 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 12,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-diagnostics"
+      ],
+      "exit": 0,
+      "log_sha256": "799d0f4d7735ac3a196bce5316ccc27a075a636b7ffd01d02a71a5b9aa0f3070"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "diagnostics",
+        "report",
+        "--manifest",
+        "manifest.json",
+        "--require-clean"
+      ],
+      "exit": 3,
+      "log_sha256": "211cbf4f7f9d04cc4757ba247c7ccb92d08ecd83cf79cdb42fabf5f522f198cf"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "be2970d5b9af9a3b3a298718fec01a66d7bba7d8c580ff35ce99af4778f9c44e"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Stack traces, localização, códigos estáveis, causas, sugestões e documentação",
+      "verification": "Diagnóstico estruturado de erro real do compilador/Python, localização e pilha limitadas, orientações de correção e links do repo; sem ecoar caminhos privados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Compilação, execução, renderização, física, áudio, rede, assets e desempenho",
+      "verification": "Nove domínios observados no CLI, compilação/nativo/Python e loopback reais. Métrica medida de início local com limiar diagnóstico; não é benchmark nem escaneamento externo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Agrupamento, reprodução e regressões",
+      "verification": "Pins SHA-256, relatórios de entrada idêntica determinísticos, agrupamento comparável e baseline com aumentos, novidades, reduções e resoluções; regressão e stale pin demonstrados.",
+      "result": "pass"
+    }
+  ],
+  "observed": {
+    "schema": "mossrail.diagnostics-report/v1",
+    "clean": false,
+    "manifest_sha256": "411b7904f9dd244b909e493667bc1ac810019f6d85b105a16686809df29caf4d",
+    "compared_baseline_sha256": null,
+    "diagnostics": [
+      {
+        "code": "MR_DIAG_COMPILE",
+        "severity": "error",
+        "message": "The compiler reported an error.",
+        "cause": "compiler_error",
+        "suggested_actions": [
+          "inspect the cited source in the local compiler context",
+          "rebuild after reviewing related diagnostics"
+        ],
+        "documentation": "docs/AGENT-SURFACE.md",
+        "location": {
+          "path": "build.cpp",
+          "line": 1,
+          "column": 14
+        },
+        "domain": "compilation",
+        "id": "compilation",
+        "evidence_sha256": "6af1a5f413fd327df0c2990b492f5912707a053cb4828fd1764739806146cb15"
+      },
+      {
+        "code": "MR_DIAG_RUNTIME",
+        "severity": "error",
+        "message": "O processo local emitiu um diagnóstico; o texto livre não foi reproduzido.",
+        "cause": {
+          "kind": "native-stderr-observation",
+          "code_origin": "adapter",
+          "bytes": 92,
+          "sha256": "fb3034b2afc710d6cea69238d8c17454a678af76b84c46ed4541e2bf076fe547"
+        },
+        "suggested_actions": [
+          "Reproduza com a mesma entrada e o mesmo projeto.",
+          "Valide o manifesto ou o documento de cena antes de reiniciar."
+        ],
+        "documentation": [
+          "docs/REPLAY-CRASH.md"
+        ],
+        "domain": "runtime",
+        "id": "runtime",
+        "evidence_sha256": "fb3034b2afc710d6cea69238d8c17454a678af76b84c46ed4541e2bf076fe547"
+      },
+      {
+        "code": "MR_DIAG_ASSETS",
+        "severity": "error",
+        "message": "invalid PNG signature",
+        "cause": {
+          "kind": "native-stderr-observation",
+          "code_origin": "adapter",
+          "bytes": 161,
+          "sha256": "d3cf84a03b4fefc5cb3aa679dcd53e1cb1d2277e53db56829ff1fc95a0013c38"
+        },
+        "suggested_actions": [
+          "Confirme que o arquivo corresponde ao formato declarado.",
+          "Importe em um destino vazio e compare o hash do arquivo original."
+        ],
+        "documentation": [
+          "docs/MOSSRAIL-ASSET-INVENTORY.md"
+        ],
+        "domain": "assets",
+        "id": "assets",
+        "evidence_sha256": "d3cf84a03b4fefc5cb3aa679dcd53e1cb1d2277e53db56829ff1fc95a0013c38"
+      },
+      {
+        "code": "MR_DIAG_PHYSICS",
+        "severity": "error",
+        "message": "key 'colliders' not found",
+        "cause": {
+          "kind": "native-stderr-observation",
+          "code_origin": "adapter",
+          "bytes": 75,
+          "sha256": "2c6beda9e73212d670af0c592d00fe0ca46be3a2dec320a9a62cc9e3ae794e2c"
+        },
+        "suggested_actions": [
+          "Revise a lista de colisores e as dimensões das caixas.",
+          "Reexecute a consulta com a mesma entrada da física."
+        ],
+        "documentation": [
+          "docs/SCENE-PHYSICS-PREVIEW.md"
+        ],
+        "domain": "physics",
+        "id": "physics",
+        "evidence_sha256": "2c6beda9e73212d670af0c592d00fe0ca46be3a2dec320a9a62cc9e3ae794e2c"
+      },
+      {
+        "code": "MR_DIAG_RENDERING",
+        "severity": "error",
+        "message": "Expected scene graph version 1",
+        "cause": {
+          "kind": "native-stderr-observation",
+          "code_origin": "adapter",
+          "bytes": 45,
+          "sha256": "39e1a6f0779bd9bfc15c7255f79e96b2c666c2139ee5ad47db341bc98eb7b99c"
+        },
+        "suggested_actions": [
+          "Valide a versão e as dependências da cena.",
+          "Renderize novamente em uma pasta vazia com a mesma câmera e o mesmo quadro."
+        ],
+        "documentation": [
+          "docs/SCENE-VISUAL-QUALITY.md"
+        ],
+        "domain": "rendering",
+        "id": "rendering",
+        "evidence_sha256": "39e1a6f0779bd9bfc15c7255f79e96b2c666c2139ee5ad47db341bc98eb7b99c"
+      },
+      {
+        "code": "MR_DIAG_AUDIO",
+        "severity": "error",
+        "message": "unknown MML token",
+        "cause": {
+          "kind": "native-stderr-observation",
+          "code_origin": "adapter",
+          "bytes": 163,
+          "sha256": "ac4b37ac8541ba3ce25811304c67269aaea3bc7f699cb7e74902c35ef4c1d283"
+        },
+        "suggested_actions": [
+          "Valide a partitura MML e a definição do efeito sonoro.",
+          "Isole o canal informado antes de repetir a exportação."
+        ],
+        "documentation": [
+          "docs/generated/CLI-REFERENCE.md"
+        ],
+        "location": {
+          "channel": 1,
+          "line": 1
+        },
+        "domain": "audio",
+        "id": "audio",
+        "evidence_sha256": "ac4b37ac8541ba3ce25811304c67269aaea3bc7f699cb7e74902c35ef4c1d283"
+      },
+      {
+        "code": "MR_PYTHON_TRACEBACK",
+        "severity": "error",
+        "message": "Python raised an exception; traceback source lines and details were omitted.",
+        "stack": [
+          {
+            "file": "mossrail-byoa45-live.py",
+            "line": 24,
+            "function": "<module>"
+          }
+        ],
+        "location": {
+          "file": "mossrail-byoa45-live.py",
+          "line": 24,
+          "function": "<module>"
+        },
+        "cause": "ValueError",
+        "suggested_actions": [
+          "Inspect the last reported frame in the trusted local source.",
+          "Re-run the failing task with an authorized local test fixture."
+        ],
+        "documentation": "docs/DIAGNOSTICO-ESTRUTURADO.md#pilha",
+        "domain": "stack",
+        "id": "stack",
+        "evidence_sha256": "4d0a8fb8f616ddddfcff13d135134deff1fcf52d98a51895c3cc9c3c19b5b5c3"
+      },
+      {
+        "code": "MR_NETWORK_REFUSED",
+        "severity": "error",
+        "message": "The endpoint refused the connection.",
+        "cause": {
+          "phase": "connect",
+          "code": "refused",
+          "retryable": false
+        },
+        "suggested_actions": [
+          "Check that the intended local service is listening."
+        ],
+        "documentation": "docs/DIAGNOSTICO-ESTRUTURADO.md#rede",
+        "domain": "network",
+        "id": "network",
+        "evidence_sha256": "dd76dcb9636d674673a1ee042b68ec060576d378923cfc14623b51ab4d5490fb"
+      },
+      {
+        "code": "MR_DIAG_PERFORMANCE_LIMIT",
+        "severity": "warning",
+        "message": "native-startup: observed 5.689205 ms; maximum 0 ms.",
+        "cause": "observed_threshold_missed",
+        "suggested_actions": [
+          "repeat the same measured workload",
+          "profile the measured bottleneck"
+        ],
+        "documentation": "docs/METRICAS-DE-PRODUCAO.md",
+        "domain": "performance",
+        "id": "performance",
+        "evidence_sha256": "a4c11f21766f67d23ad40c8a1ab8a4cf87745d9bfe9c9910b3886f78817fea3d"
+      }
+    ],
+    "groups": [
+      {
+        "key": "1dcf232d4e26461c8ff3347fdaaa5fe9a67bbb97694a15de1a2d5b8b4c99e03e",
+        "domain": "assets",
+        "code": "MR_DIAG_ASSETS",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "bytes": 161,
+            "code_origin": "adapter",
+            "kind": "native-stderr-observation",
+            "sha256": "d3cf84a03b4fefc5cb3aa679dcd53e1cb1d2277e53db56829ff1fc95a0013c38"
+          },
+          "code": "MR_DIAG_ASSETS",
+          "documentation": [
+            "docs/MOSSRAIL-ASSET-INVENTORY.md"
+          ],
+          "domain": "assets",
+          "evidence_sha256": "d3cf84a03b4fefc5cb3aa679dcd53e1cb1d2277e53db56829ff1fc95a0013c38",
+          "id": "assets",
+          "message": "invalid PNG signature",
+          "severity": "error",
+          "suggested_actions": [
+            "Confirme que o arquivo corresponde ao formato declarado.",
+            "Importe em um destino vazio e compare o hash do arquivo original."
+          ]
+        }
+      },
+      {
+        "key": "30f0e430969803d9dedee5123fb777bb254453cc8caa848c70e569642166892e",
+        "domain": "runtime",
+        "code": "MR_DIAG_RUNTIME",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "bytes": 92,
+            "code_origin": "adapter",
+            "kind": "native-stderr-observation",
+            "sha256": "fb3034b2afc710d6cea69238d8c17454a678af76b84c46ed4541e2bf076fe547"
+          },
+          "code": "MR_DIAG_RUNTIME",
+          "documentation": [
+            "docs/REPLAY-CRASH.md"
+          ],
+          "domain": "runtime",
+          "evidence_sha256": "fb3034b2afc710d6cea69238d8c17454a678af76b84c46ed4541e2bf076fe547",
+          "id": "runtime",
+          "message": "O processo local emitiu um diagnóstico; o texto livre não foi reproduzido.",
+          "severity": "error",
+          "suggested_actions": [
+            "Reproduza com a mesma entrada e o mesmo projeto.",
+            "Valide o manifesto ou o documento de cena antes de reiniciar."
+          ]
+        }
+      },
+      {
+        "key": "3a74728e6b166a456fbf85ae73480ea7f1cbccc9f65db69c34e6a4d7638c71a5",
+        "domain": "rendering",
+        "code": "MR_DIAG_RENDERING",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "bytes": 45,
+            "code_origin": "adapter",
+            "kind": "native-stderr-observation",
+            "sha256": "39e1a6f0779bd9bfc15c7255f79e96b2c666c2139ee5ad47db341bc98eb7b99c"
+          },
+          "code": "MR_DIAG_RENDERING",
+          "documentation": [
+            "docs/SCENE-VISUAL-QUALITY.md"
+          ],
+          "domain": "rendering",
+          "evidence_sha256": "39e1a6f0779bd9bfc15c7255f79e96b2c666c2139ee5ad47db341bc98eb7b99c",
+          "id": "rendering",
+          "message": "Expected scene graph version 1",
+          "severity": "error",
+          "suggested_actions": [
+            "Valide a versão e as dependências da cena.",
+            "Renderize novamente em uma pasta vazia com a mesma câmera e o mesmo quadro."
+          ]
+        }
+      },
+      {
+        "key": "40cb500c1cb9054611be43b6123804d0c764ec43d4f9528dca2634940900751c",
+        "domain": "compilation",
+        "code": "MR_DIAG_COMPILE",
+        "severity": "error",
+        "location": {
+          "path": "build.cpp",
+          "line": 1
+        },
+        "count": 1,
+        "example": {
+          "cause": "compiler_error",
+          "code": "MR_DIAG_COMPILE",
+          "documentation": "docs/AGENT-SURFACE.md",
+          "domain": "compilation",
+          "evidence_sha256": "6af1a5f413fd327df0c2990b492f5912707a053cb4828fd1764739806146cb15",
+          "id": "compilation",
+          "location": {
+            "column": 14,
+            "line": 1,
+            "path": "build.cpp"
+          },
+          "message": "The compiler reported an error.",
+          "severity": "error",
+          "suggested_actions": [
+            "inspect the cited source in the local compiler context",
+            "rebuild after reviewing related diagnostics"
+          ]
+        }
+      },
+      {
+        "key": "64540ce8792fc2621545a03a62b35c8437d5469fbe49030f4f20812fd754ebd2",
+        "domain": "audio",
+        "code": "MR_DIAG_AUDIO",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "bytes": 163,
+            "code_origin": "adapter",
+            "kind": "native-stderr-observation",
+            "sha256": "ac4b37ac8541ba3ce25811304c67269aaea3bc7f699cb7e74902c35ef4c1d283"
+          },
+          "code": "MR_DIAG_AUDIO",
+          "documentation": [
+            "docs/generated/CLI-REFERENCE.md"
+          ],
+          "domain": "audio",
+          "evidence_sha256": "ac4b37ac8541ba3ce25811304c67269aaea3bc7f699cb7e74902c35ef4c1d283",
+          "id": "audio",
+          "location": {
+            "channel": 1,
+            "line": 1
+          },
+          "message": "unknown MML token",
+          "severity": "error",
+          "suggested_actions": [
+            "Valide a partitura MML e a definição do efeito sonoro.",
+            "Isole o canal informado antes de repetir a exportação."
+          ]
+        }
+      },
+      {
+        "key": "91ee63d376830070f4a3f8ed1cbc45d3be72fbcbbb587627e643d43cebc40d42",
+        "domain": "performance",
+        "code": "MR_DIAG_PERFORMANCE_LIMIT",
+        "severity": "warning",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": "observed_threshold_missed",
+          "code": "MR_DIAG_PERFORMANCE_LIMIT",
+          "documentation": "docs/METRICAS-DE-PRODUCAO.md",
+          "domain": "performance",
+          "evidence_sha256": "a4c11f21766f67d23ad40c8a1ab8a4cf87745d9bfe9c9910b3886f78817fea3d",
+          "id": "performance",
+          "message": "native-startup: observed 5.689205 ms; maximum 0 ms.",
+          "severity": "warning",
+          "suggested_actions": [
+            "repeat the same measured workload",
+            "profile the measured bottleneck"
+          ]
+        }
+      },
+      {
+        "key": "9aa30508145d9b3a57c9cf26fe01a0d5349486a60894bb3c4225eab1db7227ee",
+        "domain": "network",
+        "code": "MR_NETWORK_REFUSED",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "code": "refused",
+            "phase": "connect",
+            "retryable": false
+          },
+          "code": "MR_NETWORK_REFUSED",
+          "documentation": "docs/DIAGNOSTICO-ESTRUTURADO.md#rede",
+          "domain": "network",
+          "evidence_sha256": "dd76dcb9636d674673a1ee042b68ec060576d378923cfc14623b51ab4d5490fb",
+          "id": "network",
+          "message": "The endpoint refused the connection.",
+          "severity": "error",
+          "suggested_actions": [
+            "Check that the intended local service is listening."
+          ]
+        }
+      },
+      {
+        "key": "bfda4276998c277889d5a8b7a7aca158daf63b553857620d37f59402d4241b6e",
+        "domain": "physics",
+        "code": "MR_DIAG_PHYSICS",
+        "severity": "error",
+        "location": null,
+        "count": 1,
+        "example": {
+          "cause": {
+            "bytes": 75,
+            "code_origin": "adapter",
+            "kind": "native-stderr-observation",
+            "sha256": "2c6beda9e73212d670af0c592d00fe0ca46be3a2dec320a9a62cc9e3ae794e2c"
+          },
+          "code": "MR_DIAG_PHYSICS",
+          "documentation": [
+            "docs/SCENE-PHYSICS-PREVIEW.md"
+          ],
+          "domain": "physics",
+          "evidence_sha256": "2c6beda9e73212d670af0c592d00fe0ca46be3a2dec320a9a62cc9e3ae794e2c",
+          "id": "physics",
+          "message": "key 'colliders' not found",
+          "severity": "error",
+          "suggested_actions": [
+            "Revise a lista de colisores e as dimensões das caixas.",
+            "Reexecute a consulta com a mesma entrada da física."
+          ]
+        }
+      },
+      {
+        "key": "e86022798dc8e970a4ea23dccd9c1acfcefbea8c67d2a80a1fed177bccaa0bfa",
+        "domain": "stack",
+        "code": "MR_PYTHON_TRACEBACK",
+        "severity": "error",
+        "location": {
+          "path": "mossrail-byoa45-live.py",
+          "line": 24
+        },
+        "count": 1,
+        "example": {
+          "cause": "ValueError",
+          "code": "MR_PYTHON_TRACEBACK",
+          "documentation": "docs/DIAGNOSTICO-ESTRUTURADO.md#pilha",
+          "domain": "stack",
+          "evidence_sha256": "4d0a8fb8f616ddddfcff13d135134deff1fcf52d98a51895c3cc9c3c19b5b5c3",
+          "id": "stack",
+          "location": {
+            "file": "mossrail-byoa45-live.py",
+            "function": "<module>",
+            "line": 24
+          },
+          "message": "Python raised an exception; traceback source lines and details were omitted.",
+          "severity": "error",
+          "stack": [
+            {
+              "file": "mossrail-byoa45-live.py",
+              "function": "<module>",
+              "line": 24
+            }
+          ],
+          "suggested_actions": [
+            "Inspect the last reported frame in the trusted local source.",
+            "Re-run the failing task with an authorized local test fixture."
+          ]
+        }
+      }
+    ],
+    "baseline": {
+      "schema": "mossrail.diagnostic-baseline/v1",
+      "groups": [
+        {
+          "key": "1dcf232d4e26461c8ff3347fdaaa5fe9a67bbb97694a15de1a2d5b8b4c99e03e",
+          "count": 1
+        },
+        {
+          "key": "30f0e430969803d9dedee5123fb777bb254453cc8caa848c70e569642166892e",
+          "count": 1
+        },
+        {
+          "key": "3a74728e6b166a456fbf85ae73480ea7f1cbccc9f65db69c34e6a4d7638c71a5",
+          "count": 1
+        },
+        {
+          "key": "40cb500c1cb9054611be43b6123804d0c764ec43d4f9528dca2634940900751c",
+          "count": 1
+        },
+        {
+          "key": "64540ce8792fc2621545a03a62b35c8437d5469fbe49030f4f20812fd754ebd2",
+          "count": 1
+        },
+        {
+          "key": "91ee63d376830070f4a3f8ed1cbc45d3be72fbcbbb587627e643d43cebc40d42",
+          "count": 1
+        },
+        {
+          "key": "9aa30508145d9b3a57c9cf26fe01a0d5349486a60894bb3c4225eab1db7227ee",
+          "count": 1
+        },
+        {
+          "key": "bfda4276998c277889d5a8b7a7aca158daf63b553857620d37f59402d4241b6e",
+          "count": 1
+        },
+        {
+          "key": "e86022798dc8e970a4ea23dccd9c1acfcefbea8c67d2a80a1fed177bccaa0bfa",
+          "count": 1
+        }
+      ]
+    },
+    "regressions": null
+  },
+  "limits": [
+    "Local typed inputs are not evidence of provenance without third-party verification.",
+    "Not all possible native failures produce a stack; supported stack domain reads trusted Python capture.",
+    "Suggestions are advisory; reports never run observations, fix code, or send data."
+  ]
+}

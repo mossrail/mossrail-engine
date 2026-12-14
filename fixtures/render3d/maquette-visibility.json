@@ -1,0 +1,10 @@
+{
+  "schema": "mossrail.render3d.visibility/v1",
+  "maquette": "fixtures/workshop/scene-space-maquette.json",
+  "mesh": 0,
+  "size": [120, 90],
+  "camera": [0.75,0,0,0, 0,1,0,0, 0,0,-1.105263157894737,-1, 0,0,-2.105263157894737,0],
+  "eye": [0,0,0],
+  "max_distance": 15,
+  "instances": [[-3,0,-6,2],[2,-1,-8,2],[17,0,-5,2],[0,0,5,2],[0,0,-19,2]]
+}

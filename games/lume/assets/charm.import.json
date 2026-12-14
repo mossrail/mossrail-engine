@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "id": "lume-charm",
+  "author": "Original Pixel Engine fixture",
+  "license": "MIT",
+  "palette": [
+    "#ffe8a3",
+    "#95dabc"
+  ]
+}

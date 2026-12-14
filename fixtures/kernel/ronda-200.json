@@ -1,0 +1,821 @@
+{
+  "schema": "mossrail.kernel-schedule/v1",
+  "scale": [
+    1,
+    1
+  ],
+  "max_steps": 4,
+  "frames": [
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0,
+      "reload": "weather=drizzle"
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0,
+      "reload": "weather=clear"
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    },
+    {
+      "elapsed_ns": 16666667,
+      "paused": 0
+    }
+  ],
+  "modules": [
+    "clock",
+    "jobs",
+    "registry",
+    "resources",
+    "simulation",
+    "presentation",
+    "data-extension"
+  ]
+}

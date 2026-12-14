@@ -1,0 +1,166 @@
+{
+  "blockout": {
+    "meters_per_unit": 0.01,
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "parts": [
+      {
+        "id": "deck",
+        "min": [
+          -155,
+          0,
+          -56
+        ],
+        "max": [
+          155,
+          18,
+          56
+        ],
+        "layer": "base",
+        "collider": true
+      },
+      {
+        "id": "left-pier",
+        "min": [
+          -145,
+          18,
+          -23
+        ],
+        "max": [
+          -109,
+          204,
+          23
+        ],
+        "layer": "beams",
+        "collider": true
+      },
+      {
+        "id": "right-pier",
+        "min": [
+          109,
+          18,
+          -23
+        ],
+        "max": [
+          145,
+          204,
+          23
+        ],
+        "layer": "beams",
+        "collider": true
+      },
+      {
+        "id": "beam",
+        "min": [
+          -145,
+          204,
+          -25
+        ],
+        "max": [
+          145,
+          240,
+          25
+        ],
+        "layer": "beams",
+        "collider": true
+      },
+      {
+        "id": "upper-cap",
+        "min": [
+          -153,
+          240,
+          -33
+        ],
+        "max": [
+          153,
+          254,
+          33
+        ],
+        "layer": "trim",
+        "collider": false
+      },
+      {
+        "id": "left-band",
+        "min": [
+          -151,
+          103,
+          -27
+        ],
+        "max": [
+          -103,
+          114,
+          27
+        ],
+        "layer": "trim",
+        "collider": false
+      },
+      {
+        "id": "right-band",
+        "min": [
+          103,
+          103,
+          -27
+        ],
+        "max": [
+          151,
+          114,
+          27
+        ],
+        "layer": "trim",
+        "collider": false
+      },
+      {
+        "id": "baffle",
+        "min": [
+          -23,
+          196,
+          15
+        ],
+        "max": [
+          23,
+          229,
+          40
+        ],
+        "layer": "detail",
+        "collider": false
+      }
+    ]
+  },
+  "usd": {
+    "path": "fixtures/studio-grade/geometry/fixture.usda",
+    "sha256": "cfbb22f14bf3a55a52d38479ac596fb69886ae39641fe3f598de1f63a08d112b"
+  },
+  "lods": [
+    {
+      "id": "near",
+      "layers": [
+        "base",
+        "beams",
+        "trim",
+        "detail"
+      ]
+    },
+    {
+      "id": "medium",
+      "layers": [
+        "base",
+        "beams",
+        "trim"
+      ]
+    },
+    {
+      "id": "far",
+      "layers": [
+        "base",
+        "beams"
+      ]
+    }
+  ],
+  "texture": 128,
+  "max_triangles": 120,
+  "weld_tolerance": 1e-05,
+  "views": 8
+}

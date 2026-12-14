@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "ilha",
+  "kind": "sprite",
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325C",
+    "#55416C",
+    "#765078",
+    "#9C5E83",
+    "#C07083",
+    "#E68979",
+    "#FBA46F",
+    "#FFD086",
+    "#FFE8B0",
+    "#FFF5D9",
+    "#25233A",
+    "#39344C",
+    "#53435B",
+    "#715361",
+    "#91646D",
+    "#B88079",
+    "#D69C83",
+    "#18334B",
+    "#225268",
+    "#2B7280",
+    "#378D82",
+    "#5EAA85",
+    "#92C785",
+    "#C3DF9B",
+    "#2B3153",
+    "#405482",
+    "#5C76AC",
+    "#88A3D2",
+    "#F26091"
+  ],
+  "size": [
+    89,
+    33
+  ],
+  "layers": [
+    {
+      "id": "art"
+    }
+  ],
+  "cels": {
+    "ink-0": [
+      ".........................................................................................",
+      ".........................................................................................",
+      ".........................................................................................",
+      ".........................................................................................",
+      ".................................................DDDDDDDDDDDDDDD.........................",
+      "................................................DDDDDDDDDDDDDDDDD........................",
+      "..............................................DDDDDDDDDDDDDDDDDDDDD......................",
+      ".............................................DDDDLLLLLLLLLLLLLLDDDDD.....................",
+      "..............................D............DDDDDLLLLLLLLLLLLLLLLLDDDDD...................",
+      ".............................DDDDDDDDDDDDDDDDDDLLLLLLLLLLLLLLNLLLLDDDDD..................",
+      "...........................DDDDDDDDDDDDDDDDDDLLLLLLLLLLLNNOOOONNLLLLDDDDDD...............",
+      "..........................DDDDDDDLDDDDDDDDDDLLLLLOOOOOOOOONNNNNNNNLLLDDDDDDD.............",
+      ".........................DDDDDDDLLLLLLLLLLOOOOOOONNNNNNNNNNNNNNNPNNNLLLDDDDDDDD..........",
+      ".........D.............DDDDDDDLLLLLLLNNOOONNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLDDDDDDDD.......",
+      "........DDDDDDDDDDDDDDDDDDDDDLLLLLLNNOONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLLDDDDDD......",
+      "......DDDDDDDDDDDDDDDDDDDDDDLLLLLNOOONNNNNNNNNNNNNNNNNNPNNNNNNNNNNNNNNNNNNNLLLLLDDDD.....",
+      ".....DDDDDDDLDDDDDDDDDDDDDLLLOOOOONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLLLD.....",
+      "....DDDDDDLLLLNLLLLLLLLOOOOOOLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLLLLLD....",
+      "...DDDDLLLLLLNNNNNNOOOONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPNLLLLLLLLDD...",
+      ".DDDDLLLLLLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLLLLLNNNNNNNNNNNNNNNNNNNNNNNLLLLLLLLLLDD..",
+      "DDLLLLLLLLNNNNNNNNNNNNNPNNNNNNNNNNNNNNNNNLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNNNNLLLLLLLLLLDD..",
+      "LLLLLLLLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLLLLLLLLLLLLLLLLLLLLLLLLLLKLLLLLLLLLLLLLLLLLLLLLLDD.",
+      "LLLLLLLLLLLLLLLNNNNNNNNNNNNNNNLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLKKLLLLLLLLLLLLLLLLLLLLLLLDDD",
+      "LLLLLLLLLLLLLLLLLLLLLLNLLLLLLLLLLLLLLLLLLLLLLKKKKKKKKLLLLLLKKLLLLLLLLLLLLLLLLLLLLLLLLLLDD",
+      "DLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLKKKKKLLLLLLLLKKKKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD",
+      "DLLLLLLLLLLLLLLLLLLLLLLKKKKKKLLLLLLKKKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD",
+      ".LLLLLLPLLLLLLLLLLLKKKKLLLLLLKKKKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD",
+      ".LLLLLLLLLLLLLKKKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD.",
+      ".LLLLLLLLLKKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD.",
+      ".DLLLLLKKKLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD.",
+      ".DLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDD.",
+      ".DLDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD.",
+      ".DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD."
+    ]
+  },
+  "frames": [
+    {
+      "id": "idle",
+      "pivot": [
+        48,
+        15
+      ],
+      "duration": 8,
+      "hitbox": [
+        -3,
+        -6,
+        6,
+        6
+      ],
+      "cels": {
+        "art": "ink-0"
+      }
+    }
+  ],
+  "provenance": {
+    "source": "Amostra original criada para a Pixel Engine",
+    "approval": "fixture"
+  }
+}

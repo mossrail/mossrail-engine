@@ -1,0 +1,23 @@
+{
+  "schema": "mossrail.controller-course/v1",
+  "mode": "side",
+  "start": [0, 0, 0],
+  "world": {
+    "solids": [
+      {"id":"ground","lo":[-160,-24,-64],"hi":[720,0,64],"velocity":[0,0,0]},
+      {"id":"upper-shelf","lo":[300,0,-64],"hi":[520,38,64],"velocity":[0,0,0]},
+      {"id":"end-wall","lo":[520,0,-64],"hi":[560,500,64],"velocity":[0,0,0]}
+    ],
+    "ramps": [
+      {"id":"approach-ramp","lo":[80,0,-64],"hi":[320,48,64],"axis":"x","rise":"positive"}
+    ],
+    "zones": [
+      {"id":"shelf-ladder","lo":[280,36,-48],"hi":[510,310,48],"kind":"ladder"}
+    ]
+  },
+  "inputs": [
+    {"repeat":16,"x":1},
+    {"repeat":6,"y":1,"buttons":["climb"]},
+    {"repeat":20,"x":1}
+  ]
+}

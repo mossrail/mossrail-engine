@@ -1,0 +1,6 @@
+.mr-prefab-plan{max-width:min(34rem,93vw);background:var(--panel);color:var(--ink);border:1px solid var(--line-2);border-radius:.5rem;padding:1rem}
+.mr-prefab-plan::backdrop{background:#151020aa}
+.mr-prefab-plan label{display:block;margin:.42rem 0}
+.mr-prefab-plan label input{width:100%}
+.mr-prefab-plan output{display:block;min-height:1.5em;margin:.5em 0;overflow-wrap:anywhere}
+.mr-prefab-plan ol{max-height:8rem;overflow:auto}

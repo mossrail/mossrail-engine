@@ -1,0 +1,2695 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:schemas:agent-protocol:v1",
+  "title": "Mossrail local agent wire contracts v1",
+  "description": "Use the named selectors in interface-catalog.v1.json. JSON Lines framing, workspace semantics and lifecycle are enforced by the live server.",
+  "anyOf": [
+    {
+      "$ref": "#/$defs/rpcRequest"
+    },
+    {
+      "$ref": "#/$defs/rpcBatch"
+    },
+    {
+      "$ref": "#/$defs/rpcResponse"
+    },
+    {
+      "$ref": "#/$defs/rpcBatchResponse"
+    },
+    {
+      "$ref": "#/$defs/mcpRequest"
+    },
+    {
+      "$ref": "#/$defs/mcpResponse"
+    }
+  ],
+  "$defs": {
+    "workspacePath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512,
+      "pattern": "^(?:[^./\\\\:\\u0000-\\u001f\\u007f\\ud800-\\udfff][^/\\\\:\\u0000-\\u001f\\u007f\\ud800-\\udfff]{0,179}/){0,23}[^./\\\\:\\u0000-\\u001f\\u007f\\ud800-\\udfff][^/\\\\:\\u0000-\\u001f\\u007f\\ud800-\\udfff]{0,179}$(?![\\s\\S])",
+      "description": "Limits apply to UTF-8 bytes per path segment; workspace resolves without symlinks. Shape cannot attest filesystem safety."
+    },
+    "rpc_npc_plan": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "request"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_npc_apply_action": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "request"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_mossrail_capabilities": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "rpc_scene_inspect": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_query": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "contains": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "roots": {
+          "type": "boolean"
+        },
+        "has": {
+          "anyOf": [
+            {
+              "enum": [
+                "sprite",
+                "motion",
+                "collider2d"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fields": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "id",
+                  "parent",
+                  "local",
+                  "world",
+                  "has_sprite",
+                  "has_motion",
+                  "collider2d",
+                  "collider2d_world"
+                ]
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16384
+        },
+        "expected_revision": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "roots": {
+                "const": true
+              }
+            },
+            "required": [
+              "roots"
+            ]
+          },
+          "then": {
+            "properties": {
+              "parent": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "rpc_scene_validate": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_apply": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "actor": {
+          "type": "string",
+          "maxLength": 96,
+          "minLength": 1
+        },
+        "dry_run": {
+          "type": "boolean"
+        },
+        "operations": {
+          "$ref": "urn:mossrail:schemas:agent-scene-operations:v1"
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "operations"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_ecs_plan": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        }
+      },
+      "required": [
+        "path",
+        "snapshot",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_physics_preview": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "probe": {
+          "type": "object",
+          "required": [
+            "box",
+            "velocity"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "box": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number"
+              }
+            },
+            "velocity": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number"
+              }
+            },
+            "layer": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4294967295
+            },
+            "mask": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4294967295
+            },
+            "ticks": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 120
+            }
+          }
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "probe"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_diff": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "base_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "contains": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "kind": {
+          "anyOf": [
+            {
+              "enum": [
+                "added",
+                "removed",
+                "changed"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fields": {
+          "anyOf": [
+            {
+              "type": "array",
+              "uniqueItems": true,
+              "minItems": 1,
+              "items": {
+                "enum": [
+                  "parent",
+                  "local",
+                  "world",
+                  "collider2d",
+                  "collider2d_world",
+                  "sprite_digest",
+                  "track_digest",
+                  "other_digest"
+                ]
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 32768
+        }
+      },
+      "required": [
+        "path",
+        "base_revision",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_watch": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "after_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000
+        }
+      },
+      "required": [
+        "path",
+        "after_revision"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_audit": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_history": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "rpc_scene_revert": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "transaction": {
+          "type": "string",
+          "pattern": "^[0-9]{20}-[a-f0-9]{16}$(?![\\s\\S])"
+        },
+        "actor": {
+          "type": "string",
+          "maxLength": 96,
+          "minLength": 1
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "transaction"
+      ],
+      "additionalProperties": false
+    },
+    "rpcRequest": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "npc.plan"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_npc_plan"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "npc.apply_action"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_npc_apply_action"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "mossrail.capabilities"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_mossrail_capabilities"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.inspect"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_inspect"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.query"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_query"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.validate"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_validate"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.apply"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_apply"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.ecs_plan"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_ecs_plan"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.physics_preview"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_physics_preview"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.diff"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_diff"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.watch"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_watch"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.audit"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_audit"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.history"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_history"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "scene.revert"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "params": {
+              "$ref": "#/$defs/rpc_scene_revert"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "rpcBatch": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rpcRequest"
+      },
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "mcpInitialize": {
+      "type": "object",
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "method": {
+          "const": "initialize"
+        },
+        "id": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "maxLength": 128
+        },
+        "params": {
+          "type": "object",
+          "properties": {
+            "protocolVersion": {
+              "const": "2025-11-25"
+            },
+            "clientInfo": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "version": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                }
+              },
+              "required": [
+                "name",
+                "version"
+              ]
+            },
+            "capabilities": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "protocolVersion",
+            "clientInfo",
+            "capabilities"
+          ]
+        }
+      },
+      "required": [
+        "jsonrpc",
+        "method",
+        "id",
+        "params"
+      ],
+      "additionalProperties": false
+    },
+    "mcpInitialized": {
+      "type": "object",
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "method": {
+          "const": "notifications/initialized"
+        }
+      },
+      "required": [
+        "jsonrpc",
+        "method"
+      ],
+      "additionalProperties": false
+    },
+    "mcpPing": {
+      "type": "object",
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "method": {
+          "const": "ping"
+        },
+        "id": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "maxLength": 128
+        },
+        "params": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "jsonrpc",
+        "method",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "mcpListTools": {
+      "type": "object",
+      "properties": {
+        "jsonrpc": {
+          "const": "2.0"
+        },
+        "method": {
+          "const": "tools/list"
+        },
+        "id": {
+          "type": [
+            "string",
+            "integer"
+          ],
+          "maxLength": 128
+        },
+        "params": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "jsonrpc",
+        "method",
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_mossrail_capabilities": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "mcp_npc_apply_action": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "request"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_npc_plan": {
+      "type": "object",
+      "properties": {
+        "request": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "request"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_apply": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "actor": {
+          "type": "string",
+          "maxLength": 96,
+          "minLength": 1
+        },
+        "dry_run": {
+          "type": "boolean"
+        },
+        "operations": {
+          "$ref": "urn:mossrail:schemas:agent-scene-operations:v1"
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "operations"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_audit": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_diff": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "base_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "contains": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "kind": {
+          "enum": [
+            "added",
+            "removed",
+            "changed"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "parent",
+              "local",
+              "world",
+              "collider2d",
+              "collider2d_world",
+              "sprite_digest",
+              "track_digest",
+              "other_digest"
+            ]
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 32768
+        }
+      },
+      "required": [
+        "path",
+        "base_revision",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_ecs_plan": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        }
+      },
+      "required": [
+        "path",
+        "snapshot",
+        "expected_revision"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_history": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_inspect": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_physics_preview": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "probe": {
+          "type": "object",
+          "required": [
+            "box",
+            "velocity"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "box": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number"
+              }
+            },
+            "velocity": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number"
+              }
+            },
+            "layer": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4294967295
+            },
+            "mask": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4294967295
+            },
+            "ticks": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 120
+            }
+          }
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "probe"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_plan": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "actor": {
+          "type": "string",
+          "maxLength": 96,
+          "minLength": 1
+        },
+        "operations": {
+          "$ref": "urn:mossrail:schemas:agent-scene-operations:v1"
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "operations"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_query": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "contains": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "parent": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "roots": {
+          "type": "boolean"
+        },
+        "has": {
+          "enum": [
+            "sprite",
+            "motion",
+            "collider2d"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "id",
+              "parent",
+              "local",
+              "world",
+              "has_sprite",
+              "has_motion",
+              "collider2d",
+              "collider2d_world"
+            ]
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16384
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "roots": {
+                "const": true
+              }
+            },
+            "required": [
+              "roots"
+            ]
+          },
+          "then": {
+            "properties": {
+              "parent": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "mcp_scene_revert": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "transaction": {
+          "type": "string",
+          "pattern": "^[0-9]{20}-[a-f0-9]{16}$(?![\\s\\S])"
+        },
+        "actor": {
+          "type": "string",
+          "maxLength": 96,
+          "minLength": 1
+        }
+      },
+      "required": [
+        "path",
+        "expected_revision",
+        "transaction"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_validate": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "mcp_scene_watch": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "after_revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5000
+        }
+      },
+      "required": [
+        "path",
+        "after_revision"
+      ],
+      "additionalProperties": false
+    },
+    "mcpCallTool": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "mossrail_capabilities"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_mossrail_capabilities"
+                }
+              },
+              "required": [
+                "name"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "npc_apply_action"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_npc_apply_action"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "npc_plan"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_npc_plan"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_apply"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_apply"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_audit"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_audit"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_diff"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_diff"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_ecs_plan"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_ecs_plan"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_history"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_history"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_inspect"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_inspect"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_physics_preview"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_physics_preview"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_plan"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_plan"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_query"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_query"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_revert"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_revert"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_validate"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_validate"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "method": {
+              "const": "tools/call"
+            },
+            "id": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "maxLength": 128
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "scene_watch"
+                },
+                "arguments": {
+                  "$ref": "#/$defs/mcp_scene_watch"
+                }
+              },
+              "required": [
+                "name",
+                "arguments"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "method",
+            "id",
+            "params"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "mcpRequest": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/mcpInitialize"
+        },
+        {
+          "$ref": "#/$defs/mcpInitialized"
+        },
+        {
+          "$ref": "#/$defs/mcpPing"
+        },
+        {
+          "$ref": "#/$defs/mcpListTools"
+        },
+        {
+          "$ref": "#/$defs/mcpCallTool"
+        }
+      ]
+    },
+    "errorDetails": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "sceneInspect": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": 1
+        },
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "nodes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16384
+        },
+        "roots": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16384
+        },
+        "sprites": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "animation_tracks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "camera": {
+          "type": "boolean"
+        },
+        "tile_map": {
+          "type": "boolean"
+        },
+        "colliders2d": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16384
+        }
+      },
+      "required": [
+        "schema",
+        "path",
+        "revision",
+        "nodes",
+        "roots",
+        "sprites",
+        "animation_tracks",
+        "camera",
+        "tile_map",
+        "colliders2d"
+      ],
+      "additionalProperties": false
+    },
+    "sceneValidate": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": 1
+        },
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "valid": {
+          "const": true
+        },
+        "checks": {
+          "type": "array",
+          "const": [
+            "native_scene_graph",
+            "native_collider2d",
+            "sprite_and_track_references"
+          ]
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {},
+          "minItems": 0,
+          "maxItems": 0
+        }
+      },
+      "required": [
+        "schema",
+        "path",
+        "revision",
+        "valid",
+        "checks",
+        "diagnostics"
+      ],
+      "additionalProperties": false
+    },
+    "sceneDryRun": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": 1
+        },
+        "dry_run": {
+          "const": true
+        },
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "before": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "after": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "changed": {
+          "type": "boolean"
+        },
+        "operations": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        }
+      },
+      "required": [
+        "schema",
+        "dry_run",
+        "path",
+        "before",
+        "after",
+        "changed",
+        "operations"
+      ],
+      "additionalProperties": false
+    },
+    "sceneWatch": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": 1
+        },
+        "path": {
+          "$ref": "#/$defs/workspacePath"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "after_revision": {
+          "type": "string",
+          "minLength": 64,
+          "maxLength": 64,
+          "pattern": "^[0-9a-f]{64}$(?![\\s\\S])"
+        },
+        "changed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "schema",
+        "path",
+        "revision",
+        "after_revision",
+        "changed"
+      ],
+      "additionalProperties": false
+    },
+    "rpcResponse": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "result": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "id",
+            "result"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "error": {
+              "$ref": "#/$defs/errorDetails"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "id",
+            "error"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "rpcBatchResponse": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/rpcResponse"
+      },
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "mcpToolPayload": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "const": "text"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "structuredContent": {
+          "type": "object"
+        },
+        "isError": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "additionalProperties": false
+    },
+    "mcpResponse": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "result": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "protocolVersion": {
+                      "const": "2025-11-25"
+                    },
+                    "capabilities": {
+                      "type": "object",
+                      "properties": {
+                        "tools": {
+                          "type": "object",
+                          "properties": {
+                            "listChanged": {
+                              "const": false
+                            }
+                          },
+                          "required": [
+                            "listChanged"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "tools"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "serverInfo": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "const": "mossrail"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "title": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "name",
+                        "version",
+                        "title"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "instructions": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "protocolVersion",
+                    "capabilities",
+                    "serverInfo",
+                    "instructions"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "tools": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "enum": [
+                              "mossrail_capabilities",
+                              "npc_apply_action",
+                              "npc_plan",
+                              "scene_apply",
+                              "scene_audit",
+                              "scene_diff",
+                              "scene_ecs_plan",
+                              "scene_history",
+                              "scene_inspect",
+                              "scene_physics_preview",
+                              "scene_plan",
+                              "scene_query",
+                              "scene_revert",
+                              "scene_validate",
+                              "scene_watch"
+                            ]
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "inputSchema": {
+                            "type": "object"
+                          },
+                          "annotations": {
+                            "type": "object",
+                            "properties": {
+                              "readOnlyHint": {
+                                "type": "boolean"
+                              },
+                              "destructiveHint": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "readOnlyHint"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "description",
+                          "inputSchema",
+                          "annotations"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1,
+                      "maxItems": 15
+                    }
+                  },
+                  "required": [
+                    "tools"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "$ref": "#/$defs/mcpToolPayload"
+                },
+                {
+                  "type": "object",
+                  "properties": {},
+                  "required": [],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "id",
+            "result"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "jsonrpc": {
+              "const": "2.0"
+            },
+            "id": {
+              "anyOf": [
+                {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "error": {
+              "$ref": "#/$defs/errorDetails"
+            }
+          },
+          "required": [
+            "jsonrpc",
+            "id",
+            "error"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

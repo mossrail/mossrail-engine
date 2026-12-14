@@ -1,0 +1,57 @@
+{
+  "milestone": "BYOA 09: checkpoints nativos e gates de produção paralelos",
+  "accepted_of_original_65": 0,
+  "spec_topics_with_some_implementation": 68,
+  "gate_receipt": "BYOA-09-GATE-RECEIPT.json",
+  "gate_count": 7,
+  "gates_passed": 7,
+  "receipt_sha256": "1bb3f0bfad0110c4e85f61fb5e4ca46d9fcc60f7e9bfff7a34f32bba1e7cd9c1",
+  "native_checkpoints": {
+    "platform": "Linux headless",
+    "templates": [
+      "platformer",
+      "topdown-rpg",
+      "roguelike"
+    ],
+    "baseline_ticks_exact": 432,
+    "ecs_final_byte_exact": true,
+    "backup_recovery": true,
+    "modeled_scope": "versioned slot persistence; not arbitrary entities, async or Web"
+  },
+  "project_kit": "Local in-place project layout migration with bounded and reproducible integrity lock. Existing files preserved and native validation run on Ronda Neon.",
+  "visual_script": "Offline bounded interpreter; eight tests including 100 independent oracle batches. Not integrated with the player or editor.",
+  "level_gate": "Native A* for three static cardinal paths and two sight assertions; new wall introduced in separate native regression. Not a dynamic physics reachability test.",
+  "art_gate": "Three original Clareira PNGs, five tests; metadata and consistency only, not provenance certification.",
+  "agent_workflow": {
+    "cli": {
+      "bytes": 639,
+      "calls": 3
+    },
+    "mcp": {
+      "bytes": 1671,
+      "calls": 3,
+      "separate_handshake_reply_bytes": 275
+    },
+    "read_scope": "inspect plus 2 field-projected query pages; reply bytes, not tokens",
+    "render_sha256_before_restored": "d06469e9c54930abb62d5d7083b36b3ba3ac6b9bbc5b9bbbca08a1e20346a32e",
+    "render_sha256_edited": "1619d1e41a0f24dca99a600006da732ea90dc169314195ab2ff590e740de9f75",
+    "rpc": {
+      "bytes": 741,
+      "calls": 3
+    },
+    "scene_revision_after": "b22fab1c49237fb63e23a06d501ae8bbf740f6e8022f587d02fdc35d870e04d2",
+    "scene_revision_before": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+    "snapshot": {
+      "bytes": 100946,
+      "reads": 1
+    }
+  },
+  "new_art": false,
+  "published": false,
+  "integrated_regressions": {
+    "build": "make -j4 passed",
+    "suites": "make -j2 test test-tools passed",
+    "source_release": "675 source files verified with identical builds",
+    "wasm_native_checkpoints": "Unavailable by design; no checkpoint storage in WebAssembly."
+  }
+}

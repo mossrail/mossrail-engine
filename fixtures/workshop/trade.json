@@ -1,0 +1,7 @@
+{
+  "wave": "triangle",
+  "freq_start": 391,
+  "freq_end": 660,
+  "attack": 0.024,
+  "decay": 0.08
+}

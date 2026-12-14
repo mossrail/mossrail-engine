@@ -1,0 +1,165 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 75,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "requirements": [
+    {
+      "criterion": "equivalente programático para autoria visual",
+      "verification": "visual",
+      "result": "pass",
+      "rule": 1,
+      "receipt_sha256": "b9ff7939114aa836c29390bdc4fa456faa5169b1cbe09e24b9f8759d6c1852b0"
+    },
+    {
+      "criterion": "artefatos gerados inspecionáveis",
+      "verification": "inspection",
+      "result": "pass",
+      "rule": 2,
+      "receipt_sha256": "c0fb919764292a1f2ed79682499f58e4fe5348d35c45b5850e818976fa482143"
+    },
+    {
+      "criterion": "diagnósticos estruturados",
+      "verification": "runtime",
+      "result": "pass",
+      "rule": 3,
+      "receipt_sha256": "105c56b471c6da5dd3aac1de18b371ef74dbe5bf88578fa8a77be3c11b3fee65"
+    },
+    {
+      "criterion": "validação de alterações",
+      "verification": "transactions",
+      "result": "pass",
+      "rule": 4,
+      "receipt_sha256": "10d0ea415ce9758478c5d5c703117b1733492ce922c0e95c42446e7648f65492"
+    },
+    {
+      "criterion": "proteção e reversão",
+      "verification": "transactions",
+      "result": "pass",
+      "rule": 5,
+      "receipt_sha256": "10d0ea415ce9758478c5d5c703117b1733492ce922c0e95c42446e7648f65492"
+    },
+    {
+      "criterion": "contratos verificáveis e documentados",
+      "verification": "contracts",
+      "result": "pass",
+      "rule": 6,
+      "receipt_sha256": "36cf205c1b8b20828df82889263c0a427b27a7589651073f1ed72450db043435"
+    },
+    {
+      "criterion": "extensões e módulos descobríveis",
+      "verification": "contracts",
+      "result": "pass",
+      "rule": 7,
+      "receipt_sha256": "36cf205c1b8b20828df82889263c0a427b27a7589651073f1ed72450db043435"
+    },
+    {
+      "criterion": "infraestrutura de testes e critérios reproduzíveis",
+      "verification": "release",
+      "result": "pass",
+      "rule": 8,
+      "receipt_sha256": "e09751a649910a9a2871dd8cd79ff93aba785eee9a30341cd52008ec21953a81"
+    },
+    {
+      "criterion": "consulta seletiva e paginada",
+      "verification": "inspection",
+      "result": "pass",
+      "rule": 9,
+      "receipt_sha256": "c0fb919764292a1f2ed79682499f58e4fe5348d35c45b5850e818976fa482143"
+    },
+    {
+      "criterion": "dependências externas opcionais",
+      "verification": "runtime",
+      "result": "pass",
+      "rule": 10,
+      "receipt_sha256": "105c56b471c6da5dd3aac1de18b371ef74dbe5bf88578fa8a77be3c11b3fee65"
+    },
+    {
+      "criterion": "medição de desempenho",
+      "verification": "runtime",
+      "result": "pass",
+      "rule": 11,
+      "receipt_sha256": "105c56b471c6da5dd3aac1de18b371ef74dbe5bf88578fa8a77be3c11b3fee65"
+    },
+    {
+      "criterion": "caminho de build/distribuição para projetos do editor",
+      "verification": "build",
+      "result": "pass",
+      "rule": 12,
+      "receipt_sha256": "06d30f737535db7496b0c64e040fbd6d739601c8756ccff6bc9804231f645f18"
+    },
+    {
+      "criterion": "automação sem interface gráfica obrigatória",
+      "verification": "build",
+      "result": "pass",
+      "rule": 13,
+      "receipt_sha256": "06d30f737535db7496b0c64e040fbd6d739601c8756ccff6bc9804231f645f18"
+    },
+    {
+      "criterion": "rastreabilidade por revisão e autor",
+      "verification": "transactions",
+      "result": "pass",
+      "rule": 14,
+      "receipt_sha256": "10d0ea415ce9758478c5d5c703117b1733492ce922c0e95c42446e7648f65492"
+    },
+    {
+      "criterion": "interfaces de produção separadas de demos e sondas",
+      "verification": "release",
+      "result": "pass",
+      "rule": 15,
+      "receipt_sha256": "e09751a649910a9a2871dd8cd79ff93aba785eee9a30341cd52008ec21953a81"
+    }
+  ],
+  "checks": [
+    {
+      "name": "all-unit.log",
+      "log_sha256": "b5cf58f8257cad6f3d0c97f9d58811629921553ec56826ac787613a46574fc27",
+      "exit": 0
+    },
+    {
+      "name": "wasi.log",
+      "log_sha256": "bb6941d58d13cf0a0de70cc4f1d7e9de79435303bff2c54ef6589f03b018c27f",
+      "exit": 0
+    },
+    {
+      "name": "contract.json",
+      "log_sha256": "b857322788c176513c198bb0090b58dc91ec5c1205130b427ccfe2c9da0425af",
+      "exit": 0
+    },
+    {
+      "name": "distribution.json",
+      "log_sha256": "05a28d4e881758eb29db8f4de42304baf3dcb5eb188802ec38338781ffb4831e",
+      "exit": 0
+    },
+    {
+      "name": "build-runtime.json",
+      "log_sha256": "a630f00c6be1c3682bfa8d764ce771656f7fec7ee2fa7bce9d43ae63c46628bb",
+      "exit": 0
+    },
+    {
+      "name": "terrain-editor.log",
+      "log_sha256": "6e1fc5f9213e473c102ea4a0924dc2cf26f0ca62f0bde6b93acec3c62d978e27",
+      "exit": 0
+    },
+    {
+      "name": "animation-editor.log",
+      "log_sha256": "c057aff69ab5eec1ef126af5004b89d87069d881ff1e2e081f190845df16f0ad",
+      "exit": 0
+    }
+  ],
+  "preview": {
+    "rules": 15,
+    "headless_checks": 6,
+    "public_routes": 90,
+    "api_methods": 14,
+    "discovered_components": 29,
+    "unchanged_replay_frames": 200,
+    "editor_wasm_sha256": "782394156f87e66ad9ea02000beabe1361b156510ff0c32539418543bce6f79b",
+    "portable_ui_offline": true
+  },
+  "limits": [
+    "Evidence for supported product paths and recorded contracts; not universal equivalence for untested operations.",
+    "No graphical editor interaction required for headless authoring/export; Chromium ran real local Game View to verify distribution.",
+    "Native plugins are still reserved, platform coverage and template/multiplayer parity are independent requirements. No external hosting or hardware test."
+  ]
+}

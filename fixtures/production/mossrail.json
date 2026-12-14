@@ -1,0 +1,221 @@
+{
+  "schema": "mossrail.production/v1",
+  "project": "mossrail",
+  "roadmap": [
+    {
+      "id": "engine-roadmap",
+      "title": "Fechamento por seção",
+      "milestones": [
+        "base",
+        "gameplay"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "base",
+      "title": "Estrutura verificável",
+      "target": null
+    },
+    {
+      "id": "gameplay",
+      "title": "Consistência do gameplay",
+      "target": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "structure",
+      "title": "Verificar o repositório da engine",
+      "milestone": "base",
+      "status": "done",
+      "depends_on": [],
+      "requirements": [
+        70
+      ],
+      "files": [
+        "engine.layout.json",
+        "mcp/serve",
+        "scripts/check-engine-layout"
+      ],
+      "commits": [],
+      "tests": [
+        "layout-gate"
+      ],
+      "assets": [],
+      "scenes": []
+    },
+    {
+      "id": "kit",
+      "title": "Abrir projetos estruturados",
+      "milestone": "base",
+      "status": "done",
+      "depends_on": [
+        "structure"
+      ],
+      "requirements": [
+        71
+      ],
+      "files": [
+        "tools/mossrail_project_kit.py",
+        "parsers/project_manifest.cpp"
+      ],
+      "commits": [],
+      "tests": [
+        "project-gate"
+      ],
+      "assets": [],
+      "scenes": []
+    },
+    {
+      "id": "observe-structure",
+      "title": "Revisar os vínculos de produção",
+      "milestone": "base",
+      "status": "todo",
+      "depends_on": [
+        "kit"
+      ],
+      "requirements": [
+        66
+      ],
+      "files": [
+        "docs/REQUIREMENTS.json"
+      ],
+      "commits": [],
+      "tests": [
+        "layout-gate"
+      ],
+      "assets": [],
+      "scenes": []
+    },
+    {
+      "id": "recover-reward",
+      "title": "Recuperar recompensa com inventário sem espaço",
+      "milestone": "gameplay",
+      "status": "blocked",
+      "depends_on": [
+        "kit"
+      ],
+      "requirements": [
+        27,
+        28,
+        53
+      ],
+      "files": [
+        "tools/mossrail-portable-gameplay.js"
+      ],
+      "commits": [],
+      "tests": [
+        "capacity-reproduction"
+      ],
+      "assets": [],
+      "scenes": [
+        "example-scene"
+      ]
+    },
+    {
+      "id": "verify-campaign",
+      "title": "Verificar o loop da campanha sem travamento",
+      "milestone": "gameplay",
+      "status": "todo",
+      "depends_on": [
+        "recover-reward"
+      ],
+      "requirements": [
+        25,
+        53
+      ],
+      "files": [
+        "tests/test_mossrail_portable_gameplay.py"
+      ],
+      "commits": [],
+      "tests": [
+        "campaign-test"
+      ],
+      "assets": [
+        "clareira-art"
+      ],
+      "scenes": []
+    }
+  ],
+  "records": [
+    {
+      "id": "closure-method",
+      "kind": "decision",
+      "task": "structure",
+      "title": "Concentrar o aceite",
+      "status": "accepted",
+      "detail": "Fechar um tópico com implementação e testes integrados antes de abrir o seguinte.",
+      "severity": null
+    },
+    {
+      "id": "reward-binding",
+      "kind": "issue",
+      "task": "recover-reward",
+      "title": "Perfil de teste de um slot bloqueia recompensa",
+      "status": "open",
+      "detail": "O evento de objetivo do motor chega, mas a recompensa não cabe no slot ocupado.",
+      "severity": "high"
+    },
+    {
+      "id": "native-gameplay-risk",
+      "kind": "risk",
+      "task": "verify-campaign",
+      "title": "Não confundir Web e nativo",
+      "status": "open",
+      "detail": "O teste Web não prova integração do sistema de missões C++ ou Android físico.",
+      "severity": "medium"
+    }
+  ],
+  "tests": [
+    {
+      "id": "layout-gate",
+      "path": "docs/evidence/BYOA-12-ENGINE-STRUCTURE.json",
+      "status": "pass",
+      "sha256": "0370ff88dddf271528a2ebbc21fd88d972dfd18ca0ab542ed7af709dd587d324"
+    },
+    {
+      "id": "project-gate",
+      "path": "docs/evidence/BYOA-10-PROJECT-STRUCTURE.json",
+      "status": "pass",
+      "sha256": "3280f54d3d643b9dfa965a982e828cd2138a68cf3c094e1664a8dfeded9e811d"
+    },
+    {
+      "id": "capacity-reproduction",
+      "path": "docs/evidence/BYOA-11-MISSION-REGRESSION.json",
+      "status": "fail",
+      "sha256": "3df15adbbc8014db783734f53067ce3132e1960724456c7057324ce765f5be43"
+    },
+    {
+      "id": "campaign-test",
+      "path": "tests/test_mossrail_portable_gameplay.py",
+      "status": "pending",
+      "sha256": null
+    }
+  ],
+  "assets": [
+    {
+      "id": "clareira-art",
+      "path": "demos/scene-visual/clareira.json",
+      "status": "review",
+      "sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "example-scene",
+      "path": "demos/scene-visual/clareira.json",
+      "status": "pass",
+      "sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d"
+    }
+  ],
+  "regressions": [
+    {
+      "id": "inventory-capacity",
+      "task": "recover-reward",
+      "test": "capacity-reproduction",
+      "title": "Objetivo sem espaço para o prêmio",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "frame": 0,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 24,
+      "keys": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "frame": 27,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 61,
+      "keys": [
+        "right",
+        "jump"
+      ]
+    },
+    {
+      "frame": 63,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 108,
+      "keys": []
+    }
+  ]
+}

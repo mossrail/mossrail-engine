@@ -1,0 +1,10 @@
+{
+  "section": 138,
+  "coarse_error": 0.02026568621284275,
+  "fine_error": 0.005658183033035558,
+  "dense_bytes": 143748,
+  "sparse_bytes": 33288,
+  "exact_boundary_points": 96,
+  "closed_triangles": 5332,
+  "mesh_roundtrip": true
+}

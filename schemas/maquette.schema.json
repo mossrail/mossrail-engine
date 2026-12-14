@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pixel-engine:workshop:maquette:1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 8,
+        "maximum": 128
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "pixels_per_unit": {
+      "type": "number",
+      "minimum": 0.125,
+      "maximum": 32
+    },
+    "light": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": -128,
+        "maximum": 128
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "materials": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 32,
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$"
+        },
+        "minItems": 3,
+        "maxItems": 3
+      }
+    },
+    "boxes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "min": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": -128,
+              "maximum": 128
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "max": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": -128,
+              "maximum": 128
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "material": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "min",
+          "max",
+          "material"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "meshes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "vertices": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": -128,
+                "maximum": 128
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 3,
+            "maxItems": 256
+          },
+          "triangles": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 255
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 1,
+            "maxItems": 384
+          },
+          "material": {
+            "type": "string",
+            "minLength": 1
+          },
+          "texture": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "texcoords": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 256,
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": -1024,
+                "maximum": 1024
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "base_color": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        },
+        "required": [
+          "vertices",
+          "triangles",
+          "material"
+        ],
+        "additionalProperties": false,
+        "dependentRequired": {
+          "texture": [
+            "texcoords"
+          ],
+          "texcoords": [
+            "texture"
+          ],
+          "base_color": [
+            "texture"
+          ]
+        }
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "anchors": {
+      "type": "object",
+      "maxProperties": 32,
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "number",
+          "minimum": -128,
+          "maximum": 128
+        },
+        "minItems": 3,
+        "maxItems": 3
+      }
+    },
+    "views": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,32}$"
+          },
+          "yaw": {
+            "type": "number",
+            "minimum": -360,
+            "maximum": 360
+          },
+          "pitch": {
+            "type": "number",
+            "minimum": -89,
+            "maximum": 89
+          }
+        },
+        "required": [
+          "id",
+          "yaw",
+          "pitch"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "textures": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 16,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "size",
+          "rgb8"
+        ],
+        "properties": {
+          "size": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 256
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "rgb8": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]+$",
+            "minLength": 6,
+            "maxLength": 393216
+          },
+          "wrap_s": {
+            "enum": [
+              "repeat",
+              "mirror",
+              "clamp"
+            ]
+          },
+          "wrap_t": {
+            "enum": [
+              "repeat",
+              "mirror",
+              "clamp"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "size",
+    "pixels_per_unit",
+    "light",
+    "materials",
+    "views"
+  ],
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "boxes"
+      ]
+    },
+    {
+      "required": [
+        "meshes"
+      ]
+    }
+  ]
+}

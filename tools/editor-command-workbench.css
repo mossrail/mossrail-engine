@@ -1,0 +1,26 @@
+/* Responsive text UI using the host editor's existing theme variables. */
+.mrcw-dialog {
+ width:min(36rem,calc(100vw - 20px));max-width:100%;max-height:calc(100dvh - 20px);
+ padding:12px;margin:auto;overflow:auto;background:var(--panel,#1d1d2e);
+ color:var(--ink,#eceaf8);border:1px solid var(--line-2,#393653);border-radius:6px;
+ box-sizing:border-box;
+}
+.mrcw-dialog::backdrop{background:#0f0e19c9}
+.mrcw-top,.mrcw-tabs{display:flex;align-items:center;gap:6px}
+.mrcw-top{justify-content:space-between;flex-wrap:wrap}
+.mrcw-top h2{font-size:1.08rem}
+.mrcw-tabs{margin:8px 0;padding-bottom:6px;border-bottom:1px solid var(--line-2,#393653)}
+.mrcw-dialog button{min-height:44px;max-width:100%;white-space:normal}
+.mrcw-dialog button[aria-selected="true"]{background:var(--accent-bg,#393067);border-color:var(--accent,#a787fb)}
+.mrcw-dialog label{display:block;margin-bottom:4px}
+.mrcw-hint,.mrcw-feedback{font-size:.86rem;margin-block:5px;color:var(--muted,#a8a4bf);overflow-wrap:anywhere}
+.mrcw-dialog input{min-width:0;min-height:44px;font-size:max(16px,1rem)}
+.mrcw-results{list-style:none;display:grid;gap:3px;margin:5px 0;padding:0;max-height:min(32vh,250px);overflow:auto}
+.mrcw-results button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:8px}
+.mrcw-results button span{overflow-wrap:anywhere}
+.mrcw-results kbd,.mrcw-log{font:inherit;font-family:ui-monospace,monospace}
+.mrcw-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;align-items:end}
+.mrcw-form label{grid-column:1/-1}
+.mrcw-log{display:block;margin:6px 0 0;padding:8px;min-height:76px;
+ max-height:min(28vh,220px);overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;
+ background:var(--field,#151522);border:1px solid var(--line-2,#393653)}

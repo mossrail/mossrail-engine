@@ -1,0 +1,367 @@
+{
+  "section": 193,
+  "status": "partial",
+  "pilot": {
+    "blind_zip_sha256": "44dfda722729f3c6a93a35b3b0e9f57d83e9dfb8899dc5c5419080cfdbffaf83",
+    "fixtures": {
+      "budget_ms": 500,
+      "grants": {
+        "guardiao": {
+          "origin": "already integrated Mossrail Ronda Neon ImageGen project asset",
+          "scope": "private-benchmark",
+          "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+        },
+        "rua": {
+          "origin": "already integrated Mossrail Ronda Neon ImageGen project asset",
+          "scope": "private-benchmark",
+          "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+        },
+        "viajante": {
+          "origin": "already integrated Mossrail Ronda Neon ImageGen project asset",
+          "scope": "private-benchmark",
+          "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+        }
+      },
+      "grants_sha256": "dfe15351e7b055ca6dbf8257d6c731433d199ed4dbb2cddb6981d6e5b0952070",
+      "seed": 193,
+      "suite": "ronda-pilot",
+      "tasks": [
+        {
+          "id": "viajante",
+          "palette": [
+            [
+              12,
+              18,
+              29
+            ],
+            [
+              28,
+              47,
+              75
+            ],
+            [
+              48,
+              83,
+              121
+            ],
+            [
+              68,
+              113,
+              158
+            ],
+            [
+              118,
+              152,
+              192
+            ],
+            [
+              206,
+              210,
+              198
+            ],
+            [
+              157,
+              88,
+              60
+            ],
+            [
+              216,
+              140,
+              80
+            ]
+          ],
+          "region": [
+            0,
+            0,
+            14,
+            30
+          ],
+          "source": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+            "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+          }
+        },
+        {
+          "id": "guardiao",
+          "palette": [
+            [
+              12,
+              18,
+              29
+            ],
+            [
+              28,
+              47,
+              75
+            ],
+            [
+              48,
+              83,
+              121
+            ],
+            [
+              68,
+              113,
+              158
+            ],
+            [
+              118,
+              152,
+              192
+            ],
+            [
+              206,
+              210,
+              198
+            ],
+            [
+              157,
+              88,
+              60
+            ],
+            [
+              216,
+              140,
+              80
+            ]
+          ],
+          "region": [
+            0,
+            0,
+            15,
+            30
+          ],
+          "source": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+            "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+          }
+        },
+        {
+          "id": "rua",
+          "palette": [
+            [
+              12,
+              18,
+              29
+            ],
+            [
+              28,
+              47,
+              75
+            ],
+            [
+              48,
+              83,
+              121
+            ],
+            [
+              68,
+              113,
+              158
+            ],
+            [
+              118,
+              152,
+              192
+            ],
+            [
+              206,
+              210,
+              198
+            ],
+            [
+              157,
+              88,
+              60
+            ],
+            [
+              216,
+              140,
+              80
+            ]
+          ],
+          "region": [
+            80,
+            96,
+            64,
+            64
+          ],
+          "source": {
+            "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+            "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+          }
+        }
+      ]
+    },
+    "methodology": {
+      "attempts_per_arm": 1,
+      "budget_ms_per_arm": 500,
+      "notes": "same process and input per pair; arm order randomized; bootstrap conditional; over-budget captured after call returns"
+    },
+    "operation": "art.193",
+    "runtime": {
+      "kernel": "6.18.64",
+      "logical_cpus": 9,
+      "machine": "x86_64",
+      "python": "3.12.16"
+    },
+    "seed": 193,
+    "suite": "ronda-pilot",
+    "tasks": [
+      {
+        "arms": {
+          "dense": {
+            "cpu_ms": 0.661305,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.0900261085830954,
+            "rework_requests": 1,
+            "rgba_sha256": "dd135af3bb820a5c19cdc85faf11c3783d8dcd144e87e6d7620f1d8ae6cb8c9a",
+            "samples": 420,
+            "wall_ms": 0.662045,
+            "review_quality": 3,
+            "review_note": "Mant\u00e9m o contorno e o acento quente do rosto; no raster 14\u00d730 ainda se leem a cabe\u00e7a e as pernas. Os azuis mais fortes fragmentam o bloco do traje e se afastam dos marrons/vinhos quentes da refer\u00eancia. Revisaria o agrupamento de cores no tronco sem mudar a escala."
+          },
+          "regional": {
+            "cpu_ms": 0.473906,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.0900261085830954,
+            "rework_requests": 1,
+            "rgba_sha256": "dd135af3bb820a5c19cdc85faf11c3783d8dcd144e87e6d7620f1d8ae6cb8c9a",
+            "samples": 233,
+            "wall_ms": 0.472803,
+            "review_quality": 3,
+            "review_note": "Mant\u00e9m o contorno e o acento quente do rosto; no raster 14\u00d730 ainda se leem a cabe\u00e7a e as pernas. Os azuis mais fortes fragmentam o bloco do traje e se afastam dos marrons/vinhos quentes da refer\u00eancia. Revisaria o agrupamento de cores no tronco sem mudar a escala."
+          }
+        },
+        "blind_crop_hashes": {
+          "sample-one": "79a22b60b0efd05a59d6e1b534c8890cf353f00e1b0f4c522ad7a92978188a6a",
+          "sample-two": "79a22b60b0efd05a59d6e1b534c8890cf353f00e1b0f4c522ad7a92978188a6a"
+        },
+        "budget_ms": 500,
+        "input_revision": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+        "pixel_equal": true,
+        "task": "viajante",
+        "versions": {
+          "dense": "dense-oklab/1",
+          "regional": "mossrail-art-192/1"
+        }
+      },
+      {
+        "arms": {
+          "dense": {
+            "cpu_ms": 32.281334,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.06429918641677211,
+            "rework_requests": 1,
+            "rgba_sha256": "bdcf8d5a61dc7a5360de19e5da5a255e3151e32389c77a5d6b514ca5fe9bb6f8",
+            "samples": 450,
+            "wall_ms": 5.412356,
+            "review_quality": 3,
+            "review_note": "A postura ereta e o recorte de ombros persistem em 15\u00d730. Os azuis frios e mais vivos substituem os cinzas esverdeados discretos da refer\u00eancia, competindo com os poucos pixels de luz do rosto. Revisaria o destaque na roupa e manteria o contorno."
+          },
+          "regional": {
+            "cpu_ms": 0.443301,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.06429918641677211,
+            "rework_requests": 1,
+            "rgba_sha256": "bdcf8d5a61dc7a5360de19e5da5a255e3151e32389c77a5d6b514ca5fe9bb6f8",
+            "samples": 298,
+            "wall_ms": 0.442557,
+            "review_quality": 3,
+            "review_note": "A postura ereta e o recorte de ombros persistem em 15\u00d730. Os azuis frios e mais vivos substituem os cinzas esverdeados discretos da refer\u00eancia, competindo com os poucos pixels de luz do rosto. Revisaria o destaque na roupa e manteria o contorno."
+          }
+        },
+        "blind_crop_hashes": {
+          "sample-one": "55e35d3cf10be8e6a241cb06b4d860138a39386b623e52d7f14383b462824bba",
+          "sample-two": "55e35d3cf10be8e6a241cb06b4d860138a39386b623e52d7f14383b462824bba"
+        },
+        "budget_ms": 500,
+        "input_revision": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962",
+        "pixel_equal": true,
+        "task": "guardiao",
+        "versions": {
+          "dense": "dense-oklab/1",
+          "regional": "mossrail-art-192/1"
+        }
+      },
+      {
+        "arms": {
+          "dense": {
+            "cpu_ms": 87.228027,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.056244441318300364,
+            "rework_requests": 1,
+            "rgba_sha256": "1f8174ebd6425130b09a614ef296af8bf18bc1ed4e8d2c5a38e88e49e38bb0fe",
+            "samples": 92160,
+            "wall_ms": 60.776336,
+            "review_quality": 2,
+            "review_note": "A base fria escura permanece, mas a amostra reduz a leitura dos tra\u00e7os finos da refer\u00eancia: \u00e1reas chapadas e pontilhadas de azul/escuro substituem grada\u00e7\u00f5es do piso. Revisaria a distribui\u00e7\u00e3o das massas e recuperaria reflexos pequenos e direcionais. O recorte n\u00e3o avalia tiling nem cena completa."
+          },
+          "regional": {
+            "cpu_ms": 6.173475,
+            "failure": null,
+            "hardware_gpu": null,
+            "oklab_error": 0.056244441318300364,
+            "rework_requests": 1,
+            "rgba_sha256": "1f8174ebd6425130b09a614ef296af8bf18bc1ed4e8d2c5a38e88e49e38bb0fe",
+            "samples": 396,
+            "wall_ms": 2.635498,
+            "review_quality": 2,
+            "review_note": "A base fria escura permanece, mas a amostra reduz a leitura dos tra\u00e7os finos da refer\u00eancia: \u00e1reas chapadas e pontilhadas de azul/escuro substituem grada\u00e7\u00f5es do piso. Revisaria a distribui\u00e7\u00e3o das massas e recuperaria reflexos pequenos e direcionais. O recorte n\u00e3o avalia tiling nem cena completa."
+          }
+        },
+        "blind_crop_hashes": {
+          "sample-one": "bc5fc1198a8d9021b0759ae15f9061a0c9c86e2c828d232f0fbec178ee7f7142",
+          "sample-two": "bc5fc1198a8d9021b0759ae15f9061a0c9c86e2c828d232f0fbec178ee7f7142"
+        },
+        "budget_ms": 500,
+        "input_revision": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+        "pixel_equal": true,
+        "task": "rua",
+        "versions": {
+          "dense": "dense-oklab/1",
+          "regional": "mossrail-art-192/1"
+        }
+      }
+    ],
+    "token_or_energy_measured": false,
+    "wall_ms_saved": {
+      "estimate": 21.099959666666667,
+      "hi": 58.140838,
+      "lo": 0.18924200000000002,
+      "method": "paired task bootstrap, 1500 resamples; conditional on fixture set",
+      "n": 3
+    },
+    "blind_review": {
+      "reviewer": "design-independent",
+      "human": false,
+      "scope": "reported blinded reviewer with crop hash, not proof of subjective equivalence"
+    },
+    "quality_delta_points": {
+      "estimate": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 3,
+      "method": "paired task bootstrap, 1500 resamples; conditional on fixture set"
+    },
+    "rework_delta": {
+      "estimate": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 3,
+      "method": "paired task bootstrap, 1500 resamples; conditional on fixture set"
+    }
+  },
+  "blind_review_sha_verified": true,
+  "pending": [
+    "four exact Island concept reference PNG bytes",
+    "integrated Forager-inspired runnable game; collect/explore/attack, three boss phases, HUD, audio and gameplay captures",
+    "blind evaluation of that gameplay feedback rather than technical-only swatches"
+  ],
+  "campaign_scope": "Ronda Neon art preparation only, no comparative engine parity claim"
+}

@@ -1,0 +1,27 @@
+{
+  "milestone": "BYOA Web localization 05",
+  "requirements_accepted": "0/65",
+  "requirements_advanced": [
+    40
+  ],
+  "verified": [
+    "make test",
+    "make test-tools",
+    "node tests/game_systems_browser.cjs (Chromium, toque emulado)"
+  ],
+  "chromium_browser": {
+    "viewport_css": [
+      390,
+      760
+    ],
+    "rtl": true,
+    "arabic_plural": true,
+    "runtime_switch_persisted": true,
+    "pseudo_clipping": true,
+    "legacy_save_recovered": true,
+    "screenshot": "web-localization-rtl-chromium.png",
+    "screenshot_sha256": "795b34995fd732ad98a9b18ca0ba7a251b1ee8191e17bfd6dfa5332bda4c52ed"
+  },
+  "artwork_generated_or_changed": false,
+  "native_locale_runtime": false
+}

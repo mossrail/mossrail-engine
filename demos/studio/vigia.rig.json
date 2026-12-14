@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "family": "biped",
+  "assets": {
+    "vigia": "art/vigia.json",
+    "coxa": "art/coxa.json",
+    "bota": "art/bota.json"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-hip",
+      "offset": [
+        5,
+        1
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "right-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "right-hip"
+    },
+    {
+      "id": "right-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "right-knee"
+    },
+    {
+      "id": "left-hip",
+      "offset": [
+        -3,
+        1
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "left-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "left-hip"
+    },
+    {
+      "id": "left-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "left-knee"
+    }
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "asset": "vigia",
+      "bone": "root",
+      "order": 1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-hip",
+      "asset": "coxa",
+      "bone": "right-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-knee",
+      "asset": "coxa",
+      "bone": "right-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-toe",
+      "asset": "bota",
+      "bone": "right-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-hip",
+      "asset": "coxa",
+      "bone": "left-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-knee",
+      "asset": "coxa",
+      "bone": "left-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-toe",
+      "asset": "bota",
+      "bone": "left-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "clips": {
+    "guard": {
+      "ticks": 140,
+      "contacts": [
+        {
+          "id": "bota-direita",
+          "bones": [
+            "right-hip",
+            "right-knee",
+            "right-toe"
+          ],
+          "from": 0,
+          "until": 139,
+          "target": [
+            4,
+            12
+          ],
+          "bend": 1,
+          "space": "root"
+        },
+        {
+          "id": "bota-esquerda",
+          "bones": [
+            "left-hip",
+            "left-knee",
+            "left-toe"
+          ],
+          "from": 0,
+          "until": 139,
+          "target": [
+            -4,
+            12
+          ],
+          "bend": 1,
+          "space": "root"
+        }
+      ]
+    },
+    "strike": {
+      "ticks": 12,
+      "bones": {
+        "root": [
+          {
+            "tick": 0,
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "tick": 3,
+            "offset": [
+              -8,
+              -2
+            ],
+            "curve": "ease"
+          },
+          {
+            "tick": 11,
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "contacts": [
+        {
+          "id": "bota-direita",
+          "bones": [
+            "right-hip",
+            "right-knee",
+            "right-toe"
+          ],
+          "from": 0,
+          "until": 11,
+          "target": [
+            259,
+            133
+          ],
+          "bend": 1,
+          "space": "world"
+        },
+        {
+          "id": "bota-esquerda",
+          "bones": [
+            "left-hip",
+            "left-knee",
+            "left-toe"
+          ],
+          "from": 0,
+          "until": 11,
+          "target": [
+            251,
+            133
+          ],
+          "bend": 1,
+          "space": "world"
+        }
+      ]
+    }
+  },
+  "anchors": {},
+  "boxes": []
+}

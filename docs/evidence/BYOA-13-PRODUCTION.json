@@ -1,0 +1,70 @@
+{
+  "section": 66,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "scope": "Planejamento, status, qualidade e rastreabilidade de produção local, não hospedagem ou publicação.",
+  "clauses": [
+    "Planos versionados descrevem roadmap, marcos e tarefas com dependências, progresso verificável e atualização com revisão.",
+    "Decisões, problemas, riscos, qualidade e regressões são registrados e reportados; uma regressão aberta ou prova alterada impede conclusão indevida.",
+    "Tarefas ligam requisitos oficiais, arquivos, commits Git locais, testes, assets e cenas; inconsistências retornam diagnóstico e impacto em dependentes.",
+    "Troca externa local em JSON e CSV é determinística; propostas são verificadas e comparadas sem autoaplicar dados de fora."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_production_model.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_production_trace.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_production_exchange.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_production.py"
+      ],
+      "exit": 0
+    }
+  ],
+  "fixture": "fixtures/production/mossrail.json",
+  "observed": {
+    "roadmaps": 1,
+    "milestones": 2,
+    "tasks": 5,
+    "records": [
+      "decision",
+      "issue",
+      "risk"
+    ],
+    "quality_kinds": [
+      "tests",
+      "assets",
+      "scenes"
+    ],
+    "open_regression_reports": 1,
+    "local_git_commit_lookups": true,
+    "dependent_impact_analysis": true,
+    "JSON_envelope": true,
+    "CSV": true,
+    "revision_dry_run_and_apply": true,
+    "stale_revision_rejected": true,
+    "modified_pinned_evidence_rejected": true
+  },
+  "not_claimed": [
+    "Hosted collaboration",
+    "Network API connectors",
+    "Execution or authenticity of arbitrary proof data"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 4,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-anchored-world"
+      ],
+      "exit": 0,
+      "log_sha256": "7e41f73f7c0c8a4d7a4a047d0e7b857c5e21a71043fac1c1e7f2e87edb09f4de"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_anchored_world.py",
+        "--manifest",
+        "fixtures/anchored-world/world.json",
+        "--plan",
+        "fixtures/anchored-world/plan.json",
+        "--engine",
+        "build/engine",
+        "--out",
+        "<new-dir>"
+      ],
+      "exit": 0,
+      "log_sha256": "67b4cf720f5c83e218b61b83d78d6abc14647aac0c862da2806a414ba1333a8b"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Cenas 2D, 3D, híbridas, aninhadas e aditivas",
+      "verification": "Resolvedor 2D e raster Space3D observam a mesma composição ancorada; dois conjuntos do mesmo fragmento e uma referência cruzada. Billboard híbrido existente também testado nativamente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Transições, streaming, partição espacial, origin rebasing e precisão",
+      "verification": "Abre só peças escolhidas, reutiliza fonte em instâncias distintas, testa blending de dois renders e mantém diferença de um milionésimo em torno de 10^15.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Prefabs, variantes, instâncias, templates, subcenas, camadas, grupos e volumes",
+      "verification": "As provas de prefabs vinculados validam pins, cenas instanciadas, sprite/pose/collision; a composição ancorada mantém metadados por camada/grupo/volume.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Persistência, referências cruzadas, estado global, saves parciais, validação e diffs",
+      "verification": "Estado persiste ao desmontar/remontar a peça; restore valida digest e vínculo do mundo e altera somente os mapas opcionais. Diffs distinguem IDs adicionados, removidos e posições.",
+      "result": "pass"
+    }
+  ],
+  "native_view": {
+    "sha256": "20003766f50fac71b9887da3b853baf015a599dede0c1d2f2c6f6eea97401427",
+    "size": [
+      320,
+      180
+    ],
+    "tick": 0
+  },
+  "origin": [
+    "1000000000000000.000002",
+    "0",
+    "1000000000000000.000003"
+  ],
+  "limits": [
+    "Opt-in offline additive compositor; no automatic camera-driven streaming or deployment in all runtimes.",
+    "Translation-only authored frames for this compositor; owning runtime tools support other transforms separately.",
+    "No continuous playable transition; test proves one blend frame from real endpoint rasters.",
+    "No new game artwork, publication or editor redesign."
+  ]
+}

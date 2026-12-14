@@ -1,0 +1,9 @@
+{
+  "wave": "pink",
+  "attack": 0.15,
+  "decay": 0.15,
+  "sustain": 0.42,
+  "hold": 2.9,
+  "release": 0.2,
+  "gain": 0.2
+}

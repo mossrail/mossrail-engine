@@ -1,0 +1,15 @@
+{
+  "section": 136,
+  "poses": 41,
+  "stance_drift": 0.0,
+  "loop_delta_error": 1.8041124150158794e-16,
+  "exact_stream_bytes": [
+    24887,
+    3018
+  ],
+  "graph_editor_chromium": true,
+  "events": 2,
+  "BVH_bones": 3,
+  "nla_bezier_slerp": true,
+  "retarget_morph_driver": true
+}

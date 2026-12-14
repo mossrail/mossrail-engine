@@ -1,0 +1,46 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; real local Git bare fixture (no network); static ELF under Bubblewrap/seccomp for inherited checks",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "535611a1c1a63de80cadd71ad9ae601e04061ad8ed262c340e8f2efb3fbcad1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    }
+  ],
+  "implemented": [
+    "bounded local loose-commit ancestry, checked against Git fixture oracles",
+    "explicit preview and compare-and-swap for scoped branch creation/fast-forward",
+    "two writers, Git-compatible lock contention, rejection of divergence and rewind"
+  ],
+  "not_accepted": [
+    "managed merge of divergent history or authenticated operator receipts",
+    "live editor collaboration and universal host isolation",
+    "external approval delivery and assisted rotation"
+  ]
+}

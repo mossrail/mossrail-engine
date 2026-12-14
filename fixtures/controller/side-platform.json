@@ -1,0 +1,14 @@
+{
+  "schema": "mossrail.controller-course/v1",
+  "mode": "side",
+  "start": [0, 0, 0],
+  "world": {
+    "solids": [
+      {"id":"catch-floor","lo":[-100,-170,-80],"hi":[600,-150,80],"velocity":[0,0,0]},
+      {"id":"moving-pallet","lo":[-64,-8,-64],"hi":[64,0,64],"velocity":[2,0,0]}
+    ],
+    "ramps": [],
+    "zones": []
+  },
+  "inputs": [{"repeat":12}]
+}

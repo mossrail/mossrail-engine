@@ -1,0 +1,58 @@
+{
+  "art_regenerated": false,
+  "checks": [
+    {
+      "check": "embed",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ok": true,
+      "summary": ""
+    },
+    {
+      "check": "gizmos_and_pivots",
+      "log_sha256": "87d1ad9a8b44281df88fb5202e586c520588bb16057ff31b514cbdfdf12ddbd4",
+      "ok": true,
+      "summary": "Gizmos: posição local/global, rotação, escala, rejeição de cisalhamento, pivô exportado, desfazer, export nativo e Prévia passaram."
+    },
+    {
+      "check": "snapping",
+      "log_sha256": "bac9bcb92794f87e41f08045b5cd9e7443a8dfbe4b9c8b7a8cbf901eb6b030dd",
+      "ok": true,
+      "summary": "{\"grid\":true,\"configurable_step\":true,\"vertex\":true,\"surface\":true,\"world_transform\":true,\"transient_bypass\":true,\"native_graph\":true,\"undo\":true,\"touch_emulated\":true}"
+    },
+    {
+      "check": "alignment_group_prefab",
+      "log_sha256": "05ba0bb3b5d39c6b55853b0ced5d1989ffbe123ac22eaa2f2eb57ecfc0f778af",
+      "ok": true,
+      "summary": "OK: arranjo puro; Chromium offline por menu, alinhamento, distribuição, grupo, duplicação, undo/redo, instância materializada por arquivo e JSON verificável."
+    },
+    {
+      "check": "selection_and_locking",
+      "log_sha256": "720518afaf5baded3970f1ac9d63f622c784cfec0832d9a26ee22731dad6f19d",
+      "ok": true,
+      "summary": "{\"desktop\":true,\"touch_emulated\":true,\"region_and_type\":true,\"transformed_sprite_and_collider_bounds\":true,\"actual_hide_and_isolate_pixels\":true,\"locks_and_ancestor_guard\":true,\"export_byte_identical\":true,\"native_export\":true}"
+    },
+    {
+      "check": "geometry",
+      "log_sha256": "3b63977c4605843d34230246bf7e247577b68e74f9eb83cf5668506b16dc6858",
+      "ok": true,
+      "summary": "Scene geometry Chromium: ruler + pointer/coordinates + spline + volume + export/reload/import/undo PASS"
+    },
+    {
+      "check": "terrain2d",
+      "log_sha256": "6e1fc5f9213e473c102ea4a0924dc2cf26f0ca62f0bde6b93acec3c62d978e27",
+      "ok": true,
+      "summary": "Scene terrain Chromium: create, palette, bucket, crop guard, real tile brush, undo/reload and standalone map import PASS"
+    },
+    {
+      "check": "colliders_and_effects",
+      "log_sha256": "5632b22f4cda693ee977e87e5a872874ce8c92365ed2c3d937a048a2041a7070",
+      "ok": true,
+      "summary": "Prévia: colisor visível, luz 2D, partículas determinísticas na linha do tempo, Web Audio, export e recarga passaram."
+    }
+  ],
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "html_sha256": "0f19c9129ac192cb5aff12d37d2c0047fa391b63eef5faa4233f304529e605e0",
+  "ok": true,
+  "physical_device": false,
+  "schema": "mossrail.editor-scene-authoring/v1"
+}

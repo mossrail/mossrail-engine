@@ -1,0 +1,47 @@
+{
+  "schema": "mossrail.cinematic/v1",
+  "scene": "demos/scene-visual/clareira.json",
+  "fps": 4,
+  "entry": "abertura",
+  "shots": {
+    "abertura": {
+      "duration_ms": 500,
+      "source_ms": 0,
+      "rail": [{"at_ms": 0, "x": 240, "y": 135}, {"at_ms": 500, "x": 248, "y": 135}],
+      "next": null,
+      "choices": {"clareira": "clareira", "trilha": "trilha"},
+      "transition": {"in_ms": 120, "out_ms": 0},
+      "post": {"exposure_pct": 100, "letterbox_px": 8, "focus_rect": null, "blur_radius": 0},
+      "audio": [{"path": "fixtures/workshop/bank-loop.wav", "offset_ms": 50, "gain_pct": 40}],
+      "subtitles": [{"from_ms": 50, "to_ms": 450, "text": "Há dois caminhos à frente.", "speaker": "Batedora"}],
+      "events": [{"at_ms": 0, "name": "abertura"}],
+      "lip_node": null
+    },
+    "clareira": {
+      "duration_ms": 750,
+      "source_ms": 700,
+      "rail": [{"at_ms": 0, "x": 248, "y": 135}, {"at_ms": 375, "x": 236, "y": 135}, {"at_ms": 750, "x": 224, "y": 133}],
+      "next": null,
+      "choices": {},
+      "transition": {"in_ms": 0, "out_ms": 250},
+      "post": {"exposure_pct": 105, "letterbox_px": 8, "focus_rect": null, "blur_radius": 0},
+      "audio": [{"path": "fixtures/workshop/bank-loop.wav", "offset_ms": 0, "gain_pct": 20}],
+      "subtitles": [{"from_ms": 0, "to_ms": 700, "text": "Pela clareira, seguimos a luz."}],
+      "events": [{"at_ms": 300, "name": "chegada-clareira"}],
+      "lip_node": null
+    },
+    "trilha": {
+      "duration_ms": 750,
+      "source_ms": 1150,
+      "rail": [{"at_ms": 0, "x": 248, "y": 135}, {"at_ms": 750, "x": 260, "y": 130}],
+      "next": null,
+      "choices": {},
+      "transition": {"in_ms": 0, "out_ms": 250},
+      "post": {"exposure_pct": 90, "letterbox_px": 8, "focus_rect": null, "blur_radius": 0},
+      "audio": [],
+      "subtitles": [{"from_ms": 0, "to_ms": 700, "text": "Pela trilha, seguimos em silêncio."}],
+      "events": [{"at_ms": 300, "name": "chegada-trilha"}],
+      "lip_node": null
+    }
+  }
+}

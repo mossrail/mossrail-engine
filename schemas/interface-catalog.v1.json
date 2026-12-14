@@ -1,0 +1,182 @@
+{
+  "schema": "mossrail.interface-catalog/v1",
+  "scope": "Mossrail native authoring graph, headless 2D replay, and local scene agent transports.",
+  "contracts": [
+    {
+      "id": "scene.graph",
+      "file": "scene-graph.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:scene-graph:v1",
+      "selector": ""
+    },
+    {
+      "id": "scene.graph.resolved",
+      "file": "scene-graph.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:scene-graph:v1",
+      "selector": "#/$defs/resolved"
+    },
+    {
+      "id": "scene.staticCollider2d",
+      "file": "scene-graph.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:scene-graph:v1",
+      "selector": "#/$defs/staticCollider2d"
+    },
+    {
+      "id": "scene.operations",
+      "file": "agent-scene-operations.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-scene-operations:v1",
+      "selector": ""
+    },
+    {
+      "id": "runtime.input",
+      "file": "native-input.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:native-input:v1",
+      "selector": ""
+    },
+    {
+      "id": "runtime.telemetry.headless",
+      "file": "native-telemetry.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:native-telemetry:v1",
+      "selector": ""
+    },
+    {
+      "id": "runtime.event",
+      "file": "native-telemetry.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:native-telemetry:v1",
+      "selector": "#/$defs/event"
+    },
+    {
+      "id": "runtime.collision",
+      "file": "native-telemetry.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:native-telemetry:v1",
+      "selector": "#/$defs/collision"
+    },
+    {
+      "id": "rpcRequest",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/rpcRequest"
+    },
+    {
+      "id": "rpcBatch",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/rpcBatch"
+    },
+    {
+      "id": "rpcResponse",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/rpcResponse"
+    },
+    {
+      "id": "rpcBatchResponse",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/rpcBatchResponse"
+    },
+    {
+      "id": "mcpRequest",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/mcpRequest"
+    },
+    {
+      "id": "mcpResponse",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/mcpResponse"
+    },
+    {
+      "id": "mcpToolPayload",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/mcpToolPayload"
+    },
+    {
+      "id": "sceneInspect",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/sceneInspect"
+    },
+    {
+      "id": "sceneValidate",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/sceneValidate"
+    },
+    {
+      "id": "sceneDryRun",
+      "file": "agent-protocol.v1.schema.json",
+      "schema_id": "urn:mossrail:schemas:agent-protocol:v1",
+      "selector": "#/$defs/sceneDryRun"
+    }
+  ],
+  "commands": [
+    {
+      "command": "engine scene-graph resolve FILE.json",
+      "inputs": [
+        "scene.graph"
+      ],
+      "outputs": [
+        "scene.graph.resolved"
+      ]
+    },
+    {
+      "command": "engine --project PROJECT --frames N --input INPUT.json --out DIR --headless 1",
+      "inputs": [
+        "runtime.input"
+      ],
+      "outputs": [
+        "runtime.telemetry.headless"
+      ]
+    },
+    {
+      "command": "mossrail --workspace PROJECT inspect SCENE.json",
+      "inputs": [
+        "scene.graph"
+      ],
+      "outputs": [
+        "sceneInspect"
+      ]
+    },
+    {
+      "command": "mossrail --workspace PROJECT validate SCENE.json",
+      "inputs": [
+        "scene.graph"
+      ],
+      "outputs": [
+        "sceneValidate"
+      ]
+    },
+    {
+      "command": "mossrail --workspace PROJECT scene apply SCENE.json --expected-revision SHA256 --ops OPS.json --dry-run",
+      "inputs": [
+        "scene.graph",
+        "scene.operations"
+      ],
+      "outputs": [
+        "sceneDryRun"
+      ]
+    },
+    {
+      "command": "mossrail --workspace PROJECT rpc",
+      "inputs": [
+        "rpcRequest",
+        "rpcBatch"
+      ],
+      "outputs": [
+        "rpcResponse",
+        "rpcBatchResponse"
+      ]
+    },
+    {
+      "command": "mossrail --workspace PROJECT mcp",
+      "inputs": [
+        "mcpRequest"
+      ],
+      "outputs": [
+        "mcpResponse"
+      ]
+    }
+  ]
+}

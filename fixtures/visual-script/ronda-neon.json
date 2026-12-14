@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "variables": {
+    "briefed": {"type": "bool", "initial": false},
+    "completed": {"type": "bool", "initial": false},
+    "goal_frame": {"type": "int", "initial": -1},
+    "steps_walked": {"type": "int", "initial": 0}
+  },
+  "signals": {"objective_complete": {"frame": "int", "step_events": "int"}},
+  "events": {
+    "interact": {
+      "args": {"frame": "int", "actor": "text"},
+      "entry": "is_keeper",
+      "nodes": {
+        "is_keeper": {"op": "branch", "condition": {"eq": [{"arg": "actor"}, {"const": "keeper"}]}, "then": "accept", "else": "done"},
+        "accept": {"op": "set", "var": "briefed", "value": {"const": true}, "next": "done"},
+        "done": {"op": "stop"}
+      }
+    },
+    "step": {
+      "args": {"frame": "int"},
+      "entry": "add_step",
+      "nodes": {
+        "add_step": {"op": "set", "var": "steps_walked", "value": {"add": [{"var": "steps_walked"}, {"const": 1}]}, "next": "done"},
+        "done": {"op": "stop"}
+      }
+    },
+    "goal": {
+      "args": {"frame": "int"},
+      "entry": "eligible",
+      "nodes": {
+        "eligible": {"op": "branch", "condition": {"and": [{"var": "briefed"}, {"not": {"var": "completed"}}]}, "then": "complete", "else": "done"},
+        "complete": {"op": "set", "var": "completed", "value": {"const": true}, "next": "timestamp"},
+        "timestamp": {"op": "set", "var": "goal_frame", "value": {"arg": "frame"}, "next": "signal"},
+        "signal": {"op": "emit", "signal": "objective_complete", "payload": {"frame": {"arg": "frame"}, "step_events": {"var": "steps_walked"}}, "next": "done"},
+        "done": {"op": "stop"}
+      }
+    }
+  }
+}

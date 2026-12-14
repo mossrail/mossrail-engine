@@ -1,0 +1,57 @@
+{
+  "namespace": "editor",
+  "maturity": "partial",
+  "paths": [
+    "author/grid.cpp",
+    "author/rig.cpp",
+    "author/scene_visual.cpp",
+    "demos/scene-visual/moon-garden/build_demo.py",
+    "docs/EDITOR-SCENE-AUTHORING.md",
+    "docs/MOSSRAIL-EDITOR.md",
+    "docs/REPLAY-WORKFLOW.md",
+    "tests/scene_editor.cjs",
+    "tools/editor-scene-space.js",
+    "tools/mossrail_physics_preview.py",
+    "tools/mossrail_terrain3d.py",
+    "tools/replay-inspector.html",
+    "tools/replay-inspector.js",
+    "tools/scene-editor.html",
+    "tools/scene-space-editor.html"
+  ],
+  "entrypoints": [
+    {
+      "path": "tools/scene-editor.html",
+      "kind": "browser",
+      "usage": "Abra o editor offline e importe uma cena 2D no formato de grafo."
+    },
+    {
+      "path": "demos/scene-visual/moon-garden/build_demo.py",
+      "kind": "command",
+      "usage": "python3 demos/scene-visual/moon-garden/build_demo.py --out /tmp/mossrail-editor.html"
+    },
+    {
+      "path": "docs/MOSSRAIL-EDITOR.md",
+      "kind": "document",
+      "usage": "Guia de viewport, hierarquia, inspetor, assets, animação e console."
+    },
+    {
+      "path": "tools/scene-space-editor.html",
+      "kind": "browser",
+      "usage": "Abra projetos de sessão espacial v1 ou maquetes 3D e exporte alterações."
+    },
+    {
+      "path": "tools/mossrail_terrain3d.py",
+      "kind": "command",
+      "usage": "Crie e esculpa heightfields com exportação para maquetes nativas."
+    },
+    {
+      "path": "tools/replay-inspector.html",
+      "kind": "browser",
+      "usage": "Abra duas capturas locais, avance por ticks e encontre divergências."
+    }
+  ],
+  "limits": [
+    "O editor 2D importa um build Web jogável; não compila o build dentro da página.",
+    "A edição espacial suporta caixas em eixo, billboards, cenas de sessão e maquetes no escopo documentado; não substitui um editor geral de materiais, VFX ou física 3D."
+  ]
+}

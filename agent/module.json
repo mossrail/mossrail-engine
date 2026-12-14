@@ -1,0 +1,64 @@
+{
+  "namespace": "agent",
+  "maturity": "partial",
+  "paths": [
+    "agent/AGENTS.md",
+    "docs/AGENT-SURFACE.md",
+    "docs/PREFABS-VINCULADOS.md",
+    "mossrail",
+    "schemas/agent-scene-operations.schema.json",
+    "tools/mossrail_agent.py",
+    "tools/mossrail_agent_reference.py",
+    "tools/mossrail_docs_index.py",
+    "tools/mossrail_document.py",
+    "tools/mossrail_ecs_plan.py",
+    "tools/mossrail_engine_layout.py",
+    "tools/mossrail_linked_prefabs.py",
+    "tools/mossrail_project_index.py",
+    "tools/mossrail_replay_share.py",
+    "tools/mossrail_replay_time_travel.py",
+    "tools/mossrail_scene_audit.py",
+    "tools/replay_crash.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "mossrail",
+      "kind": "command",
+      "usage": "./mossrail capabilities"
+    },
+    {
+      "path": "mossrail",
+      "kind": "protocol",
+      "usage": "./mossrail --workspace PROJETO rpc"
+    },
+    {
+      "path": "docs/AGENT-SURFACE.md",
+      "kind": "document",
+      "usage": "Inspeção, consultas, diagnósticos e transações locais com revisão."
+    },
+    {
+      "path": "tools/mossrail_engine_layout.py",
+      "kind": "source",
+      "usage": "Leitor e validador do mapa dos módulos da engine; dados, não execução de entrypoints."
+    },
+    {
+      "path": "tools/mossrail_linked_prefabs.py",
+      "kind": "command",
+      "usage": "./mossrail --workspace PROJETO prefab materialize links.json"
+    },
+    {
+      "path": "tools/mossrail_replay_time_travel.py",
+      "kind": "command",
+      "usage": "./mossrail --workspace PROJETO replay travel --capsule REPLAY --plan POSIÇÕES"
+    },
+    {
+      "path": "tools/mossrail_docs_index.py",
+      "kind": "command",
+      "usage": "./mossrail docs index --check"
+    }
+  ],
+  "limits": [
+    "Permissões se limitam às superfícies documentadas; não há sandbox geral para código arbitrário.",
+    "Auditoria local não é serviço remoto ou gestão distribuída de sessões de agentes."
+  ]
+}

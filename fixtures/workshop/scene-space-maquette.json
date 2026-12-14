@@ -1,0 +1,15 @@
+{
+  "version":1,
+  "size":[80,80],
+  "pixels_per_unit":10,
+  "light":[-0.5,0.75,0.75],
+  "materials":{"stone":["#483a48","#8c6471","#d3a27e"]},
+  "boxes":[{"min":[-2,-0.25,-2],"max":[2,0,2],"material":"stone"}],
+  "meshes":[{
+    "vertices":[[-1,0,-1],[1,0,-1],[0,1,1],[0,2,0]],
+    "triangles":[[0,2,1],[0,1,3],[0,3,2],[1,2,3]],
+    "material":"stone"
+  }],
+  "anchors":{"Ancoragem":[0,2,0]},
+  "views":[{"id":"front","yaw":0,"pitch":20},{"id":"angle","yaw":40,"pitch":30}]
+}

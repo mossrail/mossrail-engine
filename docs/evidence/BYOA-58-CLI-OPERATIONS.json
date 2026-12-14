@@ -1,0 +1,88 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 5,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "c0c3448b52a6fd63a76e792d7b32ae705087020dc072c10f7756282c08903842",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-cli-operations"
+      ],
+      "exit": 0,
+      "log_sha256": "2e9556fb499905d21d6cdd1626b98d0b7ae4312a8d684d71b55703f76b44b0f2"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "tool",
+        "list"
+      ],
+      "exit": 0,
+      "log_sha256": "d69941e436b02a9112d4e8778276fb93dfb6683919906693dee03b84ebb7aafd"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "cycle",
+        "review",
+        "--recipe",
+        "fixtures/production-cycle/ronda-neon.json"
+      ],
+      "exit": 0,
+      "log_sha256": "3aaaf4aa6486dc691ecab70c6d07451ed96c9614b69116748e4d7c74c073aad7"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "cycle",
+        "export",
+        "--recipe",
+        "fixtures/production-cycle/ronda-neon.json",
+        "--approve-sha",
+        "b7cd01ecae1a4467bad1c39a9bff7e3e857291d368d8b12ebb4f10aa1d8a06de",
+        "--out",
+        "<new-tar>"
+      ],
+      "exit": 0,
+      "log_sha256": "d860d9e2157bd6b6d590f27bd3a3cd30983e2afd220b63976112b8db8ac9168a"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Descoberta, schemas, comandos conceituais e validação prévia",
+      "verification": "Todas as 28 famílias possuem entrada direta ou catálogo tipado; 13 executáveis no roteador e 7 com comando dedicado sem simular execução; provas nativas de asset, navegação, colisão, pose e UI.",
+      "result": "pass"
+    },
+    {
+      "criterion": "JSON, JSONL, texto compacto, silencioso, detalhado, não interativo, autocomplete e códigos",
+      "verification": "Saídas e códigos exercitados no CLI; Bash e Zsh realmente carregados em teste sem chamar executável nas sugestões.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Lotes, transações, dry run, filtros, campos, paginação, limites, cancelamento e prazo",
+      "verification": "Plano v1 prevalidado, limites por resposta, um único CAS terminal opcional, simulação sem gravar e cancelamento/prazo em fronteiras seguras.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Relatórios, histórico, idempotência, rollback, versionamento, build/export/package",
+      "verification": "Rejeição de revisão antiga, no-op na revisão vigente e reversão byte a byte; build/revisão real e export local somente com o mesmo hash revisado.",
+      "result": "pass"
+    }
+  ],
+  "local_export": {
+    "sha256": "b7cd01ecae1a4467bad1c39a9bff7e3e857291d368d8b12ebb4f10aa1d8a06de",
+    "bytes": 3538687,
+    "file_count": 20,
+    "entrypoint": "play.sh",
+    "frames": 200,
+    "uncompressed_tar_bytes": 8458240,
+    "compression_saved_bytes": 4919553
+  },
+  "limits": [
+    "Static CLI/tool registry and dedicated commands; not every conceptual name is a top-level parser alias.",
+    "Batch write is a single scene compare-and-swap; deadline and cancel marker operate at safe boundaries.",
+    "No automatic publishing, shell execution from inputs, provider access, cross-artifact rollback or global idempotency."
+  ]
+}

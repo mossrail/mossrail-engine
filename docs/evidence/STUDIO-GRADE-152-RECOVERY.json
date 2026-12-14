@@ -1,0 +1,117 @@
+{
+  "section": 152,
+  "lanes": {
+    "pixel-animation": {
+      "receipt": {
+        "path": "pixel-animation/receipt.json",
+        "sha256": "745e240506613f7da0477e0f44bce2326b5aeff6ec7cd5254aa491ba55f747b0"
+      },
+      "scope": "Personagem jogador: bake da animação em PNG indexado, não redesenho.",
+      "quality": {
+        "changed_pixels": 50620,
+        "game_frames": 200,
+        "goal_tick": 178,
+        "ecs_exact": true
+      },
+      "elapsed_ms": 2696.6,
+      "replay_ms": 2727.2
+    },
+    "rpg-tileset": {
+      "receipt": {
+        "path": "rpg-tileset/receipt.json",
+        "sha256": "9099feddeb8e0a33342512dbb66f4fec7477bdbbfdb969bfcc45695e0592c2ae"
+      },
+      "scope": "Mapa RPG jogável a partir de saída MossTile; ponte explícita de grade quadrada.",
+      "quality": {
+        "goal_before_after": 75,
+        "blocked_x": 92,
+        "collision_records": 71,
+        "covered_pixels": 116,
+        "seam_mismatches_per_phase": 0
+      },
+      "elapsed_ms": 623,
+      "replay_ms": 665.7
+    },
+    "multilayer-illustration": {
+      "receipt": {
+        "path": "multilayer-illustration/receipt.json",
+        "sha256": "8c3e2df09e2ea9e11580e85a2e36bb19085c636016dad40e0fe599dadeb87090"
+      },
+      "scope": "Composição MossCanvas/OpenRaster em camada de jogo.",
+      "quality": {
+        "layers": 3,
+        "game_frames": 200,
+        "native_changed_pixels": 5588,
+        "goal_tick": 178,
+        "rgba_exact_between_formats": true,
+        "palette_rmse": 3.9381768184841364
+      },
+      "elapsed_ms": 601,
+      "replay_ms": 652.8
+    },
+    "textured-rig": {
+      "receipt": {
+        "path": "textured-rig/receipt.json",
+        "sha256": "24297a59e7f64901843f1a74cb9548e8c8c8a7e03e4892e8f382e06d9e724932"
+      },
+      "scope": "GLB texturizado válido no Blender e convertido em cinco sprites temporizados no jogo.",
+      "quality": {
+        "source_joints": 10,
+        "native_frames_per_replay": 200,
+        "poses": 5,
+        "pose_pixel_changes": [
+          72,
+          121,
+          134,
+          131
+        ],
+        "texture_on_off_differences": 487,
+        "goal_tick": 178
+      },
+      "elapsed_ms": 2323,
+      "replay_ms": 3860.7
+    },
+    "procedural": {
+      "receipt": {
+        "path": "procedural/receipt.json",
+        "sha256": "36e0b64684b82704a0b9c587e375e3cf8f630368ce24ebab7af101a33aaf1c91"
+      },
+      "scope": "MossGeometry gera relevo, convertido em tiles de colisão em jogo nativo.",
+      "quality": {
+        "triangles": 242,
+        "repeat_seed": 109,
+        "repeat_pixels_exact": true,
+        "alternate_seed": 110,
+        "added_tiles": 14,
+        "avatar_x": [
+          220,
+          172
+        ]
+      },
+      "elapsed_ms": 686.14,
+      "replay_ms": 763.8
+    },
+    "hybrid-sequence": {
+      "receipt": {
+        "path": "hybrid-sequence/receipt.json",
+        "sha256": "ce00b25b53aa406f3398cac4678e655af2c057dcb9313edfefb4c0abfc8b49bb"
+      },
+      "scope": "Cena 2.5D convertida em cels temporizadas para jogo nativo.",
+      "quality": {
+        "frames": 12,
+        "cover_visibility": [
+          232,
+          95,
+          232
+        ],
+        "changed_pixels_vs_frozen": 139,
+        "telemetry_equal": true
+      },
+      "elapsed_ms": 1342,
+      "replay_ms": 1725.3
+    }
+  },
+  "verified_game_exports": 6,
+  "replayed_here": true,
+  "scope": "technical acceptance; no human rating, production-art parity or physical hardware claim"
+}

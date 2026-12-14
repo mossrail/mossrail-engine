@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "ticks": 120,
+  "scale": 2,
+  "capture": 70,
+  "replay": {
+    "project": "farol-game",
+    "input": "farol-game/input.json"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "namespace": "scripts",
+  "maturity": "partial",
+  "paths": [
+    "Makefile",
+    "install.sh",
+    "scripts/check-engine-layout",
+    "tools/mossrail_acceptance_evidence.py",
+    "tools/mossrail_release_readiness.py",
+    "tools/source_release.py",
+    "tools/web_build.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "Makefile",
+      "kind": "command",
+      "usage": "make test-tools"
+    },
+    {
+      "path": "tools/mossrail_acceptance_evidence.py",
+      "kind": "command",
+      "usage": "python3 tools/mossrail_acceptance_evidence.py --help"
+    },
+    {
+      "path": "tools/source_release.py",
+      "kind": "command",
+      "usage": "python3 tools/source_release.py --help"
+    },
+    {
+      "path": "scripts/check-engine-layout",
+      "kind": "command",
+      "usage": "scripts/check-engine-layout --namespace runtime"
+    }
+  ],
+  "limits": [
+    "Ferramentas de manutenção local e receitas de CI; não autorizam instalação global nem publicação por padrão.",
+    "A presença de receita versionada não atesta que a CI remota executou."
+  ]
+}

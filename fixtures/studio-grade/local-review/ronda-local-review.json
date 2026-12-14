@@ -1,0 +1,33 @@
+{
+  "before": {
+    "path": "fixtures/studio-grade/local-review/before.png",
+    "sha256": "29758d79b45b293454f200d802db40266cfb79e1853f3fac58b1c49562f8d50d"
+  },
+  "proposal": {
+    "path": "fixtures/studio-grade/local-review/proposal.png",
+    "sha256": "8c49319aac3308293f4a988992203625df119d3a5121bb2a9bb60e5c0772129c"
+  },
+  "mask": {
+    "path": "fixtures/studio-grade/local-review/mask.png",
+    "sha256": "1c31d9effdd455a2f4f51417f53a66f37b93035db9998508b90c7e2792fcb795"
+  },
+  "protected": {
+    "path": "fixtures/studio-grade/local-review/protected.png",
+    "sha256": "42e4194186abd08d295ae6ad9d8e663e367e300fa28173ffbcc8a46a6e9bbfc3"
+  },
+  "depth": {
+    "path": "fixtures/studio-grade/local-review/depth.png",
+    "sha256": "336e4afd90f363404d6ac93641e4df9b1d34b2a30b9b2c4983b643e0233279e7"
+  },
+  "roi": [
+    81,
+    54,
+    105,
+    76
+  ],
+  "zoom": 6,
+  "profile": "environment",
+  "reviewer": "Mossrail art reviewer",
+  "comment": "O teste injeta um brilho magenta na fachada. Recoloque o trecho original sem mudar o detalhe protegido nem pixels fora da janela.",
+  "history": []
+}

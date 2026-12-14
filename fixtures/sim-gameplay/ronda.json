@@ -1,0 +1,32 @@
+{
+  "schema":"mossrail.gameplay-sim/v1",
+  "ticks":200,"checkpoint":100,"seed":369,
+  "network":{"latency":0,"jitter":0,"loss_ppm":0},
+  "players":[
+    {"id":"script","events":[
+      {"frame":0,"device":"gamepad","state":{"x":1000,"y":0,"a":false,"b":false}},
+      {"frame":19,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":true}},
+      {"frame":20,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":false}},
+      {"frame":84,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":true}},
+      {"frame":85,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":false}},
+      {"frame":88,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":true}},
+      {"frame":89,"device":"gamepad","state":{"x":1000,"y":-1000,"a":false,"b":false}},
+      {"frame":120,"device":"gamepad","state":{"x":1000,"y":0,"a":false,"b":false}},
+      {"frame":184,"device":"gamepad","state":{"x":0,"y":0,"a":false,"b":false}}
+    ]},
+    {"id":"probe","events":[
+      {"frame":0,"device":"keyboard","state":["right"]},
+      {"frame":3,"device":"touch","state":["left"]},
+      {"frame":7,"device":"keyboard","state":[]},
+      {"frame":11,"device":"touch","state":[]},
+      {"frame":15,"device":"virtual","state":["up","jump"]},
+      {"frame":22,"device":"virtual","state":[]},
+      {"frame":28,"device":"mouse","state":{"dx":1000,"dy":0,"primary":true,"secondary":false}},
+      {"frame":29,"device":"mouse","state":{"dx":0,"dy":0,"primary":false,"secondary":false}}
+    ]}
+  ],
+  "playback":[{"op":"pause"},{"op":"seek","tick":19},{"op":"step","ticks":1},{"op":"step","ticks":-1},
+    {"op":"play","count":3,"stride":1,"rate":"slow"},{"op":"seek","tick":95},
+    {"op":"play","count":3,"stride":2,"rate":"normal"},{"op":"seek","tick":170},
+    {"op":"play","count":3,"stride":4,"rate":"fast"}]
+}

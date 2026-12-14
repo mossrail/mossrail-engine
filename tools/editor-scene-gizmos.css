@@ -1,0 +1,7 @@
+.scene-gizmo-controls{display:flex;flex-wrap:wrap;gap:.28rem;align-items:center}
+.scene-gizmo-controls select{max-width:8.4rem}
+.scene-gizmo-handle{position:absolute;z-index:3;transform:translate(-50%,-50%);width:36px;height:36px;padding:0;border:1px solid #f8c09f;background:#291f42;color:#fff6ed;touch-action:none;cursor:grab;font-weight:bold}
+.scene-gizmo-handle[hidden]{display:none}
+.scene-gizmo-handle:active{cursor:grabbing}
+.scene-gizmo-handle[data-axis="x"]{border-color:#ffb094}
+.scene-gizmo-handle[data-axis="y"]{border-color:#9cdbce}

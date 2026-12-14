@@ -1,0 +1,221 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 58,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-build-system"
+      ],
+      "exit": 0,
+      "log_sha256": "515bdb739fb6ac0590e69cbb50f9fc38071426a583bea6fd12a0a5b309313bde"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_build_identity.py"
+      ],
+      "exit": 0,
+      "log_sha256": "555fdd5be4dcee38e43dd8f35067b10799a5e3ef8166c9b99da99fe7dc66675d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "run",
+        "--profile",
+        "debug",
+        "--target",
+        "engine",
+        "--mode",
+        "full",
+        "--jobs",
+        "4"
+      ],
+      "exit": 0,
+      "log_sha256": "11919f3d2a70dc056c85cc8d333ad29bd3119d6e10d197339c80d1311df3bdab"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "run",
+        "--profile",
+        "debug",
+        "--target",
+        "engine",
+        "--mode",
+        "incremental",
+        "--jobs",
+        "4"
+      ],
+      "exit": 0,
+      "log_sha256": "0042ef4c7afa2bc6f055df68c45aabc7fd2624e1deee48d45c64d6b6d7353861"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_stack.py",
+        "<fresh-build>"
+      ],
+      "exit": 0,
+      "log_sha256": "a1e9f07ad26f526aa0d3558f1f0e59476e880ef4db82df016b26e2332cf78e53"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "run",
+        "--profile",
+        "<each-of-six>",
+        "--target",
+        "probe",
+        "--mode",
+        "full"
+      ],
+      "exit": 0,
+      "log_sha256": "5c2de7b264d9a0abafd4cf04a63094ca5387ec0285faa79ad7bf639eb510aa71"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "run",
+        "--toolchain",
+        "linux-cross",
+        "--arch",
+        "i686",
+        "--target",
+        "probe",
+        "--mode",
+        "full"
+      ],
+      "exit": 0,
+      "log_sha256": "29edc91419dfb4ceaa26056a68eca85741502b3dc5037edf5716050f00853a6a"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "compare",
+        "--left",
+        "first.json",
+        "--right",
+        "second.json"
+      ],
+      "exit": 0,
+      "log_sha256": "e948c646cce9ff5bfcaa146f425127567a6ba0e4efe9afe6ca9e5880e247f729"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "verify",
+        "--file",
+        "artifact.tar.gz",
+        "--public-key",
+        "ephemeral.pub"
+      ],
+      "exit": 0,
+      "log_sha256": "4bbb2352ae020f32718ccdfdbbe176b85db5d0228da97f8c91f16aa1616f2832"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_stack.py",
+        "<clean-release-make-engine>"
+      ],
+      "exit": 0,
+      "log_sha256": "a1e9f07ad26f526aa0d3558f1f0e59476e880ef4db82df016b26e2332cf78e53"
+    },
+    {
+      "argv": [
+        "make",
+        "-j2",
+        "<same-clean-release-target>"
+      ],
+      "exit": 0,
+      "log_sha256": "6a02d356d862e5ac8bae8f28a66341be93695d4ca0ec3edebe2de3539688f14c"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "build-system",
+        "verify",
+        "--file",
+        "engine-linux.tar.gz",
+        "--public-key",
+        "disposable.pub"
+      ],
+      "exit": 0,
+      "log_sha256": "fc3a396f8b8c5da68b644dc552dc646274ad1020727ba39c96dc7ae3f9d7d7f2"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_asset_build.py"
+      ],
+      "exit": 0,
+      "log_sha256": "98ff9b280187613eccd9efbdaf54006d49c403e845ee0e590c5ef96b3f3fe1bd"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Perfis, paralelismo, compilação total e incremental",
+      "verification": "Seis perfis geraram e executaram um probe real. Binário de depuração completo compilado do zero pelo CLI, replay de 9 frames e build seguinte com reuso sem alterações; build headless validado pela receita Make.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Configuração por arquitetura e toolchain",
+      "verification": "ELF nativo da engine e GCC i686 freestanding gerando ELF32 ET_REL real. O alvo ARM requer toolchain local; não houve execução de hardware alternativo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Cache, identidade e reprodutibilidade",
+      "verification": "Fingerprint independente de mtime; recusa corrupção e mudanças durante build; recompilações completas do probe em caches distintos entregaram SHA-256 idêntico.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Versão, compressão, manifesto e assinatura",
+      "verification": "Dois tar.gz iguais do probe executável, manifesto de versão/modos/hash assinado por Ed25519. Recusadas chave errada e alteração de payload.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Inspeção, dependências, tamanho e símbolos",
+      "verification": "ELF/WASM inspecionados sem executar entradas; separação de símbolos ELF ligada por CRC/debuglink, build ID e dependências originais preservados.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Build incremental de ativos",
+      "verification": "Regressão executada na pipeline de assets existente.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "engine_sha256": "a5c9f5ef4bfb7ab5ba754a35e7268bae7910fe49ecb6b72537d24844705e2119",
+    "engine_bytes": 89032352,
+    "compiled_objects": 83,
+    "incremental_rebuilt_objects": 0,
+    "profiles": [
+      "debug",
+      "development",
+      "headless",
+      "profiling",
+      "release",
+      "server"
+    ],
+    "cross32": {
+      "class_bits": 32,
+      "machine": 3,
+      "relocatable": true
+    },
+    "signed_artifact_version": "0.1.0",
+    "signed_release_sha256": "43a9e3a85ee30183097b0e89506be4a18bd45320f32101fba46311707a8f2834"
+  },
+  "limits": [
+    "Linux/GCC/Make/OpenSSL host. i686 validation compile-only; ARM64 compiler absent, no device or Windows/macOS claim.",
+    "Host-selected build checkout and bounded tool provenance; cache is trusted-local and keyed by input snapshot, not a hermetic or hosted distribution process."
+  ]
+}

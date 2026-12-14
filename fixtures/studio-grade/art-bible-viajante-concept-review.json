@@ -1,0 +1,45 @@
+{
+  "candidate_sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af",
+  "bible_sha256": "e32405599136559ecd6de30d03879ef54ed452ed52e3d7614ad6d3a72c68167b",
+  "profile": "viajante",
+  "reviewer": "Dot — revisão visual Mossrail",
+  "observations": {
+    "forms": {
+      "pass": false,
+      "note": "O capuz redondo e a pose frontal perdem o corte diagonal dos ombros da referência; a alça e a bolsa são os elementos que valem reaproveitar."
+    },
+    "proportions": {
+      "pass": false,
+      "note": "O capuz ocupa quase metade da altura aparente e encurta as pernas, mais próximo do exemplar caricatural negativo."
+    },
+    "density": {
+      "pass": true,
+      "note": "A expressão, a bolsa e as mãos são legíveis sem costuras ou brilhos dispersos."
+    },
+    "materials": {
+      "pass": false,
+      "note": "Casaco e botas compartilham o mesmo bloco de cinza; falta separar o couro da bolsa e as zonas de tecido."
+    },
+    "lighting": {
+      "pass": false,
+      "note": "A faixa ciano comprida parece um contorno luminoso sobre a silhueta, não reflexos intermitentes de uma rua molhada."
+    },
+    "contrast": {
+      "pass": false,
+      "note": "Faixa ciano e cachecol coral chamam mais atenção que o rosto e disputam dois focos bem diferentes."
+    },
+    "silhouette": {
+      "pass": true,
+      "note": "Mão, bolsa e botas estão separadas com recortes grandes e legíveis."
+    },
+    "scale": {
+      "pass": false,
+      "note": "O desenho é uma imagem conceitual grande, não um raster nativo de 14 por 30 pixels pronto para o jogo."
+    },
+    "composition": {
+      "pass": false,
+      "note": "A pose está simétrica demais para comunicar o passo inclinado; há margem vertical aproveitável e nenhuma sobra de fundo opaco."
+    }
+  },
+  "exceptions": {}
+}

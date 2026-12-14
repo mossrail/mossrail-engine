@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "minimum_distance": 0.07,
+  "brief": {
+    "audience": "Jogadores de exploração acolhedora",
+    "intent": "Dois ofícios ligados pelo mesmo rio",
+    "reference_notes": "Hierarquia de massas, materiais legíveis e circulação sem texto."
+  },
+  "variants": [
+    {
+      "id": "1",
+      "image": "proposal-1.json",
+      "provenance": {
+        "author": "Pixel Engine contributors",
+        "origin": "fixture original Offícios da Margem",
+        "license": "LicenseRef-Project-Owned",
+        "source": "tools/workshop_fixture.py",
+        "reviewed_by": "Codex"
+      },
+      "decisions": [
+        "Telhado comprido em arco de circulação",
+        "Jarras coladas à parede quente"
+      ]
+    },
+    {
+      "id": "2",
+      "image": "proposal-2.json",
+      "provenance": {
+        "author": "Pixel Engine contributors",
+        "origin": "fixture original Offícios da Margem",
+        "license": "LicenseRef-Project-Owned",
+        "source": "tools/workshop_fixture.py",
+        "reviewed_by": "Codex"
+      },
+      "decisions": [
+        "Empena alta com roda saliente",
+        "Suporte de redes na margem"
+      ]
+    },
+    {
+      "id": "3",
+      "image": "proposal-3.json",
+      "provenance": {
+        "author": "Pixel Engine contributors",
+        "origin": "fixture original Offícios da Margem",
+        "license": "LicenseRef-Project-Owned",
+        "source": "tools/workshop_fixture.py",
+        "reviewed_by": "Codex"
+      },
+      "decisions": [
+        "Oficina em dois corpos escalonados",
+        "Poste estreito à esquerda marca a entrada"
+      ]
+    }
+  ]
+}

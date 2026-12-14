@@ -1,0 +1,353 @@
+{
+  "score": {
+    "schema": "mossrail.studio-score/v1",
+    "bpm": 120,
+    "bar_ticks": 384,
+    "rate": 24000,
+    "instruments": {
+      "lead": {
+        "wave": "square",
+        "attack_ms": 8,
+        "release_ms": 34,
+        "gain": 0.19
+      },
+      "bass": {
+        "wave": "triangle",
+        "attack_ms": 12,
+        "release_ms": 30,
+        "gain": 0.18
+      },
+      "glint": {
+        "wave": "sine",
+        "attack_ms": 14,
+        "release_ms": 28,
+        "gain": 0.12
+      },
+      "dust": {
+        "wave": "noise",
+        "attack_ms": 3,
+        "release_ms": 20,
+        "gain": 0.055
+      }
+    },
+    "motifs": {
+      "amble": [
+        [
+          0,
+          69,
+          60,
+          83
+        ],
+        [
+          96,
+          72,
+          60,
+          80
+        ],
+        [
+          192,
+          76,
+          60,
+          77
+        ],
+        [
+          288,
+          72,
+          60,
+          74
+        ]
+      ],
+      "lantern": [
+        [
+          0,
+          72,
+          60,
+          83
+        ],
+        [
+          96,
+          76,
+          60,
+          80
+        ],
+        [
+          192,
+          79,
+          60,
+          77
+        ],
+        [
+          288,
+          76,
+          60,
+          74
+        ]
+      ],
+      "pulsebass": [
+        [
+          0,
+          45,
+          92,
+          92
+        ],
+        [
+          192,
+          52,
+          82,
+          80
+        ]
+      ],
+      "bassmajor": [
+        [
+          0,
+          48,
+          92,
+          82
+        ],
+        [
+          192,
+          55,
+          82,
+          80
+        ]
+      ],
+      "glint": [
+        [
+          48,
+          84,
+          30,
+          63
+        ],
+        [
+          144,
+          88,
+          42,
+          54
+        ],
+        [
+          240,
+          84,
+          31,
+          56
+        ],
+        [
+          336,
+          81,
+          24,
+          50
+        ]
+      ],
+      "dust": [
+        [
+          48,
+          35,
+          29,
+          75
+        ],
+        [
+          144,
+          35,
+          24,
+          65
+        ],
+        [
+          240,
+          35,
+          29,
+          75
+        ],
+        [
+          336,
+          35,
+          24,
+          65
+        ]
+      ]
+    },
+    "bars": [
+      {
+        "chord": [
+          57,
+          60,
+          64,
+          67
+        ],
+        "layers": [
+          {
+            "name": "lead",
+            "motif": "amble",
+            "instrument": "lead",
+            "transpose": 0,
+            "active_from": 0,
+            "variant": "forward"
+          },
+          {
+            "name": "bass",
+            "motif": "pulsebass",
+            "instrument": "bass",
+            "transpose": 0,
+            "active_from": 0,
+            "variant": "forward"
+          }
+        ]
+      },
+      {
+        "chord": [
+          60,
+          64,
+          67,
+          71
+        ],
+        "layers": [
+          {
+            "name": "lead",
+            "motif": "lantern",
+            "instrument": "lead",
+            "transpose": 0,
+            "active_from": 0,
+            "variant": "forward"
+          },
+          {
+            "name": "bass",
+            "motif": "bassmajor",
+            "instrument": "bass",
+            "transpose": 0,
+            "active_from": 0,
+            "variant": "forward"
+          },
+          {
+            "name": "glint",
+            "motif": "glint",
+            "instrument": "glint",
+            "transpose": 0,
+            "active_from": 2,
+            "variant": "forward"
+          },
+          {
+            "name": "dust",
+            "motif": "dust",
+            "instrument": "dust",
+            "transpose": 0,
+            "active_from": 2,
+            "variant": "forward"
+          }
+        ]
+      },
+      {
+        "chord": [
+          50,
+          53,
+          57,
+          60
+        ],
+        "layers": [
+          {
+            "name": "lead",
+            "motif": "amble",
+            "instrument": "lead",
+            "transpose": -7,
+            "active_from": 0,
+            "variant": "retrograde"
+          },
+          {
+            "name": "bass",
+            "motif": "pulsebass",
+            "instrument": "bass",
+            "transpose": -7,
+            "active_from": 0,
+            "variant": "forward"
+          },
+          {
+            "name": "glint",
+            "motif": "glint",
+            "instrument": "glint",
+            "transpose": -7,
+            "active_from": 1,
+            "variant": "forward"
+          }
+        ]
+      },
+      {
+        "chord": [
+          57,
+          60,
+          64,
+          67
+        ],
+        "layers": [
+          {
+            "name": "lead",
+            "motif": "amble",
+            "instrument": "lead",
+            "transpose": 12,
+            "active_from": 0,
+            "variant": "retrograde"
+          },
+          {
+            "name": "bass",
+            "motif": "pulsebass",
+            "instrument": "bass",
+            "transpose": 0,
+            "active_from": 0,
+            "variant": "forward"
+          }
+        ]
+      }
+    ],
+    "intensity": [
+      {
+        "bar": 0,
+        "value": 0
+      }
+    ],
+    "loop": [
+      0,
+      4
+    ]
+  },
+  "voices": {
+    "lead": {
+      "wave": "pulse",
+      "duty": 0.25,
+      "attack_ms": 8,
+      "release_ms": 34,
+      "gain": 0.19,
+      "pan": 0.18,
+      "program": 80
+    },
+    "bass": {
+      "wave": "triangle",
+      "duty": 0.5,
+      "attack_ms": 12,
+      "release_ms": 30,
+      "gain": 0.18,
+      "pan": -0.2,
+      "program": 38
+    },
+    "glint": {
+      "wave": "sine",
+      "duty": 0.5,
+      "attack_ms": 14,
+      "release_ms": 28,
+      "gain": 0.12,
+      "pan": 0.6,
+      "program": 81
+    },
+    "dust": {
+      "wave": "noise",
+      "duty": 0.5,
+      "attack_ms": 3,
+      "release_ms": 20,
+      "gain": 0.055,
+      "pan": -0.4,
+      "program": 116
+    }
+  },
+  "replay": {
+    "project": "demos/portable/ronda-neon-gerador/project.json",
+    "input": "demos/portable/ronda-neon-gerador/input.json",
+    "ticks": 192
+  },
+  "adaptive_event": "interact",
+  "alternate_event": "goal"
+}

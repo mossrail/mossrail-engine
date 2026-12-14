@@ -1,0 +1,13 @@
+{
+  "section": 180,
+  "detected": [
+    "angle_limit",
+    "contour-disconnected",
+    "intersection",
+    "proportion",
+    "unexpected"
+  ],
+  "flagged_before_exception": 5,
+  "unresolved_after": 4,
+  "self_review_rejected": true
+}

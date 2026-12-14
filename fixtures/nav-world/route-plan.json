@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "initial_active": [
+    "ground",
+    "tower"
+  ],
+  "steps": [
+    {
+      "type": "route",
+      "src": "ground.entry",
+      "dst": "tower.roof",
+      "mode": "walk"
+    },
+    {
+      "type": "flow",
+      "goal": "tower.roof",
+      "mode": "walk"
+    },
+    {
+      "type": "route",
+      "src": "ground.water-west",
+      "dst": "ground.water-east",
+      "mode": "water"
+    },
+    {
+      "type": "route",
+      "src": "ground.air-west",
+      "dst": "ground.air-east",
+      "mode": "air"
+    },
+    {
+      "type": "route",
+      "src": "ground.vehicle-west",
+      "dst": "ground.vehicle-east",
+      "mode": "vehicle"
+    },
+    {
+      "type": "route",
+      "src": "ground.water-west",
+      "dst": "ground.water-east",
+      "mode": "walk"
+    },
+    {
+      "type": "update",
+      "blocked": [
+        "ground.hub"
+      ]
+    },
+    {
+      "type": "route",
+      "src": "ground.entry",
+      "dst": "tower.roof",
+      "mode": "walk"
+    },
+    {
+      "type": "update",
+      "blocked": []
+    },
+    {
+      "type": "route",
+      "src": "ground.entry",
+      "dst": "tower.roof",
+      "mode": "walk"
+    },
+    {
+      "type": "crowd",
+      "ticks": 6,
+      "agents": [
+        {
+          "id": "a",
+          "start": "ground.entry",
+          "goal": "ground.exit",
+          "mode": "walk"
+        },
+        {
+          "id": "b",
+          "start": "ground.exit",
+          "goal": "ground.entry",
+          "mode": "walk"
+        }
+      ]
+    },
+    {
+      "type": "update",
+      "active": [
+        "ground",
+        "annex"
+      ]
+    },
+    {
+      "type": "route",
+      "src": "ground.entry",
+      "dst": "ground.exit",
+      "mode": "walk"
+    },
+    {
+      "type": "route",
+      "src": "ground.entry",
+      "dst": "annex.dock",
+      "mode": "walk"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "mossrail.scene-visual-quality/v1",
+  "mode": "mesa",
+  "scene": "demos/scene-visual/clareira.json",
+  "samples": [700],
+  "expectations": [
+    {"entity": "Onça", "sample": 700},
+    {"entity": "Batedora", "sample": 700}
+  ]
+}

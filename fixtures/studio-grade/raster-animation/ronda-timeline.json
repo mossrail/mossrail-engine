@@ -1,0 +1,148 @@
+{
+  "sizes": [
+    392,
+    392
+  ],
+  "cels": {
+    "ready": "walk-0",
+    "step": "walk-1",
+    "lift": "walk-2",
+    "settle": "walk-3"
+  },
+  "frames": [
+    {
+      "id": "ready",
+      "cel": "ready",
+      "duration_ms": 60,
+      "at": [
+        9,
+        10
+      ],
+      "events": []
+    },
+    {
+      "id": "step",
+      "cel": "step",
+      "duration_ms": 90,
+      "at": [
+        10,
+        8
+      ],
+      "events": [
+        {
+          "id": "shoe",
+          "offset_ms": 20
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "cel": "lift",
+      "duration_ms": 120,
+      "at": [
+        4,
+        5
+      ],
+      "events": [
+        {
+          "id": "shoe",
+          "offset_ms": 10
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "cel": "settle",
+      "duration_ms": 80,
+      "at": [
+        15,
+        9
+      ],
+      "events": []
+    },
+    {
+      "id": "hold",
+      "cel": "ready",
+      "duration_ms": 70,
+      "at": [
+        12,
+        9
+      ],
+      "events": []
+    }
+  ],
+  "tags": {
+    "ronda": {
+      "frames": [
+        "ready",
+        "step",
+        "lift",
+        "settle",
+        "hold"
+      ],
+      "mode": "ping-pong",
+      "repeat": 1
+    },
+    "take": {
+      "frames": [
+        "ready",
+        "lift"
+      ],
+      "mode": "once",
+      "repeat": 1
+    }
+  },
+  "choose": "ronda",
+  "keyframes": [
+    {
+      "ms": 0,
+      "at": [
+        0,
+        0
+      ],
+      "curve": "smoothstep"
+    },
+    {
+      "ms": 260,
+      "at": [
+        8,
+        2
+      ],
+      "curve": "linear"
+    },
+    {
+      "ms": 720,
+      "at": [
+        0,
+        0
+      ],
+      "curve": "hold"
+    }
+  ],
+  "batch": [
+    {
+      "frames": [
+        "step",
+        "hold"
+      ],
+      "duration_delta_ms": 10,
+      "offset": [
+        1,
+        0
+      ]
+    }
+  ],
+  "source_sheet": {
+    "path": "fixtures/studio-grade/sprite-replay/ronda-animation.json",
+    "sha256": "fbb904bf9b26e8adc846408477faa4437ff340bc26c79cd5969577d4b6ab0249"
+  },
+  "audio": {
+    "source": {
+      "path": "docs/evidence/studio-99-audio/grate-step.wav",
+      "sha256": "662f0407225b7ed204c2c5c36c32597c199758c3b488f03c6e814616b1a12ae9"
+    },
+    "event": "shoe",
+    "length_ms": 40,
+    "gain_pct": 90
+  }
+}

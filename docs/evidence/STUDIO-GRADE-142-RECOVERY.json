@@ -1,0 +1,16 @@
+{
+  "section": 142,
+  "visibility_before_under_after": [
+    232,
+    95,
+    232
+  ],
+  "shadowed_receiver_pixels": 190,
+  "pixel_snap": true,
+  "depth_map_levels": 15,
+  "parallax_plate_vs_sprite_displacement": [
+    -3,
+    -10
+  ],
+  "asset": "existing ImageGen Ronda Neon sprites at 1:1"
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilha de sementes · Oficina</title>
+<style>
+:root{color-scheme:dark;background:#172219;color:#f6ecd0;font:18px system-ui}body{max-width:35rem;margin:2rem auto;padding:0 1rem}small{letter-spacing:.2em;color:#e9c279}h1{margin:.3em 0}nav{display:flex;flex-wrap:wrap;gap:.5rem}button,select{min-height:44px;font:inherit;background:#263b2d;color:inherit;border:2px solid #849a69;border-radius:4px;padding:0 .65rem}button:focus-visible,select:focus-visible{outline:3px solid #ffcb69;outline-offset:3px}#controls{touch-action:none}ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(8,1fr);gap:3px}li{height:clamp(36px,10vw,54px);background:#314737;display:grid;place-items:center}li[aria-current]{background:#f0bb63;color:#172219;font-weight:bold}#live{min-height:3rem}
+</style>
+<main>
+<small>OFICINA · WEB</small>
+<h1 id="heading"></h1>
+<label for="language" id="label"></label>
+<select id="language"><option value="pt-BR" lang="pt-BR">Português</option><option value="en" lang="en">English</option><option value="ar" lang="ar">العربية</option><option value="en-XA" lang="pt-BR">Pseudolocalização</option></select>
+<p id="hint"></p>
+<ol id="trail" dir="ltr"></ol>
+<nav id="controls" dir="ltr">
+<button data-action="left" type="button"></button>
+<button data-action="collect" type="button"></button>
+<button data-action="right" type="button"></button>
+</nav>
+<p id="score"></p>
+<p id="live" role="status" aria-live="polite"></p>
+</main>
+<script src="../../tools/game-systems-web-runtime.js"></script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), sys=OficinaGameSystems;
+const messages=sys.catalog({fallback:'pt-BR',locales:{
+ 'pt-BR':{title:'Trilha de sementes',language:'Idioma',hint:'Colete sementes na trilha. Use ←, →, espaço, toque ou um controle padrão (direcional e botão principal). O progresso é salvo neste navegador.',left:'← Esquerda',right:'Direita →',collect:'Coletar',score:{other:'Sementes: {count} de 3'},tile:'Casa {n}',here:'Você está na casa {n}',seed:'semente',new:'Trilha nova.',ok:'Progresso salvo.',migrated:'Progresso da versão antiga carregado.',recovered:'A cópia anterior foi recuperada.',future:'Salvamento de uma versão mais nova. A cópia foi preservada.',corrupt:'Cópias danificadas. Nenhuma foi sobrescrita.',conflict:'Outra aba salvou. Recarregue para continuar desse ponto.',unavailable:'Não foi possível gravar. Você pode continuar nesta sessão.',invalid:'Progresso inválido. A cópia não foi alterada.'},
+ en:{title:'Seed trail',language:'Language',hint:'Gather seeds along the trail. Use ←, →, Space, touch, or a standard gamepad (D-pad and primary button). Progress is saved in this browser.',left:'← Left',right:'Right →',collect:'Collect',score:{other:'Seeds: {count} of 3'},tile:'Tile {n}',here:'You are on tile {n}',seed:'seed',new:'New trail.',ok:'Progress saved.',migrated:'Progress loaded from an older version.',recovered:'Earlier backup recovered.',future:'Save belongs to a newer version. It was preserved.',corrupt:'Both copies are damaged. Neither was overwritten.',conflict:'Another tab saved. Reload to continue from there.',unavailable:'Could not save. You can still play this session.',invalid:'Invalid progress. Your backup was not changed.'},
+ ar:{title:'مسار البذور',language:'اللغة',hint:'اجمع البذور على طول المسار. يُحفظ التقدم في هذا المتصفح.',left:'يسار ←',right:'يمين →',collect:'اجمع',score:{zero:'لا بذور (٠ من ٣)',one:'بذرة واحدة (١ من ٣)',two:'بذرتان (٢ من ٣)',other:'البذور: {count} من ٣'},tile:'المربع {n}',here:'أنت في المربع {n}',seed:'بذرة',new:'مسار جديد.',ok:'تم حفظ تقدمك.',migrated:'تم تحميل تقدم من إصدار سابق.',recovered:'تمت استعادة النسخة السابقة.',future:'هذه نسخة من إصدار أحدث. لم تتغير.',corrupt:'تلفت النسختان ولم تُستبدلا.',conflict:'حفظت علامة تبويب أخرى تقدمك. أعد التحميل للمتابعة.',unavailable:'تعذر الحفظ. يمكنك مواصلة الجلسة.',invalid:'التقدم غير صالح. لم تتغير نسختك.'}
+}});
+const seeds=[1,4,7], initial=()=>({cell:0, found:[], locale:'pt-BR'});
+function valid(s){return !!s && Number.isInteger(s.cell) && s.cell>=0 && s.cell<8 &&
+ ['pt-BR','en','ar','en-XA'].includes(s.locale) && Array.isArray(s.found) && new Set(s.found).size===s.found.length &&
+ s.found.every(i=>seeds.includes(i));}
+const storage={getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)};
+const save=sys.saves({storage,key:'oficina:seed-trail',version:2,initial,validate:valid,
+ migrations:{1:old=>({cell:old.position,found:old.seeds,locale:'pt-BR'})}});
+const boot=save.load();
+let progress=boot.data??initial(), notice=boot.status;
+const tr=(id,vars)=>messages.text(progress.locale,id,vars);
+const tileArgs=i=>({n:{type:'number',value:i+1,options:progress.locale==='ar'?{numberingSystem:'arab'}:undefined}});
+const controls=el('controls'), state=sys.actions();
+const input=sys.connectInput({win:window,surface:controls,actions:state,
+ keys:{ArrowLeft:'left',ArrowRight:'right',Space:'collect'},
+ pads:{0:'collect',14:'left',15:'right'},axis:{0:['left','right']}});
+function draw(){
+ document.documentElement.lang=progress.locale==='en-XA'?'pt-BR':progress.locale;
+ document.documentElement.dir=messages.direction(progress.locale);
+ document.title=tr('title')+' · Oficina';
+ for (const [id,name] of [['heading','title'],['label','language'],['hint','hint']]) el(id).textContent=tr(name);
+ el('language').value=progress.locale;
+ for (const button of controls.children) button.textContent=tr(button.dataset.action);
+ const trail=el('trail');
+ trail.replaceChildren(...Array.from({length:8},(_,i)=>{
+  const tile=document.createElement('li'), seed=seeds.includes(i)&&!progress.found.includes(i);
+  tile.textContent=i===progress.cell?'●':seed?'✦':'·';
+  tile.setAttribute('aria-label',tr(i===progress.cell?'here':'tile',tileArgs(i))+(seed?' · '+tr('seed'):''));
+  if(i===progress.cell)tile.setAttribute('aria-current','location');
+  return tile;
+ }));
+ el('score').textContent=tr('score',{count:progress.found.length});
+ el('live').textContent=tr(notice)+' '+tr('here',tileArgs(progress.cell))+' · '+tr('score',{count:progress.found.length});
+}
+function commit(){notice=save.save(progress).status;draw();}
+function act(action){
+ if(action==='collect'){
+  if(!seeds.includes(progress.cell)||progress.found.includes(progress.cell))return;
+  progress.found.push(progress.cell);commit();return;
+ }
+ const next=Math.max(0,Math.min(progress.cell+(action==='left'?-1:1),7));
+ if(next!==progress.cell){progress.cell=next;commit();}
+}
+el('language').addEventListener('change',e=>{progress.locale=messages.select(e.target.value);commit();});
+controls.addEventListener('click',e=>{if(e.detail===0 && e.target.dataset.action)act(e.target.dataset.action);});
+draw();
+function tick(){
+ input.pollGamepads();
+ const frame=state.sample();
+ for(const name of frame.pressed)act(name);
+ requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</html>

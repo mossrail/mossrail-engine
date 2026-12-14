@@ -1,0 +1,479 @@
+{
+  "canonical_module_count": 20,
+  "module_guides": {
+    "agent": {
+      "bytes": 371,
+      "path": "agent/AGENTS.md",
+      "sha256": "aee68f5eddd5fda0c3a9d2a69322f2334a3af76bfbf1a87149e6eae2dc548b8f"
+    },
+    "agents": {
+      "bytes": 263,
+      "path": "agents/AGENTS.md",
+      "sha256": "baa8565e95a22a02b0841e140f66aa1e06cfefef7864872027c04e5ed1a8fb10"
+    },
+    "audio": {
+      "bytes": 334,
+      "path": "audio/AGENTS.md",
+      "sha256": "513c6366a5aadac6f010783578d082419a058d559e8c27952a1c589188f6b2b5"
+    },
+    "author": {
+      "bytes": 330,
+      "path": "author/AGENTS.md",
+      "sha256": "e26defaa945dbbec8e2edd07d378a6bb4d63c2d1cc1f4508253515cf74387019"
+    },
+    "benchmarks": {
+      "bytes": 284,
+      "path": "benchmarks/AGENTS.md",
+      "sha256": "793cb00924de73b41d907e50a63419f7fe3d3030dd924490de2426f927882e80"
+    },
+    "cli": {
+      "bytes": 305,
+      "path": "cli/AGENTS.md",
+      "sha256": "366aeb9beb9cfe14ecadef76f2967118e797656a6bc4a508262ad5cb71033fa9"
+    },
+    "core": {
+      "bytes": 298,
+      "path": "core/AGENTS.md",
+      "sha256": "52a8ff5d6580dd96e90b2dcffb649dbcc2f12d3674e65e8fa0b534bbc37fcb32"
+    },
+    "docs": {
+      "bytes": 311,
+      "path": "docs/AGENTS.md",
+      "sha256": "59f5a974ae54d3a15e633403513b14842259f43e9a87f4bcb55f1249263c3a8c"
+    },
+    "editor": {
+      "bytes": 359,
+      "path": "editor/AGENTS.md",
+      "sha256": "85c2b615ad1f82456471818abdb099757e6918a8b23efe31cdd20bb2b21f5a67"
+    },
+    "engine": {
+      "bytes": 363,
+      "path": "engine/AGENTS.md",
+      "sha256": "95f3229e355819786b29294af69e9da882344fa6d463afa7d1e113ea177db6b0"
+    },
+    "examples": {
+      "bytes": 289,
+      "path": "examples/AGENTS.md",
+      "sha256": "c7db565e618105227d872e43de499fd6b669ecfeee0daa065a5608de6849fc9a"
+    },
+    "exporters": {
+      "bytes": 306,
+      "path": "exporters/AGENTS.md",
+      "sha256": "437195e1d97c9d10a0ccac25252d987d74a3875819b4f927a63d6ce7e5655b0f"
+    },
+    "game": {
+      "bytes": 309,
+      "path": "game/AGENTS.md",
+      "sha256": "2a9b431c4856dc1e7985972490fe7f3ca03075e8a444acac21dbb21a65983a7e"
+    },
+    "gameplay": {
+      "bytes": 344,
+      "path": "gameplay/AGENTS.md",
+      "sha256": "e192ef6e9c555a2666cec4aec0b72f4471952cd3eb321ff73e38f916a529be82"
+    },
+    "graphics": {
+      "bytes": 315,
+      "path": "graphics/AGENTS.md",
+      "sha256": "1352ef124c3b8448dde86e3486d1e69239b53ff055d95886ea10220de837d164"
+    },
+    "importers": {
+      "bytes": 303,
+      "path": "importers/AGENTS.md",
+      "sha256": "943d02f00cd263412b62dfd60eb383168e08c167d9e1149721432b61bba60c94"
+    },
+    "mcp": {
+      "bytes": 309,
+      "path": "mcp/AGENTS.md",
+      "sha256": "34ea35eae5ed8eba54e59a8e449dd16d4110e217ae426fe8f1d38df754a691d8"
+    },
+    "navigation": {
+      "bytes": 235,
+      "path": "navigation/AGENTS.md",
+      "sha256": "0ee5ecf68c09757167b3aab5f41b0b173d2d78612fa5a27957e99cd9774f8047"
+    },
+    "packages": {
+      "bytes": 315,
+      "path": "packages/AGENTS.md",
+      "sha256": "2da8d10d6f1f78eeebf7e1c5ec555307718e69c5cf45a3a6001f7e9978309108"
+    },
+    "parsers": {
+      "bytes": 343,
+      "path": "parsers/AGENTS.md",
+      "sha256": "ce46df1dcfb8198980e1d590cc9e66aff3fc261e63c41a18e1d88a35084c5b1f"
+    },
+    "physics": {
+      "bytes": 322,
+      "path": "physics/AGENTS.md",
+      "sha256": "5b8274e85d26c96cd08b9a1a745575e68d153db8081301fca965efafdc6bbc20"
+    },
+    "plugins": {
+      "bytes": 280,
+      "path": "plugins/AGENTS.md",
+      "sha256": "69b874172b1dc56962c375ded4237631c885bf08f388c7d9a11f5ce07e93305d"
+    },
+    "runtime": {
+      "bytes": 309,
+      "path": "runtime/AGENTS.md",
+      "sha256": "fcc3a7c73ec80261aab191f233d29f92dc6d27e4899c7cb664b2f31fbac35fb7"
+    },
+    "schemas": {
+      "bytes": 310,
+      "path": "schemas/AGENTS.md",
+      "sha256": "ede573a8eda8e9ebd8526260c78b4176e715677a5d85daedf8636dfe7579e635"
+    },
+    "scripts": {
+      "bytes": 346,
+      "path": "scripts/AGENTS.md",
+      "sha256": "986b191bf52bcbfa5227eb91408bbe6634b9e8fe64fe7768c742847d0baa292f"
+    },
+    "sdk": {
+      "bytes": 304,
+      "path": "sdk/AGENTS.md",
+      "sha256": "bc9c88378bb6d9694f1af214d35b7c701308c72adbb52a96bbf70cc7ea40b88e"
+    },
+    "templates": {
+      "bytes": 287,
+      "path": "templates/AGENTS.md",
+      "sha256": "364fef7f4bef468eee8813bf5f6322dd1f5ef21f5c9a62f1f60f843f8fe7710b"
+    },
+    "tests": {
+      "bytes": 294,
+      "path": "tests/AGENTS.md",
+      "sha256": "4e6b2d6c235620584c641e8ca93fb5e9883e9ee21e4356aa3895e81c3abb816a"
+    },
+    "tools": {
+      "bytes": 351,
+      "path": "tools/AGENTS.md",
+      "sha256": "bdcf076310704d99872cd4b97b6483e6abd2f25e759e3ebdaaf0631748f26a94"
+    }
+  },
+  "operating_directory_count": 9,
+  "revision": "BYOA 21",
+  "schema": "mossrail.agent-docs/v1",
+  "scope": "Documented, locally executable Mossrail interfaces; the engine specification also describes future work.",
+  "sections": {
+    "instructions": [
+      {
+        "bytes": 2663,
+        "path": "AGENTS.md",
+        "sha256": "7279e3d029e2611537780c0ada803bc5b501bf27a42af39349d157496c15e166"
+      },
+      {
+        "bytes": 5089,
+        "path": "llms.txt",
+        "sha256": "3cee967a58a3fe5c8e6a5084345f3cc668f2a26bf297daabf741decdaa403484"
+      },
+      {
+        "bytes": 2581,
+        "path": "docs/REFERENCIA-AGENTES.md",
+        "sha256": "b395e403ef7bd3dc9c33faa9ce42cdc31f05f7caea8a13890c1b03b5a88c77fd"
+      }
+    ],
+    "machine_contracts": [
+      {
+        "bytes": 5795,
+        "path": "docs/CONTRATOS-INTERFACE.md",
+        "sha256": "cd3c513e4c712413c3d85b7e39d81b03e013d6a05a4609573f40be2ae25da73a"
+      },
+      {
+        "bytes": 4959,
+        "path": "schemas/interface-catalog.v1.json",
+        "sha256": "10ed514b3c0ddbaa994a728e11a196c9c342daafbee50f3eb42b295c841d90fe"
+      },
+      {
+        "bytes": 1922,
+        "path": "schemas/agent-docs.v1.schema.json",
+        "sha256": "1c4ccfa9033f69e341a58ae51ba53ea5939fe547081d4b817a814d50da65ace4"
+      },
+      {
+        "bytes": 33232,
+        "path": "docs/AGENT-OPERATIONS.v1.json",
+        "sha256": "886e3e79dede334c594d058b7eb0ee1af8d91f7264146d526484122286860f51"
+      },
+      {
+        "bytes": 17522,
+        "path": "docs/AGENT-OPERATIONS.md",
+        "sha256": "0cbe05dc4af8ec88f56e1f2c5d727c831b18ae3c24d1b631ef3bbb25d725250b"
+      }
+    ],
+    "procedures": [
+      {
+        "bytes": 10612,
+        "path": "docs/GUIAS-AGENTES.md",
+        "sha256": "dc548dc38278efde9e18df7efb66d1142e2ed807b67e65fcca524ba135c0a719"
+      },
+      {
+        "bytes": 4185,
+        "path": "docs/SDK-AGENTES-LOCAL.md",
+        "sha256": "833698a4a1d9811e2a3f294749373afafa79aa75b2dbb9943ba127d2206671b4"
+      },
+      {
+        "bytes": 2575,
+        "path": "docs/REPLAY-WORKFLOW.md",
+        "sha256": "5fc723f1a8a9ae58ecf88685b06177060a54df3a27bd4ad072730793bc4dd8e1"
+      },
+      {
+        "bytes": 3281,
+        "path": "docs/PROJECT-KIT.md",
+        "sha256": "874687defd153623b1e13757c78a19833e5994c038e5fd9fed5257c9339d437d"
+      },
+      {
+        "bytes": 999,
+        "path": "docs/SCENE-AUTHORING-REFERENCE.md",
+        "sha256": "6a04f99e05e22e777b69b5df366732957eaa558d16026310cf92c0021fa26e3d"
+      },
+      {
+        "bytes": 1509,
+        "path": "docs/RELEASE-READINESS.md",
+        "sha256": "faa4e215cb96ff166a50e2eccb22e572d60cea6eabf929867d765370ce4f7159"
+      },
+      {
+        "bytes": 2566,
+        "path": "docs/CONTEXTO-AGENTES.md",
+        "sha256": "5cc0adeaa0ea72a6ca19ec82f7db7190dc55a8c588eadf49be005b508ea0c2d6"
+      },
+      {
+        "bytes": 2322,
+        "path": "docs/EFICIENCIA-AGENTES.md",
+        "sha256": "68b515c17336ff0538197c35c43871b211d6ba38df9160f5ced7686c41243e10"
+      },
+      {
+        "bytes": 3788,
+        "path": "docs/CONTEXTO-DELTA.md",
+        "sha256": "f8fd15e738e23b70625efc2252bda6b34781d8c8cfa4e2d37f01a8d4c9fd95a1"
+      },
+      {
+        "bytes": 2506,
+        "path": "docs/COMPACT-SCENE-QUERY.md",
+        "sha256": "9b83034c8c2605778bc2dcf2df86d2ba04ea0fdd39d92e095123dc51e4831171"
+      },
+      {
+        "bytes": 3527,
+        "path": "docs/PROJECT-INDEX-CACHE.md",
+        "sha256": "66f177fdf21e69ebe0af9c9166c8d6bba1d9c6cf7eae9fcec26a08e31d1939a6"
+      },
+      {
+        "bytes": 4031,
+        "path": "docs/CONTEXTO-SEMANTICO.md",
+        "sha256": "f5b888561cfe52072bc281b7d4192719683999f239925432bbda7144267f1a60"
+      },
+      {
+        "bytes": 12242,
+        "path": "docs/SEGURANCA-COLABORACAO.md",
+        "sha256": "385d7dd028da770e3e3fd02d6682331092949aaad3347b7bd09e789c89e649a1"
+      },
+      {
+        "bytes": 9175,
+        "path": "docs/MERGE-ARVORE-INTEIRA.md",
+        "sha256": "d12f19e85e04229086f2757feb8e47e75039907386cefd553dd02d8c18b156b4"
+      },
+      {
+        "bytes": 6240,
+        "path": "docs/MERGE-JOURNAL-LOCAL.md",
+        "sha256": "97755567c0f7d3bcd64718a4d4eae6836591042073dc0b0b271025680f5693e9"
+      },
+      {
+        "bytes": 5348,
+        "path": "docs/ORCAMENTO-EXECUTOR-LOCAL.md",
+        "sha256": "937cb416734dfa767d410b285cd1e11ff27673a434743aa6922eb12be3325a4a"
+      },
+      {
+        "bytes": 5391,
+        "path": "docs/FRONTEIRAS-IMPORTACAO.md",
+        "sha256": "883f925c120bf2cfcaa23a9987707d312929f78abe852747b9f48551dbb2baaa"
+      },
+      {
+        "bytes": 4475,
+        "path": "docs/ROLLBACK-GIT-LOCAL.md",
+        "sha256": "001b0ce0dec08c491265a41129bd1c351415d652631e23d1d708e8a65fe1e025"
+      },
+      {
+        "bytes": 5071,
+        "path": "docs/APROVACAO-GIT-ASSINADA.md",
+        "sha256": "a37153fbb5a79bb26329539b6fa092e775d556d5bfb51190958d34e7f1443af6"
+      },
+      {
+        "bytes": 7301,
+        "path": "docs/METRICAS-DE-PRODUCAO.md",
+        "sha256": "9d41dc630ce55fb261be62baea44d065c2300b97fbf05eeeef5efad78bb7dc56"
+      },
+      {
+        "bytes": 5018,
+        "path": "docs/GAME-DESIGN.md",
+        "sha256": "1688fa0a7a9f417aa8977a124d2940ad5c4519b0cbc8c36b6f91f7d2d46bdd96"
+      },
+      {
+        "bytes": 2876,
+        "path": "docs/LAB-BALANCEAMENTO.md",
+        "sha256": "b797ead1837773d141e109d50630d3dc2644d8370f78213a57cd758b10b5812c"
+      },
+      {
+        "bytes": 3737,
+        "path": "docs/PIPELINE-ASSETS.md",
+        "sha256": "c80a05a3630b4772f7facd486802bb261a628f0a563dd1a2b0795bf3f7e697b8"
+      },
+      {
+        "bytes": 2716,
+        "path": "docs/CONTROLADORES.md",
+        "sha256": "3a094446c4174e9dfa9d73fe9786b38ca39d83d87872a44dc61493541ec9e46d"
+      },
+      {
+        "bytes": 2737,
+        "path": "docs/SHADERS-MATERIAIS.md",
+        "sha256": "d19cab0339280e452dd6fe94cf4f4e67bb1688193bffe8d7d81874bf7faa93dd"
+      },
+      {
+        "bytes": 2694,
+        "path": "docs/SIMULACAO-GAMEPLAY.md",
+        "sha256": "d81b4bb37f963c084dffa46e5b7e40f321476755d395d251fd2445b5f4453d6c"
+      },
+      {
+        "bytes": 2927,
+        "path": "docs/PROFILER-RUNTIME.md",
+        "sha256": "616cc045dac842db3ced4e422a5b7defc4324bdaed81a85385511629038c7b1e"
+      },
+      {
+        "bytes": 2831,
+        "path": "docs/ARENA-COMBATE.md",
+        "sha256": "570e3423ab45e80f690ee9f18a65d93db5c728e5ab2e5e174ce774afff558515"
+      },
+      {
+        "bytes": 2271,
+        "path": "docs/PARTICULAS-VFX.md",
+        "sha256": "9d3ed14c1332f033d58264ab953f7d4665d8b41b2c9124992d3872f387e24ca9"
+      },
+      {
+        "bytes": 2426,
+        "path": "docs/ECS-FLUXOS.md",
+        "sha256": "656e14f8cc3b89a5a94c732c09e9e4f91578570da5b18a53cc687be9ccbfc8e9"
+      },
+      {
+        "bytes": 3318,
+        "path": "docs/ANIMACAO-3D-FLUXOS.md",
+        "sha256": "5e90dfde20fc3f6d283b45bac68d41cc8e3e3285a755c0ed21a691be7f1e2b0b"
+      },
+      {
+        "bytes": 2425,
+        "path": "docs/ILUMINACAO-3D.md",
+        "sha256": "a7fc22240a554ee480845e7a9f3734b415e1b398c95b693b3e2f838015175e1d"
+      },
+      {
+        "bytes": 2520,
+        "path": "docs/OFICINA-ARTE-INTEROP.md",
+        "sha256": "c352959cf802ffa9e2bc15d721f314d396b500d9461a17159fd903d74babb594"
+      },
+      {
+        "bytes": 1746,
+        "path": "docs/MUNDOS-ABERTOS.md",
+        "sha256": "80308e6ddeca4ba8b671a38dc7821b0ccd53c6e48255e48c0086aac35f8aa70f"
+      },
+      {
+        "bytes": 2373,
+        "path": "docs/INTERFACE-JOGOS.md",
+        "sha256": "150bde8a9823c517dbe08ff544970e7ffa11864d1db0a75ec80d825dd060ccdf"
+      },
+      {
+        "bytes": 2937,
+        "path": "docs/SISTEMA-DE-BUILD.md",
+        "sha256": "e2d6567b8570d0c285f996d3f14a7cc83becf92b56fc28887e637bc66115688d"
+      },
+      {
+        "bytes": 3879,
+        "path": "docs/COMPONENTES-REUTILIZAVEIS.md",
+        "sha256": "38f45cc8c4c08a10c94146dacc54ed3c1fe2ee8c83f093ed7808cb22272f7f46"
+      },
+      {
+        "bytes": 5057,
+        "path": "docs/DIRECAO-ARTISTICA.md",
+        "sha256": "b078ad6eb66e6453a3c7f8f1d4879d32dc674de95793c6ab589a389a3daf22e6"
+      },
+      {
+        "bytes": 4330,
+        "path": "docs/LEVEL-BLOCKOUT.md",
+        "sha256": "dcb99816de4cdd8f3e617cb1119a3932c502598f67decf26d8d2af8c416e1f75"
+      },
+      {
+        "bytes": 5504,
+        "path": "docs/VALIDACAO-GAMEPLAY.md",
+        "sha256": "fe43070b5a9ade24606cf952723c54e0fbf51590cc1220f0a9e9bac3ea26b985"
+      },
+      {
+        "bytes": 4747,
+        "path": "docs/MONITORAMENTO-AGENTES.md",
+        "sha256": "9568b37fb191c86065c3aa78bc36e1eade1886578bbebec96c2ad29a52d4650a"
+      },
+      {
+        "bytes": 5043,
+        "path": "docs/GERACAO-PROCEDURAL.md",
+        "sha256": "2831f0fae3c32a7ba0d191d4cee64f4534232a7e2e1dc86abd989a004f0fc545"
+      },
+      {
+        "bytes": 5659,
+        "path": "docs/CICLO-DE-PRODUCAO.md",
+        "sha256": "d85ae2d53e92ab11bd3af0816d13ac8bdce2b04f9a44593efd189c86beee719b"
+      },
+      {
+        "bytes": 5562,
+        "path": "docs/DIAGNOSTICO-ESTRUTURADO.md",
+        "sha256": "bf4f548cd349ff314c866ecdba0c87aee1e730e3f03708e5ab910c9ca25df650"
+      },
+      {
+        "bytes": 4966,
+        "path": "docs/FEEDBACK-VISUAL.md",
+        "sha256": "c2de195adeb42b43cc5c29b1f51ffa6fb22d9b21b2fff737108a3edae8e9085f"
+      },
+      {
+        "bytes": 3527,
+        "path": "docs/IA-GAMEPLAY.md",
+        "sha256": "580b3d4717199721ae130c3fa92800062dc4432c4380b250c7e7aa25d2748511"
+      },
+      {
+        "bytes": 4843,
+        "path": "docs/PERFIS-VISUAIS.md",
+        "sha256": "6be090e8c0c5808e6ec5158e72c12190083f9fa7ee494961150e6fd19806eb46"
+      },
+      {
+        "bytes": 2908,
+        "path": "docs/SEQUENCIADOR-CINEMATICO.md",
+        "sha256": "ce793feb3687a93413f7de5e582ed9d52d031763b7a1c7a0f559a7a7e748426e"
+      },
+      {
+        "bytes": 2897,
+        "path": "docs/ACESSIBILIDADE-PORTATIL.md",
+        "sha256": "ed9f3da9535692287b2f73df75539f8b867594ec8f1cf8d8a7dae3c8aa2f6c9c"
+      }
+    ],
+    "reference": [
+      {
+        "bytes": 113714,
+        "path": "docs/generated/CLI-REFERENCE.md",
+        "sha256": "c4f0cf54511d122818320e3d208c61de9855277eb94efb7d4abcfd8d77bcca97"
+      },
+      {
+        "bytes": 167011,
+        "path": "docs/generated/CLI-REFERENCE.json",
+        "sha256": "8af31cba17f33a37b360a3f454f64584fa256a96bcafa6075200208f21160140"
+      },
+      {
+        "bytes": 5587,
+        "path": "docs/generated/RPC-MCP-REFERENCE.md",
+        "sha256": "add7159dcada05f494d61154eaa69859be2b9fc87bd4839848080b2d44ceef71"
+      },
+      {
+        "bytes": 84260,
+        "path": "docs/generated/RPC-MCP-REFERENCE.json",
+        "sha256": "919dcff863bf7162e3bfef3300fdab99564d4f718200920b4fb211aea7118035"
+      },
+      {
+        "bytes": 2410,
+        "path": "docs/GERAR-REFERENCIA-AGENTES.md",
+        "sha256": "96dd467285e08312b7814008886544f93dd73ea7a52fbe24a2d4d2ccdc479028"
+      }
+    ]
+  },
+  "specification": {
+    "bytes": 35496,
+    "path": "MOSSRAIL_SPECIFICATION.md",
+    "sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe"
+  }
+}

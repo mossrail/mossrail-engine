@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "ticks": 304,
+  "scale": 2,
+  "capture": 96,
+  "seed": 171,
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325C",
+    "#55416C",
+    "#765078",
+    "#9C5E83",
+    "#C07083",
+    "#E68979",
+    "#FBA46F",
+    "#FFD086",
+    "#FFE8B0",
+    "#FFF5D9",
+    "#25233A",
+    "#39344C",
+    "#53435B",
+    "#715361",
+    "#91646D",
+    "#B88079",
+    "#D69C83",
+    "#18334B",
+    "#225268",
+    "#2B7280",
+    "#378D82",
+    "#5EAA85",
+    "#92C785",
+    "#C3DF9B",
+    "#2B3153",
+    "#405482",
+    "#5C76AC",
+    "#88A3D2",
+    "#F26091"
+  ],
+  "background": 27,
+  "fog": 27,
+  "ink": 11,
+  "audio": {
+    "music": {
+      "tracks": [
+        "music/channel-0.mml",
+        "music/channel-1.mml",
+        "music/channel-2.mml",
+        "music/channel-3.mml"
+      ],
+      "scale": "C major",
+      "loop": true
+    },
+    "buses": {
+      "music": 0.51,
+      "ambience": 0.72,
+      "sfx": 0.86,
+      "voice_ui": 0.8
+    },
+    "duck": {
+      "source": "sfx",
+      "target": "music",
+      "amount": 0.64,
+      "attack": 0.004,
+      "release": 0.13
+    },
+    "cues": {
+      "landing": [
+        {
+          "sfx": "sfx/landing.json",
+          "bus": "sfx",
+          "gain": 1,
+          "filter": {
+            "type": "lowpass",
+            "hz": 1600
+          }
+        },
+        {
+          "sfx": "sfx/tap.json",
+          "bus": "sfx",
+          "gain": 0.5
+        }
+      ],
+      "tap": [
+        {
+          "sfx": "sfx/tap.json",
+          "bus": "voice_ui",
+          "gain": 0.52
+        }
+      ],
+      "water": [
+        {
+          "sfx": "sfx/water.json",
+          "bus": "ambience",
+          "gain": 0.6,
+          "filter": {
+            "type": "lowpass",
+            "hz": 730
+          }
+        }
+      ],
+      "impact": [
+        {
+          "sfx": "sfx/impact.json",
+          "bus": "sfx",
+          "gain": 1,
+          "filter": {
+            "type": "lowpass",
+            "hz": 400
+          }
+        },
+        {
+          "sfx": "sfx/landing.json",
+          "bus": "sfx",
+          "gain": 0.6,
+          "filter": {
+            "type": "lowpass",
+            "hz": 1800
+          }
+        }
+      ],
+      "result": [
+        {
+          "sfx": "sfx/chime.json",
+          "bus": "voice_ui",
+          "gain": 1
+        }
+      ]
+    }
+  },
+  "font": "art/letras.font.json",
+  "board": {
+    "moves": [
+      {
+        "tick": 4,
+        "cell": 0
+      },
+      {
+        "tick": 12,
+        "cell": 1
+      },
+      {
+        "tick": 20,
+        "cell": 2
+      },
+      {
+        "tick": 28,
+        "cell": 4
+      },
+      {
+        "tick": 36,
+        "cell": 3
+      },
+      {
+        "tick": 44,
+        "cell": 5
+      },
+      {
+        "tick": 52,
+        "cell": 7
+      },
+      {
+        "tick": 60,
+        "cell": 6
+      },
+      {
+        "tick": 68,
+        "cell": 8
+      },
+      {
+        "tick": 76,
+        "cell": 0
+      },
+      {
+        "tick": 84,
+        "cell": 1
+      },
+      {
+        "tick": 92,
+        "cell": 2
+      },
+      {
+        "tick": 100,
+        "cell": 4
+      },
+      {
+        "tick": 108,
+        "cell": 3
+      },
+      {
+        "tick": 116,
+        "cell": 5
+      },
+      {
+        "tick": 124,
+        "cell": 7
+      },
+      {
+        "tick": 132,
+        "cell": 6
+      },
+      {
+        "tick": 140,
+        "cell": 8
+      },
+      {
+        "tick": 148,
+        "cell": 0
+      },
+      {
+        "tick": 156,
+        "cell": 3
+      },
+      {
+        "tick": 164,
+        "cell": 1
+      },
+      {
+        "tick": 172,
+        "cell": 4
+      },
+      {
+        "tick": 180,
+        "cell": 2,
+        "use_token": true
+      },
+      {
+        "tick": 188,
+        "cell": 3
+      },
+      {
+        "tick": 196,
+        "cell": 0
+      },
+      {
+        "tick": 204,
+        "cell": 4
+      },
+      {
+        "tick": 212,
+        "cell": 1
+      },
+      {
+        "tick": 220,
+        "cell": 8
+      },
+      {
+        "tick": 228,
+        "cell": 2
+      },
+      {
+        "tick": 236,
+        "cell": 3
+      },
+      {
+        "tick": 244,
+        "cell": 0
+      },
+      {
+        "tick": 252,
+        "cell": 4
+      },
+      {
+        "tick": 260,
+        "cell": 1
+      },
+      {
+        "tick": 268,
+        "cell": 8
+      },
+      {
+        "tick": 276,
+        "cell": 2
+      }
+    ],
+    "background": 13,
+    "accent": 22,
+    "flash_ticks": 24
+  },
+  "event_cues": {
+    "move": "tap",
+    "impact": "impact",
+    "result": "result"
+  },
+  "layers": [
+    {
+      "asset": "art/serras.json",
+      "at": [
+        0,
+        58
+      ],
+      "order": -1,
+      "repeat_x": true,
+      "scroll": [
+        0,
+        0
+      ],
+      "fog": 0.5
+    },
+    {
+      "asset": "art/arvore.json",
+      "at": [
+        251,
+        146
+      ],
+      "order": -1,
+      "fog": 0.11
+    },
+    {
+      "asset": "art/arco-compacto.json",
+      "at": [
+        257,
+        23
+      ],
+      "order": 3
+    },
+    {
+      "asset": "art/ilha.json",
+      "at": [
+        248,
+        144
+      ],
+      "order": 0
+    }
+  ],
+  "prefabs": {
+    "guardiao": {
+      "rig": "vigia.rig.json",
+      "clip": "guard",
+      "behavior": {
+        "initial": "neutral",
+        "blackboard": {
+          "hit": false
+        },
+        "states": {
+          "neutral": {
+            "clip": "guard",
+            "transitions": [
+              {
+                "id": "impacto",
+                "to": "strike",
+                "priority": 2,
+                "if": [
+                  {
+                    "var": "hit",
+                    "value": true
+                  }
+                ],
+                "set": {
+                  "hit": false
+                }
+              }
+            ]
+          },
+          "strike": {
+            "clip": "strike",
+            "transitions": [
+              {
+                "id": "retorno",
+                "to": "neutral",
+                "after": 12
+              }
+            ]
+          }
+        }
+      },
+      "event_inputs": {
+        "impact": {
+          "hit": true
+        }
+      }
+    }
+  },
+  "actors": [
+    {
+      "id": "guardiao",
+      "prefab": "guardiao",
+      "at": [
+        255,
+        121
+      ]
+    },
+    {
+      "id": "consorcio",
+      "rig": "jaguar.rig.json",
+      "clip": "watch",
+      "at": [
+        219,
+        130
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "visible": false
+        },
+        {
+          "tick": 176,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "tick": 0,
+      "until": 55,
+      "text": "Trinca de Barro · Piloto provisório"
+    },
+    {
+      "tick": 140,
+      "until": 180,
+      "text": "Dois empates. Ficha conquistada."
+    },
+    {
+      "tick": 276,
+      "until": 304,
+      "text": "Resultado da arena"
+    }
+  ]
+}

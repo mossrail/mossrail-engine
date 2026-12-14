@@ -1,0 +1,15 @@
+/* Workspace controls only. Does not change scene pixels or export data. */
+.mrss-tools{display:grid;gap:4px;margin:5px 0 3px}
+.mrss-tools .mrss-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.mrss-tools :is(button,select){font-size:.7rem;min-height:28px;white-space:normal}
+.mrss-tools select{flex:1 1 105px;width:auto;min-width:0}
+.mrss-tools button{flex:0 1 auto;padding:3px 6px}
+.mrss-tools [aria-pressed=true]{border-color:var(--accent,#ad8afb);background:var(--accent-bg,#493879)}
+#mrss-status{margin:0;color:var(--muted,#c2b8da);font-size:.7rem;line-height:1.3;min-height:.95rem;overflow-wrap:anywhere}
+.node[data-mrss-hidden] .text,.node[data-mrss-outside] .text{opacity:.6}
+.node[data-mrss-hidden] .text{text-decoration:line-through}
+.node .mrss-badge{font-size:.59rem;color:var(--muted,#c2b8da);margin-inline-start:auto;max-width:55%;overflow:hidden;text-overflow:ellipsis}
+.mrss-region{position:absolute;z-index:2;box-sizing:border-box;border:1px solid #dbd0ff;background:#ad8afb38;pointer-events:none}
+.mrss-region[hidden]{display:none!important}
+#canvas[data-mrss-region]{cursor:crosshair}
+@media(max-width:650px){.mrss-tools :is(button,select){min-height:44px}.mrss-tools select{font-size:16px}.mrss-tools button{font-size:.75rem}}

@@ -1,0 +1,843 @@
+{
+  "schema": "mossrail.studio-mix-access/v1",
+  "native_events": {
+    "goal": 178,
+    "step": 10,
+    "interact": 19
+  },
+  "replay_sha256": "efb37fabb9d8e9e67296bfff61b053baab4b9ad67587021c8df274ed3928db5a",
+  "profiles": {
+    "headphones": {
+      "parameters": {
+        "music": 0.9,
+        "dialogue": 0.86,
+        "effects": 0.8,
+        "pan_width": 0.9,
+        "voice_eq": 2,
+        "target_lufs": [
+          -26,
+          -15
+        ]
+      },
+      "loudness": {
+        "integrated_lufs": -22.09,
+        "true_peak_dbtp": -9.57,
+        "loudness_range_lu": 0.2,
+        "method": "FFmpeg loudnorm input on unnormalized render"
+      },
+      "in_spec": true,
+      "mix": {
+        "schema": "mossrail.audio-mix/v1",
+        "rate": 48000,
+        "frames": 168000,
+        "channels": 2,
+        "wav_sha256": "4b0bdb66aab7aaf1074c1230f6a72d7e1844bd7667fb682ea2014e4a5cecf3c2",
+        "sources": [
+          {
+            "id": "score",
+            "bus": "music",
+            "start": 0,
+            "samples": 168000,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": null,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 24000,
+              "length": 192000,
+              "channels": 2,
+              "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58",
+              "verified_bytes": 768044,
+              "chunk_frames": 2048,
+              "chunks_read": 42,
+              "chunk_hits": 251958,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.1361236659668842
+          },
+          {
+            "id": "guard",
+            "bus": "voice",
+            "start": 15200,
+            "samples": 66960,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 16000,
+              "length": 22320,
+              "channels": 1,
+              "sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524",
+              "verified_bytes": 44684,
+              "chunk_frames": 2048,
+              "chunks_read": 11,
+              "chunk_hits": 111587,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.4194778051600738
+          },
+          {
+            "id": "gate",
+            "bus": "sfx",
+            "start": 15200,
+            "samples": 16800,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.648,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 9,
+              "chunk_hits": 16503,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.3338337014519632
+          },
+          {
+            "id": "steps",
+            "bus": "sfx",
+            "start": 8000,
+            "samples": 5040,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 10,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": -0.49500000000000005,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 4416,
+              "channels": 1,
+              "sha256": "662f0407225b7ed204c2c5c36c32597c199758c3b488f03c6e814616b1a12ae9",
+              "verified_bytes": 8876,
+              "chunk_frames": 2048,
+              "chunks_read": 3,
+              "chunk_hits": 4413,
+              "cached_chunks": 3
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.14770242931120045
+          },
+          {
+            "id": "exit",
+            "bus": "sfx",
+            "start": 142400,
+            "samples": 13920,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 178,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.49500000000000005,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 7,
+              "chunk_hits": 13913,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.258519644373286
+          }
+        ],
+        "skipped": [],
+        "buses": {
+          "music": {
+            "input_peak": 0.1361236659668842,
+            "output_peak": 0.1441300684223651,
+            "sidechain": "voice"
+          },
+          "voice": {
+            "input_peak": 0.4194778051600738,
+            "output_peak": 0.3217125194262239,
+            "sidechain": null
+          },
+          "sfx": {
+            "input_peak": 0.3338337014519632,
+            "output_peak": 0.2110221985689231,
+            "sidechain": null
+          }
+        },
+        "master": {
+          "input_peak": 0.33180465137195775,
+          "output_peak": 0.33180465137195775,
+          "clipped_samples": 0
+        }
+      },
+      "ducking_probe": {
+        "window": [
+          15200,
+          82160
+        ],
+        "bed_power_ducked": 0.00036246680088225514,
+        "bed_power_unmodified": 0.0011673824918392952,
+        "bed_attenuation_db": 5.079449408060651,
+        "voice_vs_bed_and_sfx_db": 10.088721040610103,
+        "metric": "isolated PCM mono energy; proxy for audibility, not intelligibility"
+      }
+    },
+    "phone": {
+      "parameters": {
+        "music": 0.68,
+        "dialogue": 0.92,
+        "effects": 0.68,
+        "pan_width": 0,
+        "voice_eq": 3,
+        "target_lufs": [
+          -26,
+          -15
+        ]
+      },
+      "loudness": {
+        "integrated_lufs": -22.08,
+        "true_peak_dbtp": -8.68,
+        "loudness_range_lu": 0.3,
+        "method": "FFmpeg loudnorm input on unnormalized render"
+      },
+      "in_spec": true,
+      "mix": {
+        "schema": "mossrail.audio-mix/v1",
+        "rate": 48000,
+        "frames": 168000,
+        "channels": 2,
+        "wav_sha256": "fe3fcb3e8371f13763ea21999acdbfe3526dddbbac68413d38f1dc81006a986a",
+        "sources": [
+          {
+            "id": "score",
+            "bus": "music",
+            "start": 0,
+            "samples": 168000,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": null,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 24000,
+              "length": 192000,
+              "channels": 2,
+              "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58",
+              "verified_bytes": 768044,
+              "chunk_frames": 2048,
+              "chunks_read": 42,
+              "chunk_hits": 251958,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.1361236659668842
+          },
+          {
+            "id": "guard",
+            "bus": "voice",
+            "start": 15200,
+            "samples": 66960,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 16000,
+              "length": 22320,
+              "channels": 1,
+              "sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524",
+              "verified_bytes": 44684,
+              "chunk_frames": 2048,
+              "chunks_read": 11,
+              "chunk_hits": 111587,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.4194778051600738
+          },
+          {
+            "id": "gate",
+            "bus": "sfx",
+            "start": 15200,
+            "samples": 16800,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 9,
+              "chunk_hits": 16503,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.24537347631186654
+          },
+          {
+            "id": "steps",
+            "bus": "sfx",
+            "start": 8000,
+            "samples": 5040,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 10,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": -0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 4416,
+              "channels": 1,
+              "sha256": "662f0407225b7ed204c2c5c36c32597c199758c3b488f03c6e814616b1a12ae9",
+              "verified_bytes": 8876,
+              "chunk_frames": 2048,
+              "chunks_read": 3,
+              "chunk_hits": 4413,
+              "cached_chunks": 3
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.11323160182644419
+          },
+          {
+            "id": "exit",
+            "bus": "sfx",
+            "start": 142400,
+            "samples": 13920,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 178,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 7,
+              "chunk_hits": 13913,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.19818626932881528
+          }
+        ],
+        "skipped": [],
+        "buses": {
+          "music": {
+            "input_peak": 0.1361236659668842,
+            "output_peak": 0.10889827391912028,
+            "sidechain": "voice"
+          },
+          "voice": {
+            "input_peak": 0.4194778051600738,
+            "output_peak": 0.3594101417314875,
+            "sidechain": null
+          },
+          "sfx": {
+            "input_peak": 0.24537347631186654,
+            "output_peak": 0.13183918425290872,
+            "sidechain": null
+          }
+        },
+        "master": {
+          "input_peak": 0.36703515781200097,
+          "output_peak": 0.36703515781200097,
+          "clipped_samples": 0
+        }
+      }
+    },
+    "dialogue-focus": {
+      "parameters": {
+        "music": 0.5,
+        "dialogue": 1.0,
+        "effects": 0.54,
+        "pan_width": 0.3,
+        "voice_eq": 2.6,
+        "target_lufs": [
+          -27,
+          -15
+        ]
+      },
+      "loudness": {
+        "integrated_lufs": -21.75,
+        "true_peak_dbtp": -8.17,
+        "loudness_range_lu": 0.4,
+        "method": "FFmpeg loudnorm input on unnormalized render"
+      },
+      "in_spec": true,
+      "mix": {
+        "schema": "mossrail.audio-mix/v1",
+        "rate": 48000,
+        "frames": 168000,
+        "channels": 2,
+        "wav_sha256": "f705c1eb69c29ebd8ddd52b9ce6edc1a166ec44d5a8886c5075189c8359392a0",
+        "sources": [
+          {
+            "id": "score",
+            "bus": "music",
+            "start": 0,
+            "samples": 168000,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": null,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 24000,
+              "length": 192000,
+              "channels": 2,
+              "sha256": "784643d7309d559e47e3af2cec846a81c2339d60db7ebfb21b4b52b724f0dd58",
+              "verified_bytes": 768044,
+              "chunk_frames": 2048,
+              "chunks_read": 42,
+              "chunk_hits": 251958,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.1361236659668842
+          },
+          {
+            "id": "guard",
+            "bus": "voice",
+            "start": 15200,
+            "samples": 66960,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.0,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 16000,
+              "length": 22320,
+              "channels": 1,
+              "sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524",
+              "verified_bytes": 44684,
+              "chunk_frames": 2048,
+              "chunks_read": 11,
+              "chunk_hits": 111587,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.4194778051600738
+          },
+          {
+            "id": "gate",
+            "bus": "sfx",
+            "start": 15200,
+            "samples": 16800,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 19,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.216,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 9,
+              "chunk_hits": 16503,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.2832782899665828
+          },
+          {
+            "id": "steps",
+            "bus": "sfx",
+            "start": 8000,
+            "samples": 5040,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 10,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": -0.165,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 4416,
+              "channels": 1,
+              "sha256": "662f0407225b7ed204c2c5c36c32597c199758c3b488f03c6e814616b1a12ae9",
+              "verified_bytes": 8876,
+              "chunk_frames": 2048,
+              "chunks_read": 3,
+              "chunk_hits": 4413,
+              "cached_chunks": 3
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.1269148655854402
+          },
+          {
+            "id": "exit",
+            "bus": "sfx",
+            "start": 142400,
+            "samples": 13920,
+            "fade_in": 0,
+            "fade_out": 0,
+            "event_frame": 178,
+            "jitter": 0,
+            "spatial": {
+              "gain": 1.0,
+              "pan": 0.165,
+              "doppler": 1.0,
+              "lowpass_hz": 24000,
+              "occluded": false,
+              "obstructed": false
+            },
+            "voice": {
+              "kind": "wav",
+              "rate": 48000,
+              "length": 16512,
+              "channels": 1,
+              "sha256": "e28b97926cd68bde0b62c3f7250be993578d4c724decaaf3dbb797ed408043b6",
+              "verified_bytes": 33068,
+              "chunk_frames": 2048,
+              "chunks_read": 7,
+              "chunk_hits": 13913,
+              "cached_chunks": 4
+            },
+            "loop_crossfade_frames": 0,
+            "peak": 0.22213572295214357
+          }
+        ],
+        "skipped": [],
+        "buses": {
+          "music": {
+            "input_peak": 0.1361236659668842,
+            "output_peak": 0.08007226023464727,
+            "sidechain": "voice"
+          },
+          "voice": {
+            "input_peak": 0.4194778051600738,
+            "output_peak": 0.3840308297413677,
+            "sidechain": null
+          },
+          "sfx": {
+            "input_peak": 0.2832782899665828,
+            "output_peak": 0.12086902827524432,
+            "sidechain": null
+          }
+        },
+        "master": {
+          "input_peak": 0.38963758950060107,
+          "output_peak": 0.38963758950060107,
+          "clipped_samples": 0
+        }
+      }
+    }
+  },
+  "captions": {
+    "en": {
+      "schema": "mossrail.studio-audio-captions/v1",
+      "sample_rate": 48000,
+      "locale": "en",
+      "fallback": "en",
+      "requested_lanes": 2,
+      "used_lanes": 2,
+      "cue_count": 4,
+      "cues": [
+        {
+          "id": "steps",
+          "key": "steps",
+          "start_sample": 8000,
+          "end_sample": 13040,
+          "kind": "sfx",
+          "priority": 25,
+          "direction": "left",
+          "text_locale": "en",
+          "text": "(left) Steps on wet stone",
+          "lane": 1,
+          "original_start_sample": 8000,
+          "original_end_sample": 13040,
+          "truncated": false
+        },
+        {
+          "id": "guard",
+          "key": "guard",
+          "start_sample": 15200,
+          "end_sample": 82160,
+          "kind": "dialogue",
+          "priority": 100,
+          "direction": "center",
+          "text_locale": "en",
+          "text": "(center) Follow the lights.",
+          "lane": 0,
+          "truncated": false
+        },
+        {
+          "id": "gate",
+          "key": "gate",
+          "start_sample": 15200,
+          "end_sample": 32000,
+          "kind": "sfx",
+          "priority": 75,
+          "direction": "right",
+          "text_locale": "en",
+          "text": "(right) Gate mechanism engages",
+          "lane": 1,
+          "original_start_sample": 15200,
+          "original_end_sample": 32000,
+          "truncated": false
+        },
+        {
+          "id": "exit",
+          "key": "exit",
+          "start_sample": 142400,
+          "end_sample": 156320,
+          "kind": "sfx",
+          "priority": 70,
+          "direction": "right",
+          "text_locale": "en",
+          "text": "(right) Exit relay activates",
+          "lane": 1,
+          "original_start_sample": 142400,
+          "original_end_sample": 156320,
+          "truncated": false
+        }
+      ],
+      "suppressed": [],
+      "fallback_count": 0,
+      "timing": "sample intervals exact, half-open; WebVTT runtime uses integer milliseconds"
+    },
+    "pt-BR": {
+      "schema": "mossrail.studio-audio-captions/v1",
+      "sample_rate": 48000,
+      "locale": "pt-BR",
+      "fallback": "en",
+      "requested_lanes": 2,
+      "used_lanes": 2,
+      "cue_count": 4,
+      "cues": [
+        {
+          "id": "steps",
+          "key": "steps",
+          "start_sample": 8000,
+          "end_sample": 13040,
+          "kind": "sfx",
+          "priority": 25,
+          "direction": "left",
+          "text_locale": "pt-BR",
+          "text": "(esquerda) Passos na pedra molhada",
+          "lane": 1,
+          "original_start_sample": 8000,
+          "original_end_sample": 13040,
+          "truncated": false
+        },
+        {
+          "id": "guard",
+          "key": "guard",
+          "start_sample": 15200,
+          "end_sample": 82160,
+          "kind": "dialogue",
+          "priority": 100,
+          "direction": "center",
+          "text_locale": "pt-BR",
+          "text": "(centro) Siga as luzes.",
+          "lane": 0,
+          "truncated": false
+        },
+        {
+          "id": "gate",
+          "key": "gate",
+          "start_sample": 15200,
+          "end_sample": 32000,
+          "kind": "sfx",
+          "priority": 75,
+          "direction": "right",
+          "text_locale": "pt-BR",
+          "text": "(direita) Engrenagem do portão",
+          "lane": 1,
+          "original_start_sample": 15200,
+          "original_end_sample": 32000,
+          "truncated": false
+        },
+        {
+          "id": "exit",
+          "key": "exit",
+          "start_sample": 142400,
+          "end_sample": 156320,
+          "kind": "sfx",
+          "priority": 70,
+          "direction": "right",
+          "text_locale": "pt-BR",
+          "text": "(direita) Relé da saída acionado",
+          "lane": 1,
+          "original_start_sample": 142400,
+          "original_end_sample": 156320,
+          "truncated": false
+        }
+      ],
+      "suppressed": [],
+      "fallback_count": 0,
+      "timing": "sample intervals exact, half-open; WebVTT runtime uses integer milliseconds"
+    }
+  },
+  "caption_sources": [
+    {
+      "id": "guard",
+      "key": "guard",
+      "start_sample": 15200,
+      "end_sample": 82160,
+      "kind": "dialogue",
+      "priority": 100,
+      "direction": "center"
+    },
+    {
+      "id": "gate",
+      "key": "gate",
+      "start_sample": 15200,
+      "end_sample": 32000,
+      "kind": "sfx",
+      "priority": 75,
+      "direction": "right"
+    },
+    {
+      "id": "steps",
+      "key": "steps",
+      "start_sample": 8000,
+      "end_sample": 13040,
+      "kind": "sfx",
+      "priority": 25,
+      "direction": "left"
+    },
+    {
+      "id": "exit",
+      "key": "exit",
+      "start_sample": 142400,
+      "end_sample": 156320,
+      "kind": "sfx",
+      "priority": 70,
+      "direction": "right"
+    }
+  ],
+  "scope": "Offline device profiles, actual FLITE English voice with bilingual captions. No intelligibility panel, measured level does not prove comprehension."
+}

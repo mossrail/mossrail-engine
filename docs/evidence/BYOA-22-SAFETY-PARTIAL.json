@@ -1,0 +1,53 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "cbf8f261904aaaa73317f4c4ff8f70bf762df387236e31ecb45f7f7570a935ac"
+    },
+    {
+      "argv": [
+        "mossrail",
+        "collab",
+        "native-check",
+        "--operation",
+        "version"
+      ],
+      "exit": 0,
+      "receipt": {
+        "schema": "mossrail.bounded-native-process/v1",
+        "operation": "version",
+        "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+        "limits": {
+          "wall_ms": 5000,
+          "cpu_seconds": 2,
+          "address_mib": 192,
+          "output_bytes": 131072
+        },
+        "isolation": {
+          "filesystem": "private-ro-bubblewrap",
+          "network": "seccomp-socket-deny",
+          "fanout": "seccomp-process-deny",
+          "inherited_environment": false,
+          "stderr_exposed": false
+        },
+        "result": {
+          "version": "1.0.3"
+        }
+      }
+    }
+  ],
+  "not_accepted": [
+    "transaction approval receipts in stdio",
+    "all-engine OS isolation",
+    "full editor concurrency and Git branches/merges"
+  ]
+}

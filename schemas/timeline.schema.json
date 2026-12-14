@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Oficina numeric property timeline v1",
+  "type": "object",
+  "required": ["version", "duration", "tracks"],
+  "properties": {
+    "version": {"const": 1},
+    "duration": {"type": "number", "minimum": 0.000001, "maximum": 1000000},
+    "loop": {"type": "boolean", "default": false},
+    "tracks": {
+      "type": "array", "maxItems": 256,
+      "description": "Property names must be unique; each track holds its first or last key outside its authored span.",
+      "items": {
+        "type": "object", "required": ["property", "keys"],
+        "properties": {
+          "property": {"type": "string", "minLength": 1, "maxLength": 128},
+          "keys": {
+            "type": "array", "minItems": 1, "maxItems": 4096,
+            "description": "Time in seconds. Keys must be strictly increasing. The curve describes the segment after a key.",
+            "items": {
+              "type": "object", "required": ["time", "value"],
+              "properties": {
+                "time": {"type": "number", "minimum": 0, "maximum": 1000000},
+                "value": {"type": "number"},
+                "curve": {"enum": ["step", "linear", "ease", "ease-in", "ease-out"], "default": "linear"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "markers": {
+      "type": "array", "maxItems": 4096,
+      "description": "Markers must occur at or before duration in a non-looping timeline and strictly before duration in a loop.",
+      "items": {
+        "type": "object", "required": ["time", "name"],
+        "properties": {
+          "time": {"type": "number", "minimum": 0, "maximum": 1000000},
+          "name": {"type": "string", "minLength": 1, "maxLength": 128},
+          "payload": {"type": "string", "maxLength": 4096, "default": ""}
+        }
+      }
+    }
+  }
+}

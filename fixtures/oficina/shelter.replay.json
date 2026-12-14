@@ -1,0 +1,59 @@
+{
+  "capture_every": 6,
+  "steps": [
+    {
+      "move": "n",
+      "ticks": 37
+    },
+    {
+      "move": "e",
+      "ticks": 25
+    },
+    {
+      "move": "interact",
+      "ticks": 1
+    },
+    {
+      "move": "s",
+      "ticks": 38
+    }
+  ],
+  "assert": [
+    {
+      "tick": 36,
+      "equals": {
+        "at": [
+          76,
+          27
+        ],
+        "occlusion_candidates": [
+          "roof"
+        ]
+      }
+    },
+    {
+      "tick": 61,
+      "equals": {
+        "at": [
+          88,
+          27
+        ],
+        "hit": "table"
+      }
+    },
+    {
+      "tick": 62,
+      "equals": {
+        "interaction": {
+          "id": "lantern",
+          "target": [
+            90,
+            27
+          ],
+          "distance": 2,
+          "event": "lantern_checked"
+        }
+      }
+    }
+  ]
+}

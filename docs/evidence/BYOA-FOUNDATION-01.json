@@ -1,0 +1,30 @@
+{
+  "milestone": "BYOA foundation 01",
+  "spec_topics_verified_in_ledger": 75,
+  "native_scene": "demos/scene-visual/clareira.json",
+  "workflows_verified": [
+    "make test",
+    "make test-tools",
+    "make test-parity",
+    "scene inspect -> paged query -> dry run -> apply -> native PNG capture -> byte-exact revert",
+    "recovery after replacement with missing receipt and after intent without replacement",
+    "simultaneous expected-revision writers; exactly one succeeds",
+    "MCP stdio initialize -> list -> inspect -> read-only plan -> opted-in apply"
+  ],
+  "native_ecs_query_oracle_cases": 100,
+  "gameplay_qa": {
+    "native_frames": 200,
+    "passing_invariants": 5,
+    "injected_regressions_detected": 3,
+    "invalid_inputs_rejected": 4
+  },
+  "asset_inventory_cli_test_groups": 5,
+  "not_claimed": [
+    "complete implementation of any 75-topic umbrella",
+    "full editor/CLI parity",
+    "AAA-quality guarantee",
+    "GPU 3D runtime",
+    "multiplayer",
+    "Codex/Claude application integration test"
+  ]
+}

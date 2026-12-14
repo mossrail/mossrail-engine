@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "font": "games/lume/assets/letras.font.json",
+  "colors": {
+    "paper": "#f4dfaa",
+    "ink": "#414737"
+  },
+  "skins": {
+    "paper": {
+      "file": "games/lume/assets/paper.png",
+      "border": [
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  },
+  "images": {
+    "wordmark": "games/lume/assets/wordmark.png",
+    "seal": "games/lume/assets/brand.png"
+  },
+  "views": {
+    "cover": [
+      {
+        "id": "slate",
+        "kind": "panel",
+        "at": [
+          0,
+          59
+        ],
+        "size": [
+          500,
+          193
+        ],
+        "x": "center",
+        "skin": "paper"
+      },
+      {
+        "id": "mark",
+        "kind": "image",
+        "at": [
+          0,
+          64
+        ],
+        "size": [
+          450,
+          112
+        ],
+        "x": "center",
+        "image": "wordmark"
+      },
+      {
+        "id": "line",
+        "kind": "text",
+        "at": [
+          0,
+          182
+        ],
+        "size": [
+          440,
+          40
+        ],
+        "x": "center",
+        "align": "center",
+        "scale": 4,
+        "color": "ink",
+        "text": "E O VALE DAS LANTERNAS"
+      }
+    ]
+  }
+}

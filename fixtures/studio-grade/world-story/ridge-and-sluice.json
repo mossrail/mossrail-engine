@@ -1,0 +1,374 @@
+{
+  "chunks": [
+    {
+      "id": "water-gate",
+      "start": 0,
+      "end": 16
+    },
+    {
+      "id": "wet-bridge",
+      "start": 16,
+      "end": 32
+    },
+    {
+      "id": "moss-bank",
+      "start": 32,
+      "end": 48
+    },
+    {
+      "id": "mill-lane",
+      "start": 48,
+      "end": 64
+    },
+    {
+      "id": "upper-stairs",
+      "start": 64,
+      "end": 80
+    },
+    {
+      "id": "roof-row",
+      "start": 80,
+      "end": 96
+    },
+    {
+      "id": "ridge-lookout",
+      "start": 96,
+      "end": 112
+    },
+    {
+      "id": "east-passage",
+      "start": 112,
+      "end": 128
+    }
+  ],
+  "cells": [
+    {
+      "id": "water-gate",
+      "biome": "floodplain",
+      "elevation": 120,
+      "moisture": 960
+    },
+    {
+      "id": "wet-bridge",
+      "biome": "floodplain",
+      "elevation": 170,
+      "moisture": 830
+    },
+    {
+      "id": "moss-bank",
+      "biome": "grove",
+      "elevation": 290,
+      "moisture": 740
+    },
+    {
+      "id": "mill-lane",
+      "biome": "grove",
+      "elevation": 340,
+      "moisture": 680
+    },
+    {
+      "id": "upper-stairs",
+      "biome": "grove",
+      "elevation": 410,
+      "moisture": 540
+    },
+    {
+      "id": "roof-row",
+      "biome": "ridge",
+      "elevation": 670,
+      "moisture": 310
+    },
+    {
+      "id": "ridge-lookout",
+      "biome": "ridge",
+      "elevation": 790,
+      "moisture": 220
+    },
+    {
+      "id": "east-passage",
+      "biome": "ridge",
+      "elevation": 850,
+      "moisture": 200
+    }
+  ],
+  "rules": {
+    "biomes": {
+      "floodplain": {
+        "props": [
+          {
+            "id": "bridge",
+            "weight": 3,
+            "elevation": [
+              0,
+              220
+            ],
+            "moisture": [
+              700,
+              1000
+            ]
+          },
+          {
+            "id": "curb",
+            "weight": 2,
+            "elevation": [
+              0,
+              220
+            ],
+            "moisture": [
+              700,
+              1000
+            ]
+          }
+        ],
+        "weather": [
+          {
+            "id": "overcast",
+            "weight": 2,
+            "rain": 220,
+            "fog": 100
+          },
+          {
+            "id": "rain",
+            "weight": 3,
+            "rain": 880,
+            "fog": 250
+          }
+        ],
+        "wear": {
+          "base": 115,
+          "rain": 350,
+          "moisture": 220
+        },
+        "weather_period": 24
+      },
+      "grove": {
+        "props": [
+          {
+            "id": "canopy",
+            "weight": 3,
+            "elevation": [
+              221,
+              510
+            ],
+            "moisture": [
+              510,
+              800
+            ]
+          },
+          {
+            "id": "rail",
+            "weight": 2,
+            "elevation": [
+              221,
+              510
+            ],
+            "moisture": [
+              510,
+              800
+            ]
+          }
+        ],
+        "weather": [
+          {
+            "id": "overcast",
+            "weight": 2,
+            "rain": 157,
+            "fog": 100
+          },
+          {
+            "id": "rain",
+            "weight": 3,
+            "rain": 630,
+            "fog": 250
+          }
+        ],
+        "wear": {
+          "base": 115,
+          "rain": 350,
+          "moisture": 220
+        },
+        "weather_period": 24
+      },
+      "ridge": {
+        "props": [
+          {
+            "id": "roof",
+            "weight": 3,
+            "elevation": [
+              511,
+              1000
+            ],
+            "moisture": [
+              0,
+              400
+            ]
+          },
+          {
+            "id": "ramp",
+            "weight": 2,
+            "elevation": [
+              511,
+              1000
+            ],
+            "moisture": [
+              0,
+              400
+            ]
+          }
+        ],
+        "weather": [
+          {
+            "id": "overcast",
+            "weight": 2,
+            "rain": 62,
+            "fog": 100
+          },
+          {
+            "id": "rain",
+            "weight": 3,
+            "rain": 250,
+            "fog": 250
+          }
+        ],
+        "wear": {
+          "base": 115,
+          "rain": 350,
+          "moisture": 220
+        },
+        "weather_period": 24
+      }
+    },
+    "npcs": [
+      {
+        "id": "sluice-keeper",
+        "period": 48,
+        "schedule": [
+          {
+            "start": 0,
+            "end": 12,
+            "cell": "water-gate",
+            "activity": "read-waterline"
+          },
+          {
+            "start": 12,
+            "end": 32,
+            "cell": "moss-bank",
+            "activity": "inspect-drains"
+          },
+          {
+            "start": 32,
+            "end": 48,
+            "cell": "ridge-lookout",
+            "activity": "record-weather"
+          }
+        ]
+      }
+    ]
+  },
+  "seed": 35,
+  "history": {
+    "water-gate": {
+      "history": "Sluice crews raised the bronze gate after the third flood.",
+      "module": "bridge",
+      "condition": "Verdigris below the historic waterline.",
+      "clue": "Old survey mark on the entrance pier."
+    },
+    "wet-bridge": {
+      "history": "The crews replaced only the middle planks.",
+      "module": "bridge",
+      "condition": "Patchwork timber over wet stones.",
+      "clue": "New bolts interrupt the original row."
+    },
+    "moss-bank": {
+      "history": "The bank was terraced before the settlement moved uphill.",
+      "module": "canopy",
+      "condition": "Moss grows where shade keeps water.",
+      "clue": "Old terrace edge survives by the rail."
+    },
+    "mill-lane": {
+      "history": "The empty mill supplied boards to the crossing.",
+      "module": "roof",
+      "condition": "Rain darkens the lower facade.",
+      "clue": "Shutter heights align with the bridge planks."
+    },
+    "upper-stairs": {
+      "history": "An abandoned footpath links the terrace and lane.",
+      "module": "ramp",
+      "condition": "Foot traffic wore the center of each tread.",
+      "clue": "Two earlier stair landings remain."
+    },
+    "roof-row": {
+      "history": "Ridge housing replaced the flooded lower quarter.",
+      "module": "roof",
+      "condition": "Dry wind strips exposed roof edges.",
+      "clue": "Reused bronze fasteners from the old gate."
+    },
+    "ridge-lookout": {
+      "history": "The lantern mast became a weather station.",
+      "module": "roof",
+      "condition": "Grit collects on the leeward curb.",
+      "clue": "Its lens still points toward the sluice."
+    },
+    "east-passage": {
+      "history": "The upper gate marked the edge of pumping jurisdiction.",
+      "module": "door",
+      "condition": "Runoff exposes structural stones.",
+      "clue": "The crest matches the survey mark."
+    }
+  },
+  "hidden_clue": {
+    "chunk": "water-gate",
+    "tick": 13,
+    "key": "survey-mark-read",
+    "value": true
+  },
+  "landmarks": {
+    "water-gate": {
+      "assets": [
+        "door",
+        "rail"
+      ],
+      "weather_rgb": [
+        17,
+        92,
+        128
+      ]
+    },
+    "moss-bank": {
+      "assets": [
+        "bridge",
+        "rail"
+      ],
+      "weather_rgb": [
+        25,
+        90,
+        65
+      ]
+    },
+    "ridge-lookout": {
+      "assets": [
+        "roof",
+        "curb"
+      ],
+      "weather_rgb": [
+        99,
+        81,
+        123
+      ]
+    }
+  },
+  "length": 128,
+  "terrain_plan": "fixtures/open-world/regions.json",
+  "atlas": {
+    "path": "fixtures/studio-grade/tiles/props-imagegen.png",
+    "sha256": "844b28d035aecf242dce1ed78ca0cfd80e999c7c291bb95f0fc2bd5fee450548"
+  },
+  "backdrop": {
+    "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+    "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+  },
+  "avatar": {
+    "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+    "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+  }
+}

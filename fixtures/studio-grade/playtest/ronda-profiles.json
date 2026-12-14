@@ -1,0 +1,13 @@
+{
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "route_input": "demos/portable/ronda-neon-gerador/input.json",
+  "frames": 200,
+  "bin_px": 16,
+  "profiles": {
+    "route": {"seeds": [73], "budget": 1},
+    "seeded": {"seeds": [7,11,17], "budget": 3},
+    "search": {"seeds": [19], "budget": 6},
+    "adversarial": {"seeds": [97], "budget": 1}
+  },
+  "human": null
+}

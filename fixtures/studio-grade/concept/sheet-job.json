@@ -1,0 +1,8 @@
+{
+  "id": "ronda-neon-concept-sheet",
+  "provider": "imagegen",
+  "operation": "generate",
+  "prompt": "Generate an asset contact sheet for an original Ronda Neon game courier, composition on 3x3 exact equal cells no labels, borders or lines, separate artwork centered in each cell and generous space between each, transparent. Pixels crisp and uniform pixel-art grid. Consistent character with brown side swept hair, warm cream scarf, burgundy trousers, chestnut diagonal satchel, russet coat. Row 1 shows same outfit in full body front view, full body right profile view, full body back view. Row 2 contains only head portraits of exactly same character showing neutral, happy, worried. Row 3 full-body rainy burgundy outfit variant, one full-body slate winter outfit variant, and one neon rain city alley environment on small self-contained rectangular vignette. Leave clear transparent space between all cells; fit the entire drawing of each in its grid cell. No watermark or typography.",
+  "reference": null,
+  "deliverable": "sheet-3x3"
+}

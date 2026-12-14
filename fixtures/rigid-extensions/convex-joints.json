@@ -1,0 +1,22 @@
+{
+  "config": {"gravity": [0,0], "substeps": 4},
+  "ticks": 100,
+  "sample_every": 1,
+  "bodies": [
+    {"id":1,"shape":{"type":"compound","parts":[{"type":"box","half":[1,1],"offset":[-3,0]},
+       {"type":"polygon","vertices":[[-1,-1],[1,-1],[1,1],[-1,1]],"offset":[3,0]}]},"center":[0,0],"mass":0},
+    {"id":2,"shape":{"type":"circle","radius":0.5},"center":[0,-4],"velocity":[0,6]},
+    {"id":3,"shape":{"type":"circle","radius":0.5},"center":[-3,-4],"velocity":[0,6]},
+    {"id":4,"shape":{"type":"polygon","vertices":[[-2,1],[0,-1],[2,1]]},"center":[14,0],"mass":0},
+    {"id":5,"shape":{"type":"circle","radius":0.5},"center":[14,-4],"velocity":[0,6]},
+    {"id":6,"shape":{"type":"circle","radius":0.2},"center":[25,0],"mass":0},
+    {"id":7,"shape":{"type":"circle","radius":0.2},"center":[34,0]},
+    {"id":8,"shape":{"type":"circle","radius":0.2},"center":[49,0],"mass":0},
+    {"id":9,"shape":{"type":"circle","radius":0.2},"center":[52,0],"velocity":[6,0]}
+  ],
+  "joints":[
+    {"a":6,"b":7,"type":"spring","length":5,"stiffness":0.35,"damping":0.25},
+    {"a":8,"b":9,"type":"rope","length":5}
+  ],
+  "actions":[]
+}

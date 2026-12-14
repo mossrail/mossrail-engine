@@ -1,0 +1,56 @@
+{
+  "namespace": "runtime",
+  "maturity": "partial",
+  "paths": [
+    "audio/synth.cpp",
+    "cli/main.cpp",
+    "core/checkpoint.cpp",
+    "core/render.cpp",
+    "core/run.cpp",
+    "core/run_graph.hpp",
+    "core/scene.cpp",
+    "core/scene_effects.cpp",
+    "core/scene_effects.hpp",
+    "core/scene_graph.cpp",
+    "core/timeline.cpp",
+    "game/visual_graph.cpp",
+    "graphics/renderer.cpp",
+    "navigation/grid.cpp",
+    "parsers/scene_effects.cpp",
+    "physics/aabb.cpp",
+    "tools/build_portable_runtime.py",
+    "tools/mossrail-portable-gameplay.js",
+    "tools/portable_runtime/bridge.cpp"
+  ],
+  "entrypoints": [
+    {
+      "path": "cli/main.cpp",
+      "kind": "command",
+      "usage": "./build/engine --project demos/portable/ronda-neon --frames 200 --input demos/portable/ronda-neon/input.json --headless 1"
+    },
+    {
+      "path": "tools/build_portable_runtime.py",
+      "kind": "command",
+      "usage": "python3 tools/build_portable_runtime.py --help"
+    },
+    {
+      "path": "core/checkpoint.cpp",
+      "kind": "source",
+      "usage": "Backend Linux para snapshots de gameplay headless e slots."
+    },
+    {
+      "path": "core/timeline.cpp",
+      "kind": "source",
+      "usage": "Amostragem de timeline de autoria e animação 2D."
+    },
+    {
+      "path": "core/scene_effects.cpp",
+      "kind": "source",
+      "usage": "Efeitos 2D autorais reprodutíveis no runtime nativo e portátil."
+    }
+  ],
+  "limits": [
+    "As rotas nativas 2D e o portátil WASM não compartilham todas as integrações opcionais.",
+    "Networking, 3D de produção e os demais backends previstos não são implementados por este mapa."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "base": "fixtures/studio-grade/encounter/thorn-warden-arena.json",
+  "archetypes": {
+    "mobile-courier": "counterattacks after an opening",
+    "warden": "beam, delayed area and projectile with staged pressure",
+    "healer": "restores boss health at phase break"
+  },
+  "arena": {
+    "id": "wet-grove",
+    "bounds": [
+      [
+        -5,
+        -2,
+        -8
+      ],
+      [
+        23,
+        2,
+        23
+      ]
+    ],
+    "archetype_slots": {
+      "courier": "mobile-courier",
+      "thorn-warden": "warden",
+      "bud-sprite": "healer"
+    }
+  },
+  "profiles": {
+    "boss": "thorn-warden",
+    "hero": "courier",
+    "phases": [
+      {
+        "id": "probe",
+        "start": 0,
+        "end": 34,
+        "period": 34,
+        "patterns": [
+          {
+            "at": 2,
+            "ability": "thorn-ray"
+          },
+          {
+            "at": 19,
+            "ability": "seed-orb"
+          }
+        ]
+      },
+      {
+        "id": "enrage",
+        "start": 34,
+        "end": 72,
+        "period": 38,
+        "patterns": [
+          {
+            "at": 2,
+            "ability": "bramble-circle"
+          },
+          {
+            "at": 24,
+            "ability": "thorn-ray"
+          }
+        ]
+      }
+    ],
+    "support": [
+      {
+        "actor": "bud-sprite",
+        "target": "thorn-warden",
+        "tick": 32,
+        "ability": "sprout-renew"
+      }
+    ]
+  },
+  "difficulties": {
+    "normal": {
+      "damage_ppm": 1000000,
+      "windup_delta": 0
+    },
+    "expert": {
+      "damage_ppm": 1350000,
+      "windup_delta": -2
+    }
+  },
+  "seeds": [
+    11,
+    33
+  ],
+  "strategies": {
+    "unguarded": null,
+    "steady-block": {
+      "mode": "block",
+      "delay": 5
+    },
+    "early-dodge": {
+      "mode": "dodge",
+      "delay": 4
+    },
+    "precise-parry": {
+      "mode": "parry",
+      "delay": 5
+    }
+  },
+  "threats": [
+    {
+      "id": "beam",
+      "ability": "thorn-ray",
+      "source": "thorn-warden",
+      "lead_ticks": 3,
+      "counter_kinds": [
+        "block",
+        "parry",
+        "dodge"
+      ]
+    },
+    {
+      "id": "area",
+      "ability": "bramble-circle",
+      "source": "thorn-warden",
+      "phase": "enrage",
+      "lead_ticks": 3,
+      "counter_kinds": [
+        "block",
+        "parry",
+        "dodge"
+      ]
+    },
+    {
+      "id": "orbit",
+      "ability": "seed-orb",
+      "source": "thorn-warden",
+      "phase": "probe",
+      "lead_ticks": 3,
+      "counter_kinds": [
+        "block",
+        "parry",
+        "dodge"
+      ]
+    }
+  ]
+}

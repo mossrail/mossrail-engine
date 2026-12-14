@@ -1,0 +1,301 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 16,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-lighting-bake"
+      ],
+      "exit": 0,
+      "log_sha256": "ffc22521e845ebc3a4ca8874b2b3ef099116c4239e20f6029044de1fda28a2a2"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "lighting",
+        "bake",
+        "--scene",
+        "fixtures/lighting/studio.json"
+      ],
+      "exit": 0,
+      "log_sha256": "851fae62726285b1819a147496758591edc65d06972a7eb952257cce86b6afcf"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Luzes direcionais, pontuais, spot, área, sky e iluminação estática/dinâmica",
+      "verification": "Raios reais contra volume: oclusão total no ponto, parcial em 8/9 da área, fora de cone sem contribuição e movimento da fonte por tick validado por oráculo em distância conhecida.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Lightmaps, baking, probes difuso/reflexão, IBL e iluminação indireta",
+      "verification": "Lightmap RGB por receptor com fonte pinada, ambiente panorâmico bilinear dia/noite, reflexão em emissivo e difusa de um salto com contraste de AO conferido numericamente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Volumetria, cascatas, contato, AO, reflexos e ray tracing",
+      "verification": "Neblina Beer–Lambert, dois mapas de profundidade direcional com resoluções mundiais distintas, consulta de contato, reflexão ortográfica via profundidade e raio tridimensional contra AABB.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Exposição, emissivos e orçamento",
+      "verification": "Luz linear com emissivo passa por exposição automática/fixa e sRGB. Orçamento reserva pior caso antes de disparar os raios. Resultados repetíveis e sem alterar arquivo fonte.",
+      "result": "pass"
+    }
+  ],
+  "measured": {
+    "samples": [
+      {
+        "id": "shadow",
+        "pos": [
+          0,
+          0,
+          0
+        ],
+        "direct": {
+          "rgb": [
+            1.0068123659203185,
+            1.035355249520157,
+            1.1495940904753388
+          ],
+          "lights": {
+            "outside": {
+              "visibility": 0.0,
+              "unshadowed": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rgb": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rays": 0,
+              "blocked_rays": 0
+            },
+            "point": {
+              "visibility": 0.0,
+              "unshadowed": [
+                2.1333333333333337,
+                1.12,
+                0.48000000000000004
+              ],
+              "rgb": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rays": 1,
+              "blocked_rays": 1
+            },
+            "soft": {
+              "visibility": 0.8888888888888888,
+              "unshadowed": [
+                0.8227350855444652,
+                1.0078504797919696,
+                1.2341026283166976
+              ],
+              "rgb": [
+                0.7239696534456996,
+                0.8868628254709819,
+                1.0859544801685495
+              ],
+              "rays": 9,
+              "blocked_rays": 1
+            },
+            "sun": {
+              "visibility": 1.0,
+              "unshadowed": [
+                0.282842712474619,
+                0.14849242404917495,
+                0.06363961030678927
+              ],
+              "rgb": [
+                0.282842712474619,
+                0.14849242404917495,
+                0.06363961030678927
+              ],
+              "rays": 1,
+              "blocked_rays": 0
+            }
+          },
+          "shadow_rays": 11
+        },
+        "indirect": {
+          "rgb": [
+            0.030577778291358482,
+            0.03922142914920686,
+            0.04782381012910107
+          ],
+          "ao": 0.8571428571428571,
+          "reflection": [
+            0.026248712284948794,
+            0.02841718633984456,
+            0.030573279431354076
+          ],
+          "reflection_hit": null,
+          "bounces": 1,
+          "shadow_contact": 4.999992,
+          "rays": 7
+        },
+        "screen_reflection": null,
+        "volume": {
+          "rgb": [
+            0.8858944156418223,
+            0.9158857131446051,
+            1.0167157027444351
+          ],
+          "transmittance": 0.8439132048880043,
+          "steps": 4
+        },
+        "unfogged_rgb": [
+          1.0349494082732982,
+          1.06678865601218,
+          1.182568635673189
+        ],
+        "linear_rgb": [
+          0.8858944156418223,
+          0.9158857131446051,
+          1.0167157027444351
+        ],
+        "pixel": [
+          129,
+          131,
+          136
+        ]
+      },
+      {
+        "id": "clear",
+        "pos": [
+          0,
+          4,
+          0
+        ],
+        "direct": {
+          "rgb": [
+            2.7883018422691745,
+            1.9359058710736572,
+            1.4871685430105421
+          ],
+          "lights": {
+            "outside": {
+              "visibility": 0.0,
+              "unshadowed": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rgb": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rays": 0,
+              "blocked_rays": 0
+            },
+            "point": {
+              "visibility": 1.0,
+              "unshadowed": [
+                1.8311056956769258,
+                0.961330490230386,
+                0.41199878152730823
+              ],
+              "rgb": [
+                1.8311056956769258,
+                0.961330490230386,
+                0.41199878152730823
+              ],
+              "rays": 1,
+              "blocked_rays": 0
+            },
+            "soft": {
+              "visibility": 1.0,
+              "unshadowed": [
+                0.6743534341176297,
+                0.8260829567940962,
+                1.0115301511764445
+              ],
+              "rgb": [
+                0.6743534341176297,
+                0.8260829567940962,
+                1.0115301511764445
+              ],
+              "rays": 9,
+              "blocked_rays": 0
+            },
+            "sun": {
+              "visibility": 1.0,
+              "unshadowed": [
+                0.282842712474619,
+                0.14849242404917495,
+                0.06363961030678927
+              ],
+              "rgb": [
+                0.282842712474619,
+                0.14849242404917495,
+                0.06363961030678927
+              ],
+              "rays": 1,
+              "blocked_rays": 0
+            }
+          },
+          "shadow_rays": 11
+        },
+        "indirect": {
+          "rgb": [
+            0.034999999999999996,
+            0.04499999999999999,
+            0.055
+          ],
+          "ao": 1.0,
+          "reflection": [
+            0.034999999999999996,
+            0.045,
+            0.055
+          ],
+          "reflection_hit": null,
+          "bounces": 0,
+          "shadow_contact": null,
+          "rays": 7
+        },
+        "screen_reflection": null,
+        "volume": {
+          "rgb": [
+            2.508123713546743,
+            1.757836887486923,
+            1.3637893206053138
+          ],
+          "transmittance": 0.8869204367171575,
+          "steps": 4
+        },
+        "unfogged_rgb": [
+          2.8177018422691744,
+          1.9692058710736573,
+          1.522368543010542
+        ],
+        "linear_rgb": [
+          2.508123713546743,
+          1.757836887486923,
+          1.3637893206053138
+        ],
+        "pixel": [
+          178,
+          162,
+          150
+        ]
+      }
+    ],
+    "exposure": 0.3207770365014613,
+    "rays_used": 228,
+    "rays_reserved": 232,
+    "backend": "cpu-ray-lighting"
+  },
+  "limits": [
+    "Diagnostic numerical CPU lighting for authored receivers; no hardware ray tracing, recursive GI or game renderer installation.",
+    "Reflection based on bounded orthographic screen depth and AABB probes, not a full graphics postprocess for existing games."
+  ]
+}

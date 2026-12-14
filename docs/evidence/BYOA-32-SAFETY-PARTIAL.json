@@ -1,0 +1,72 @@
+{
+  "schema": "mossrail.review-progress/v1",
+  "section": 13,
+  "status": "partial",
+  "original_target_complete": 10,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "7c385372ad319a64b485bbcf873d1b606384c47aef99e1a261a9a9d71bae2e5b",
+  "environment": "Linux x86-64; real disposable bare Git SHA-1 repository; offline real Chromium editor and mobile touch emulation",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-safety"
+      ],
+      "exit": 0,
+      "log_sha256": "af1e9c0dd7d370465460c48402c02d1d493426014e66c269c01148336f4e46f4"
+    },
+    {
+      "argv": [
+        "make",
+        "test-editor-collab-merge"
+      ],
+      "exit": 0,
+      "log_sha256": "b8adc82215d7bb72702e18830167d3c99fa5383a9592de568b18863c1c1a9c24"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/requirements_ledger.py"
+      ],
+      "exit": 0,
+      "log_sha256": "33e6966c51952391c80a83a358c33204b1d555e35bcc80dbfad0cef7385523db"
+    },
+    {
+      "argv": [
+        "bash",
+        "<fixture extracted from docs/ORCAMENTO-EXECUTOR-LOCAL.md>"
+      ],
+      "exit": 0,
+      "log_sha256": "d2226dc7fc49fb819c03fdd45ea3158daa6f14de88ecc34358c097d2d9a312bc"
+    },
+    {
+      "argv": [
+        "sh",
+        "-c",
+        "./mossrail docs index --check && python3 tests/test_mossrail_docs_index.py"
+      ],
+      "exit": 0,
+      "log_sha256": "1c4495831116a871232450ed53b4dbb8e1fe94a306b587cbce1e8f9dc45c6881"
+    }
+  ],
+  "implemented": [
+    "pinned managed stdio profile with explicit launcher arguments and no legacy fallback",
+    "bounded wire frames and bytes and native attempt accounting",
+    "cooperative two-slot admission on a private workspace-bound scope, released on exit",
+    "real RPC/MCP parity, exhaustion and no fallback plus live contention and release"
+  ],
+  "not_accepted": [
+    "kernel aggregate CPU, wall, memory or disk guarantees beyond the existing per-child limits",
+    "other host paths or legacy sessions, distinct OS identities and all import boundaries",
+    "independently authenticated Git actor or audited Git rollback"
+  ]
+}

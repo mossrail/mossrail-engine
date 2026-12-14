@@ -1,0 +1,35 @@
+{
+  "schema": "mossrail.architecture-plan/v1",
+  "checks": {
+    "visual": {
+      "png": "demos/studio/art/onca-amostra.png",
+      "import_spec": "demos/studio/art/onca-import.json"
+    },
+    "inspection": {
+      "sources": [
+        "fixtures/scene-graph/stage.json"
+      ],
+      "directory": "fixtures/optimization",
+      "query": {
+        "kind": "node",
+        "contains": "",
+        "limit": 1,
+        "offset": 0
+      },
+      "artifacts": [
+        {
+          "path": "fixtures/optimization/lab.json",
+          "schema": "mossrail.optimization-plan/v1",
+          "sha256": "ff16cc50de24f0cb548170e3a71559789becd28c1cb86f3d99e7a304724cde8c"
+        }
+      ]
+    },
+    "transactions": {
+      "schema": "mossrail.architecture-transactions/v1"
+    },
+    "runtime": {
+      "frames": 4,
+      "optional": "disabled"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "duration": 2,
+  "loop": true,
+  "joints": [
+    {"id": "hand", "parent": "shoulder", "rest": {"translation": [2, 0, 0]}},
+    {"id": "shoulder", "parent": "root", "rest": {"translation": [0, 1, 0]}},
+    {"id": "root"}
+  ],
+  "tracks": [
+    {"joint": "root", "translation": {"keys": [[0, [0,0,0]], [1, [4,0,0]], [2, [0,0,0]]]}},
+    {"joint": "shoulder", "rotation": {"keys": [
+      [0, [0,0,0,1]], [1, [0,0,0.7071067811865476,0.7071067811865476]], [2, [0,0,0,1]]
+    ]}},
+    {"joint": "hand", "scale": {"interpolation": "step", "keys": [
+      [0, [1,1,1]], [1, [0.8,1,1]], [2, [1,1,1]]
+    ]}}
+  ]
+}

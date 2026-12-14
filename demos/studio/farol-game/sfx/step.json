@@ -1,0 +1,7 @@
+{
+  "decay": 0.035,
+  "gain": 0.2,
+  "release": 0.02,
+  "sustain": 0.16,
+  "wave": "pink"
+}

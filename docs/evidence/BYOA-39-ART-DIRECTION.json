@@ -1,0 +1,988 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 63,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-art-direction"
+      ],
+      "exit": 0,
+      "log_sha256": "4b01c35185473429de69962ed9f4bf1270fc81da678a667b90aee741cd194a05"
+    },
+    {
+      "argv": [
+        "tests/test_mossrail_art_check.py",
+        "tests/test_mossrail_visual_diff.py"
+      ],
+      "exit": 0,
+      "log_sha256": "b7538a8aced5a4be469941ac429a3a483942a969c43ea4c452ca8de6822bd50e"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "art-direction",
+        "render",
+        "--profile",
+        "fixtures/art-direction/clareira.json"
+      ],
+      "exit": 0,
+      "log_sha256": "d298cd3d26a7de138318e3f7595b60ba94d10c52fe0aa0bcc4f41875a6026358"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "50a327ffca8741061a7df0cdd26a723096d726c75331e503311630a5860a1799"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "cd413845aa00499a7fa2b8693c6d4ffab58e9b5ee141a300ecdab60c102afec5"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Paletas, materiais, estilos e referências",
+      "verification": "Estilo registrado, RGB por função aplicado à cópia antes da renderização, correspondências medidas; referência PNG autenticada apenas por comparação de bytes com pin local.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Proporções, composição, câmera, presets, iluminação e pós-processamento",
+      "verification": "Câmera e escalas mudam o render nativo; gradação RGB, contraste e saturação aplicados sem redimensionamento, com métricas de pixels e hashes.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Partículas e animação",
+      "verification": "Três instâncias 2D determinísticas do sprite existente em camada de prévia; frames reais selecionados pelo tempo e transformações animadas preservadas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Metadados, consistência, dimensões, densidade, escalas, formatos e comparação visual",
+      "verification": "Fonte PNG auditada por sprite, frames/pivôs, perfil, densidade e hash; baseline 480×270 idêntico; testes para resolução, desvio, referência inválida e bloqueio sem escrita.",
+      "result": "pass"
+    }
+  ],
+  "examples": [
+    {
+      "schema": "mossrail.art-direction-report/v1",
+      "preset": "baseline",
+      "style": "Clareira em pixel art: preservar escala nativa e silhuetas. A luz baixa testa leitura das sombras. O emissor de prova reaproveita um sprite existente apenas como diagnóstico, não como nova arte.",
+      "passed": true,
+      "profile_sha256": "310cdde678564a28bb8ccd7d4a9c7bf1a98441bdb35729864de5a2226164a7f5",
+      "scene_sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+      "source_art": {
+        "schema": "mossrail.art-check/v1",
+        "ok": true,
+        "manifest_sha256": "c5a02905006cc2b618127655c1cd88252969b032830cfb0a75f97115776e5e0e",
+        "assets": [
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Batedora",
+            "profile": "clareira-character-sheet",
+            "sha256": "7f917f99e1f8362eae408226b916b264d18170822ad83f4862df4057a3324dbf",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 5766,
+              "alpha": {
+                "clear": 72679,
+                "partial": 13313,
+                "opaque": 24
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    58,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2558
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    49,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2765
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    50,
+                    39,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 2917
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    59,
+                    41,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 2546
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Fundo original",
+            "profile": "clareira-backdrop",
+            "sha256": "9b21d9c96678a37142353ecc33e46d902271b73c269c5b6529fca7b068f288ed",
+            "metrics": {
+              "size": [
+                480,
+                270
+              ],
+              "visible_colors": 122,
+              "alpha": {
+                "clear": 0,
+                "partial": 0,
+                "opaque": 129600
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                480,
+                270
+              ],
+              "logical_frame": [
+                480,
+                270
+              ],
+              "frames": 1,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Onça",
+            "profile": "clareira-character-sheet",
+            "sha256": "c8f2240ef9588b2ec19049d2f7dc258c797467fa3e6135ee5083e538ce4664f1",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 3833,
+              "alpha": {
+                "clear": 78668,
+                "partial": 7299,
+                "opaque": 49
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    57,
+                    67,
+                    116,
+                    106
+                  ],
+                  "support_pixels": 1505
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    54,
+                    71,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1385
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    51,
+                    65,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 1641
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    53,
+                    69,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1486
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          }
+        ],
+        "diagnostics": []
+      },
+      "materials": [],
+      "layout": {
+        "camera": {
+          "x": 240,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "time_ms": 600,
+        "node_scales": {},
+        "particles": {
+          "mode": "off",
+          "node": null,
+          "visible": false,
+          "instance_count": 0,
+          "instance_ids": [],
+          "flavor": "off"
+        }
+      },
+      "grade": {
+        "before_sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+        "after_sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+        "changed_pixels": 0,
+        "width": 480,
+        "height": 270
+      },
+      "native": {
+        "candidate_pixels": 172608,
+        "height": 270,
+        "layers": [
+          {
+            "frame": 0,
+            "id": "Fundo original",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "Onça",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "Batedora",
+            "intersects_view": true
+          }
+        ],
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "rendering": "native_cpu_rgba_nearest",
+        "sample_seconds": 0.6,
+        "schema": 1,
+        "time_ms": 600,
+        "width": 480
+      },
+      "viewport_pixels_per_world_unit": 1,
+      "comparison": {
+        "reference": {
+          "path": "docs/evidence/scene-visual-clareira.png",
+          "sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "candidate": {
+          "path": "frame.png",
+          "sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "max_diff_ppm": 0,
+        "changed_pixels": 0,
+        "diff_ppm": 0,
+        "bbox": null,
+        "passed": true,
+        "reason": null
+      }
+    },
+    {
+      "schema": "mossrail.art-direction-report/v1",
+      "preset": "late-light",
+      "style": "Clareira em pixel art: preservar escala nativa e silhuetas. A luz baixa testa leitura das sombras. O emissor de prova reaproveita um sprite existente apenas como diagnóstico, não como nova arte.",
+      "passed": false,
+      "profile_sha256": "310cdde678564a28bb8ccd7d4a9c7bf1a98441bdb35729864de5a2226164a7f5",
+      "scene_sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+      "source_art": {
+        "schema": "mossrail.art-check/v1",
+        "ok": true,
+        "manifest_sha256": "c5a02905006cc2b618127655c1cd88252969b032830cfb0a75f97115776e5e0e",
+        "assets": [
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Batedora",
+            "profile": "clareira-character-sheet",
+            "sha256": "7f917f99e1f8362eae408226b916b264d18170822ad83f4862df4057a3324dbf",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 5766,
+              "alpha": {
+                "clear": 72679,
+                "partial": 13313,
+                "opaque": 24
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    58,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2558
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    49,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2765
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    50,
+                    39,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 2917
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    59,
+                    41,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 2546
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Fundo original",
+            "profile": "clareira-backdrop",
+            "sha256": "9b21d9c96678a37142353ecc33e46d902271b73c269c5b6529fca7b068f288ed",
+            "metrics": {
+              "size": [
+                480,
+                270
+              ],
+              "visible_colors": 122,
+              "alpha": {
+                "clear": 0,
+                "partial": 0,
+                "opaque": 129600
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                480,
+                270
+              ],
+              "logical_frame": [
+                480,
+                270
+              ],
+              "frames": 1,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Onça",
+            "profile": "clareira-character-sheet",
+            "sha256": "c8f2240ef9588b2ec19049d2f7dc258c797467fa3e6135ee5083e538ce4664f1",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 3833,
+              "alpha": {
+                "clear": 78668,
+                "partial": 7299,
+                "opaque": 49
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    57,
+                    67,
+                    116,
+                    106
+                  ],
+                  "support_pixels": 1505
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    54,
+                    71,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1385
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    51,
+                    65,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 1641
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    53,
+                    69,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1486
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          }
+        ],
+        "diagnostics": []
+      },
+      "materials": [
+        {
+          "sprite": "Batedora",
+          "role": "cool-shadow",
+          "size": [
+            672,
+            128
+          ],
+          "visible_pixels": 13337,
+          "matched_pixels": 115,
+          "changed_pixels": 115,
+          "matched_swatches": {
+            "#1D162A": 115
+          },
+          "source_rgba_sha256": "90800484f64c6aa724063a0d121fde3bea44210e0007b4bb3312ffcce259d192",
+          "result_rgba_sha256": "cdd21f4a0a79858df5df36bb537a3f6793aa080183c0d327fc269fd30229fbe4"
+        }
+      ],
+      "layout": {
+        "camera": {
+          "x": 242,
+          "y": 134,
+          "width": 480,
+          "height": 270
+        },
+        "time_ms": 1000,
+        "node_scales": {
+          "Batedora": {
+            "ratio": [
+              1.06,
+              1.04
+            ],
+            "local_scale": [
+              1.06,
+              1.04
+            ],
+            "motion_keys_scaled": 5
+          }
+        },
+        "particles": {
+          "mode": "off",
+          "node": null,
+          "visible": false,
+          "instance_count": 0,
+          "instance_ids": [],
+          "flavor": "off"
+        }
+      },
+      "grade": {
+        "before_sha256": "01202d417324f1a049581124aac25243674374723476378b1a65574fd34e8d0c",
+        "after_sha256": "593b624e5c24afc14a4ed8abad1792cdab73af07a6d3ba04fb546a0da042e9ea",
+        "changed_pixels": 128582,
+        "width": 480,
+        "height": 270
+      },
+      "native": {
+        "candidate_pixels": 173938,
+        "height": 270,
+        "layers": [
+          {
+            "frame": 0,
+            "id": "Fundo original",
+            "intersects_view": true
+          },
+          {
+            "frame": 1,
+            "id": "Onça",
+            "intersects_view": true
+          },
+          {
+            "frame": 1,
+            "id": "Batedora",
+            "intersects_view": true
+          }
+        ],
+        "origin": [
+          2.0,
+          -1.0
+        ],
+        "rendering": "native_cpu_rgba_nearest",
+        "sample_seconds": 1.0,
+        "schema": 1,
+        "time_ms": 1000,
+        "width": 480
+      },
+      "viewport_pixels_per_world_unit": 1,
+      "comparison": {
+        "reference": {
+          "path": "docs/evidence/scene-visual-clareira.png",
+          "sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "candidate": {
+          "path": "frame.png",
+          "sha256": "593b624e5c24afc14a4ed8abad1792cdab73af07a6d3ba04fb546a0da042e9ea",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "max_diff_ppm": 0,
+        "changed_pixels": 129600,
+        "diff_ppm": 1000000,
+        "bbox": [
+          0,
+          0,
+          480,
+          270
+        ],
+        "passed": false,
+        "reason": "over_budget"
+      }
+    },
+    {
+      "schema": "mossrail.art-direction-report/v1",
+      "preset": "emitter-probe",
+      "style": "Clareira em pixel art: preservar escala nativa e silhuetas. A luz baixa testa leitura das sombras. O emissor de prova reaproveita um sprite existente apenas como diagnóstico, não como nova arte.",
+      "passed": false,
+      "profile_sha256": "310cdde678564a28bb8ccd7d4a9c7bf1a98441bdb35729864de5a2226164a7f5",
+      "scene_sha256": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d",
+      "source_art": {
+        "schema": "mossrail.art-check/v1",
+        "ok": true,
+        "manifest_sha256": "c5a02905006cc2b618127655c1cd88252969b032830cfb0a75f97115776e5e0e",
+        "assets": [
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Batedora",
+            "profile": "clareira-character-sheet",
+            "sha256": "7f917f99e1f8362eae408226b916b264d18170822ad83f4862df4057a3324dbf",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 5766,
+              "alpha": {
+                "clear": 72679,
+                "partial": 13313,
+                "opaque": 24
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    58,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2558
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    49,
+                    39,
+                    112,
+                    106
+                  ],
+                  "support_pixels": 2765
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    50,
+                    39,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 2917
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    59,
+                    41,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 2546
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Fundo original",
+            "profile": "clareira-backdrop",
+            "sha256": "9b21d9c96678a37142353ecc33e46d902271b73c269c5b6529fca7b068f288ed",
+            "metrics": {
+              "size": [
+                480,
+                270
+              ],
+              "visible_colors": 122,
+              "alpha": {
+                "clear": 0,
+                "partial": 0,
+                "opaque": 129600
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                480,
+                270
+              ],
+              "logical_frame": [
+                480,
+                270
+              ],
+              "frames": 1,
+              "source_pixels_per_logical_pixel": 1
+            }
+          },
+          {
+            "path": "demos/scene-visual/clareira.json",
+            "sprite": "Onça",
+            "profile": "clareira-character-sheet",
+            "sha256": "c8f2240ef9588b2ec19049d2f7dc258c797467fa3e6135ee5083e538ce4664f1",
+            "metrics": {
+              "size": [
+                672,
+                128
+              ],
+              "visible_colors": 3833,
+              "alpha": {
+                "clear": 78668,
+                "partial": 7299,
+                "opaque": 49
+              },
+              "off_palette_pixels": 0,
+              "first_off_palette_pixel": null,
+              "pose_frames": [
+                {
+                  "frame": 0,
+                  "bounds": [
+                    57,
+                    67,
+                    116,
+                    106
+                  ],
+                  "support_pixels": 1505
+                },
+                {
+                  "frame": 1,
+                  "bounds": [
+                    54,
+                    71,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1385
+                },
+                {
+                  "frame": 2,
+                  "bounds": [
+                    51,
+                    65,
+                    117,
+                    106
+                  ],
+                  "support_pixels": 1641
+                },
+                {
+                  "frame": 3,
+                  "bounds": [
+                    53,
+                    69,
+                    114,
+                    106
+                  ],
+                  "support_pixels": 1486
+                }
+              ],
+              "pose_scale": 1
+            },
+            "ok": true,
+            "pixel_geometry": {
+              "png_size": [
+                672,
+                128
+              ],
+              "logical_frame": [
+                168,
+                128
+              ],
+              "frames": 4,
+              "source_pixels_per_logical_pixel": 1
+            }
+          }
+        ],
+        "diagnostics": []
+      },
+      "materials": [],
+      "layout": {
+        "camera": {
+          "x": 240,
+          "y": 135,
+          "width": 480,
+          "height": 270
+        },
+        "time_ms": 600,
+        "node_scales": {},
+        "particles": {
+          "mode": "authored-sprite",
+          "node": "Batedora",
+          "visible": true,
+          "instance_count": 3,
+          "instance_ids": [
+            "mossrail-art-particle-01",
+            "mossrail-art-particle-02",
+            "mossrail-art-particle-03"
+          ],
+          "flavor": "authored-sprite-instances"
+        }
+      },
+      "grade": {
+        "before_sha256": "c4391ffb946dbdd16030f0e452bddd35d9112371d96ce2626ad0b3383caeff2c",
+        "after_sha256": "c4391ffb946dbdd16030f0e452bddd35d9112371d96ce2626ad0b3383caeff2c",
+        "changed_pixels": 0,
+        "width": 480,
+        "height": 270
+      },
+      "native": {
+        "candidate_pixels": 174220,
+        "height": 270,
+        "layers": [
+          {
+            "frame": 0,
+            "id": "Fundo original",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "Onça",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "Batedora",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "mossrail-art-particle-01",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "mossrail-art-particle-02",
+            "intersects_view": true
+          },
+          {
+            "frame": 3,
+            "id": "mossrail-art-particle-03",
+            "intersects_view": true
+          }
+        ],
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "rendering": "native_cpu_rgba_nearest",
+        "sample_seconds": 0.6,
+        "schema": 1,
+        "time_ms": 600,
+        "width": 480
+      },
+      "viewport_pixels_per_world_unit": 1,
+      "comparison": {
+        "reference": {
+          "path": "docs/evidence/scene-visual-clareira.png",
+          "sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "candidate": {
+          "path": "frame.png",
+          "sha256": "c4391ffb946dbdd16030f0e452bddd35d9112371d96ce2626ad0b3383caeff2c",
+          "size": [
+            480,
+            270
+          ]
+        },
+        "max_diff_ppm": 0,
+        "changed_pixels": 220,
+        "diff_ppm": 1698,
+        "bbox": [
+          317,
+          152,
+          362,
+          177
+        ],
+        "passed": false,
+        "reason": "over_budget"
+      }
+    }
+  ],
+  "limits": [
+    "2D native-resolution CPU review of existing PNG assets, not 3D renderer or runtime VFX integration.",
+    "Aesthetic quality and asset ownership are not certified by hashes or pixel counts.",
+    "No new art or source-media modification; different preset is an authored diagnostic, not an automatic improvement."
+  ]
+}

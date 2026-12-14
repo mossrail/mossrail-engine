@@ -1,0 +1,10 @@
+{
+  "schema": "mossrail.render3d.present-job/v1",
+  "scene": "fixtures/render3d/maquette-deferred.json",
+  "stereo": {"right": [1,0,0], "separation": 0.4},
+  "profile": {
+    "size": [240,90],
+    "layout": [{"camera":"left","rect":[0,0,120,90]},{"camera":"right","rect":[120,0,120,90]}],
+    "transfer":"srgb", "tone":"reinhard", "exposure_ev":0, "background":[0,0,0,0]
+  }
+}

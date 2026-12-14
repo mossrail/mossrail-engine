@@ -1,0 +1,30 @@
+{
+  "version":1, "id":"lume-vale-das-lanternas", "title":"Lume e o Vale das Lanternas",
+  "tagline":"Siga o fio de luz.",
+  "intro":"A última lanterna do vale apagou na noite da festa. Lume, uma raposinha aprendiz, promete levá-la até o Pico da Lua antes que os vizinhos percam o caminho de casa.",
+  "ending":"No alto do vale, a guardiã da lua abre a lanterna. Há espaço para mais uma lembrança. O que Lume deve guardar?",
+  "credits":"Arte, história, música e produção originais para a Pixel Engine.",
+  "chapters":[
+    {"title":"Jardim do Entardecer","subtitle":"I · O primeiro brilho","theme":"jardim","music":"assets/jardim.wav",
+     "intro":"Nina deixou a festa pronta, mas o portão dormiu. Ela conhece dois espelhos que podem levar a luz até lá.",
+     "map":["#############","#,,,,,,,,,,,#","#,,.....,,,,#","#,,.,,,...,,#","#....,......#","#,,.,,,,,..,#","#,,...,,,,,,#","#############"],
+     "spawn":[2,5],"gate":[11,1],"lamp":[1,4],"target":[10,2],"direction":1,
+     "mirrors":[{"at":[5,4],"slash":false},{"at":[5,2],"slash":false}],
+     "friend":{"at":[2,2],"text":"Nina: Luz não salta. Ela vira no espelho e segue em linha reta. Escolha qual rumo ela deve tomar."},
+     "memories":[{"at":[3,5],"text":"Lembrança: a fita da primeira festa, guardada por Nina."},{"at":[8,1],"text":"Lembrança: uma pétala que cheira a pão quente."},{"at":[9,6],"text":"Lembrança: o rascunho de um convite que nunca chegou."}]},
+    {"title":"Rio das Folhas","subtitle":"II · A ponte que canta","theme":"rio","music":"assets/rio.wav",
+     "intro":"O sapinho Bento ouviu a lanterna cair na água. Para contornar a margem, Lume precisa dobrar o caminho da luz quatro vezes.",
+     "map":["#############","#,,,,,~,,,,,#","#,....=....,#","#,.,,,~,,.,,#","#.....=.....#","#,,.,,~,,.,,#","#,....=....,#","#############"],
+     "spawn":[2,5],"gate":[11,1],"lamp":[1,4],"target":[11,2],"direction":1,
+     "mirrors":[{"at":[4,4],"slash":true},{"at":[4,6],"slash":true},{"at":[8,6],"slash":false},{"at":[8,2],"slash":false}],
+     "friend":{"at":[3,2],"text":"Bento: A luz passa pela madeira da ponte. Faça-a descer primeiro e depois subir do outro lado."},
+     "memories":[{"at":[5,1],"text":"Lembrança: a primeira nota da canção do rio."},{"at":[9,3],"text":"Lembrança: um barquinho dobrado num bilhete."},{"at":[10,6],"text":"Lembrança: a boa sorte que Bento devolveu à água."}]},
+    {"title":"Pico da Lua","subtitle":"III · Um lugar para cada luz","theme":"alto","music":"assets/alto.wav",
+     "intro":"A mariposa Aurora vigia o último portal. Lá de cima, Lume finalmente entende por que cada casa guarda uma luz.",
+     "map":["#############","#,,,,,,,,,,,#","#,,.........#","#,,,,.,,,.,,#","#,,...,...,##","#...........#","#,,.,,,,.,,,#","######.######"],
+     "spawn":[2,6],"gate":[11,1],"lamp":[6,7],"target":[11,5],"direction":0,
+     "mirrors":[{"at":[6,5],"slash":true},{"at":[3,5],"slash":true},{"at":[3,2],"slash":false},{"at":[9,2],"slash":true},{"at":[9,5],"slash":true}],
+     "friend":{"at":[5,1],"text":"Aurora: Comece no pé do monte. A última curva vira em direção à lanterna, não em direção ao portal."},
+     "memories":[{"at":[1,1],"text":"Lembrança: o sininho da escola do vento."},{"at":[7,3],"text":"Lembrança: o cheiro da terra na primeira chuva."},{"at":[10,6],"text":"Lembrança: a luz que alguém deixou acesa para você."}]}
+   ]
+}

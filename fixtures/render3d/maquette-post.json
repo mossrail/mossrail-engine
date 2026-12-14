@@ -1,0 +1,131 @@
+{
+  "schema": "mossrail.render3d.post-job/v1",
+  "base": "fixtures/render3d/maquette-deferred.json",
+  "profile": {
+    "size": [
+      120,
+      90
+    ],
+    "layout": [
+      {
+        "camera": "main",
+        "rect": [
+          0,
+          0,
+          120,
+          90
+        ]
+      }
+    ],
+    "transfer": "srgb",
+    "tone": "reinhard",
+    "exposure_ev": 0,
+    "background": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "layers": [
+    {
+      "scene": "fixtures/render3d/maquette-optical-layer.json",
+      "material": {
+        "kind": "glass",
+        "alpha": 0.5,
+        "tint": [
+          0.85,
+          0.95,
+          1.0
+        ],
+        "transmission": 0.8,
+        "ior": 1.5,
+        "normal": [
+          0.45,
+          0.1,
+          0.89
+        ],
+        "refraction_px": 5
+      }
+    },
+    {
+      "scene": "fixtures/render3d/maquette-water-layer.json",
+      "material": {
+        "kind": "water",
+        "alpha": 0.72,
+        "ior": 1.333,
+        "tint": [
+          0.7,
+          0.93,
+          0.99
+        ],
+        "transmission": 0.9,
+        "normal": [
+          0.1,
+          0.3,
+          0.9487
+        ],
+        "refraction_px": 4
+      }
+    },
+    {
+      "scene": "fixtures/render3d/maquette-blend-layer.json",
+      "material": {
+        "kind": "blend",
+        "alpha": 0.4,
+        "tint": [
+          1,
+          0.8,
+          0.7
+        ]
+      }
+    }
+  ],
+  "decals": [
+    {
+      "id": "existing-art",
+      "lo": [
+        -4,
+        -2,
+        -9
+      ],
+      "hi": [
+        4,
+        3,
+        -4
+      ],
+      "axis": "z",
+      "opacity": 0.7,
+      "texture": {
+        "manifest": "fixtures/render3d/maquette-pinned-texture.json",
+        "budget_bytes": 5184,
+        "page": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "volumes": [
+    {
+      "id": "mist",
+      "min": [
+        -4,
+        -3,
+        -10
+      ],
+      "max": [
+        4,
+        3,
+        -5
+      ],
+      "extinction": 0.12,
+      "scatter": [
+        0.1,
+        0.25,
+        0.4
+      ]
+    }
+  ]
+}

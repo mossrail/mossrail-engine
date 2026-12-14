@@ -1,0 +1,59 @@
+{
+  "reviewer": "design-independent",
+  "blinded": true,
+  "human": false,
+  "blind_zip_sha256": "44dfda722729f3c6a93a35b3b0e9f57d83e9dfb8899dc5c5419080cfdbffaf83",
+  "scores": [
+    {
+      "task": "viajante",
+      "tracks": {
+        "sample-one": {
+          "sha256": "79a22b60b0efd05a59d6e1b534c8890cf353f00e1b0f4c522ad7a92978188a6a",
+          "quality": 3,
+          "rework": true,
+          "notes": "Mantém o contorno e o acento quente do rosto; no raster 14×30 ainda se leem a cabeça e as pernas. Os azuis mais fortes fragmentam o bloco do traje e se afastam dos marrons/vinhos quentes da referência. Revisaria o agrupamento de cores no tronco sem mudar a escala."
+        },
+        "sample-two": {
+          "sha256": "79a22b60b0efd05a59d6e1b534c8890cf353f00e1b0f4c522ad7a92978188a6a",
+          "quality": 3,
+          "rework": true,
+          "notes": "Mantém o contorno e o acento quente do rosto; no raster 14×30 ainda se leem a cabeça e as pernas. Os azuis mais fortes fragmentam o bloco do traje e se afastam dos marrons/vinhos quentes da referência. Revisaria o agrupamento de cores no tronco sem mudar a escala."
+        }
+      }
+    },
+    {
+      "task": "guardiao",
+      "tracks": {
+        "sample-one": {
+          "sha256": "55e35d3cf10be8e6a241cb06b4d860138a39386b623e52d7f14383b462824bba",
+          "quality": 3,
+          "rework": true,
+          "notes": "A postura ereta e o recorte de ombros persistem em 15×30. Os azuis frios e mais vivos substituem os cinzas esverdeados discretos da referência, competindo com os poucos pixels de luz do rosto. Revisaria o destaque na roupa e manteria o contorno."
+        },
+        "sample-two": {
+          "sha256": "55e35d3cf10be8e6a241cb06b4d860138a39386b623e52d7f14383b462824bba",
+          "quality": 3,
+          "rework": true,
+          "notes": "A postura ereta e o recorte de ombros persistem em 15×30. Os azuis frios e mais vivos substituem os cinzas esverdeados discretos da referência, competindo com os poucos pixels de luz do rosto. Revisaria o destaque na roupa e manteria o contorno."
+        }
+      }
+    },
+    {
+      "task": "rua",
+      "tracks": {
+        "sample-one": {
+          "sha256": "bc5fc1198a8d9021b0759ae15f9061a0c9c86e2c828d232f0fbec178ee7f7142",
+          "quality": 2,
+          "rework": true,
+          "notes": "A base fria escura permanece, mas a amostra reduz a leitura dos traços finos da referência: áreas chapadas e pontilhadas de azul/escuro substituem gradações do piso. Revisaria a distribuição das massas e recuperaria reflexos pequenos e direcionais. O recorte não avalia tiling nem cena completa."
+        },
+        "sample-two": {
+          "sha256": "bc5fc1198a8d9021b0759ae15f9061a0c9c86e2c828d232f0fbec178ee7f7142",
+          "quality": 2,
+          "rework": true,
+          "notes": "A base fria escura permanece, mas a amostra reduz a leitura dos traços finos da referência: áreas chapadas e pontilhadas de azul/escuro substituem gradações do piso. Revisaria a distribuição das massas e recuperaria reflexos pequenos e direcionais. O recorte não avalia tiling nem cena completa."
+        }
+      }
+    }
+  ]
+}

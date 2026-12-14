@@ -1,0 +1,12 @@
+{
+  "section": 160,
+  "pattern_half_density_4x4": true,
+  "period_candidates": [
+    2,
+    4,
+    8
+  ],
+  "materials_tested": 2,
+  "neighbor_material_independent": true,
+  "inactive_and_original_intact": true
+}

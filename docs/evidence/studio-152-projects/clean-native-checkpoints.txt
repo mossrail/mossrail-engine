@@ -1,0 +1,1 @@
+Native checkpoints: three real templates match continuous telemetry/ECS; verified autosave recovery, corruption, compatibility, isolation and locks.

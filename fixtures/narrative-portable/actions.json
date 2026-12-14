@@ -1,0 +1,29 @@
+[
+  {
+    "frame": 19,
+    "action": {
+      "type": "choose",
+      "choice": "follow-lights"
+    }
+  },
+  {
+    "frame": 20,
+    "action": {
+      "type": "start",
+      "quest": "watch"
+    }
+  },
+  {
+    "frame": 21,
+    "action": {
+      "type": "close_dialogue"
+    }
+  },
+  {
+    "frame": 179,
+    "action": {
+      "type": "start",
+      "quest": "archive"
+    }
+  }
+]

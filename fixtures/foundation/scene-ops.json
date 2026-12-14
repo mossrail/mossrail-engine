@@ -1,0 +1,12 @@
+[
+  {
+    "op": "set_local",
+    "id": "Clareira",
+    "local": {
+      "position": [
+        12,
+        11
+      ]
+    }
+  }
+]

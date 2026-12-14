@@ -1,0 +1,211 @@
+{
+  "first_party_license": "MIT",
+  "dependency_notices": {
+    "numpy": [
+      "BSD-3-Clause",
+      "pypi:numpy"
+    ],
+    "scipy": [
+      "BSD-3-Clause",
+      "pypi:scipy"
+    ],
+    "pillow": [
+      "MIT-CMU",
+      "pypi:pillow"
+    ],
+    "svgpath": [
+      "MIT",
+      "pypi:svgpathtools"
+    ],
+    "lcms": [
+      "MIT",
+      "debian:liblcms2-2"
+    ],
+    "blender": [
+      "GPL-2.0-or-later",
+      "debian:blender"
+    ],
+    "ffmpeg": [
+      "GPL/LGPL by build",
+      "debian:ffmpeg"
+    ],
+    "geos": [
+      "LGPL-2.1-or-later",
+      "debian:libgeos-c1t64"
+    ]
+  },
+  "modules": {
+    "MossMesh": {
+      "source": "tools/mossrail_creative_mesh.py",
+      "test": "tests/acceptance_creative_mesh.py",
+      "section": 127,
+      "dependencies": [
+        "blender"
+      ]
+    },
+    "MossSculpt": {
+      "source": "tools/mossrail_creative_sculpt.py",
+      "test": "tests/acceptance_creative_sculpt.py",
+      "section": 130,
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "blender"
+      ]
+    },
+    "MossPixel": {
+      "source": "tools/mossrail_creative_pixel.py",
+      "test": "tests/acceptance_creative_pixel.py",
+      "section": 118,
+      "dependencies": [
+        "pillow"
+      ]
+    },
+    "MossPaint": {
+      "source": "tools/mossrail_creative_paint.py",
+      "test": "tests/acceptance_creative_paint.py",
+      "section": 121,
+      "dependencies": [
+        "numpy",
+        "pillow",
+        "lcms"
+      ]
+    },
+    "MossVector": {
+      "source": "tools/mossrail_creative_vector.py",
+      "test": "tests/acceptance_creative_vector.py",
+      "section": 122,
+      "dependencies": [
+        "numpy",
+        "pillow",
+        "geos",
+        "svgpath"
+      ]
+    },
+    "MossColor": {
+      "source": "tools/mossrail_creative_color.py",
+      "test": "tests/acceptance_creative_color.py",
+      "section": 119,
+      "dependencies": [
+        "pillow",
+        "lcms"
+      ]
+    },
+    "MossTexture": {
+      "source": "tools/mossrail_creative_texture.py",
+      "test": "tests/acceptance_creative_texture.py",
+      "section": 133,
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pillow"
+      ]
+    },
+    "MossRig": {
+      "source": "tools/mossrail_creative_rig3d.py",
+      "test": "tests/acceptance_creative_rig3d.py",
+      "section": 135,
+      "dependencies": [
+        "numpy"
+      ]
+    },
+    "MossMotion": {
+      "source": "tools/mossrail_creative_motion3d.py",
+      "test": "tests/acceptance_creative_motion3d.py",
+      "section": 136,
+      "dependencies": []
+    },
+    "MossTile": {
+      "source": "tools/mossrail_creative_tile.py",
+      "test": "tests/acceptance_creative_tile.py",
+      "section": 124,
+      "dependencies": [
+        "pillow"
+      ]
+    },
+    "MossGeometry": {
+      "source": "tools/mossrail_creative_geometry.py",
+      "test": "tests/acceptance_creative_geometry.py",
+      "section": 137,
+      "dependencies": []
+    },
+    "MossRender": {
+      "source": "tools/mossrail_creative_render.py",
+      "test": "tests/acceptance_creative_render.py",
+      "section": 140,
+      "dependencies": [
+        "blender",
+        "ffmpeg"
+      ]
+    },
+    "MossSim": {
+      "source": "tools/mossrail_creative_sim.py",
+      "test": "tests/acceptance_creative_sim.py",
+      "section": 139,
+      "dependencies": [
+        "numpy"
+      ]
+    },
+    "MossCanvas": {
+      "source": "tools/mossrail_creative_raster.py",
+      "test": "tests/acceptance_creative_raster.py",
+      "section": 116,
+      "dependencies": [
+        "numpy",
+        "pillow"
+      ]
+    },
+    "MossVision": {
+      "source": "tools/mossrail_creative_vision.py",
+      "test": "tests/acceptance_creative_vision.py",
+      "section": 144,
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pillow"
+      ]
+    },
+    "MossBrush": {
+      "source": "tools/mossrail_creative_brush.py",
+      "test": "tests/acceptance_creative_brush.py",
+      "section": 117,
+      "dependencies": [
+        "numpy"
+      ]
+    },
+    "MossUV": {
+      "source": "tools/mossrail_creative_uv.py",
+      "test": "tests/acceptance_creative_uv.py",
+      "section": 132,
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pillow"
+      ]
+    },
+    "MossBake": {
+      "source": "tools/mossrail_creative_bake.py",
+      "test": "tests/acceptance_creative_bake.py",
+      "section": 134,
+      "dependencies": [
+        "numpy",
+        "pillow",
+        "scipy"
+      ]
+    },
+    "MossVoxel": {
+      "source": "tools/mossrail_creative_voxel.py",
+      "test": "tests/acceptance_creative_voxel.py",
+      "section": 138,
+      "dependencies": [
+        "numpy"
+      ]
+    },
+    "MossGraph": {
+      "source": "tools/mossrail_creative_geometry.py",
+      "test": "tests/acceptance_creative_geometry.py",
+      "section": 137,
+      "dependencies": []
+    }
+  }
+}

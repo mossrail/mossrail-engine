@@ -1,0 +1,811 @@
+{
+  "schema": "mossrail.component-plan/v1",
+  "definitions": [
+    {
+      "kind": "custom.beacon",
+      "initial": {
+        "lit": false,
+        "points": 0,
+        "level": 0
+      },
+      "actions": {
+        "ignite": [
+          {
+            "op": "toggle",
+            "field": "lit"
+          },
+          {
+            "op": "add",
+            "field": "points",
+            "arg": "points",
+            "min": 0,
+            "max": 200
+          },
+          {
+            "op": "copy",
+            "field": "level",
+            "arg": "source",
+            "source_field": "level"
+          }
+        ]
+      }
+    }
+  ],
+  "instances": [
+    {
+      "id": "runner",
+      "kind": "character"
+    },
+    {
+      "id": "scout",
+      "kind": "character"
+    },
+    {
+      "id": "wagon",
+      "kind": "vehicle",
+      "needs": [
+        "runner"
+      ]
+    },
+    {
+      "id": "viewer",
+      "kind": "camera",
+      "needs": [
+        "wagon"
+      ]
+    },
+    {
+      "id": "training",
+      "kind": "combat",
+      "needs": [
+        "skill",
+        "scout"
+      ]
+    },
+    {
+      "id": "skill",
+      "kind": "abilities"
+    },
+    {
+      "id": "gear",
+      "kind": "equipment"
+    },
+    {
+      "id": "prop",
+      "kind": "training_prop",
+      "needs": [
+        "gear"
+      ]
+    },
+    {
+      "id": "landmark",
+      "kind": "interaction",
+      "needs": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "pack",
+      "kind": "inventory",
+      "needs": [
+        "quarry",
+        "crop"
+      ]
+    },
+    {
+      "id": "forge",
+      "kind": "crafting"
+    },
+    {
+      "id": "builder",
+      "kind": "construction"
+    },
+    {
+      "id": "quarry",
+      "kind": "gathering"
+    },
+    {
+      "id": "crop",
+      "kind": "farming"
+    },
+    {
+      "id": "shop",
+      "kind": "economy"
+    },
+    {
+      "id": "stamina",
+      "kind": "survival"
+    },
+    {
+      "id": "prompt",
+      "kind": "dialog"
+    },
+    {
+      "id": "journal",
+      "kind": "quest"
+    },
+    {
+      "id": "xp",
+      "kind": "progression",
+      "needs": [
+        "journal"
+      ]
+    },
+    {
+      "id": "learn",
+      "kind": "tutorial"
+    },
+    {
+      "id": "screen",
+      "kind": "menu"
+    },
+    {
+      "id": "prefs",
+      "kind": "settings"
+    },
+    {
+      "id": "clan",
+      "kind": "faction"
+    },
+    {
+      "id": "watch",
+      "kind": "stealth"
+    },
+    {
+      "id": "nest",
+      "kind": "spawn"
+    },
+    {
+      "id": "sky",
+      "kind": "weather"
+    },
+    {
+      "id": "check",
+      "kind": "checkpoint",
+      "needs": [
+        "pack"
+      ]
+    },
+    {
+      "id": "slot",
+      "kind": "save",
+      "needs": [
+        "pack"
+      ]
+    },
+    {
+      "id": "local-a",
+      "kind": "multiplayer",
+      "needs": [
+        "pack"
+      ]
+    },
+    {
+      "id": "local-b",
+      "kind": "multiplayer",
+      "needs": [
+        "local-a"
+      ]
+    },
+    {
+      "id": "tower",
+      "kind": "custom.beacon",
+      "needs": [
+        "xp"
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "ops": [
+        {
+          "id": "gear",
+          "action": "equip",
+          "args": {
+            "slot": "hands",
+            "item": "luz"
+          }
+        },
+        {
+          "id": "prop",
+          "action": "configure",
+          "args": {
+            "item": "luz",
+            "cooldown": 2,
+            "charges": 4
+          }
+        },
+        {
+          "id": "prop",
+          "action": "use",
+          "args": {
+            "equipment": "gear"
+          }
+        },
+        {
+          "id": "skill",
+          "action": "learn",
+          "args": {
+            "id": "spark",
+            "cost": 8,
+            "power": 12
+          }
+        },
+        {
+          "id": "skill",
+          "action": "use",
+          "args": {
+            "id": "spark"
+          }
+        },
+        {
+          "id": "training",
+          "action": "spar",
+          "args": {
+            "ability": "skill",
+            "target": "scout"
+          }
+        },
+        {
+          "id": "runner",
+          "action": "move",
+          "args": {
+            "x": 3,
+            "z": 4
+          }
+        },
+        {
+          "id": "wagon",
+          "action": "mount",
+          "args": {
+            "character": "runner"
+          }
+        },
+        {
+          "id": "wagon",
+          "action": "drive",
+          "args": {
+            "turn": 90,
+            "throttle": 6
+          }
+        },
+        {
+          "id": "viewer",
+          "action": "follow",
+          "args": {
+            "target": "wagon",
+            "mode": "third"
+          }
+        },
+        {
+          "id": "landmark",
+          "action": "use",
+          "args": {
+            "target": "prompt",
+            "verb": "talk"
+          }
+        },
+        {
+          "id": "prompt",
+          "action": "open",
+          "args": {
+            "id": "edge",
+            "text": "A luz voltou ao vale.",
+            "choices": [
+              {
+                "id": "ok",
+                "text": "Continuar"
+              }
+            ]
+          }
+        },
+        {
+          "id": "journal",
+          "action": "accept",
+          "args": {
+            "id": "beacon",
+            "objectives": [
+              "collect",
+              "light"
+            ]
+          }
+        },
+        {
+          "id": "screen",
+          "action": "open",
+          "args": {
+            "id": "map"
+          }
+        },
+        {
+          "id": "prefs",
+          "action": "set",
+          "args": {
+            "key": "reduced_motion",
+            "value": true
+          }
+        },
+        {
+          "id": "learn",
+          "action": "start",
+          "args": {
+            "id": "arrival",
+            "steps": [
+              "move",
+              "interact"
+            ]
+          }
+        },
+        {
+          "id": "learn",
+          "action": "advance",
+          "args": {
+            "step": "move"
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "quarry",
+          "action": "define",
+          "args": {
+            "id": "ridge",
+            "item": "ore",
+            "remaining": 7
+          }
+        },
+        {
+          "id": "quarry",
+          "action": "gather",
+          "args": {
+            "id": "ridge",
+            "quantity": 4
+          }
+        },
+        {
+          "id": "pack",
+          "action": "claim",
+          "args": {
+            "source": "quarry"
+          }
+        },
+        {
+          "id": "pack",
+          "action": "equip",
+          "args": {
+            "slot": "hands",
+            "item": "ore"
+          }
+        },
+        {
+          "id": "forge",
+          "action": "stock",
+          "args": {
+            "items": {
+              "ore": 4
+            }
+          }
+        },
+        {
+          "id": "forge",
+          "action": "define",
+          "args": {
+            "id": "bar",
+            "inputs": {
+              "ore": 2
+            },
+            "outputs": {
+              "bar": 1
+            }
+          }
+        },
+        {
+          "id": "forge",
+          "action": "craft",
+          "args": {
+            "id": "bar"
+          }
+        },
+        {
+          "id": "builder",
+          "action": "stock",
+          "args": {
+            "items": {
+              "bar": 1
+            }
+          }
+        },
+        {
+          "id": "builder",
+          "action": "define",
+          "args": {
+            "id": "tower",
+            "inputs": {
+              "bar": 1
+            }
+          }
+        },
+        {
+          "id": "builder",
+          "action": "build",
+          "args": {
+            "id": "tower",
+            "site": "hill"
+          }
+        },
+        {
+          "id": "crop",
+          "action": "define",
+          "args": {
+            "id": "millet",
+            "ticks": 2,
+            "output": {
+              "grain": 4
+            }
+          }
+        },
+        {
+          "id": "crop",
+          "action": "plant",
+          "args": {
+            "id": "millet",
+            "plot": "north"
+          }
+        },
+        {
+          "id": "crop",
+          "action": "tick",
+          "args": {
+            "ticks": 2
+          }
+        },
+        {
+          "id": "crop",
+          "action": "harvest",
+          "args": {
+            "plot": "north"
+          }
+        },
+        {
+          "id": "pack",
+          "action": "claim",
+          "args": {
+            "source": "crop"
+          }
+        },
+        {
+          "id": "shop",
+          "action": "fund",
+          "args": {
+            "quantity": 20
+          }
+        },
+        {
+          "id": "shop",
+          "action": "list",
+          "args": {
+            "item": "seed",
+            "buy": 4,
+            "sell": 2
+          }
+        },
+        {
+          "id": "shop",
+          "action": "buy",
+          "args": {
+            "item": "seed",
+            "quantity": 2
+          }
+        },
+        {
+          "id": "shop",
+          "action": "sell",
+          "args": {
+            "item": "seed",
+            "quantity": 1
+          }
+        },
+        {
+          "id": "stamina",
+          "action": "configure",
+          "args": {
+            "food_rate": 3,
+            "water_rate": 5,
+            "damage": 2
+          }
+        },
+        {
+          "id": "stamina",
+          "action": "tick",
+          "args": {
+            "ticks": 3
+          }
+        },
+        {
+          "id": "stamina",
+          "action": "consume",
+          "args": {
+            "food": 2,
+            "water": 5
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "clan",
+          "action": "adjust",
+          "args": {
+            "faction": "wood",
+            "delta": 400
+          }
+        },
+        {
+          "id": "watch",
+          "action": "configure",
+          "args": {
+            "sight": 100,
+            "hearing": 60,
+            "threshold": 200
+          }
+        },
+        {
+          "id": "watch",
+          "action": "observe",
+          "args": {
+            "distance": 20,
+            "visibility": 1000,
+            "noise": 0,
+            "blocked": false
+          }
+        },
+        {
+          "id": "watch",
+          "action": "observe",
+          "args": {
+            "distance": 20,
+            "visibility": 1000,
+            "noise": 0,
+            "blocked": false
+          }
+        },
+        {
+          "id": "nest",
+          "action": "configure",
+          "args": {
+            "limit": 2,
+            "delay": 1,
+            "kind": "firefly",
+            "sites": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "nest",
+          "action": "spawn",
+          "args": {
+            "id": "glow-a"
+          }
+        },
+        {
+          "id": "sky",
+          "action": "set",
+          "args": {
+            "kind": "rain",
+            "intensity": 800,
+            "duration": 2
+          }
+        },
+        {
+          "id": "journal",
+          "action": "advance",
+          "args": {
+            "id": "beacon",
+            "objective": "collect"
+          }
+        },
+        {
+          "id": "journal",
+          "action": "advance",
+          "args": {
+            "id": "beacon",
+            "objective": "light"
+          }
+        },
+        {
+          "id": "journal",
+          "action": "complete",
+          "args": {
+            "id": "beacon"
+          }
+        },
+        {
+          "id": "xp",
+          "action": "grant_xp",
+          "args": {
+            "amount": 125,
+            "quest_component": "journal",
+            "quest": "beacon"
+          }
+        },
+        {
+          "id": "tower",
+          "action": "ignite",
+          "args": {
+            "points": 40,
+            "source": "xp"
+          }
+        },
+        {
+          "id": "prompt",
+          "action": "choose",
+          "args": {
+            "id": "ok"
+          }
+        },
+        {
+          "id": "learn",
+          "action": "advance",
+          "args": {
+            "step": "interact"
+          }
+        },
+        {
+          "id": "screen",
+          "action": "back",
+          "args": {}
+        },
+        {
+          "id": "check",
+          "action": "capture",
+          "args": {
+            "target": "pack"
+          }
+        },
+        {
+          "id": "slot",
+          "action": "write",
+          "args": {
+            "slot": "ridge",
+            "target": "pack",
+            "expected": 0
+          }
+        },
+        {
+          "id": "local-a",
+          "action": "bind",
+          "args": {
+            "peer": "alpha"
+          }
+        },
+        {
+          "id": "local-b",
+          "action": "bind",
+          "args": {
+            "peer": "beta"
+          }
+        },
+        {
+          "id": "local-a",
+          "action": "send",
+          "args": {
+            "peer": "beta",
+            "target": "pack",
+            "expected": 0
+          }
+        },
+        {
+          "id": "local-b",
+          "action": "receive",
+          "args": {
+            "peer": "alpha",
+            "source": "local-a"
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "pack",
+          "action": "add",
+          "args": {
+            "items": {
+              "ore": 1
+            }
+          }
+        },
+        {
+          "id": "slot",
+          "action": "write",
+          "args": {
+            "slot": "ridge",
+            "target": "pack",
+            "expected": 0
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "local-b",
+          "action": "receive",
+          "args": {
+            "peer": "alpha",
+            "source": "local-a"
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "sky",
+          "action": "step",
+          "args": {}
+        },
+        {
+          "id": "nest",
+          "action": "spawn",
+          "args": {
+            "id": "glow-b"
+          }
+        },
+        {
+          "id": "slot",
+          "action": "read",
+          "args": {
+            "slot": "ridge"
+          }
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "sky",
+          "action": "step",
+          "args": {}
+        },
+        {
+          "id": "nest",
+          "action": "despawn",
+          "args": {
+            "id": "glow-a"
+          }
+        },
+        {
+          "id": "wagon",
+          "action": "dismount",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "ops": [
+        {
+          "id": "tower",
+          "action": "ignite",
+          "args": {
+            "points": 200,
+            "source": "xp"
+          }
+        }
+      ]
+    }
+  ]
+}

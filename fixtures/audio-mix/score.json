@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rate": 48000,
+  "duration_ms": 4000,
+  "listener": {"position": [0,0,0], "velocity": [0,0,0], "yaw": 0},
+  "obstacles": [{"min":[1,-1,1],"max":[2,1,2],"kind":"occlusion"}],
+  "buses": [
+    {"id":"music","gain":0.75,"sidechain":"voice","effects":[
+      {"type":"highpass","hz":40},
+      {"type":"ducking","threshold":0.08,"ratio":6,"attack_ms":5,"release_ms":100}]},
+    {"id":"voice","gain":1,"effects":[]},
+    {"id":"space","gain":0.8,"effects":[{"type":"eq","hz":880,"q":1,"db":-3}]}
+  ],
+  "sources": [
+    {"id":"bed","bus":"music","kind":"wav","path":"bank-loop.wav",
+     "sha256":"6d64bd59956c09503931258a2d336c4c77be9ac858572c0cccc42f6355718f26",
+     "start_ms":0,"duration_ms":3900,"gain":0.5,"pitch":1,"loop":true,
+     "fade_in_ms":50,"fade_out_ms":150},
+    {"id":"keeper-cue","bus":"voice","kind":"tone","frequency":440,"wave":"sine",
+     "event":"interact","duration_ms":350,"gain":0.8,"pan":0,"fade_in_ms":6,"fade_out_ms":20},
+    {"id":"exit-cue","bus":"voice","kind":"tone","frequency":660,"wave":"triangle",
+     "event":"goal","duration_ms":250,"gain":0.7,"pan":-0.5,"fade_in_ms":8,"fade_out_ms":36},
+    {"id":"beacon","bus":"space","kind":"tone","frequency":880,"wave":"square",
+     "start_ms":700,"duration_ms":650,"gain":0.35,"position":[3,0,3],"velocity":[-6,0,0],
+     "fade_in_ms":55,"fade_out_ms":130},
+    {"id":"unused-coin","bus":"voice","kind":"tone","frequency":600,"wave":"sine",
+     "event":"coin","duration_ms":100,"gain":0.25}
+  ],
+  "master":[{"type":"limiter","ceiling":0.7}]
+}

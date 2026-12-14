@@ -1,0 +1,176 @@
+{
+  "section": 148,
+  "module_count": 20,
+  "license_notices": {
+    "numpy": {
+      "version": "2.3.5",
+      "family": "BSD-3-Clause"
+    },
+    "scipy": {
+      "version": "1.17.0",
+      "family": "BSD-3-Clause"
+    },
+    "pillow": {
+      "version": "13.0.0",
+      "family": "MIT-CMU"
+    },
+    "svgpath": {
+      "version": "1.8.0",
+      "family": "MIT"
+    },
+    "lcms": {
+      "family": "MIT",
+      "notice": "liblcms2-2/copyright"
+    },
+    "blender": {
+      "family": "GPL-2.0-or-later",
+      "notice": "blender/copyright"
+    },
+    "ffmpeg": {
+      "family": "GPL/LGPL by build",
+      "notice": "ffmpeg/copyright"
+    },
+    "geos": {
+      "family": "LGPL-2.1-or-later",
+      "notice": "libgeos-c1t64/copyright"
+    }
+  },
+  "module_case_runs": {
+    "tests/acceptance_creative_mesh.py": {
+      "wall_ms": 1476.5,
+      "sections": [
+        "MossMesh"
+      ]
+    },
+    "tests/acceptance_creative_sculpt.py": {
+      "wall_ms": 2382.8,
+      "sections": [
+        "MossSculpt"
+      ]
+    },
+    "tests/acceptance_creative_pixel.py": {
+      "wall_ms": 126.3,
+      "sections": [
+        "MossPixel"
+      ]
+    },
+    "tests/acceptance_creative_paint.py": {
+      "wall_ms": 221.4,
+      "sections": [
+        "MossPaint"
+      ]
+    },
+    "tests/acceptance_creative_vector.py": {
+      "wall_ms": 1169.0,
+      "sections": [
+        "MossVector"
+      ]
+    },
+    "tests/acceptance_creative_color.py": {
+      "wall_ms": 150.6,
+      "sections": [
+        "MossColor"
+      ]
+    },
+    "tests/acceptance_creative_texture.py": {
+      "wall_ms": 790.6,
+      "sections": [
+        "MossTexture"
+      ]
+    },
+    "tests/acceptance_creative_rig3d.py": {
+      "wall_ms": 142.3,
+      "sections": [
+        "MossRig"
+      ]
+    },
+    "tests/acceptance_creative_motion3d.py": {
+      "wall_ms": 196.4,
+      "sections": [
+        "MossMotion"
+      ]
+    },
+    "tests/acceptance_creative_tile.py": {
+      "wall_ms": 252.3,
+      "sections": [
+        "MossTile"
+      ]
+    },
+    "tests/acceptance_creative_geometry.py": {
+      "wall_ms": 618.9,
+      "sections": [
+        "MossGeometry",
+        "MossGraph"
+      ]
+    },
+    "tests/acceptance_creative_render.py": {
+      "wall_ms": 26953.4,
+      "sections": [
+        "MossRender"
+      ]
+    },
+    "tests/acceptance_creative_sim.py": {
+      "wall_ms": 1815.3,
+      "sections": [
+        "MossSim"
+      ]
+    },
+    "tests/acceptance_creative_raster.py": {
+      "wall_ms": 195.9,
+      "sections": [
+        "MossCanvas"
+      ]
+    },
+    "tests/acceptance_creative_vision.py": {
+      "wall_ms": 2482.4,
+      "sections": [
+        "MossVision"
+      ]
+    },
+    "tests/acceptance_creative_brush.py": {
+      "wall_ms": 467.1,
+      "sections": [
+        "MossBrush"
+      ]
+    },
+    "tests/acceptance_creative_uv.py": {
+      "wall_ms": 518.3,
+      "sections": [
+        "MossUV"
+      ]
+    },
+    "tests/acceptance_creative_bake.py": {
+      "wall_ms": 1252.8,
+      "sections": [
+        "MossBake"
+      ]
+    },
+    "tests/acceptance_creative_voxel.py": {
+      "wall_ms": 923.1,
+      "sections": [
+        "MossVoxel"
+      ]
+    }
+  },
+  "property_fuzz_cases": 160,
+  "native_kernel_benchmark": {
+    "fallback": {
+      "median_ms": 4.358599999250146,
+      "backend": "numpy-cpu"
+    },
+    "scalar": {
+      "median_ms": 3.0527889994118595,
+      "backend": "scalar"
+    },
+    "jobs": {
+      "median_ms": 1.2681950011028675,
+      "backend": "avx2"
+    }
+  },
+  "gpu_integer_kernel": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "pixels": 713,
+    "change": 475
+  },
+  "scope": "software WebGL, CPU SIMD if available; no proprietary editor dependency or GPU parity claim for every tool"
+}

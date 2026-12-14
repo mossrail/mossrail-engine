@@ -1,0 +1,109 @@
+{
+  "schema": "mossrail.material-graph/v1",
+  "graph": {
+    "nodes": [
+      {
+        "id": "tint",
+        "op": "tint",
+        "args": []
+      },
+      {
+        "id": "texture",
+        "op": "texture",
+        "args": []
+      },
+      {
+        "id": "surface",
+        "op": "mul",
+        "args": [
+          "tint",
+          "texture"
+        ]
+      },
+      {
+        "id": "filter",
+        "op": "color",
+        "args": [],
+        "value": [
+          0.5,
+          1,
+          0.5,
+          1
+        ]
+      },
+      {
+        "id": "alternate",
+        "op": "color",
+        "args": [],
+        "value": [
+          0.25,
+          0.25,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "lib-filter",
+        "op": "checker",
+        "args": [
+          "filter",
+          "alternate"
+        ]
+      },
+      {
+        "id": "output",
+        "op": "mul",
+        "args": [
+          "surface",
+          "lib-filter"
+        ]
+      }
+    ],
+    "output": "output"
+  },
+  "includes": {
+    "checker": "mossrail-lib-checker/v1"
+  },
+  "instances": [
+    {
+      "id": "warm",
+      "tint": [
+        1,
+        0.5,
+        1,
+        1
+      ],
+      "texel": [
+        240,
+        160,
+        80,
+        255
+      ]
+    },
+    {
+      "id": "cool",
+      "tint": [
+        0.5,
+        1,
+        0.5,
+        1
+      ],
+      "texel": [
+        80,
+        144,
+        240,
+        255
+      ]
+    }
+  ],
+  "compute": {
+    "samples": [
+      0,
+      1,
+      9,
+      60
+    ],
+    "scale": 3,
+    "bias": 7
+  }
+}

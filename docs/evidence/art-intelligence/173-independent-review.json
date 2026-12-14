@@ -1,0 +1,9 @@
+{
+  "reviewer": "design-independent",
+  "human_witness": false,
+  "criteria": [
+    {"id":"distinct-outline","result":"pass","observation":"Alinhadas centro/base sem reamostrar e alpha >=128, viajante 232 pixels e guardião 300, interseção 225/união 307. Diferença de 82 pixels; há distinção, mas a sobreposição alta não prova legibilidade isolada."},
+    {"id":"accessory","result":"pass","observation":"Cachecol coral em V abaixo do rosto é claro no conceito, sobre roupa azul-escura; no nativo de 14×30 lê-se como acento quente, mas a peça não seria identificada sem a referência."},
+    {"id":"human-limit","result":"pass","observation":"Reconhecimento durante movimento ao lado do guardião não foi medido na inspeção estática; nenhuma conclusão perceptual humana emitida."}
+  ]
+}

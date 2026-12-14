@@ -1,0 +1,20 @@
+{
+  "section": 143,
+  "directions": 8,
+  "temporal_frames": 3,
+  "reference_front_size": [
+    24,
+    28
+  ],
+  "palette_colors": 3,
+  "hull_voxels": 528,
+  "extruded_voxels": 920,
+  "reprojection_iou": {
+    "front": 1.0,
+    "right": 1.0,
+    "top": 1.0,
+    "back": 1.0
+  },
+  "hidden_hole_ambiguity": true,
+  "loop_pose_equal": true
+}

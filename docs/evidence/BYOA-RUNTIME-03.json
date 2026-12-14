@@ -1,0 +1,62 @@
+{
+  "milestone": "BYOA runtime ECS 03",
+  "implemented": {
+    "player_physics_and_controller_owned_by_typed_runtime_ecs": true,
+    "runtime_has_no_per_tick_json_component_copy": true,
+    "native_selected_tick_inspection": true
+  },
+  "native_gates": [
+    "make test",
+    "make test-tools",
+    "make test-parity"
+  ],
+  "native_template_goldens": [
+    "platformer",
+    "topdown-rpg",
+    "roguelike"
+  ],
+  "round_02_to_03_ronda_neon": {
+    "frames": 200,
+    "identical_bytes": [
+      "telemetry.json",
+      "screenshot.png",
+      "animation.gif",
+      "audio.wav"
+    ]
+  },
+  "midrun_capture": {
+    "template": "platformer",
+    "frame": 24,
+    "observed_jump": true,
+    "same_replay_as_final_capture": true
+  },
+  "unit_sanitizers": {
+    "address_undefined": true,
+    "leak_detection": false
+  },
+  "rebuilt_linux_cli_desktop_and_web_parity": {
+    "frames": 200,
+    "states_exact": 200,
+    "rgba_exact": 200,
+    "pcm_blocks_exact": 200,
+    "offline_browser": true,
+    "keyboard": true,
+    "touch_portrait_landscape": true,
+    "goal": true,
+    "events": [
+      "dialogue_end",
+      "goal",
+      "interact",
+      "step"
+    ],
+    "index_sha256": "c21d6b680e43185f5f60c892955242b2cf58bfc056ed53220bff8de9ce7ddf81"
+  },
+  "not_claimed": [
+    "ECS ownership of NPCs, platforms or world systems",
+    "Agent mutation of an active run",
+    "Save/restore",
+    "Physical phone testing",
+    "Complete §3",
+    "Publishing"
+  ]
+}

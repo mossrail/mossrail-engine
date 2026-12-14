@@ -1,0 +1,15 @@
+/* Uses existing editor palette and modal. Does not affect closed editor layout. */
+.mrex-dialog { width:min(58rem,calc(100vw - 1.5rem)); max-height:calc(100dvh - 2rem); overflow:auto; }
+.mrex-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:.55rem;}
+.mrex-grid input,.mrex-dialog textarea,.mrex-dialog select {display:block;width:100%; min-width:0; box-sizing:border-box;}
+.mrex-grid input {margin-top:.3rem;}
+.mrex-dialog fieldset,.mrex-dialog details {margin:.6rem 0; min-width:0;}
+.mrex-dialog fieldset code {display:block;overflow-wrap:anywhere;margin-top:.5rem;}
+.mrex-dialog textarea {font:inherit; font-family:monospace; padding:.5rem; margin:.45rem 0;resize:vertical;}
+.mrex-dialog select {white-space:nowrap;text-overflow:ellipsis;}
+.mrex-dialog pre {max-height:18rem;}
+.mrex-table {overflow:auto;max-height:16rem;}
+.mrex-table table {border-collapse:collapse;width:100%;}
+.mrex-table td,.mrex-table th {text-align:left;border-bottom:1px solid #555;padding:.25rem .4rem;}
+
+.mrex-table input:not([type=checkbox]) {max-width:10rem;box-sizing:border-box;}

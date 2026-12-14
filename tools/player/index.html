@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficina | Sessão</title>
+<link rel="stylesheet" href="/main.css">
+<main>
+  <header><strong>Oficina</strong><button id="sound" type="button">Ativar som</button><button id="pause" type="button" aria-pressed="false">Pausar</button><span id="status" role="status">Conectando…</span></header>
+  <section id="checkpoints" aria-label="Progresso da sessão" hidden>
+    <label for="slot">Espaço</label>
+    <select id="slot"><option value="slot-1">1</option><option value="slot-2">2</option><option value="slot-3">3</option></select>
+    <button id="save" type="button">Salvar</button><button id="load" type="button">Carregar</button>
+  </section>
+  <canvas id="play" width="320" height="180" aria-label="Tela do jogo"></canvas>
+  <section id="choices" aria-label="Escolhas do diálogo"></section>
+  <nav aria-label="Controles">
+    <button data-move="nw" aria-label="Noroeste">↖</button><button data-move="n" aria-label="Norte">↑</button><button data-move="ne" aria-label="Nordeste">↗</button>
+    <button data-move="w" aria-label="Oeste">←</button><button data-once="interact" aria-label="Interagir">✧</button><button data-move="e" aria-label="Leste">→</button>
+    <button data-move="sw" aria-label="Sudoeste">↙</button><button data-move="s" aria-label="Sul">↓</button><button data-move="se" aria-label="Sudeste">↘</button>
+    <button data-once="dialogue_next" class="wide">Avançar</button><button data-once="dialogue_skip" class="wide">Fechar</button>
+  </nav>
+</main>
+<script src="/main.js" defer></script>
+</html>

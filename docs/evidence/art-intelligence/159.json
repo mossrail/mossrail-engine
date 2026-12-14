@@ -1,0 +1,9 @@
+{
+  "section": 159,
+  "no_aa_diagonal_clean": true,
+  "approved_alpha_diagonal": true,
+  "opaque_ramp_approved": true,
+  "off_ramp_interior_cases_rejected": 2,
+  "strict_profile_refused": true,
+  "undo_exact": true
+}

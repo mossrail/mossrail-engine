@@ -1,0 +1,21 @@
+{
+  "section": 154,
+  "native_dimensions": [
+    18,
+    16
+  ],
+  "scales_exact": [
+    3,
+    5,
+    7
+  ],
+  "crop_origin": [
+    2,
+    3
+  ],
+  "jpeg_quality90_grid_recovered": 7,
+  "ambiguous_cases_refused": 2,
+  "native_rgba_exact": true,
+  "workbench_core_rgba_exact": true,
+  "original_preserved_and_stale_revision_refused": true
+}

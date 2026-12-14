@@ -1,0 +1,110 @@
+{
+  "sheet": {
+    "path": "fixtures/studio-grade/material/materials-imagegen.png",
+    "sha256": "ec843b632e5726c103aee51fc4afc62cf225bfd8f99b3faf05767701bde05b2d"
+  },
+  "rects": {
+    "slate": [
+      56,
+      65,
+      568,
+      568
+    ],
+    "brass": [
+      805,
+      63,
+      565,
+      565
+    ],
+    "decal": [
+      1508,
+      271,
+      646,
+      164
+    ]
+  },
+  "materials": {
+    "slate": {
+      "roughness": 0.64,
+      "metallic": 0.03,
+      "normal_gain": 2.1,
+      "wear_threshold": 0.035,
+      "wear_roughness": -0.24,
+      "meters_per_tile": 1
+    },
+    "brass": {
+      "roughness": 0.38,
+      "metallic": 0.82,
+      "normal_gain": 0.9,
+      "wear_threshold": 0.105,
+      "wear_roughness": 0.3,
+      "meters_per_tile": 0.75
+    }
+  },
+  "resolution": 96,
+  "band": 8,
+  "light_profiles": {
+    "warm": {
+      "size": [
+        112,
+        112
+      ],
+      "mode": "pbr",
+      "light_dir": [
+        -0.4,
+        0.65,
+        0.65
+      ],
+      "light_color": [
+        1,
+        0.62,
+        0.35
+      ],
+      "radiance": 2.7,
+      "exposure": 1
+    },
+    "cold": {
+      "size": [
+        112,
+        112
+      ],
+      "mode": "pbr",
+      "light_dir": [
+        0.4,
+        -0.15,
+        0.9
+      ],
+      "light_color": [
+        0.24,
+        0.64,
+        1
+      ],
+      "radiance": 2.1,
+      "exposure": 1
+    },
+    "toon": {
+      "size": [
+        112,
+        112
+      ],
+      "mode": "toon",
+      "light_dir": [
+        -0.4,
+        0.65,
+        0.65
+      ],
+      "light_color": [
+        1,
+        0.62,
+        0.35
+      ],
+      "radiance": 2.7,
+      "exposure": 1
+    }
+  },
+  "stage_m": 2,
+  "decal_xy": [
+    24,
+    54
+  ]
+}

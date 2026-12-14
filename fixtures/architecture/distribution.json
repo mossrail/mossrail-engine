@@ -1,0 +1,12 @@
+{
+  "schema": "mossrail.architecture-plan/v1",
+  "checks": {
+    "build": {
+      "schema": "mossrail.architecture-build/v1",
+      "build": "build-arch75/ronda-neon",
+      "project": "demos/portable/ronda-neon/project.json",
+      "input": "demos/portable/ronda-neon/input.json",
+      "editor": "tools/scene-editor.html"
+    }
+  }
+}

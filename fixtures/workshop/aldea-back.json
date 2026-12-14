@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "id": "aldea-back",
+  "kind": "sprite",
+  "palette": [
+    "#1e2824",
+    "#314037",
+    "#465943",
+    "#60764b",
+    "#798d50",
+    "#97a55a",
+    "#c1bd76",
+    "#dad089",
+    "#483830",
+    "#66503b",
+    "#8b6646",
+    "#ae8457",
+    "#c29c66",
+    "#dfb879",
+    "#f3d397",
+    "#fff1c3",
+    "#652f2b",
+    "#884236",
+    "#b25a40",
+    "#d17650",
+    "#e89761",
+    "#356259",
+    "#477c68",
+    "#61a185",
+    "#87b795",
+    "#b3d0a5",
+    "#20454f",
+    "#2e6470",
+    "#43828b",
+    "#62a2a2",
+    "#92c6bc",
+    "#c7e2cf"
+  ],
+  "size": [
+    36,
+    36
+  ],
+  "layers": [
+    {
+      "id": "art"
+    }
+  ],
+  "cels": {
+    "ink": [
+      "....................................",
+      "....................................",
+      "....................................",
+      "....................................",
+      ".............RRRRRRRRRR.............",
+      ".............RRRRRRRRRR.............",
+      ".............RRRRRRRRRR.............",
+      ".............RRRRRRRRRR.............",
+      "...........PPPPPPPPPPPPPP...........",
+      "...........PPPPPPPPPPPPPP...........",
+      ".........A.PPPPPPPPPPPPPP..A........",
+      "......AAAAAAA...........AAAAAAA.....",
+      "....AAAAAAAAAAA...9...AAAAAAAAAAA...",
+      "....AAAAAAAAA99999E99999AAAAAAAAA...",
+      "...AAAAAAAA99EEEEEEEEEEE99AAAAAAAA..",
+      "....AAAAAA99EEEEEEEEEEEEE99AAAAAA...",
+      "....AAAAA9EEEEEEEEEEEEEEEEE9AAAAA...",
+      "......AA9EEEEEEEEEEEEEEEEEEE9AA.....",
+      "........9EEEEEEEEEEEEEEEEEEE9.......",
+      "........9EEEEEEEEEEEEEEEEEEE9.......",
+      ".......9EEEEEEEEEEEEEEEEEEEEE9......",
+      "........9EEEEEEEEEEEEEEEEEEE9.......",
+      "........9EEEEEEEEEEEEEEEEEEE9.......",
+      "........9EEEEEEEEEEEEEJJJEEE9.......",
+      ".........9EEEEEEEEEEEEJJJEE9........",
+      "........8RRRRRRRRRFRRRJJJRRI8.......",
+      "........8RRRRRRRFFFFFRJJJRRI8.......",
+      ".......8IIIII99FFFFFFFJJJIIII8......",
+      "........8IIIIIIFFFFFFFJJJIII8.......",
+      "........8IIIIIFFFFFFFFJJJIII8.......",
+      ".........899999FFFFFFF9999I8........",
+      "..........99999FFFFFFF99998.........",
+      "..........999999FFFFF99999..........",
+      "..........999999..F.999999..........",
+      "....................................",
+      "...................................."
+    ]
+  },
+  "frames": [
+    {
+      "id": "still",
+      "duration": 1,
+      "pivot": [
+        18,
+        32
+      ],
+      "hitbox": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "cels": {
+        "art": "ink"
+      }
+    }
+  ]
+}

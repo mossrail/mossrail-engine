@@ -1,0 +1,5 @@
+# MossBake
+
+`python tools/mossrail_creative_bake.py --job fixtures/studio-grade/mossbake/analytic-high-low.json --zip > bake.zip` projeta mapas high-to-low por UV. Cada vértice da malha de destino tem um deslocamento de cage na normal. O raio segue o sentido inverso da normal, com alcance explícito. Um BVH limita candidatos. O bake exporta normal tangente, AO, curvatura estimada, posição, ID, espessura e iluminação direcional, além de canais float32 e do diagnóstico de projeção. A base tangente é corrigida pelo sinal da UV; a dilatação preenche margens, sem esconder falhas dentro das ilhas.
+
+`python tests/acceptance_creative_bake.py` confere 900 texels válidos numa referência com espessura 0,7, tangente espelhada, o efeito de um oclusor na AO e denúncia de 900 misses com cage pequeno de propósito. A curvatura é estimada a partir das normais vizinhas e a AO usa amostras locais do hemisfério; não é um bake de iluminação global. A normalização de espessura e o bounding box de posição constam do recibo.

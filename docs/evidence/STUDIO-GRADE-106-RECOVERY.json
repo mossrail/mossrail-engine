@@ -1,0 +1,1 @@
+{"verified": true, "native_trials": 11, "search_success": 5, "search_total": 6, "rule_goal_tick": 178, "adversarial_blocked_ticks": 32, "reproduced_failure": {"reference": "seeded-01", "replay": "failure-replay", "driver_seed": 7, "same_input": true, "same_telemetry": true}, "human_sessions": 0}

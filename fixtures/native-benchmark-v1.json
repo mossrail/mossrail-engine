@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "repetitions": 3,
+  "cases": [
+    {
+      "id": "navigation-clareira",
+      "expected_sha256": "e2db19fca26c5e3b89a3d524b267f61644e8ceb6f1f5f3bca48daeb695b9ca73"
+    },
+    {
+      "id": "physics-sensors",
+      "expected_sha256": "2f5a94e44aacbf80790f3bd39e302353a9e75f28c30e998bf64d18484cc32f86"
+    },
+    {
+      "id": "ronda-neon-replay",
+      "expected_sha256": "a86efe09c8a9894bd7e16a449b0315b67072e91d0919b052cef182230bb19910"
+    }
+  ]
+}

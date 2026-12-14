@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "ticks": 120,
+  "scale": 2,
+  "capture": 96,
+  "seed": 171,
+  "palette": [
+    "#101222",
+    "#191936",
+    "#252345",
+    "#37325C",
+    "#55416C",
+    "#765078",
+    "#9C5E83",
+    "#C07083",
+    "#E68979",
+    "#FBA46F",
+    "#FFD086",
+    "#FFE8B0",
+    "#FFF5D9",
+    "#25233A",
+    "#39344C",
+    "#53435B",
+    "#715361",
+    "#91646D",
+    "#B88079",
+    "#D69C83",
+    "#18334B",
+    "#225268",
+    "#2B7280",
+    "#378D82",
+    "#5EAA85",
+    "#92C785",
+    "#C3DF9B",
+    "#2B3153",
+    "#405482",
+    "#5C76AC",
+    "#88A3D2",
+    "#F26091"
+  ],
+  "background": 20,
+  "fog": 27,
+  "ink": 12,
+  "audio": {
+    "music": {
+      "tracks": [
+        "music/channel-0.mml",
+        "music/channel-1.mml",
+        "music/channel-2.mml",
+        "music/channel-3.mml"
+      ],
+      "scale": "C major",
+      "loop": true
+    },
+    "buses": {
+      "music": 0.51,
+      "ambience": 0.72,
+      "sfx": 0.86,
+      "voice_ui": 0.8
+    },
+    "duck": {
+      "source": "sfx",
+      "target": "music",
+      "amount": 0.64,
+      "attack": 0.004,
+      "release": 0.13
+    },
+    "cues": {
+      "landing": [
+        {
+          "sfx": "sfx/landing.json",
+          "bus": "sfx",
+          "gain": 1,
+          "filter": {
+            "type": "lowpass",
+            "hz": 1600
+          }
+        },
+        {
+          "sfx": "sfx/tap.json",
+          "bus": "sfx",
+          "gain": 0.5
+        }
+      ],
+      "tap": [
+        {
+          "sfx": "sfx/tap.json",
+          "bus": "voice_ui",
+          "gain": 0.52
+        }
+      ],
+      "water": [
+        {
+          "sfx": "sfx/water.json",
+          "bus": "ambience",
+          "gain": 0.6,
+          "filter": {
+            "type": "lowpass",
+            "hz": 730
+          }
+        }
+      ],
+      "impact": [
+        {
+          "sfx": "sfx/impact.json",
+          "bus": "sfx",
+          "gain": 1,
+          "filter": {
+            "type": "lowpass",
+            "hz": 400
+          }
+        },
+        {
+          "sfx": "sfx/landing.json",
+          "bus": "sfx",
+          "gain": 0.6,
+          "filter": {
+            "type": "lowpass",
+            "hz": 1800
+          }
+        }
+      ],
+      "result": [
+        {
+          "sfx": "sfx/chime.json",
+          "bus": "voice_ui",
+          "gain": 1
+        }
+      ]
+    }
+  },
+  "font": "art/letras.font.json",
+  "camera": [
+    {
+      "tick": 0,
+      "at": [
+        0,
+        0
+      ],
+      "curve": "ease",
+      "marker": "begin"
+    },
+    {
+      "tick": 36,
+      "at": [
+        16,
+        0
+      ],
+      "marker": "contact"
+    },
+    {
+      "tick": 118,
+      "at": [
+        22,
+        0
+      ],
+      "marker": "settled"
+    }
+  ],
+  "layers": [
+    {
+      "asset": "art/serras.json",
+      "at": [
+        0,
+        25
+      ],
+      "order": -1,
+      "repeat_x": true,
+      "scroll": [
+        0.32,
+        0
+      ],
+      "fog": 0.19
+    },
+    {
+      "asset": "art/arvore.json",
+      "at": [
+        306,
+        117
+      ],
+      "order": -1
+    },
+    {
+      "asset": "art/ponte.json",
+      "at": [
+        97,
+        123
+      ],
+      "order": 0
+    },
+    {
+      "asset": "art/ponte.json",
+      "at": [
+        225,
+        123
+      ],
+      "order": 0
+    },
+    {
+      "asset": "art/ilha.json",
+      "at": [
+        74,
+        140
+      ],
+      "order": 0
+    },
+    {
+      "asset": "art/ilha.json",
+      "at": [
+        300,
+        146
+      ],
+      "order": 0
+    },
+    {
+      "asset": "art/dossel.json",
+      "at": [
+        77,
+        22
+      ],
+      "order": 3,
+      "sway": 2
+    },
+    {
+      "asset": "art/dossel.json",
+      "at": [
+        328,
+        18
+      ],
+      "order": 3,
+      "sway": 1
+    }
+  ],
+  "water": [
+    {
+      "area": [
+        0,
+        120,
+        352,
+        60
+      ],
+      "source": [
+        8,
+        130
+      ],
+      "flow": [
+        0.93,
+        0.24
+      ],
+      "color": 21,
+      "foam": 30,
+      "rate": 2,
+      "reflection": true,
+      "obstacles": [
+        [
+          87,
+          137,
+          26,
+          13
+        ],
+        [
+          271,
+          134,
+          24,
+          19
+        ]
+      ],
+      "currents": [
+        {
+          "area": [
+            37,
+            125,
+            42,
+            28
+          ],
+          "flow": [
+            1.16,
+            0.07
+          ]
+        },
+        {
+          "area": [
+            111,
+            142,
+            88,
+            28
+          ],
+          "flow": [
+            0.76,
+            0.32
+          ]
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "harpia",
+      "rig": "harpia.rig.json",
+      "clip": "flight",
+      "at": [
+        89,
+        58
+      ],
+      "contact_shadow": true,
+      "shadow_offset": [
+        0,
+        13
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "at": [
+            89,
+            58
+          ],
+          "curve": "ease"
+        },
+        {
+          "tick": 39,
+          "at": [
+            156,
+            110
+          ]
+        },
+        {
+          "tick": 58,
+          "at": [
+            157,
+            110
+          ]
+        },
+        {
+          "tick": 90,
+          "paused": true
+        },
+        {
+          "tick": 104,
+          "paused": false
+        }
+      ],
+      "behavior": {
+        "initial": "fly",
+        "blackboard": {
+          "landing": false
+        },
+        "states": {
+          "locomotion": {
+            "clip": "flight"
+          },
+          "fly": {
+            "parent": "locomotion",
+            "transitions": [
+              {
+                "id": "begin-brake",
+                "to": "brake",
+                "priority": 10,
+                "if": [
+                  {
+                    "var": "landing",
+                    "value": true
+                  }
+                ]
+              }
+            ]
+          },
+          "brake": {
+            "clip": "brake",
+            "transitions": [
+              {
+                "id": "hold",
+                "to": "rest",
+                "after": 20,
+                "priority": 1
+              }
+            ]
+          },
+          "rest": {
+            "clip": "rest"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "tick": 39,
+          "values": {
+            "landing": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "vigia",
+      "rig": "vigia.rig.json",
+      "clip": "guard",
+      "at": [
+        284,
+        113
+      ],
+      "contact_shadow": true,
+      "shadow_offset": [
+        0,
+        13
+      ]
+    },
+    {
+      "id": "onca",
+      "rig": "jaguar.rig.json",
+      "clip": "watch",
+      "at": [
+        74,
+        130
+      ],
+      "contact_shadow": true,
+      "shadow_offset": [
+        0,
+        13
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "tick": 0,
+      "cue": "water"
+    },
+    {
+      "tick": 40,
+      "actor": "harpia",
+      "anchor": "landing",
+      "marker": "spray"
+    }
+  ],
+  "dialogue": [
+    {
+      "tick": 80,
+      "until": 120,
+      "text": "Ponte das Raízes · Coração da Mata",
+      "reveal": 1
+    }
+  ]
+}

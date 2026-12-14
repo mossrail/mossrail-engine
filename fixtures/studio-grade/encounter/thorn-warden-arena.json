@@ -1,0 +1,191 @@
+{
+  "schema": "mossrail.arena/v1",
+  "ticks": 72,
+  "seed": 0,
+  "friendly_fire": false,
+  "actors": [
+    {
+      "id": "courier",
+      "team": "couriers",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "radius": 3,
+      "life": 100,
+      "shield": 8,
+      "energy": 20,
+      "mana": 100,
+      "stamina": 68,
+      "armor": 0,
+      "resist": {}
+    },
+    {
+      "id": "thorn-warden",
+      "team": "grove",
+      "pos": [
+        12,
+        0,
+        0
+      ],
+      "radius": 3,
+      "life": 105,
+      "shield": 12,
+      "energy": 20,
+      "mana": 100,
+      "stamina": 100,
+      "armor": 0,
+      "resist": {}
+    },
+    {
+      "id": "bud-sprite",
+      "team": "grove",
+      "pos": [
+        12,
+        0,
+        16
+      ],
+      "radius": 3,
+      "life": 40,
+      "shield": 0,
+      "energy": 20,
+      "mana": 100,
+      "stamina": 24,
+      "armor": 0,
+      "resist": {}
+    }
+  ],
+  "abilities": [
+    {
+      "id": "thorn-ray",
+      "style": "beam",
+      "kind": "arcane",
+      "damage": 19,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 5,
+      "windup": 6,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 200000,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "bramble-circle",
+      "style": "area",
+      "kind": "arcane",
+      "damage": 27,
+      "range": 100,
+      "radius": 4,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 6,
+      "windup": 8,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 200000,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "seed-orb",
+      "style": "orb",
+      "kind": "arcane",
+      "damage": 23,
+      "range": 100,
+      "radius": 0,
+      "speed": 5,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 5,
+      "windup": 6,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 200000,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "sprout-renew",
+      "style": "heal",
+      "kind": "arcane",
+      "damage": 12,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "mana",
+      "cost": 4,
+      "cooldown": 2,
+      "windup": 1,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 200000,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    },
+    {
+      "id": "courier-counter",
+      "style": "beam",
+      "kind": "arcane",
+      "damage": 17,
+      "range": 100,
+      "radius": 0,
+      "speed": 30,
+      "resource": "none",
+      "cost": 0,
+      "cooldown": 3,
+      "windup": 0,
+      "max_charge": 0,
+      "combo_window": 0,
+      "critical_ppm": 0,
+      "critical_multiplier_ppm": 1500000,
+      "stagger": 0,
+      "invulnerability": 0,
+      "knockback": 0
+    }
+  ],
+  "commands": [
+    {
+      "tick": 12,
+      "actor": "courier",
+      "kind": "cast",
+      "value": "courier-counter",
+      "target": "thorn-warden"
+    },
+    {
+      "tick": 27,
+      "actor": "courier",
+      "kind": "cast",
+      "value": "courier-counter",
+      "target": "thorn-warden"
+    },
+    {
+      "tick": 45,
+      "actor": "courier",
+      "kind": "cast",
+      "value": "courier-counter",
+      "target": "thorn-warden"
+    },
+    {
+      "tick": 62,
+      "actor": "courier",
+      "kind": "cast",
+      "value": "courier-counter",
+      "target": "thorn-warden"
+    }
+  ]
+}

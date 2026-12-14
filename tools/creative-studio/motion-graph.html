@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mossrail • MossMotion 3D</title>
+<style>
+:root{color-scheme:dark;background:#101829;color:#e8efff;font:15px system-ui}
+body{margin:0 auto;max-width:1000px;padding:20px}fieldset,svg,pre{background:#182237;border:1px solid #3c5070;border-radius:8px;margin:12px 0;padding:10px}
+button,input,select{font:inherit;background:#182237;color:inherit;border:1px solid #507091;border-radius:5px;padding:6px}
+button{color:#6fffd3}label{display:inline-block;margin:4px}svg{width:100%;box-sizing:border-box}#keys{display:flex;flex-wrap:wrap;gap:5px}
+[aria-pressed=true]{border-color:#6fffd3;background:#14473d}pre{overflow:auto}
+</style>
+<h1>MossMotion 3D</h1><label>Abrir projeto de movimento <input id="file" type="file" accept=".json,application/json"></label>
+<button id="save" disabled>Exportar projeto</button><p id="status" role="status">Abra um JSON de movimento. O avaliador local gera os quadros finais.</p>
+<label>Clipe / osso / canal <select id="track" disabled></select></label>
+<fieldset><legend>Dope sheet • tempos dos quadros-chave</legend><div id="keys"></div></fieldset>
+<svg id="graph" viewBox="0 0 640 145" role="img" aria-label="Curvas de posição por componente ou chaves de rotação"></svg>
+<fieldset><legend>Editar chave e tangentes de posição</legend><label>Tempo <input type="number" step="any" id="time"></label>
+<label>Valor <input id="value"></label><label>Entrada <input id="left"></label><label>Saída <input id="right"></label><button id="apply">Aplicar chave</button></fieldset>
+<fieldset><legend>Faixas NLA</legend><div id="strips"></div></fieldset>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), ns="http://www.w3.org/2000/svg";
+let doc,tracks=[],selected=0;
+const note=s=>{$("status").textContent=s};
+function node(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
+function parse(s,n){const x=s.trim().split(/[ ,]+/).map(Number);if(!s.trim()||x.length!==n||x.some(v=>!Number.isFinite(v)||Math.abs(v)>1e6))throw Error("Vetor inválido.");return x}
+function draw(){
+ const t=tracks[$("track").value];if(!t)return;
+ const {keys,prop,clip}=t, span=doc.clips[clip].duration, key=keys[selected];
+ $("keys").replaceChildren(...keys.map((k,i)=>{const b=node("button",k[0].toFixed(3)+" s");b.setAttribute("aria-pressed",i===selected);b.onclick=()=>{selected=i;draw()};return b}));
+ $("time").value=key[0];$("value").value=key[1].join(", ");$("left").value=key[2]?.[0].join(", ")??"";$("right").value=key[2]?.[1].join(", ")??"";
+ $("left").disabled=$("right").disabled=prop==="rotation";const svg=$("graph");svg.replaceChildren();
+ const values=keys.flatMap(k=>[...k[1],...(k[2]?.flat()??[])]), max=Math.max(...values),min=Math.min(...values);const x=t=>12+616*t/span,y=v=>129-110*(v-min)/(max-min||1);
+ function path(d,color){const el=document.createElementNS(ns,"path");el.setAttribute("d",d);el.setAttribute("stroke",color);el.setAttribute("fill","none");svg.append(el)}
+ for(let axis=0;axis<key[1].length;axis++){
+  let d="M "+x(keys[0][0])+" "+y(keys[0][1][axis]);
+  for(let i=1;i<keys.length;i++){const a=keys[i-1],b=keys[i],u=x(a[0]),v=x(b[0]);d+=a[2]&&b[2]?" C "+(u+(v-u)/3)+" "+y(a[2][1][axis])+" "+(v-(v-u)/3)+" "+y(b[2][0][axis])+" "+v+" "+y(b[1][axis]):" L "+v+" "+y(b[1][axis]);}
+  path(d,["#5ef1ca","#b792fe","#ff858b","#84a7ff"][axis]);
+ }
+ path("M "+x(key[0])+" 8 V 139","#dae7fa");
+ if(prop==="rotation")note("Exibição dos componentes nas chaves. Entre chaves, o avaliador faz SLERP.");
+}
+$("file").onchange=async()=>{try{
+ const f=$("file").files[0];if(!f||f.size>8*1024*1024)throw Error("Arquivo excede o limite.");
+ const next=JSON.parse(await f.text());if(!Array.isArray(next.strips)||!next.clips)throw Error("Projeto inválido.");
+ const list=[];for(const [clip,c] of Object.entries(next.clips)) for(const [bone,props] of Object.entries(c.curves)) for(const [prop,keys] of Object.entries(props))if(keys.length)list.push({clip,bone,prop,keys});
+ if(!list.length||list.length>4096)throw Error("Quantidade de canais inválida.");
+ tracks=list;doc=next;$("track").replaceChildren(...tracks.map((t,i)=>{const o=node("option",[t.clip,t.bone,t.prop].join(" / "));o.value=i;return o}));
+ selected=0;$("track").disabled=$("save").disabled=false;
+ $("strips").replaceChildren(...doc.strips.map(r=>{const l=node("label",r.clip+" ("+r.start+"–"+r.end+" s): ");const n=document.createElement("input");n.type="number";n.min=0;n.max=1;n.step=.05;n.value=r.weight??1;n.onchange=()=>{if(n.valueAsNumber>=0&&n.valueAsNumber<=1)r.weight=n.valueAsNumber;else n.value=r.weight??1};l.append(n);return l}));
+ note("Projeto aberto.");draw();
+ }catch(e){note(e.message)}};
+$("track").onchange=()=>{selected=0;draw()};
+$("apply").onclick=()=>{if(!doc)return;try{
+ const t=tracks[$("track").value], a=$("time").valueAsNumber;
+ if(!Number.isFinite(a)||a<0||a>doc.clips[t.clip].duration||t.keys.some((k,i)=>i!==selected&&k[0]===a))throw Error("Tempo inválido ou duplicado.");
+ const v=parse($("value").value,t.prop==="rotation"?4:3);if(t.prop==="rotation"&&Math.hypot(...v)<1e-12)throw Error("Quaternion nulo.");
+ const k=[a,v];if(t.prop!=="rotation"&&($("left").value||$("right").value))k.push([parse($("left").value,3),parse($("right").value,3)]);
+ t.keys[selected]=k;t.keys.sort((x,y)=>x[0]-y[0]);selected=t.keys.indexOf(k);draw();note("Chave alterada. Exporte para preservar a edição.");
+ }catch(e){note(e.message)}};
+$("save").onclick=()=>{const link=node("a","");link.href=URL.createObjectURL(new Blob([JSON.stringify(doc)],{type:"application/json"}));link.download="mossmotion-projeto.json";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+</script></html>

@@ -1,0 +1,86 @@
+# Mossrail Studio Grade e Creative Studio até §153 — recuperação
+
+- Especificação fonte: MOSSRAIL_STUDIO_GRADE_SPECIFICATION (1)(1).md, SHA-256 c3589127a4b7ffdadd7691211b486e3f18678905e6dc5aa446436135d09925b6.
+- O pacote original dos 65 tópicos foi restaurado e seu manifesto conferido. SHA-256 6ebc534ad6b9a8712c9270cb4b1dd27c4034a71b250e49bca028f3d42c776edd.
+- §§76–103 foram recuperados, testados e preservados em backup.
+- §103 foi reconstruído, validado novamente com 192 entradas e salvo no checkpoint da Library, SHA-256 b99e8e09968c2eae0616ca20bfa2d8ce7ca89237cc1b0d63a40137139b2803c8.
+- §76: reconstruído e validado no replay nativo. Guardião no quadro 19, saída no 178. Limite de 120 quadros e multiplayer inexistente foram apontados.
+- A pedido de Eduardo, o limite §113 foi retirado. Rastrear §§76–153 (Studio Grade e Creative Studio), em sequência. Os tópicos pendentes constam no ledger; integrações externas não substituem prova de paridade nativa.
+- §77: três perfis versionados. A viajante 14×30 foi aprovada com exceção de silhueta documentada; um conceito novo do ImageGen foi rejeitado por escala, paleta e regras visuais. Revisões antigas não valem para a nova versão.
+- §78: duas folhas reais do ImageGen, 9 recortes sem reamostragem e três vistas com altura de silhueta 363/362/363 px; máscara do cachecol alterou 18.065 pixels, nenhum fora dela.
+- §79: 90 pixels retocados sob máscara sem alterações externas; capturas 14×30 e 56×120, paleta bloqueada e gutter verificado.
+- §80: 16 poses recortadas do ImageGen e 63 quadros de replay da Ronda Neon; auditoria mede emendas, apoios e evento único no smear.
+- §81: Compartilha grade para arte e colisão; passagem sob copa/telhado, porta real, rampa e ponte; 2432 pares de costura sem discrepância.
+- §82: Arco modular nativo (96/84/48 triângulos), oito vistas; USDA estático convertido; bake sem conflito de interiores.
+- §83: Rig bípede nativo com corretivos e retarget; duas silhuetas comparadas e cruzamentos reais sinalizados nas poses extremas.
+- §84: Ardósia e latão gerados, dois esquemas de luz e toon; emendas corrigidas e compressão que apagava detalhes rejeitada.
+- §85: Replay nativo de 24 ticks: IK remove deslizamento de 15 cm, objeto preso e solto nas fases previstas, sem colisão no cenário de prova.
+- §86: Close-up nativo de 38 quadros, fala Flite real, 20,09 ms de quantização máxima e trilhas separadas por menos de 1 ms no fechamento.
+- §87: 34 poses extremas com rajadas, capa e cadeias estáveis contra esferas; LOD baixo reduz operações de 361080 para 37162, cache com até 0,5 mm de erro.
+- §88: Quatro cenas com luz principal/preenchimento, duas câmeras e duas horas em Mesa; foco, silhueta, continuidade e névoa cortada por profundidade verificados.
+- §89: Cinco efeitos acionados por combate real, aviso de 12 quadros mantido em brilho reduzido e integração EGL/CPU conferida.
+- §90: Replay A/B de 24 ticks: coyote, salto enfileirado por 3 ticks, cancelamento e áudio de impacto na amostra 1600.
+- §91: 16 combates pareados, chefe em duas fases e defesa observada contra os três padrões em ambas as dificuldades.
+- §92: Duas rotas nativas na Ronda Neon, chegadas 178 e 198, desvio e volta verificados; blockout independente e inspeção da câmera.
+- §93: 255 passos em oito chunks e três biomas; leitura da marca da comporta persistiu em nova sessão, com limite de três chunks ativos.
+- §94: Dois arcos PT-BR/EN com consequências distintas, conhecimento exigido e flags/cronologia inválidas detectadas.
+- §95: Progressão/crafting atômicos, prêmio duplicado recusado e Monte Carlo pareado 51/64 vs 36/64; XP nativo conferido.
+- §96: Mockup ImageGen e painel implementado; desktop, retrato e paisagem conferidos em Chromium offline, com teclado, toque, controle injetado e nova tentativa.
+- §97: Primeira ação no quadro 29, retomada nativa no 95 e saída no 188; parada não promove etapa sem evento.
+- §98: Loop de 8 s offline, camada disparada por eventos nativos, MIDI e tracker; emenda de 0 samples de diferença, escuta externa pendente.
+- §99: SFX nativo, Foley importado, variantes e espectrograma; cada evento alinhado por amostra e 0 clipping.
+- §100: 3 perfis de mix sem clipping, ducking de 5,1 dB na janela de fala e WebVTT PT-BR/EN separado por prioridade.
+- §101: Storyboard ImageGen, animatic e final de 30 quadros com áudio/legenda; pular preserva o estado da cena sem desenhar.
+- §102: Trailer Ronda Neon: 120 de 150 quadros de gameplay nativo, cortes na grade de 120 BPM; H.264/AAC em 1080p/720p, cartela ImageGen, metadados PT-BR/EN, sem publicação.
+- §104: Revisão localizada: removeu defeito controlado em 48 pixels da rua do Ronda Neon, preservando 91.641 pixels e a silhueta, com comparação, overlay, profundidade declarada e histórico.
+- §105: Produção paralela: dois processos, quatro locks seletivos, revisão cruzada, conflito de névoa detectado e rollback sem perder a tarefa vizinha; três frames nativos da cena recuperada.
+- §106: Playtest: 11 corridas nativas entre quatro perfis, busca chegou em 5/6 variantes, seed 7 reproduziu a falha byte a byte; avaliações humanas separadas e não realizadas.
+- §107: QA: nove áreas aprovadas no build local, replay de 2400 ticks, saída nativa única e bloqueio confirmado com falha crítica real mesmo sob exceção.
+- §108: Performance: p50/p95/p99 medidos em um CPU lógico, dois builds em replay idêntico, stress PNG 3×, cache e política adaptativa verificados; GPU física/VRAM não medidas.
+- §109: Atualização local v1→v2 migrou save e preservou mod declarativo; DLC validada por hash, stage interrompido recuperado, rollback devolveu o save original e replay abriu na engine.
+- §110: Serviço local: processo derrubado e reconectado, rollout 25%, rollback e restauração independente; consentimento/tickets isolados e backup sem credenciais. Nenhuma loja ou serviço externo acionado.
+- §111: Extensão instalada em projeto limpo; Blender headless importou 32 triângulos, PNG gerado preservado e áudio convertido. Falha no adaptador não alterou Git nem o pacote instalado.
+- §112: Governança: oito cláusulas em escopo verificadas com 24 links por hash, uma pendente, risco e orçamento rastreados; stub e mudança de escopo sem decisão recusados.
+- §113: Gate comparativo local: 2 projetos equivalentes, 8 replays nativos, pixels e telemetria idênticos dentro dos pares, 4 cartões cegos de arte. Sem notas humanas ou certificação externa.
+- §114: Creative Studio: mesmo estado JSON e RGBA entre CLI e editor, três workspaces, deltas/snapshots, recálculo seletivo e igualdade no passe WebGL2 SwiftShader headless.
+- §115: Editor unificado: referência ImageGen, dois documentos, docking, gizmo e timeline de revisões, desktop/retrato e segunda janela sincronizada Chromium; monitores físicos não testados.
+- §116: Raster 8/16/32 bits preserva camadas ao reabrir; fórmulas Porter–Duff, indexado, máscaras, ajustes e alpha lock verificados; 1 tile recomposto e 2 em cache.
+- §117: MossBrush: cinco presets no canvas 4096×4096 gabaritam replay determinístico, seed, simetria, borracha, latência por dab e rejeição de estouro do orçamento esparso.
+- §118: MossPixel: 11 casos analíticos de primitivas, diagonal, preenche, contorno/AA/dither; cada pixel esperado conferido e seis protegidos intocados.
+
+- Revisão §115: Referência visual enviada aplicada no editor real, com bosque gerado, layout alinhado, transformação persistente e captura 1672×941.
+- §119: MossColor: três quantizadores, índice transparente preservado em PNG, ICC real, clipping P3, travas, contraste e zero cores proibidas no fixture.
+- §120: Seleções suaves e cinco filtros; rotação ortogonal inversa exata, testes de perspectiva/warp/liquify e nove pixels protegidos byte idênticos.
+- §121: MossPaint: kernels analíticos, pilha HDR/ICC e clone/healing delimitados, fonte e 24 pixels protegidos intactos.
+- §122: MossVector: Bézier editável, faces auto-intersectantes, área/winding/tesselação, offset, sete glifos no caminho e prévia SVG idêntica depois da reimportação.
+- §123: Animação raster: 8 quadros vinculados, GIF/APNG em 740 ms, spritesheet sem alterações, 4 cues exatos e prévia funcionando na aba Animação.
+- §124: MossTile: 576 vizinhanças, 128 pares de seam nativa, edição e colisão no mesmo plano e navegação/oclusão verificadas.
+- §125: Rig2D Harpia: 12 poses nativas, peso e mesh auditados; deslizamento de 6,05 px em FK reduzido a erro numérico em IK. Pacote nativo reaberto e conferido.
+- §126: Atlas MaxRects e skyline determinísticos; slicing manual/automático, rotações, extrusão e restauração RGBA exata dos recortes.
+- §127: MossMesh: 11 operações BMesh validadas por topologia/UV, 10 casos fechados, Catmull-Clark 24 faces e 12 triângulos importados no runtime.
+- §128: Dez modificadores não destrutivos, uma ramificação reaproveitada, avaliação fria e incremental idênticas, aplicação seletiva conservou a saída e ciclos recusados.
+- §129: CSG: volumes analíticos, coplanares, diferença próxima, degenerado recusado, BVH 3/120 e reparo com solda e fechamento de buraco.
+- §130: MossSculpt: 8 pincéis, 14.912 triângulos, 3.393 vértices protegidos, undo exato, 32 splits, remesh voxel fechado separado e medição real.
+- §131: Retopologia QEM: 528→370→252 triângulos, loop-guia preservado, silhueta ≥95% no fixture, erro de pose medido e refinamento reprojetado.
+- §132: MossUV: canais LSCM/planar, dois UDIM, densidade e distorção medidas; zero overlaps na saída e dois indevidos detectados no controle.
+- §133: MossTexture: textura ImageGen, pintura triplanar/PBR em seis canais, stencil por curvatura, 3 mips, 2 luzes e oito amostras de costura sem diferença no fixture.
+- §134: MossBake: 7 mapas, 900 texels positivos, cage insuficiente detectado em 900 texels de controle, espessura 0,7 e AO/tangente verificados.
+- §135: MossRig: CCD/FABRIK, peso, retarget, skinning linear idêntico à referência nativa e dual quaternion preservou raio em torção de 180°. Rig reabriu byte a byte.
+- §136: MossMotion: BVH, Bézier, NLA e driver de morph; 41 poses, zero deslizamento na fase de apoio; bloco 24.887→3.018 bytes sem perdas.
+- §137: MossGeometry: mesma seed reproduziu 3.129 vértices; 4.913 amostras de volume, cache incremental, rejeições de ciclos, tipos e expansão.
+- §138: MossVoxel: erro .02027→.00566, 96 pontos de borda exatamente iguais, mesh fechada e grade esparsa 143.748→33.288 bytes de dados.
+- §139: MossSim: XPBD 3D e transporte volumétrico 2D periódico, 48 quadros repetidos byte a byte, 667 contatos, erro de volume soft 0,49% e conservação do líquido a 1,53e-16.
+- §140: MossRender: Eevee software e Cycles CPU; 98,27% de IoU, 214 pixels de chão recuperaram luz no controle, EXR HDR, perfis e VRAM física não medida.
+- §141: Compositor: 8 passes, máscara IDs 256, alpha 0,625, HDR, preview byte a byte igual a PNG exportado e ida/volta por MP4.
+- §142: 2.5D: sprite ImageGen em escala 1:1, 232→95→232 pixels sob a cobertura e 190 pixels de sombra; 15 níveis de depth map, snapping e paralaxe medidos.
+- §143: Bake 8 direções × 3 poses, pivô fixo, normais/depth e paleta; 4 projeções exatas e cavidade oculta explicitamente indeterminada.
+- §144: MossVision: 48 pixels corrigidos e 91.641 intactos, detectou 1 overlap UV, 3 orientações incoerentes, deslizamento de 0,14 e histórico adulterado.
+- §145: Bridge de geração: sete tipos de asset, turnaround em três vistas, 8 originais preservados, 403.371 alterações fora da máscara barradas, hash adulterado recusado.
+- §146: Documento V2 com sete seções e sete formatos de interoperabilidade, concorrência CAS, migração e recuperação de revisão corrompida.
+- §147: API artística por IDs, dez edições, dry-run sem blobs, conflito e rollback e RGBA idêntico ao Workbench Chromium.
+- §148: 20 famílias com benchmarks e avisos; núcleo de reparo 160 casos, 713 pixels GPU/SwiftShader idênticos e AVX2/jobs 1,27 ms vs escalar 3,05 ms no teste.
+- §149: Ronda Neon: um sprite reconstruído, hot reload nativo no tick 8 alterou 40 pixels, telemetria e save permaneceram compatíveis; alteração de gameplay recusada.
+- §150: 4 GiB raster lógico/192 KiB cache; cancelamento no tile 384 e retomada até 1.760; 1.200 quadros e BVH 20.736 triângulos; SwiftShader 5 MiB texturas, sem VRAM física.
+- §152: Seis projetos isolados e reexecutáveis, todos com exportação e prova de jogo nativo; comparação raster/telemetria e limites explícitos, sem nota artística humana.
+- §151: Quatro comparadores reais: Blender 4.3.2 glTF + UV, Pixelorama 1.2.4 PNG exato, Aseprite trial 1.3.18.6 leitura ASE e Krita Debian 5.2.9 ORA→PNG RGBA exato; codec ASE limitado implementado, sem paridade ampla.
+- §153: Roadmap e índice de 78 capítulos e 593 requisitos; recibos por hash, quatro controles de falha e gate final executável com replays nativos e Workbench.

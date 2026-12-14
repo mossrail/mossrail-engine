@@ -1,0 +1,11 @@
+/* Panel controls only; the authored scene palette and artwork are unchanged. */
+.viewport.mossrail-game-active > :not(.mossrail-gamehost){visibility:hidden;pointer-events:none}
+.mossrail-gamehost{position:absolute;inset:0;z-index:4;display:grid;grid-template-rows:auto minmax(0,1fr);background:var(--panel);min-width:0}
+.mossrail-gamehost-actions{display:flex;align-items:center;gap:6px;padding:5px 7px;flex-wrap:wrap;background:var(--tab);border-bottom:1px solid var(--line)}
+.mossrail-gamehost-actions span{font-size:.76rem;color:var(--muted);min-width:0}
+.mossrail-gamehost-display{min-width:0;min-height:0;overflow:auto}
+.mossrail-gamehost iframe{display:block;width:100%;height:100%;min-height:140px;border:0;background:var(--bg)}
+@media(max-width:640px){
+ #stage-game{padding-inline:8px}
+ .mossrail-gamehost-actions button{min-height:36px}
+}

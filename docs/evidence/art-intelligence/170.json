@@ -1,0 +1,9 @@
+{
+  "section": 170,
+  "existing_imagegen_action_frames": 8,
+  "backgrounds": 3,
+  "min_silhouette_dissimilarity": 0.4672897196261683,
+  "same_shape_control_rejected": true,
+  "guard_sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962",
+  "source_animation_sha256": "bde45c4d7465728ce9fc928962ddedb027f5d3efe68775bc8c4c537e690cb41e"
+}

@@ -1,0 +1,190 @@
+{
+  "suite": "ronda-pilot",
+  "seed": 193,
+  "budget_ms": 500,
+  "tasks": [
+    {
+      "id": "viajante",
+      "source": {
+        "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+        "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+      },
+      "region": [
+        0,
+        0,
+        14,
+        30
+      ],
+      "palette": [
+        [
+          12,
+          18,
+          29
+        ],
+        [
+          28,
+          47,
+          75
+        ],
+        [
+          48,
+          83,
+          121
+        ],
+        [
+          68,
+          113,
+          158
+        ],
+        [
+          118,
+          152,
+          192
+        ],
+        [
+          206,
+          210,
+          198
+        ],
+        [
+          157,
+          88,
+          60
+        ],
+        [
+          216,
+          140,
+          80
+        ]
+      ]
+    },
+    {
+      "id": "guardiao",
+      "source": {
+        "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+        "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+      },
+      "region": [
+        0,
+        0,
+        15,
+        30
+      ],
+      "palette": [
+        [
+          12,
+          18,
+          29
+        ],
+        [
+          28,
+          47,
+          75
+        ],
+        [
+          48,
+          83,
+          121
+        ],
+        [
+          68,
+          113,
+          158
+        ],
+        [
+          118,
+          152,
+          192
+        ],
+        [
+          206,
+          210,
+          198
+        ],
+        [
+          157,
+          88,
+          60
+        ],
+        [
+          216,
+          140,
+          80
+        ]
+      ]
+    },
+    {
+      "id": "rua",
+      "source": {
+        "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+        "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+      },
+      "region": [
+        80,
+        96,
+        64,
+        64
+      ],
+      "palette": [
+        [
+          12,
+          18,
+          29
+        ],
+        [
+          28,
+          47,
+          75
+        ],
+        [
+          48,
+          83,
+          121
+        ],
+        [
+          68,
+          113,
+          158
+        ],
+        [
+          118,
+          152,
+          192
+        ],
+        [
+          206,
+          210,
+          198
+        ],
+        [
+          157,
+          88,
+          60
+        ],
+        [
+          216,
+          140,
+          80
+        ]
+      ]
+    }
+  ],
+  "grants": {
+    "viajante": {
+      "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+      "scope": "private-benchmark",
+      "origin": "already integrated Mossrail Ronda Neon ImageGen project asset"
+    },
+    "guardiao": {
+      "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962",
+      "scope": "private-benchmark",
+      "origin": "already integrated Mossrail Ronda Neon ImageGen project asset"
+    },
+    "rua": {
+      "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+      "scope": "private-benchmark",
+      "origin": "already integrated Mossrail Ronda Neon ImageGen project asset"
+    }
+  },
+  "grants_sha256": "dfe15351e7b055ca6dbf8257d6c731433d199ed4dbb2cddb6981d6e5b0952070"
+}

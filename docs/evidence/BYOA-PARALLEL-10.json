@@ -1,0 +1,46 @@
+{
+  "milestone": "BYOA 10: estrutura normativa de projetos e extensões de gameplay Web",
+  "accepted_of_original_65": 1,
+  "newly_accepted": [
+    71
+  ],
+  "counts": {
+    "complete": 1,
+    "partial": 67,
+    "pending": 7
+  },
+  "acceptance": {
+    "71": "BYOA-10-PROJECT-STRUCTURE.json"
+  },
+  "receipt": "BYOA-10-GATE-RECEIPT.json",
+  "receipt_sha256": "bc6d1ba7c76a0429e1d45816cae5916727f00ceb16c0cf82476320199208ecb2",
+  "gates_passed": 5,
+  "extensions": {
+    "graph": {
+      "node_vs_python_identical_trace_batches": 24,
+      "native_wasm_reports": true,
+      "unique_objective_frame": 178,
+      "no_editor_or_native_graph": true
+    },
+    "quest_inventory": {
+      "interaction_frame": 19,
+      "goal_frame": 178,
+      "quest_completed": true,
+      "coins_ending": 8,
+      "rollback_and_reset": true,
+      "headless_native_integration": false
+    }
+  },
+  "previous_web_proof": "BYOA-09-PORTABLE-REGRESSION.json",
+  "new_art": false,
+  "published": false,
+  "physical_phone_verified": false,
+  "integrated_regressions": {
+    "native_build": "make -j3 passed",
+    "suite": "make -j2 test test-tools passed",
+    "portable_fresh": "BYOA-10-PORTABLE-REGRESSION.json",
+    "portable_composed": "BYOA-10-PORTABLE-COMPOSED.json",
+    "wasm_compiled_from_migrated_manifest": true,
+    "browser_composition": "visual-script then gameplay, Chromium offline"
+  }
+}

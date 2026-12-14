@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mossrail · Creative Studio</title><link rel="stylesheet" href="workbench.css"><link rel="stylesheet" href="reference-layout.css">
+<header class="toolbar main-menu">
+  <div class="brand"><img src="mossrail-reference-mark.png" alt="Mossrail Creative Studio"><span class="ai-badge">✦ IA Native</span></div>
+  <nav class="menubar" aria-label="Menu principal">
+    <details><summary>Projeto⌄</summary><div><button data-action="sample">Abrir Ronda Neon</button><button data-action="download">Salvar documento</button></div></details>
+    <details><summary>Editar⌄</summary><div><button data-action="undo">Desfazer</button><button data-action="redo">Refazer</button></div></details>
+    <details><summary>Cena⌄</summary><div><button data-action="scene">Focar cena</button><button data-action="grid">Alternar grade</button></div></details>
+    <details><summary>Assets⌄</summary><div><button data-action="assets">Buscar assets</button></div></details>
+    <details><summary>Ferramentas⌄</summary><div><button data-action="move">Selecionar gizmo</button><button data-action="shortcut">Configurar atalho</button></div></details>
+    <details><summary>IA⌄</summary><div><button data-action="assistant">Abrir painel de assistência</button></div></details>
+    <details><summary>Build⌄</summary><div><button data-action="download">Exportar JSON criativo</button></div></details>
+    <details><summary>Janela⌄</summary><div><button data-action="detach">Separar vista</button><button data-action="dock">Mudar lado do Inspector</button></div></details>
+    <details><summary>Ajuda⌄</summary><div><button data-action="shortcut">Ver atalhos</button></div></details>
+  </nav>
+  <div class="actions"><span id="save-state"><i></i> Nenhum documento</span><button id="execute" title="Reproduzir revisões na timeline">▶ Executar</button><button id="detach" title="Abrir segunda janela" aria-label="Abrir segunda janela">▣</button></div>
+</header>
+<div class="secondary">
+  <div class="quick"><button id="sample" title="Projeto de exemplo" aria-label="Projeto de exemplo">⊞</button><label class="file" title="Abrir JSON"><span aria-hidden="true">▱</span><input aria-label="Abrir JSON" id="files" type="file" multiple accept=".json,application/json"></label><button id="download" title="Salvar JSON" aria-label="Salvar JSON">▣</button><button id="undo" title="Desfazer" aria-label="Desfazer">↶</button><button id="redo" title="Refazer" aria-label="Refazer">↷</button></div>
+  <nav aria-label="Workspaces" class="modes"><button data-work="hybrid"><b>▣</b> 2D</button><button data-area="hybrid"><b>▨</b> 2.5D</button><button data-work="3d"><b>⬡</b> 3D</button><button data-area="tile"><b>▤</b> Tilemap</button><button data-area="animation"><b>⌘</b> Animação</button><button data-area="audio"><b>♫</b> Áudio</button><button data-area="vfx"><b>✧</b> VFX</button><button data-area="ui"><b>▣</b> UI</button><button data-area="cinema"><b>▣</b> Cinemática</button></nav>
+</div>
+<main id="workspace" data-dock="right">
+<section class="panel hierarchy" aria-labelledby="hier-title"><h2 id="hier-title" class="tabstrip"><span class="panel-tab">▣ Hierarquia</span><button data-action="scene">⬡ Cena</button></h2>
+<div class="search-row"><label>⌕ <input type="search" id="tree-search" aria-label="Buscar na cena" placeholder="Buscar na cena…"></label></div>
+<ul id="tree" aria-label="Elementos de cena"></ul>
+<details class="shortcuts"><summary>⚙ Atalhos e sistemas</summary><label>Trocar ferramenta <input id="shortcut" type="text" value="g" minlength="1" maxlength="1"></label></details></section>
+<section class="panel stage" aria-labelledby="view-title"><h2 id="view-title" class="tabstrip"><div id="tabs" role="tablist" aria-label="Documentos"></div><button id="add-tab" title="Novo documento a partir do exemplo">＋</button><small id="workspace-label">CENA</small></h2>
+<div class="view-controls" aria-label="Ferramentas da cena"><button id="brush" title="Pixel" aria-label="Pixel">✎</button><button id="move" title="Mover" aria-label="Mover">✥</button><button id="depth" title="Profundidade" aria-label="Profundidade">⬡</button><button id="grid" aria-pressed="true" title="Grade" aria-label="Grade">▦</button><button data-work="2d" title="Abrir pixels do sprite">Pixels</button><label for="grid-size">Grade</label><select id="grid-size" aria-label="Tamanho da grade"><option>8px</option><option selected>16px</option><option>32px</option></select><span id="selection"></span></div>
+<div id="viewport" class="viewport"><div id="world-backdrop" aria-hidden="true"></div><canvas id="preview" aria-label="Viewport ativo" tabindex="0"></canvas>
+<svg id="gizmo" viewBox="0 0 145 180" aria-hidden="true"><path d="M28 141V21M28 104H124" fill="none" stroke="#55e9c0" stroke-width="2"/><path d="m28 17-5 12h10z" fill="#72ed43"/><path d="M128 104l-11-6v12z" fill="#fa5870"/><rect x="22" y="63" width="61" height="98" rx="1" fill="none" stroke="#57f7d2" stroke-width="2"/><path d="M22 63h7v7h-7zm54 0h7v7h-7zm0 91h7v7h-7zm-54 0h7v7h-7z" fill="#86ffe0"/></svg>
+<div class="zoom"><button id="zoom-out" aria-label="Reduzir zoom">−</button><output id="zoom-value">100%</output><button id="zoom-in" aria-label="Aumentar zoom">+</button></div></div></section>
+<aside class="panel inspector" aria-labelledby="inspector-title"><h2 id="inspector-title" class="tabstrip"><span class="panel-tab">▣ Inspector</span><button id="dock" title="Alternar lado" aria-label="Alternar lado">⬡</button><button id="assistant" title="IA Assistente">✦ IA Assistente</button></h2>
+<div class="selection-card"><span aria-hidden="true">◈</span><strong id="entity-title">Cena principal</strong></div>
+<details open><summary>⬡ Transformação</summary><div id="fields">
+<div class="position">Posição<label><i>X</i><input id="x" aria-label="Posição X" type="number" min="-128" max="128" value="0"></label><label><i>Y</i><input id="y" aria-label="Posição Y" type="number" min="-128" max="128" value="0"></label><label id="depth-row"><i>Z</i><input id="z" aria-label="Posição Z" type="number" min="-128" max="128" value="0"></label></div>
+<div id="rotation" class="position">Rotação<label><i>X</i><input type="number" id="rx" aria-label="Rotação X" min="-180" max="180"></label><label><i>Y</i><input type="number" id="ry" aria-label="Rotação Y" min="-180" max="180"></label><label><i>Z</i><input type="number" id="rz" aria-label="Rotação Z" min="-180" max="180"></label></div>
+<div id="scaling" class="position">Escala %<label><i>X</i><input type="number" id="sx" aria-label="Escala X" min="10" max="300"></label><label><i>Y</i><input type="number" id="sy" aria-label="Escala Y" min="10" max="300"></label><label><i>Z</i><input type="number" id="sz" aria-label="Escala Z" min="10" max="300"></label></div>
+<label id="color-row">Cor do pixel <input id="color" type="color" value="#43e3cd"></label><button id="apply">Aplicar</button></div></details>
+<details open><summary>▣ Renderização</summary><div class="inspector-section"><p id="inspector-info"></p><label><input id="pixel-perfect" type="checkbox" checked> Pixel Perfect</label></div></details>
+<details open><summary>▤ Animação / Revisões</summary><div class="inspector-section"><div id="inspector-strip"></div><button data-action="timeline">Editar na timeline</button></div></details>
+<details><summary>❖ Física (colisão)</summary><p class="inspector-section">Este documento registra a geometria visual; colisões são configuradas na cena de jogo.</p></details>
+<details><summary>◇ Navegação</summary><p class="inspector-section">O gizmo altera a projeção do plano ativo. Uma malha de navegação não é criada por esta prévia.</p></details>
+<details><summary>⌁ Scripts</summary><p class="inspector-section">O documento é declarativo. A importação não executa scripts.</p></details>
+<details id="assistant-panel"><summary>✦ IA Assistente</summary><p class="inspector-section">O documento usa comandos transacionais. Exporte o JSON para inspecionar ou editar pela CLI.</p></details>
+</aside>
+<section class="panel timeline" aria-labelledby="timeline-title"><h2 id="timeline-title" class="tabstrip"><span class="panel-tab">▤ Timeline / Revisões</span><button id="raster-tab" aria-pressed="false">▧ Animação</button><button id="events">◇ Eventos</button></h2>
+<div class="timeline-controls"><button id="first-frame" aria-label="Primeira revisão">⏮</button><button id="play" aria-label="Reproduzir revisões">▶</button><button id="next-frame" aria-label="Próxima revisão">⏭</button><label>FPS <select id="timeline-speed"><option>6</option><option selected>12</option><option>24</option></select></label></div>
+<div class="ruler" aria-hidden="true">00            01            02            03            04</div>
+<div class="timeline-content"><aside aria-hidden="true">▸ Sprite<br>▸ Transformação<br>▸ Efeitos</aside><div id="track" role="group" aria-label="Revisões"></div></div><pre id="event-list" hidden></pre>
+<div id="raster-animation" hidden>
+<div class="raster-tools"><button id="raster-play">▶ Reproduzir cels</button><label><input id="raster-audio" type="checkbox"> Áudio</label>
+<output id="raster-time" aria-live="polite">0 ms</output><canvas id="raster-cel" aria-label="Cel atual"></canvas></div>
+<div id="raster-strip" role="group" aria-label="Cels vinculadas e tempos"></div></div>
+</section>
+<section class="panel assets" aria-labelledby="assets-title"><h2 id="assets-title" class="tabstrip"><span class="panel-tab">▣ Assets</span><button id="favorites">☆ Favoritos</button><label class="asset-search">⌕ <input type="search" id="asset-search" aria-label="Buscar assets" placeholder="Pesquisar assets…"></label></h2>
+<div class="asset-body"><nav aria-label="Categorias de assets"><button data-asset="all">▱ Assets</button><button data-asset="sprite">▱ Sprites</button><button data-asset="scene">▣ Cena</button></nav><div id="asset-grid"></div></div></section>
+</main>
+<footer><span class="footer-brand">▰ Mossrail · Local</span><span id="status" role="status">Abra um projeto para começar.</span><small id="footer-status">DOCUMENTO LOCAL</small></footer>
+<script src="core.js"></script><script src="workbench.js"></script><script src="reference-controls.js"></script><script src="raster-animation.js"></script></html>

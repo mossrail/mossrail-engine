@@ -1,0 +1,26 @@
+{
+  "job": {
+    "id": "ronda-neon-scarf-edit",
+    "provider": "imagegen",
+    "operation": "edit",
+    "prompt": "Edit the supplied original courier concept. Keep the identical centered framing, transparency, character face, blue hood, clothing silhouette, bag and pose. Change ONLY the coral scarf at the neck to muted ochre gold. Preserve the large crisp pixel art steps and every other design element. Output the entire edited image, transparent background.",
+    "reference": {
+      "path": "fixtures/studio-grade/art-bible-viajante-concept-imagegen.png",
+      "sha256": "51798bad447e1c66ab0614055ce0e0f774f88e75526947723416745ed2e5f8af"
+    },
+    "deliverable": "transparent-png"
+  },
+  "candidate": {
+    "job_sha256": "e07fca14d752aed01ca21300a3c4dd3e5da2e1a55334725814d89b4f580d3461",
+    "id": "ochre-scarf",
+    "artifact": {
+      "path": "fixtures/studio-grade/concept/scarf-edit-imagegen.png",
+      "sha256": "d52a234a132e39dcbcfbafa573ef2a0d0622d1389d062a7e9d5dd697fcfa985c"
+    },
+    "receipt": "ImageGen: edição sobre PNG original pinado."
+  },
+  "mask": {
+    "path": "fixtures/studio-grade/concept/scarf-mask.png",
+    "sha256": "1c778bfe9106a8c0d51288403b034833a80ff39d4f7db62e76944a6246fb738e"
+  }
+}

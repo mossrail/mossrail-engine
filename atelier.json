@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "estudos-do-vale",
+  "brief": "fixtures/art-studio/BRIEF.md",
+  "roles": {
+    "coordenacao": "agents/COORDENACAO.md",
+    "pesquisa": "agents/PESQUISA.md",
+    "arte": "agents/ARTE.md",
+    "animacao": "agents/ANIMACAO.md",
+    "gameplay": "agents/GAMEPLAY.md",
+    "interface": "agents/INTERFACE.md",
+    "som": "agents/SOM.md",
+    "edicao": "agents/EDICAO.md",
+    "qa": "agents/QA.md"
+  },
+  "steps": [
+    {
+      "id": "river",
+      "role": "arte",
+      "kind": "paint",
+      "file": "fixtures/art-studio/river.scene.json",
+      "tick": 7
+    },
+    {
+      "id": "orchard",
+      "role": "arte",
+      "kind": "paint",
+      "file": "fixtures/art-studio/orchard.scene.json",
+      "tick": 7
+    },
+    {
+      "id": "direction",
+      "role": "qa",
+      "kind": "art_check",
+      "file": "fixtures/art-studio/direction.json",
+      "needs": [
+        "river",
+        "orchard"
+      ],
+      "sources": [
+        "fixtures/art-studio/river.original.png",
+        "fixtures/art-studio/orchard.original.png"
+      ]
+    },
+    {
+      "id": "ui",
+      "role": "interface",
+      "kind": "ui",
+      "file": "games/lume/interface.json",
+      "view": "play"
+    },
+    {
+      "id": "pose",
+      "role": "animacao",
+      "kind": "rig_scene",
+      "file": "demos/studio/ponte-mesh.scene.json",
+      "tick": 12
+    },
+    {
+      "id": "sprite",
+      "role": "animacao",
+      "kind": "sprite",
+      "file": "games/lume/assets/charm/asset.json"
+    },
+    {
+      "id": "cover",
+      "role": "edicao",
+      "kind": "paint",
+      "file": "cover.scene.json",
+      "needs": [
+        "orchard"
+      ]
+    }
+  ]
+}

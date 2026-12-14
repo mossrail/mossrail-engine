@@ -1,0 +1,32 @@
+{
+  "section": 173,
+  "review": {
+    "operation": "art.173",
+    "asset": "ronda-viajante",
+    "version": 1,
+    "intent_sha256": "2a095c7440ca45d323ed1e19611a9509391459dc2cb8e0b4f5f56cb7baf951f7",
+    "status": "reviewed",
+    "reviewer": "design-independent",
+    "criteria": [
+      {
+        "id": "distinct-outline",
+        "result": "pass",
+        "observation": "Alinhadas centro/base sem reamostrar e alpha >=128, viajante 232 pixels e guardi\u00e3o 300, interse\u00e7\u00e3o 225/uni\u00e3o 307. Diferen\u00e7a de 82 pixels; h\u00e1 distin\u00e7\u00e3o, mas a sobreposi\u00e7\u00e3o alta n\u00e3o prova legibilidade isolada."
+      },
+      {
+        "id": "accessory",
+        "result": "pass",
+        "observation": "Cachecol coral em V abaixo do rosto \u00e9 claro no conceito, sobre roupa azul-escura; no nativo de 14\u00d730 l\u00ea-se como acento quente, mas a pe\u00e7a n\u00e3o seria identificada sem a refer\u00eancia."
+      },
+      {
+        "id": "human-limit",
+        "result": "pass",
+        "observation": "Reconhecimento durante movimento ao lado do guardi\u00e3o n\u00e3o foi medido na inspe\u00e7\u00e3o est\u00e1tica; nenhuma conclus\u00e3o perceptual humana emitida."
+      }
+    ],
+    "scope": "review provenance is asserted by caller; this validates identity separation and manifest binding, not reviewer authentication"
+  },
+  "separate_reviewer_and_pinned_intent": true,
+  "metrics_only_stale_self_review_and_incomplete_rejected": true,
+  "asset_source_sha": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+}

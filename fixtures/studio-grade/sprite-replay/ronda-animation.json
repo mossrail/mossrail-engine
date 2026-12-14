@@ -1,0 +1,680 @@
+{
+  "sheet": {
+    "path": "fixtures/studio-grade/sprite-replay/cels-imagegen.png",
+    "sha256": "61a9f60e3edd255e8a500c258f5119a2aa141e4c10de3a08177c9ade3f82b641"
+  },
+  "props": {
+    "path": "fixtures/studio-grade/sprite-replay/props-imagegen.png",
+    "sha256": "4730f0030b7a155b4fc87d0652305732955946d72abdf9cea5366ca6de8f7176"
+  },
+  "boxes": {
+    "idle-right": [
+      0,
+      0,
+      310,
+      320
+    ],
+    "idle-down": [
+      310,
+      0,
+      620,
+      320
+    ],
+    "idle-up": [
+      620,
+      0,
+      925,
+      320
+    ],
+    "idle-left": [
+      925,
+      0,
+      1245,
+      320
+    ],
+    "walk-0": [
+      0,
+      320,
+      310,
+      623
+    ],
+    "walk-1": [
+      310,
+      320,
+      620,
+      623
+    ],
+    "walk-2": [
+      620,
+      320,
+      925,
+      623
+    ],
+    "walk-3": [
+      925,
+      320,
+      1245,
+      623
+    ],
+    "run-0": [
+      0,
+      623,
+      310,
+      906
+    ],
+    "run-1": [
+      310,
+      623,
+      620,
+      906
+    ],
+    "run-2": [
+      620,
+      623,
+      925,
+      906
+    ],
+    "run-3": [
+      925,
+      623,
+      1245,
+      906
+    ],
+    "attack-0": [
+      0,
+      906,
+      292,
+      1263
+    ],
+    "attack-1": [
+      292,
+      906,
+      566,
+      1263
+    ],
+    "attack-2": [
+      566,
+      906,
+      925,
+      1263
+    ],
+    "attack-3": [
+      925,
+      906,
+      1245,
+      1263
+    ]
+  },
+  "markers": {
+    "walk-0": {
+      "pivot": [
+        183,
+        283
+      ],
+      "feet": {
+        "left": [
+          238,
+          275
+        ],
+        "right": [
+          130,
+          267
+        ]
+      }
+    },
+    "walk-1": {
+      "pivot": [
+        157,
+        282
+      ],
+      "feet": {
+        "left": [
+          147,
+          272
+        ],
+        "right": null
+      }
+    },
+    "walk-2": {
+      "pivot": [
+        144,
+        282
+      ],
+      "feet": {
+        "left": [
+          91,
+          267
+        ],
+        "right": [
+          197,
+          273
+        ]
+      }
+    },
+    "walk-3": {
+      "pivot": [
+        124,
+        283
+      ],
+      "feet": {
+        "left": null,
+        "right": [
+          122,
+          272
+        ]
+      }
+    },
+    "run-0": {
+      "pivot": [
+        167,
+        266
+      ],
+      "feet": {
+        "left": [
+          105,
+          249
+        ],
+        "right": null
+      }
+    },
+    "run-1": {
+      "pivot": [
+        153,
+        260
+      ],
+      "feet": {
+        "left": null,
+        "right": null
+      }
+    },
+    "run-2": {
+      "pivot": [
+        140,
+        268
+      ],
+      "feet": {
+        "left": null,
+        "right": [
+          198,
+          253
+        ]
+      }
+    },
+    "run-3": {
+      "pivot": [
+        126,
+        267
+      ],
+      "feet": {
+        "left": null,
+        "right": [
+          118,
+          252
+        ]
+      }
+    }
+  },
+  "segments": [
+    {
+      "clip": "idle",
+      "direction": "right",
+      "count": 2,
+      "support": null
+    },
+    {
+      "clip": "idle",
+      "direction": "left",
+      "count": 2,
+      "support": null
+    },
+    {
+      "clip": "idle",
+      "direction": "up",
+      "count": 2,
+      "support": null
+    },
+    {
+      "clip": "idle",
+      "direction": "down",
+      "count": 2,
+      "support": null
+    },
+    {
+      "clip": "walk",
+      "direction": "right",
+      "count": 16,
+      "support": {
+        "walk-0": "left",
+        "walk-1": "left",
+        "walk-2": "right",
+        "walk-3": "right"
+      }
+    },
+    {
+      "clip": "attack",
+      "direction": "right",
+      "count": 15,
+      "support": null
+    },
+    {
+      "clip": "run",
+      "direction": "right",
+      "count": 16,
+      "support": {
+        "run-0": "left",
+        "run-2": "right",
+        "run-3": "right"
+      }
+    },
+    {
+      "clip": "walkvar",
+      "direction": "right",
+      "count": 8,
+      "support": null
+    }
+  ],
+  "clock": {
+    "directions": {
+      "right": {
+        "idle": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "idle-right",
+              "exposure": 3,
+              "phase": "idle",
+              "cues": [],
+              "pivot": [
+                197,
+                303
+              ],
+              "feet": {},
+              "provenance_sha256": "de38692585c255d69450d4924ea06d5eb3ee1fa2ef7aa12abc94bd3d26df5841"
+            }
+          ]
+        },
+        "walk": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "walk-0",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [
+                "footstep"
+              ],
+              "pivot": [
+                183,
+                283
+              ],
+              "feet": {
+                "left": [
+                  238,
+                  275
+                ],
+                "right": [
+                  130,
+                  267
+                ]
+              },
+              "provenance_sha256": "0e0ce5526a718650ecdf906c01b8fe47034a50d28c7ac25dfd6a80d624ffa715"
+            },
+            {
+              "cel": "walk-1",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                157,
+                277
+              ],
+              "feet": {
+                "left": [
+                  147,
+                  267
+                ]
+              },
+              "provenance_sha256": "e6a767c88f6f0aaa006292f5a3d44270452513e9097e0e902b6b81d99a42d9b4"
+            },
+            {
+              "cel": "walk-2",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [
+                "footstep"
+              ],
+              "pivot": [
+                144,
+                282
+              ],
+              "feet": {
+                "left": [
+                  91,
+                  267
+                ],
+                "right": [
+                  197,
+                  273
+                ]
+              },
+              "provenance_sha256": "c9dc133bccf64a34a36ef442ccd7baaff419ac267a9ac93562e565ce43d3b3b1"
+            },
+            {
+              "cel": "walk-3",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                124,
+                283
+              ],
+              "feet": {
+                "right": [
+                  122,
+                  272
+                ]
+              },
+              "provenance_sha256": "8a50993e0dc73dfd8581e30a8b767168cb2004dfbd89b5df57020c248d984e9f"
+            }
+          ]
+        },
+        "run": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "run-0",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [
+                "run-step"
+              ],
+              "pivot": [
+                142,
+                266
+              ],
+              "feet": {
+                "left": [
+                  80,
+                  249
+                ]
+              },
+              "provenance_sha256": "46f6c4c28c3f33a8c9d3d3d8f0434d8afc1d63b253d0dc4e61a7fc7863e41d57"
+            },
+            {
+              "cel": "run-1",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                153,
+                260
+              ],
+              "feet": {},
+              "provenance_sha256": "7187fd192721be9be625487afe97021a3f6bab9e3539f7f9c54001c68aef768c"
+            },
+            {
+              "cel": "run-2",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [
+                "run-step"
+              ],
+              "pivot": [
+                140,
+                268
+              ],
+              "feet": {
+                "right": [
+                  198,
+                  253
+                ]
+              },
+              "provenance_sha256": "2b10bd66cc88ae8ea141a351ae91a480d1747e4070bbe9d23b9abdfa5de235b8"
+            },
+            {
+              "cel": "run-3",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                126,
+                267
+              ],
+              "feet": {
+                "right": [
+                  118,
+                  252
+                ]
+              },
+              "provenance_sha256": "7491be90771968e348b8e8d49e6b249177cb742c2c2f18948f3838ca99b920ef"
+            }
+          ]
+        },
+        "attack": {
+          "loop": false,
+          "frames": [
+            {
+              "cel": "attack-0",
+              "exposure": 2,
+              "phase": "idle",
+              "cues": [],
+              "pivot": [
+                151,
+                301
+              ],
+              "feet": {},
+              "provenance_sha256": "d7aba31c6884d2ccbe1e1d7fdb185e37f4b5f802e46e72bc3ebeb0de385100cd"
+            },
+            {
+              "cel": "attack-1",
+              "exposure": 4,
+              "phase": "anticipation",
+              "cues": [],
+              "pivot": [
+                139,
+                299
+              ],
+              "feet": {},
+              "provenance_sha256": "073c579556296c9d99398b2cfbfd23a5628b24de035ab09bc53b7de78a13a9b2"
+            },
+            {
+              "cel": "attack-2",
+              "exposure": 1,
+              "phase": "smear",
+              "cues": [
+                "staff-swing"
+              ],
+              "pivot": [
+                184,
+                300
+              ],
+              "feet": {},
+              "provenance_sha256": "60c8f31b6b1eefdb25d909a6c4d32f0280d2e8e5c0a7be068e1119f878ed7fd8"
+            },
+            {
+              "cel": "attack-3",
+              "exposure": 5,
+              "phase": "follow-through",
+              "cues": [],
+              "pivot": [
+                149,
+                300
+              ],
+              "feet": {},
+              "provenance_sha256": "d86127a048dad0bc9a24de32a38f33f895600a6bd462ff088a439f1648a56c45"
+            }
+          ]
+        },
+        "walkvar": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "walk-0",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                183,
+                283
+              ],
+              "feet": {
+                "left": [
+                  238,
+                  275
+                ],
+                "right": [
+                  130,
+                  267
+                ]
+              },
+              "provenance_sha256": "0e0ce5526a718650ecdf906c01b8fe47034a50d28c7ac25dfd6a80d624ffa715"
+            },
+            {
+              "cel": "walk-1",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                124,
+                283
+              ],
+              "feet": {
+                "right": [
+                  122,
+                  272
+                ]
+              },
+              "provenance_sha256": "e6a767c88f6f0aaa006292f5a3d44270452513e9097e0e902b6b81d99a42d9b4",
+              "variants": {
+                "short-step": "walk-3"
+              }
+            },
+            {
+              "cel": "walk-2",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                144,
+                282
+              ],
+              "feet": {
+                "left": [
+                  91,
+                  267
+                ],
+                "right": [
+                  197,
+                  273
+                ]
+              },
+              "provenance_sha256": "c9dc133bccf64a34a36ef442ccd7baaff419ac267a9ac93562e565ce43d3b3b1"
+            },
+            {
+              "cel": "walk-3",
+              "exposure": 2,
+              "phase": "action",
+              "cues": [],
+              "pivot": [
+                124,
+                283
+              ],
+              "feet": {
+                "right": [
+                  122,
+                  272
+                ]
+              },
+              "provenance_sha256": "8a50993e0dc73dfd8581e30a8b767168cb2004dfbd89b5df57020c248d984e9f"
+            }
+          ],
+          "variant": "short-step"
+        }
+      },
+      "down": {
+        "idle": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "idle-down",
+              "exposure": 3,
+              "phase": "idle",
+              "cues": [],
+              "pivot": [
+                168,
+                288
+              ],
+              "feet": {},
+              "provenance_sha256": "8c8bba0470eb4f922b56316787b8ed5497e9a288d03f4abb6cde61520bf168ed"
+            }
+          ]
+        }
+      },
+      "up": {
+        "idle": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "idle-up",
+              "exposure": 3,
+              "phase": "idle",
+              "cues": [],
+              "pivot": [
+                144,
+                285
+              ],
+              "feet": {},
+              "provenance_sha256": "fca7d1b8c3a32ed28557c4b75458dfa78ec480ed5a20ae998ed0a8d33821f4fe"
+            }
+          ]
+        }
+      },
+      "left": {
+        "idle": {
+          "loop": true,
+          "frames": [
+            {
+              "cel": "idle-left",
+              "exposure": 3,
+              "phase": "idle",
+              "cues": [],
+              "pivot": [
+                119,
+                286
+              ],
+              "feet": {},
+              "provenance_sha256": "b7161997b718e77453a00eff6f7afad3f618d085ebda29483dd35b2115a3aeb7"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "input": "fixtures/studio-grade/sprite-replay/ronda-input.json",
+  "height": 30,
+  "captures": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    11,
+    23,
+    27,
+    30,
+    35,
+    41,
+    52,
+    60
+  ],
+  "equipment": {
+    "clips": [
+      "attack"
+    ],
+    "offset": [
+      4,
+      -15
+    ]
+  }
+}

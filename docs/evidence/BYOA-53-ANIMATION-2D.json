@@ -1,0 +1,156 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 22,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "3763a09220754edb979bcb843ffaf15f9b34e63c2827a964c3da48757fd1c946",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-animation-2d"
+      ],
+      "exit": 0,
+      "log_sha256": "5734d7f0ffa42021cd92188249c9e0a2fbe99fd9968f6b466a759e1fdbb8ad4e"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_scene_animation_preview.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "c057aff69ab5eec1ef126af5004b89d87069d881ff1e2e081f190845df16f0ad"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/legacy.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "10c2d99e3c2151bb937fe899c20674409e44186162d9720c741b283b1b7a0768"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "timeline",
+        "sample",
+        "fixtures/timeline/field-signal.json",
+        "2.75",
+        "2"
+      ],
+      "exit": 0,
+      "log_sha256": "c0e5541ffd4fd38d3f7de7247fdf6211560a8e23becf512dfad0b75f6fba67f3"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "ui",
+        "preview",
+        "--in",
+        "fixtures/workshop/courier.interface.json",
+        "--view",
+        "dialogue",
+        "--tokens",
+        "clock:0,8,16"
+      ],
+      "exit": 0,
+      "log_sha256": "d89f646f8863e3d57d34e2abf612ab9030c7c7ed5c09eb4c30c19b19a673ec39"
+    },
+    {
+      "argv": [
+        "build/engine",
+        "animation-2d",
+        "sample",
+        "fixtures/animation2d/harpia.json",
+        "--rig",
+        "demos/studio/harpia-mesh.rig.json",
+        "--palette",
+        "demos/studio/ponte-mesh.scene.json",
+        "--out",
+        "<new-directory>"
+      ],
+      "exit": 0,
+      "log_sha256": "fa12eb89e1b24e73c64ac6ec0854b7ea40f6f7340eb3cbeee81a264671be65c6"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Sprites, sheets, clips, timeline, keyframes, propriedades, curvas e UI",
+      "verification": "Editor real offline revisou keyframes de sprite sem alterar a pose base. CLI nativa conferiu curva de propriedade e cue em loop. Três PNGs nativos da UI validaram cels 0→8→16 por relógio.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Esqueletos, deformação, IK, camadas, animação procedural e retargeting",
+      "verification": "Harpia real com malha ponderada e layer aditiva mascarada; IK de dois segmentos atingiu (164,126) com comprimentos de 9 px. Retarget para asa renomeada manteve o comprimento de destino.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Blend trees, state machines, transições e eventos",
+      "verification": "Sampler nativo de estados com árvore unidimensional, crossfade determinístico dos pesos .75/.125/.125 e cues por clip.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Onion skin e preview",
+      "verification": "Prévia real a 320×180 com transparência, hashes idênticos em repetições e quadros adjacentes visíveis sem alterar o PNG corrente.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "frames": [
+      {
+        "cursor": 1,
+        "file": "frame-1.png",
+        "index": 1,
+        "next": 2,
+        "onion_file": "onion-1.png",
+        "onion_sha256": "a889833ae901054d8065acd39b2005c2dbdbe742505cddb66cbd99887ad4e44b",
+        "previous": 0,
+        "sha256": "6ee31efc4d30ac766665169d0da63ab25385c75e269b1af4469582c6107d47aa"
+      },
+      {
+        "cursor": 3,
+        "file": "frame-4.png",
+        "index": 4,
+        "next": 5,
+        "onion_file": "onion-4.png",
+        "onion_sha256": "abd7a229cb93a2d9b48d372e0f8cc7c5f29ae17340b78079700531dd769d889d",
+        "previous": 3,
+        "sha256": "35272bd6999a1f7817b65ba6ef685251119285ad51450ab9b825967e47d1d8ec"
+      }
+    ],
+    "onion": true,
+    "size": [
+      320,
+      180
+    ]
+  },
+  "crossfade": [
+    {
+      "clip": "rest",
+      "tick": 1,
+      "weight": 0.75
+    },
+    {
+      "clip": "flight",
+      "tick": 0,
+      "weight": 0.125
+    },
+    {
+      "clip": "brake",
+      "tick": 0,
+      "weight": 0.125
+    }
+  ],
+  "editor": {
+    "real_sprite_samples": 3,
+    "seek_repeat_verified": true,
+    "repeat_channel_difference": 18,
+    "editor_source_transform_unmodified": true
+  },
+  "limits": [
+    "Native 2D authoring/sampler and unchanged visual editor; no automatic deployment to every pawn.",
+    "One-dimensional blend nodes, explicit compatible retarget hierarchies, and two-link IK.",
+    "Technical renders of existing artwork, no original visual assets made or published."
+  ]
+}

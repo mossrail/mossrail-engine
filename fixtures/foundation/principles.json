@@ -1,0 +1,106 @@
+{
+  "schema": "mossrail.foundation-plan/v1",
+  "cases": {
+    "interfaces": {
+      "scene": "demos/scene-visual/clareira.json",
+      "operations": "fixtures/foundation/scene-ops.json",
+      "expected_revision": "80342b625f27e4e47951663d4b05932bb70dc2c8dad137e6b8f4d0616196bf0d"
+    },
+    "compat": {
+      "project": "demos/portable/ronda-neon",
+      "project_id": "ronda-neon",
+      "frames": 200,
+      "files": [
+        {
+          "path": "project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d"
+        },
+        {
+          "path": "input.json",
+          "sha256": "a4958ba818f5f6ebe034d2b95c21f59e765be737da527451846024ffcf4328b8"
+        },
+        {
+          "path": "music/bass.mml",
+          "sha256": "16950833b80c0f2f623a8a346c8c69d50e6b1a2085ed8ebc9f66487467e56b2e"
+        },
+        {
+          "path": "music/drums.mml",
+          "sha256": "345e9c041b00700adaae9a23d0a98b20f68fe5205847a6db6e9e6ee1a70e6ece"
+        },
+        {
+          "path": "music/pulse1.mml",
+          "sha256": "d87ee5f5b09efdc869b8518928ec80059b04ff8f9658e87ca08921a6dea9a027"
+        },
+        {
+          "path": "music/pulse2.mml",
+          "sha256": "c28d11671b352413e45b045049d3a6574786be365bcd643ced738a2155a7aaf6"
+        },
+        {
+          "path": "sfx/coin.json",
+          "sha256": "9a339768da5b15fcd82e59b38a56018b57274dbdd2f200d660ded31313a62467"
+        },
+        {
+          "path": "sfx/explosion.json",
+          "sha256": "8bb4ea6318bef69fec074bec87292d9ac9f42bd998843e576cad0181b8d109b4"
+        },
+        {
+          "path": "sfx/goal.json",
+          "sha256": "63e7a833cca37197d6c86cb1ba87905bfbc6312db1db00f6b2c653499c4ecd76"
+        },
+        {
+          "path": "sfx/interact.json",
+          "sha256": "39fcc588bb39fc95265b239be2f9d27d3a947180646f48aa4e60b075c555e571"
+        },
+        {
+          "path": "sfx/jump.json",
+          "sha256": "187cda645ec90726a748f8a2655512f45a7d2f244cecf635e4e5591d4f47e271"
+        },
+        {
+          "path": "sfx/land.json",
+          "sha256": "f515f7f203edb199f0e5dd8686b25bc5c1ea9bf912bd34b041b547bb8eeac723"
+        },
+        {
+          "path": "sfx/laser.json",
+          "sha256": "7e685134c66e33d21ce4d2271d3f6544d818ceafed4e20def61a935c89b1c070"
+        },
+        {
+          "path": "sfx/step.json",
+          "sha256": "d7b4186cb911c8adbf067d5197908b90d56a99fb43517420d6aba621c7d9043f"
+        },
+        {
+          "path": "sprites/keeper.json",
+          "sha256": "a344dcdcf1fe54259f94dfef7ce9837dcce4daf861d474a165d73c548aea25d8"
+        },
+        {
+          "path": "sprites/street.json",
+          "sha256": "e1740051d521813b80bd87aba31023f1f3fc004ec61c31ae56fe86e6a27f1ea0"
+        },
+        {
+          "path": "sprites/wanderer.json",
+          "sha256": "7a5150fb89337c2a6d498127f6c2077715d45f7566ed352761a357f3d16093e7"
+        }
+      ]
+    },
+    "custody": {
+      "source": "demos/portable/ronda-neon",
+      "actor": "keeper",
+      "dialogue": "PORTABLE PROJECT CUSTODY.",
+      "ticks": 200,
+      "include_design": true
+    },
+    "parallel": {
+      "schema": "mossrail.foundation-parallel/v1"
+    },
+    "budget": {
+      "nodes": 32
+    },
+    "build": {
+      "schema": "mossrail.foundation-build/v1",
+      "profile": "development",
+      "jobs": 2
+    },
+    "baseline": {
+      "schema": "mossrail.foundation-baseline/v1"
+    }
+  }
+}

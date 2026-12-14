@@ -1,0 +1,47 @@
+{
+  "events": [
+    {
+      "frame": 0,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 19,
+      "keys": [
+        "interact"
+      ]
+    },
+    {
+      "frame": 20,
+      "keys": []
+    },
+    {
+      "frame": 84,
+      "keys": [
+        "interact"
+      ]
+    },
+    {
+      "frame": 85,
+      "keys": []
+    },
+    {
+      "frame": 89,
+      "keys": [
+        "right",
+        "up"
+      ]
+    },
+    {
+      "frame": 120,
+      "keys": [
+        "right"
+      ]
+    },
+    {
+      "frame": 184,
+      "keys": []
+    }
+  ]
+}

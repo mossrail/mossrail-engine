@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "family": "bird",
+  "assets": {
+    "harpia-corpo": "art/harpia-corpo.json",
+    "harpia-asa": "art/harpia-asa.json",
+    "coxa": "art/coxa.json",
+    "garra": "art/garra.json"
+  },
+  "bones": [
+    {
+      "id": "root",
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wing",
+      "offset": [
+        1,
+        -5
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "right-hip",
+      "offset": [
+        2,
+        4
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "right-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "right-hip"
+    },
+    {
+      "id": "right-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "right-knee"
+    },
+    {
+      "id": "left-hip",
+      "offset": [
+        7,
+        4
+      ],
+      "parent": "root"
+    },
+    {
+      "id": "left-knee",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "left-hip"
+    },
+    {
+      "id": "left-toe",
+      "offset": [
+        0,
+        9
+      ],
+      "parent": "left-knee"
+    }
+  ],
+  "parts": [
+    {
+      "id": "torso",
+      "asset": "harpia-corpo",
+      "bone": "root",
+      "order": 1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wing",
+      "asset": "harpia-asa",
+      "bone": "wing",
+      "order": 2,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-hip",
+      "asset": "coxa",
+      "bone": "right-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-knee",
+      "asset": "coxa",
+      "bone": "right-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "right-toe",
+      "asset": "garra",
+      "bone": "right-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-hip",
+      "asset": "coxa",
+      "bone": "left-hip",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-knee",
+      "asset": "coxa",
+      "bone": "left-knee",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-toe",
+      "asset": "garra",
+      "bone": "left-toe",
+      "order": -1,
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "clips": {
+    "flight": {
+      "ticks": 40,
+      "bones": {
+        "wing": [
+          {
+            "tick": 0,
+            "angle": -21,
+            "curve": "ease"
+          },
+          {
+            "tick": 6,
+            "angle": 21,
+            "curve": "ease"
+          },
+          {
+            "tick": 12,
+            "angle": -12,
+            "curve": "ease"
+          },
+          {
+            "tick": 19,
+            "angle": 17,
+            "curve": "ease"
+          },
+          {
+            "tick": 28,
+            "angle": -6,
+            "curve": "ease"
+          },
+          {
+            "tick": 39,
+            "angle": -21,
+            "curve": "ease"
+          }
+        ]
+      }
+    },
+    "brake": {
+      "ticks": 21,
+      "bones": {
+        "wing": [
+          {
+            "tick": 0,
+            "angle": -21,
+            "curve": "ease"
+          },
+          {
+            "tick": 16,
+            "angle": 11
+          }
+        ]
+      },
+      "parts": {
+        "wing": [
+          {
+            "tick": 0,
+            "order": 2,
+            "frame": "aberta"
+          },
+          {
+            "tick": 13,
+            "order": 2,
+            "frame": "fechada"
+          }
+        ]
+      },
+      "contacts": [
+        {
+          "id": "garra-direita",
+          "bones": [
+            "right-hip",
+            "right-knee",
+            "right-toe"
+          ],
+          "from": 0,
+          "until": 20,
+          "target": [
+            159,
+            125
+          ],
+          "bend": 1,
+          "space": "world"
+        },
+        {
+          "id": "garra-esquerda",
+          "bones": [
+            "left-hip",
+            "left-knee",
+            "left-toe"
+          ],
+          "from": 0,
+          "until": 20,
+          "target": [
+            166,
+            125
+          ],
+          "bend": 1,
+          "space": "world"
+        }
+      ],
+      "events": [
+        {
+          "id": "harpia-contact",
+          "tick": 0,
+          "type": "cue",
+          "data": "landing",
+          "once": true
+        }
+      ]
+    },
+    "rest": {
+      "ticks": 45,
+      "bones": {
+        "wing": [
+          {
+            "tick": 0,
+            "angle": 11
+          }
+        ]
+      },
+      "parts": {
+        "wing": [
+          {
+            "tick": 0,
+            "frame": "fechada"
+          }
+        ]
+      },
+      "contacts": [
+        {
+          "id": "garra-direita",
+          "bones": [
+            "right-hip",
+            "right-knee",
+            "right-toe"
+          ],
+          "from": 0,
+          "until": 44,
+          "target": [
+            159,
+            125
+          ],
+          "bend": 1,
+          "space": "world"
+        },
+        {
+          "id": "garra-esquerda",
+          "bones": [
+            "left-hip",
+            "left-knee",
+            "left-toe"
+          ],
+          "from": 0,
+          "until": 44,
+          "target": [
+            166,
+            125
+          ],
+          "bend": 1,
+          "space": "world"
+        }
+      ],
+      "events": [
+        {
+          "id": "harpia-contact",
+          "tick": 0,
+          "type": "cue",
+          "data": "landing",
+          "once": true
+        }
+      ]
+    }
+  },
+  "anchors": {
+    "landing": {
+      "bone": "right-toe",
+      "offset": [
+        0,
+        0
+      ]
+    }
+  },
+  "boxes": [
+    {
+      "id": "torso",
+      "bone": "root",
+      "rect": [
+        -12,
+        -10,
+        24,
+        15
+      ],
+      "type": "hurt"
+    }
+  ]
+}

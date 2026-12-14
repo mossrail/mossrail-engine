@@ -1,0 +1,126 @@
+{
+  "schema": "mossrail.token-efficiency-acceptance/v1",
+  "section": 9,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Consultas seletivas e respostas compactas com campos únicos, filtros, orçamento UTF-8 e páginas vinculadas à revisão.",
+    "Resumos hierárquicos e deltas/diffs seletivos entre revisões, com identidade UID explícita e estável para renomeações.",
+    "Índice local de projeto com cache privado explicitamente opt-in, reaproveitamento entre processos e invalidação por bytes, esquema e workspace.",
+    "Documentação e descoberta seletiva de ferramentas sob demanda, lote de operações de leitura, limites e referências com hash, arquivo e linha.",
+    "Compressão de diagnósticos em grupos sem repetir mensagens brutas e métricas reais por tarefa com bytes UTF-8 e equivalência verificadas."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "make",
+        "test-agent-context"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_context_workflow.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_context_gather.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_compact_query.py",
+        "build/engine",
+        "--require-cli"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_context_delta.py",
+        "build/engine",
+        "--dispatcher"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_index_cache.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_project_index.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_efficiency_bench.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_efficiency_bench.py",
+        "--engine",
+        "build/engine"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--engine",
+        "build/engine",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_docs_index.py"
+      ],
+      "exit": 0
+    }
+  ],
+  "test_log_sha256": "3f3bc58739ba2c5923b19904fac70ebbcf74a0a86df3f79d2012a9b250ea41ba",
+  "workflow": {
+    "bounded_rows": 24,
+    "first_page_bytes": 375,
+    "stale_cursor_rejected": true,
+    "summary": true,
+    "delta": true,
+    "persistent_hit_across_cli_processes": true
+  },
+  "gather": {
+    "exact_bytes": 1048,
+    "log_source_bytes": 79534,
+    "events": 106,
+    "groups": 2,
+    "doc_lines": 5,
+    "batch_ops": 3,
+    "write_free": true,
+    "no_raw_logs": true,
+    "budget_and_paths_enforced": true
+  },
+  "metrics": "docs/evidence/BYOA-20-EFFICIENCY-BENCH.json",
+  "limits": [
+    "Bytes UTF-8 reais, não tokens oficiais ou custo de API.",
+    "Cache acelera parsing; checagem de fontes/refs não é eliminada.",
+    "Gather de contexto é leitura. Escrita de cache exige opt-in local."
+  ]
+}

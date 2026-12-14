@@ -1,0 +1,9 @@
+.scene-fx-panel{max-width:min(31rem,92vw);color:inherit;background:#231d39;border:1px solid #746293;border-radius:.5rem;padding:1rem}
+.scene-fx-panel::backdrop{background:#100d19a0}
+.scene-fx-panel h2{margin:0 0 .4rem}
+.scene-fx-panel .fx-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.scene-fx-panel .fx-rows label{display:flex;align-items:center;justify-content:space-between;gap:.3rem}
+.scene-fx-panel input[type=number]{width:6rem;max-width:55%}
+.scene-fx-panel .fx-actions{margin-top:.55rem;display:flex;flex-wrap:wrap;gap:.3rem}
+.scene-fx-panel [role=status]{display:block;min-height:1rem}
+@media(max-width:480px){.scene-fx-panel .fx-rows{grid-template-columns:1fr}}

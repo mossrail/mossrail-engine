@@ -1,0 +1,47 @@
+{
+  "section": 164,
+  "declared_material_profiles": {
+    "metal": {
+      "same_material_moved_exact": true,
+      "flagged_features": [
+        "luma_p90",
+        "lit_delta"
+      ]
+    },
+    "skin": {
+      "same_material_moved_exact": true,
+      "flagged_features": [
+        "luma_p90",
+        "lit_delta"
+      ]
+    },
+    "stone": {
+      "same_material_moved_exact": true,
+      "flagged_features": [
+        "luma_p50",
+        "luma_p90",
+        "lit_delta"
+      ]
+    },
+    "water": {
+      "same_material_moved_exact": true,
+      "flagged_features": [
+        "luma_p50",
+        "luma_p90",
+        "lit_delta",
+        "shadow_delta"
+      ]
+    },
+    "wood": {
+      "same_material_moved_exact": true,
+      "flagged_features": [
+        "luma_p10",
+        "luma_p50",
+        "luma_p90",
+        "lit_delta",
+        "shadow_delta"
+      ]
+    }
+  },
+  "scope": "controlled equivalents, label-driven; not semantic image classification"
+}

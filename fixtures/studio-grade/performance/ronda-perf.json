@@ -1,0 +1,80 @@
+{
+  "project": "demos/portable/ronda-neon-gerador/project.json",
+  "input": "demos/portable/ronda-neon-gerador/input.json",
+  "frames": 240,
+  "warmup": 12,
+  "stress_scale": 3,
+  "max_relative_p95_ppm": 1200000,
+  "budget": {
+    "cpu_p95_ns": 2800000,
+    "cpu_p99_ns": 12000000,
+    "ram_bytes": 100663296,
+    "disk_output_bytes": 12582912,
+    "stream_bytes_read": 200000,
+    "network_payload_bytes": 4096,
+    "software_gl_ns": 1000000000,
+    "framebuffer_rgba_bytes": 230400,
+    "hardware_gpu_ns": null,
+    "hardware_vram_bytes": null
+  },
+  "stream": {
+    "assets": [
+      {
+        "id": "rua",
+        "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+        "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+      },
+      {
+        "id": "telhado",
+        "path": "demos/portable/ronda-neon-gerador/art/game/telhado.png",
+        "sha256": "5ff5d4ef9d88640e8f9d5746e3fd7b8272a670e7397f9bf53af0b68337f18053"
+      },
+      {
+        "id": "viajante",
+        "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+        "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+      },
+      {
+        "id": "guardiao",
+        "path": "demos/portable/ronda-neon-gerador/art/game/guardiao.png",
+        "sha256": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+      }
+    ],
+    "sequence": [
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao",
+      "rua",
+      "telhado",
+      "viajante",
+      "guardiao"
+    ],
+    "budget_bytes": 160000,
+    "prefetch": 2
+  }
+}

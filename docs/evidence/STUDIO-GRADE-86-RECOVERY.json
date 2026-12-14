@@ -1,0 +1,4237 @@
+{
+  "schema": "mossrail.facial-performance/v1",
+  "voice": {
+    "engine": "Flite",
+    "voice": "cmu_us_slt",
+    "language": "en-US",
+    "rate": 16000,
+    "frames": 22320,
+    "duration_ms": 1395.0,
+    "segments": [
+      {
+        "phoneme": "pau",
+        "start_ms": 0.0,
+        "end_ms": 158.625,
+        "start_sample": 0,
+        "end_sample": 2538,
+        "flite_end_seconds": 0.15863639116287231
+      },
+      {
+        "phoneme": "f",
+        "start_ms": 158.625,
+        "end_ms": 324.5625,
+        "start_sample": 2538,
+        "end_sample": 5193,
+        "flite_end_seconds": 0.3245440125465393
+      },
+      {
+        "phoneme": "aa",
+        "start_ms": 324.5625,
+        "end_ms": 448.0,
+        "start_sample": 5193,
+        "end_sample": 7168,
+        "flite_end_seconds": 0.44798535108566284
+      },
+      {
+        "phoneme": "l",
+        "start_ms": 448.0,
+        "end_ms": 643.5625,
+        "start_sample": 7168,
+        "end_sample": 10297,
+        "flite_end_seconds": 0.6435391306877136
+      },
+      {
+        "phoneme": "ow",
+        "start_ms": 643.5625,
+        "end_ms": 677.8125,
+        "start_sample": 10297,
+        "end_sample": 10845,
+        "flite_end_seconds": 0.6778037548065186
+      },
+      {
+        "phoneme": "dh",
+        "start_ms": 677.8125,
+        "end_ms": 748.625,
+        "start_sample": 10845,
+        "end_sample": 11978,
+        "flite_end_seconds": 0.7486349940299988
+      },
+      {
+        "phoneme": "ax",
+        "start_ms": 748.625,
+        "end_ms": 785.4375,
+        "start_sample": 11978,
+        "end_sample": 12567,
+        "flite_end_seconds": 0.7854272127151489
+      },
+      {
+        "phoneme": "l",
+        "start_ms": 785.4375,
+        "end_ms": 945.6875,
+        "start_sample": 12567,
+        "end_sample": 15131,
+        "flite_end_seconds": 0.9456656575202942
+      },
+      {
+        "phoneme": "ay",
+        "start_ms": 945.6875,
+        "end_ms": 1139.0,
+        "start_sample": 15131,
+        "end_sample": 18224,
+        "flite_end_seconds": 1.1389769315719604
+      },
+      {
+        "phoneme": "t",
+        "start_ms": 1139.0,
+        "end_ms": 1202.875,
+        "start_sample": 18224,
+        "end_sample": 19246,
+        "flite_end_seconds": 1.2029061317443848
+      },
+      {
+        "phoneme": "s",
+        "start_ms": 1202.875,
+        "end_ms": 1313.25,
+        "start_sample": 19246,
+        "end_sample": 21012,
+        "flite_end_seconds": 1.313246488571167
+      },
+      {
+        "phoneme": "pau",
+        "start_ms": 1313.25,
+        "end_ms": 1395.0,
+        "start_sample": 21012,
+        "end_sample": 22320,
+        "flite_end_seconds": 1.39718759059906
+      }
+    ],
+    "timing_source": "same-utterance-Segment",
+    "trailing_samples": 0,
+    "wav_sha256": "fc1f4d5840f857f79fe1bf21f18230f6bb078b4d5e5ed765eddd5302b1723524"
+  },
+  "frames": 38,
+  "fps": 24,
+  "phoneme_timing": [
+    {
+      "phoneme": "pau",
+      "viseme": "rest",
+      "range_ticks": [
+        0,
+        4
+      ],
+      "span_ms": [
+        0.0,
+        158.625
+      ]
+    },
+    {
+      "phoneme": "f",
+      "viseme": "wide",
+      "range_ticks": [
+        4,
+        8
+      ],
+      "span_ms": [
+        158.625,
+        324.5625
+      ]
+    },
+    {
+      "phoneme": "aa",
+      "viseme": "open",
+      "range_ticks": [
+        8,
+        11
+      ],
+      "span_ms": [
+        324.5625,
+        448.0
+      ]
+    },
+    {
+      "phoneme": "l",
+      "viseme": "open",
+      "range_ticks": [
+        11,
+        15
+      ],
+      "span_ms": [
+        448.0,
+        643.5625
+      ]
+    },
+    {
+      "phoneme": "ow",
+      "viseme": "round",
+      "range_ticks": [
+        15,
+        16
+      ],
+      "span_ms": [
+        643.5625,
+        677.8125
+      ]
+    },
+    {
+      "phoneme": "dh",
+      "viseme": "wide",
+      "range_ticks": [
+        16,
+        18
+      ],
+      "span_ms": [
+        677.8125,
+        748.625
+      ]
+    },
+    {
+      "phoneme": "ax",
+      "viseme": "open",
+      "range_ticks": [
+        18,
+        19
+      ],
+      "span_ms": [
+        748.625,
+        785.4375
+      ]
+    },
+    {
+      "phoneme": "l",
+      "viseme": "open",
+      "range_ticks": [
+        19,
+        23
+      ],
+      "span_ms": [
+        785.4375,
+        945.6875
+      ]
+    },
+    {
+      "phoneme": "ay",
+      "viseme": "open",
+      "range_ticks": [
+        23,
+        27
+      ],
+      "span_ms": [
+        945.6875,
+        1139.0
+      ]
+    },
+    {
+      "phoneme": "t",
+      "viseme": "open",
+      "range_ticks": [
+        27,
+        29
+      ],
+      "span_ms": [
+        1139.0,
+        1202.875
+      ]
+    },
+    {
+      "phoneme": "s",
+      "viseme": "wide",
+      "range_ticks": [
+        29,
+        32
+      ],
+      "span_ms": [
+        1202.875,
+        1313.25
+      ]
+    },
+    {
+      "phoneme": "pau",
+      "viseme": "rest",
+      "range_ticks": [
+        32,
+        33
+      ],
+      "span_ms": [
+        1313.25,
+        1395.0
+      ]
+    }
+  ],
+  "subframe_phones": [],
+  "max_quantization_ms": 20.083333333333258,
+  "directed_timeline": {
+    "schema": "mossrail.studio-face-timeline/v1",
+    "frames": [
+      {
+        "tick": 0,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.0,
+          "tense": 0.28
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": -6.0,
+          "pitch_deg": 2.0
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 1,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.00669,
+          "tense": 0.276065
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": -5.557476,
+          "pitch_deg": 1.836965
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.019676
+        },
+        "gestures": {},
+        "beats": [
+          "scan-alley"
+        ]
+      },
+      {
+        "tick": 2,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.025185,
+          "tense": 0.265185
+        },
+        "visemes": {
+          "wide": 0.042969
+        },
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": -4.344102,
+          "pitch_deg": 1.389932
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.074074
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 3,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.053125,
+          "tense": 0.24875
+        },
+        "visemes": {
+          "wide": 0.316406
+        },
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": -2.53118,
+          "pitch_deg": 0.722014
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.15625
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 4,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.088148,
+          "tense": 0.228148
+        },
+        "visemes": {
+          "wide": 0.683594
+        },
+        "phoneme": "f",
+        "gaze": {
+          "yaw_deg": -0.290008,
+          "pitch_deg": -0.103681
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.259259
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 5,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.127894,
+          "tense": 0.204769
+        },
+        "visemes": {
+          "wide": 0.957031
+        },
+        "phoneme": "f",
+        "gaze": {
+          "yaw_deg": 2.208114,
+          "pitch_deg": -1.024042
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.376157
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 6,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.17,
+          "tense": 0.18
+        },
+        "visemes": {
+          "open": 0.042969,
+          "wide": 0.957031
+        },
+        "phoneme": "f",
+        "gaze": {
+          "yaw_deg": 4.791886,
+          "pitch_deg": -1.975958
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.5
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 7,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.212106,
+          "tense": 0.155231
+        },
+        "visemes": {
+          "open": 0.316406,
+          "wide": 0.683594
+        },
+        "phoneme": "f",
+        "gaze": {
+          "yaw_deg": 7.290008,
+          "pitch_deg": -2.896319
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.623843
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 8,
+        "weights": {
+          "blink-l": 0.5,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.251852,
+          "tense": 0.131852
+        },
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406
+        },
+        "phoneme": "aa",
+        "gaze": {
+          "yaw_deg": 9.53118,
+          "pitch_deg": -3.722014
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.740741
+        },
+        "gestures": {
+          "blink-l": 0.5
+        },
+        "beats": []
+      },
+      {
+        "tick": 9,
+        "weights": {
+          "blink-l": 1.0,
+          "blink-r": 0.46,
+          "brow-micro": 0.0,
+          "curious": 0.286875,
+          "tense": 0.11125
+        },
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.042969
+        },
+        "phoneme": "aa",
+        "gaze": {
+          "yaw_deg": 11.344102,
+          "pitch_deg": -4.389932
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.84375
+        },
+        "gestures": {
+          "blink-l": 1.0,
+          "blink-r": 0.46
+        },
+        "beats": []
+      },
+      {
+        "tick": 10,
+        "weights": {
+          "blink-l": 0.5,
+          "blink-r": 0.92,
+          "brow-micro": 0.0,
+          "curious": 0.314815,
+          "tense": 0.094815
+        },
+        "visemes": {
+          "open": 0.683594
+        },
+        "phoneme": "aa",
+        "gaze": {
+          "yaw_deg": 12.557476,
+          "pitch_deg": -4.836965
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.925926
+        },
+        "gestures": {
+          "blink-l": 0.5,
+          "blink-r": 0.92
+        },
+        "beats": []
+      },
+      {
+        "tick": 11,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.46,
+          "brow-micro": 0.0,
+          "curious": 0.33331,
+          "tense": 0.083935
+        },
+        "visemes": {
+          "open": 0.683594
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 13.0,
+          "pitch_deg": -5.0
+        },
+        "context": "guarded",
+        "context_blend": {
+          "from": "guarded",
+          "to": "noticing",
+          "weight": 0.980324
+        },
+        "gestures": {
+          "blink-r": 0.46
+        },
+        "beats": []
+      },
+      {
+        "tick": 12,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.34,
+          "tense": 0.08
+        },
+        "visemes": {
+          "open": 0.957031
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 12.83965,
+          "pitch_deg": -4.912536
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": [
+          "recognize-ally"
+        ]
+      },
+      {
+        "tick": 13,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.337642,
+          "tense": 0.079158
+        },
+        "visemes": {
+          "open": 0.957031,
+          "round": 0.042969
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 12.390671,
+          "pitch_deg": -4.667638
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.016841
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 14,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.331079,
+          "tense": 0.076814
+        },
+        "visemes": {
+          "open": 0.655431,
+          "round": 0.303371,
+          "wide": 0.041199
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 11.701166,
+          "pitch_deg": -4.291545
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.063723
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 15,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.321074,
+          "tense": 0.073241
+        },
+        "visemes": {
+          "open": 0.240356,
+          "round": 0.519288,
+          "wide": 0.240356
+        },
+        "phoneme": "ow",
+        "gaze": {
+          "yaw_deg": 10.819242,
+          "pitch_deg": -3.810496
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.135184
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 16,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.308393,
+          "tense": 0.068712
+        },
+        "visemes": {
+          "open": 0.041199,
+          "round": 0.303371,
+          "wide": 0.655431
+        },
+        "phoneme": "dh",
+        "gaze": {
+          "yaw_deg": 9.793003,
+          "pitch_deg": -3.250729
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.225762
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 17,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.19,
+          "curious": 0.293801,
+          "tense": 0.0635
+        },
+        "visemes": {
+          "open": 0.303371,
+          "round": 0.041199,
+          "wide": 0.655431
+        },
+        "phoneme": "dh",
+        "gaze": {
+          "yaw_deg": 8.670554,
+          "pitch_deg": -2.638484
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.329995
+        },
+        "gestures": {
+          "brow-raising": 0.19
+        },
+        "beats": []
+      },
+      {
+        "tick": 18,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.38,
+          "curious": 0.278061,
+          "tense": 0.057879
+        },
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406
+        },
+        "phoneme": "ax",
+        "gaze": {
+          "yaw_deg": 7.5,
+          "pitch_deg": -2.0
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.442421
+        },
+        "gestures": {
+          "brow-raising": 0.38
+        },
+        "beats": []
+      },
+      {
+        "tick": 19,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.320625,
+          "curious": 0.261939,
+          "tense": 0.052121
+        },
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.042969
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 6.329446,
+          "pitch_deg": -1.361516
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.557579
+        },
+        "gestures": {
+          "brow-raising": 0.320625
+        },
+        "beats": []
+      },
+      {
+        "tick": 20,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.19,
+          "curious": 0.246199,
+          "tense": 0.0465
+        },
+        "visemes": {
+          "open": 0.957031
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 5.206997,
+          "pitch_deg": -0.749271
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.670005
+        },
+        "gestures": {
+          "brow-raising": 0.19
+        },
+        "beats": []
+      },
+      {
+        "tick": 21,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.059375,
+          "curious": 0.231607,
+          "tense": 0.041288
+        },
+        "visemes": {
+          "open": 0.957031
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 4.180758,
+          "pitch_deg": -0.189504
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.774238
+        },
+        "gestures": {
+          "brow-raising": 0.059375
+        },
+        "beats": []
+      },
+      {
+        "tick": 22,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.218926,
+          "tense": 0.036759
+        },
+        "visemes": {
+          "open": 0.683594
+        },
+        "phoneme": "l",
+        "gaze": {
+          "yaw_deg": 3.298834,
+          "pitch_deg": 0.291545
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.864816
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 23,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.208921,
+          "tense": 0.033186
+        },
+        "visemes": {
+          "open": 0.683594
+        },
+        "phoneme": "ay",
+        "gaze": {
+          "yaw_deg": 2.609329,
+          "pitch_deg": 0.667638
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.936277
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 24,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.202358,
+          "tense": 0.030842
+        },
+        "visemes": {
+          "open": 0.957031
+        },
+        "phoneme": "ay",
+        "gaze": {
+          "yaw_deg": 2.16035,
+          "pitch_deg": 0.912536
+        },
+        "context": "noticing",
+        "context_blend": {
+          "from": "noticing",
+          "to": "reassuring",
+          "weight": 0.983159
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 25,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.957031
+        },
+        "phoneme": "ay",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": [
+          "head-toward-gate"
+        ]
+      },
+      {
+        "tick": 26,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.683594
+        },
+        "phoneme": "ay",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 27,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.042969
+        },
+        "phoneme": "t",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 28,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406
+        },
+        "phoneme": "t",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 29,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.316406,
+          "wide": 0.683594
+        },
+        "phoneme": "s",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 30,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "open": 0.042969,
+          "wide": 0.957031
+        },
+        "phoneme": "s",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 31,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "wide": 0.683594
+        },
+        "phoneme": "s",
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 32,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "wide": 0.316406
+        },
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 33,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {
+          "wide": 0.042969
+        },
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 34,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 35,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 36,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      },
+      {
+        "tick": 37,
+        "weights": {
+          "blink-l": 0.0,
+          "blink-r": 0.0,
+          "brow-micro": 0.0,
+          "curious": 0.2,
+          "tense": 0.03
+        },
+        "visemes": {},
+        "phoneme": null,
+        "gaze": {
+          "yaw_deg": 2.0,
+          "pitch_deg": 1.0
+        },
+        "context": "reassuring",
+        "context_blend": {
+          "from": "reassuring",
+          "to": "reassuring",
+          "weight": 0.0
+        },
+        "gestures": {},
+        "beats": []
+      }
+    ],
+    "timing": {
+      "coarticulation_ticks": 2,
+      "spans": [
+        {
+          "start": 4,
+          "end": 8,
+          "phoneme": "f",
+          "viseme": "wide",
+          "first_weight_tick": 2
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "phoneme": "aa",
+          "viseme": "open",
+          "first_weight_tick": 6
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "phoneme": "l",
+          "viseme": "open",
+          "first_weight_tick": 9
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "phoneme": "ow",
+          "viseme": "round",
+          "first_weight_tick": 13
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "phoneme": "dh",
+          "viseme": "wide",
+          "first_weight_tick": 14
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "phoneme": "ax",
+          "viseme": "open",
+          "first_weight_tick": 16
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "phoneme": "l",
+          "viseme": "open",
+          "first_weight_tick": 17
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "phoneme": "ay",
+          "viseme": "open",
+          "first_weight_tick": 21
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "phoneme": "t",
+          "viseme": "open",
+          "first_weight_tick": 25
+        },
+        {
+          "start": 29,
+          "end": 32,
+          "phoneme": "s",
+          "viseme": "wide",
+          "first_weight_tick": 27
+        }
+      ],
+      "gesture_peaks": [
+        {
+          "id": "blink-l",
+          "tick": 9
+        },
+        {
+          "id": "blink-r",
+          "tick": 10
+        },
+        {
+          "id": "brow-raising",
+          "tick": 18
+        }
+      ],
+      "beats": 3
+    }
+  },
+  "geometry": [
+    {
+      "tick": 0,
+      "audio_sample": 0,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          -0.21428571428571427,
+          0.1111111111111111
+        ],
+        "brow": {
+          "left": -0.28,
+          "right": -0.196
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0031400199043954994
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0031400199043954994
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0045360000000000955
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0031752000000000447
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "b1ac59147c330210d2da244968ad92d6f69bd5eae5182843c60f3f9f09604a12"
+    },
+    {
+      "tick": 1,
+      "audio_sample": 667,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          -0.19848128571428572,
+          0.10205361111111111
+        ],
+        "brow": {
+          "left": -0.26937500000000003,
+          "right": -0.18655549999999999
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0029039402780115108
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0029039402780115108
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004363874999999906
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0030221990999999004
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "02bee9f3ab262fbceab01c94a248b1c2bb596263797237410907a8301454949c"
+    },
+    {
+      "tick": 2,
+      "audio_sample": 1333,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.042969,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          -0.15514650000000002,
+          0.07721844444444444
+        ],
+        "brow": {
+          "left": -0.24,
+          "right": -0.1604445
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1462711186,
+            "height_after": 0.043527340999999886,
+            "max_displacement": 0.002148596089633136
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0022568440866639443
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0022568440866639443
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0038879999999998915
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002599200899999987
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.043527340999999886,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "6d2cc07a7d4295c2408a4695f09f003fde01fd4eda27ce57f8dea790517fc3b2"
+    },
+    {
+      "tick": 3,
+      "audio_sample": 2000,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.316406,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          -0.09039928571428571,
+          0.04011188888888889
+        ],
+        "brow": {
+          "left": -0.195625,
+          "right": -0.121
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.17345075639999996,
+            "height_after": 0.04051953399999997,
+            "max_displacement": 0.015821375743825944
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0012914695092833993
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0012914695092833993
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.003169125000000106
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0019602000000000785
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.04051953399999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "9dcb4f3414a51655f78994598a6e084e9588e723654ce22dee942ca2d35fd862"
+    },
+    {
+      "tick": 4,
+      "audio_sample": 2667,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.683594,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          -0.010357428571428571,
+          -0.005760055555555556
+        ],
+        "brow": {
+          "left": -0.13999999999999999,
+          "right": -0.07155559999999997
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.2099492436,
+            "height_after": 0.03648046599999999,
+            "max_displacement": 0.03418202414058192
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0001538659848152177
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0001538659848152177
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0022679999999999367
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0011592007200000864
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.03648046599999999,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "89953dad073b737137c5e0f7e61a1b223d0eed166b4d2f4dd0944294647a7ec5"
+    },
+    {
+      "tick": 5,
+      "audio_sample": 3333,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.957031,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07886121428571428,
+          -0.05689122222222222
+        ],
+        "brow": {
+          "left": -0.076875,
+          "right": -0.015444299999999994
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.23712888139999996,
+            "height_after": 0.03347265900000007,
+            "max_displacement": 0.047854803794774727
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0012515359306466496
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0012515359306466496
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.001245375000000104
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.00025019766000000665
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.03347265900000007,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "df62e6015445a6aad031cc10380bbac4097b28a8e90b9f8006dbbb5627ff7769"
+    },
+    {
+      "tick": 6,
+      "audio_sample": 4000,
+      "layer": {
+        "visemes": {
+          "open": 0.042969,
+          "wide": 0.957031,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.1711387857142857,
+          -0.10977544444444445
+        ],
+        "brow": {
+          "left": -0.009999999999999981,
+          "right": 0.04400000000000001
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.23712888139999996,
+            "height_after": 0.035741422200000095,
+            "max_displacement": 0.047743345566931925
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0026278118466177033
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0026278118466177033
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.00016199999999999548
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0007128000000000689
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.035741422200000095,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "f6d7a57a8b898483973f8e24faf578f03bf3e02e3a97605e40a17535720ce14d"
+    },
+    {
+      "tick": 7,
+      "audio_sample": 4667,
+      "layer": {
+        "visemes": {
+          "open": 0.316406,
+          "wide": 0.683594,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.2603574285714286,
+          -0.16090661111111113
+        ],
+        "brow": {
+          "left": 0.05687499999999998,
+          "right": 0.10344429999999999
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.2099492436,
+            "height_after": 0.05318670280000015,
+            "max_displacement": 0.034283725053396955
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0039606645196524235
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0039606645196524235
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.000921374999999891
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0016757976599999225
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.05318670280000015,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "df077fb27d42232fd2f8b50cc639dec868d6efdf171691f85abbd9ebab064488"
+    },
+    {
+      "tick": 8,
+      "audio_sample": 5333,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0.5,
+          "right": 0
+        },
+        "gaze": [
+          0.34039928571428574,
+          -0.20677855555555558
+        ],
+        "brow": {
+          "left": 0.12000000000000002,
+          "right": 0.15955560000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.17345075639999996,
+            "height_after": 0.07661329720000021,
+            "max_displacement": 0.022653792355738576
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.03286000000000011,
+            "max_displacement": 0.017666022740197063
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.005156869698194744
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0019439999999999458
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0025848007200000023
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.07661329720000021,
+        "eye_height": {
+          "left": 0.03286000000000011,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "2fe5b5e64499697ab84c2730ec5518effa9df55960445be4a22f749999a26081"
+    },
+    {
+      "tick": 9,
+      "audio_sample": 6000,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.042969,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 1,
+          "right": 0.46
+        },
+        "gaze": [
+          0.40514649999999996,
+          -0.2438851111111111
+        ],
+        "brow": {
+          "left": 0.17562499999999998,
+          "right": 0.209
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1462711186,
+            "height_after": 0.09405857780000026,
+            "max_displacement": 0.02512022922593433
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.0037199999999999456,
+            "max_displacement": 0.03254759989529873
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.03519120000000009,
+            "max_displacement": 0.017222921048199596
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002845124999999893
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0033857999999999944
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09405857780000026,
+        "eye_height": {
+          "left": 0.0037199999999999456,
+          "right": 0.03519120000000009
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "88c2e598561408c4d34d986face8e2188b07312b5021057da8af248c5d2dc473"
+    },
+    {
+      "tick": 10,
+      "audio_sample": 6667,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0.5,
+          "right": 0.92
+        },
+        "gaze": [
+          0.4484812857142857,
+          -0.2687202777777778
+        ],
+        "brow": {
+          "left": 0.22000000000000003,
+          "right": 0.2484445
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.08009376320000028,
+            "max_displacement": 0.01804688160000012
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.03286000000000011,
+            "max_displacement": 0.0187960318695638
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.008382399999999901,
+            "max_displacement": 0.030653480149215873
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0035639999999999006
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004024800899999903
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08009376320000028,
+        "eye_height": {
+          "left": 0.03286000000000011,
+          "right": 0.008382399999999901
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "52705c0f9a01c19dd3e103704f6b2be0fe0530eec7819ef68fba8d7a28a08a63"
+    },
+    {
+      "tick": 11,
+      "audio_sample": 7333,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0.46
+        },
+        "gaze": [
+          0.4642857142857143,
+          -0.2777777777777778
+        ],
+        "brow": {
+          "left": 0.249375,
+          "right": 0.2745555
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.08009376320000028,
+            "max_displacement": 0.01804688160000012
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.007008632623415168
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.03519120000000009,
+            "max_displacement": 0.01786836787762095
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004039874999999915
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004447799100000038
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08009376320000028,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.03519120000000009
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "2e9c5e7d524d5441b89ee585b6d44b525c42480037c8b60fd020eeb149975600"
+    },
+    {
+      "tick": 12,
+      "audio_sample": 8000,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.4585589285714286,
+          -0.2729186666666667
+        ],
+        "brow": {
+          "left": 0.26,
+          "right": 0.28400000000000003
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.09453123679999997,
+            "max_displacement": 0.025265618399999967
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.00691381744546626
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.00691381744546626
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0042120000000001045
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0046007999999999605
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09453123679999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "27f3a6116f8a7843f88bf028fce39474ae4bb5c24f879c069387d564edb6a018"
+    },
+    {
+      "tick": 13,
+      "audio_sample": 8667,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.042969,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.4425239642857143,
+          -0.25931322222222225
+        ],
+        "brow": {
+          "left": 0.258484,
+          "right": 0.2822314
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.13925428089999997,
+            "height_after": 0.09557108660000013,
+            "max_displacement": 0.02582206394965754
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.006648524578244977
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.006648524578244971
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004187440799999997
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004572148679999888
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09557108660000013,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "c0814a7b96148f8d50cb203d86dd8222c2f462fe7c8390a1dcaa0db04e372c73"
+    },
+    {
+      "tick": 14,
+      "audio_sample": 9333,
+      "layer": {
+        "visemes": {
+          "open": 0.6554303445696554,
+          "wide": 0.0411989588010412,
+          "round": 0.3033706966293034,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.41789878571428574,
+          -0.23841916666666668
+        ],
+        "brow": {
+          "left": 0.254265,
+          "right": 0.27730920000000003
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.126709788990211,
+            "height_after": 0.08549510450489572,
+            "max_displacement": 0.02211127682086726
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.00624171841238519
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0062417184123851836
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004119092999999907
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004492409040000034
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08549510450489572,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "01a7f3e46f4bc7ff60527e138a90fb15792eaee90e3909ad2d864c9a9e7cb3ef"
+    },
+    {
+      "tick": 15,
+      "audio_sample": 10000,
+      "layer": {
+        "visemes": {
+          "open": 0.240356,
+          "wide": 0.240356,
+          "round": 0.519288,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.38640149999999995,
+          -0.21169422222222223
+        ],
+        "brow": {
+          "left": 0.24783300000000003,
+          "right": 0.2698053
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1327088832,
+            "height_after": 0.06661365039999989,
+            "max_displacement": 0.012223972715576714
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.005722683221191452
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.005722683221191452
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004014894600000041
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004370845860000028
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.06661365039999989,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "823b93ede8471c2eed5053e7cb21a901507cb50529143c4a7dc7f51d8d4e3efb"
+    },
+    {
+      "tick": 16,
+      "audio_sample": 10667,
+      "layer": {
+        "visemes": {
+          "open": 0.0411989588010412,
+          "wide": 0.6554303445696554,
+          "round": 0.3033706966293034,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.34975010714285715,
+          -0.18059605555555558
+        ],
+        "brow": {
+          "left": 0.23968099999999998,
+          "right": 0.2602946
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.18776438873561124,
+            "height_after": 0.04630714209285802,
+            "max_displacement": 0.022911253681219518
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.005121095764955938
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.005121095764955932
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0038828321999999638
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004216772519999967
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.04630714209285802,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "e9f1da77cfd886d91f05809b99382310b9fd8beb1598a2cbd3a79364b7ed58c3"
+    },
+    {
+      "tick": 17,
+      "audio_sample": 11333,
+      "layer": {
+        "visemes": {
+          "open": 0.3033706966293034,
+          "wide": 0.6554303445696554,
+          "round": 0.0411989588010412,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.30966264285714284,
+          -0.14658244444444446
+        ],
+        "brow": {
+          "left": 0.420301,
+          "right": 0.249351
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.2045171627828372,
+            "height_after": 0.05380525379474621,
+            "max_displacement": 0.03164071208267581
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0044672082428513366
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0044672082428513366
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.006808876200000036
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004039486199999942
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.05380525379474621,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "75baad8618981cb9c27fa0b4c433dbbb1d131bbf7fd3e3684667701acf390e6b"
+    },
+    {
+      "tick": 18,
+      "audio_sample": 12000,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.26785714285714285,
+          -0.1111111111111111
+        ],
+        "brow": {
+          "left": 0.600182,
+          "right": 0.2375457
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.17345075639999996,
+            "height_after": 0.07661329720000021,
+            "max_displacement": 0.022653792355738576
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0037921846029037123
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0037921846029037123
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.009722948400000098
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0038482403399999754
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.07661329720000021,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "ff20d9604c4f35a83efe060b14c7270123477d72baed578ffe1a074de792e2c0"
+    },
+    {
+      "tick": 19,
+      "audio_sample": 12667,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.042969,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.22605164285714285,
+          -0.07563977777777778
+        ],
+        "brow": {
+          "left": 0.530443,
+          "right": 0.2254543
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1462711186,
+            "height_after": 0.07962110420000013,
+            "max_displacement": 0.01793812642475887
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.003128685092994118
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.003128685092994118
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.00859317660000003
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.003652359659999993
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.07962110420000013,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "5abbcd110e2a8401634e77f34a3acf5eb7d7d080490468aebad0a2b4ce67799d"
+    },
+    {
+      "tick": 20,
+      "audio_sample": 13333,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.18596417857142858,
+          -0.041626166666666665
+        ],
+        "brow": {
+          "left": 0.389699,
+          "right": 0.213649
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.09453123679999997,
+            "max_displacement": 0.025265618399999967
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.002511751798702827
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.002511751798702827
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.006313123800000042
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0034611138000000263
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09453123679999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "23ab397a62f73520e80c5ff63799119de8a8ab3eccd846eac49781c0c29ef87a"
+    },
+    {
+      "tick": 21,
+      "audio_sample": 14000,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.14931278571428572,
+          -0.010528000000000001
+        ],
+        "brow": {
+          "left": 0.24969400000000003,
+          "right": 0.2027054
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.09453123679999997,
+            "max_displacement": 0.025265618399999967
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0019795453208329254
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0019795453208329254
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.004045042800000065
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.003283827480000001
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09453123679999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "4a82009e3dfdfad0ec7fd77ea8baa3af0931c55bbf3667eccd133a59b6c251e7"
+    },
+    {
+      "tick": 22,
+      "audio_sample": 14667,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.11781549999999999,
+          0.016196944444444444
+        ],
+        "brow": {
+          "left": 0.18216700000000002,
+          "right": 0.1931947
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.08009376320000028,
+            "max_displacement": 0.01804688160000012
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.001571072948937328
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.001571072948937328
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002951105399999987
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0031297541399999407
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08009376320000028,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "f2d58c13827df22f608ddcb4255d3c2beb3f1bb07c5be43320d6c733a9c3e5a6"
+    },
+    {
+      "tick": 23,
+      "audio_sample": 15333,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.09319032142857142,
+          0.037091
+        ],
+        "brow": {
+          "left": 0.175735,
+          "right": 0.1856908
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.08009376320000028,
+            "max_displacement": 0.01804688160000012
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0013126890470384009
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0013126890470384009
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0028469069999998986
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0030081909599999346
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08009376320000028,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "aa23f34e5b24360dac16c71f0e24d792b14cb7d587a1cb2499e348a6a9b3aa88"
+    },
+    {
+      "tick": 24,
+      "audio_sample": 16000,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07715535714285715,
+          0.05069644444444445
+        ],
+        "brow": {
+          "left": 0.171516,
+          "right": 0.1807686
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.09453123679999997,
+            "max_displacement": 0.025265618399999967
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.071,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011922126026250625
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000002,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011922126026250625
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0027785592000000303
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.0029284513200000806
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09453123679999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "fd9aaabd5c8be9bddb65dfcf1d176885b48e44dd6edb9083ee055dccc6809f8b"
+    },
+    {
+      "tick": 25,
+      "audio_sample": 16667,
+      "layer": {
+        "visemes": {
+          "open": 0.957031,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.09453123679999997,
+            "max_displacement": 0.025265618399999967
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.09453123679999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "fc28106326e00507cb80e7a2accd86443c58850c06da1a361c3f0c496434060a"
+    },
+    {
+      "tick": 26,
+      "audio_sample": 17333,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.08009376320000028,
+            "max_displacement": 0.01804688160000012
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.08009376320000028,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "00449b32f3523c4d2ed823dd9fd84a233ea15d897931c38e3920cf03d179e48e"
+    },
+    {
+      "tick": 27,
+      "audio_sample": 18000,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.042969,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1462711186,
+            "height_after": 0.07962110420000013,
+            "max_displacement": 0.01793812642475887
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.07962110420000013,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "48bf3540d314b3b21900b86c3dd5f054d68c3f6b7bf4199660f1c68f8ffcb2d7"
+    },
+    {
+      "tick": 28,
+      "audio_sample": 18667,
+      "layer": {
+        "visemes": {
+          "open": 0.683594,
+          "wide": 0.316406,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.17345075639999996,
+            "height_after": 0.07661329720000021,
+            "max_displacement": 0.022653792355738576
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.07661329720000021,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "1ec9d3a6ac15161e33e976d00af9dfda94e85c7d9839642e88f6eda988c70900"
+    },
+    {
+      "tick": 29,
+      "audio_sample": 19333,
+      "layer": {
+        "visemes": {
+          "open": 0.316406,
+          "wide": 0.683594,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.2099492436,
+            "height_after": 0.05318670280000015,
+            "max_displacement": 0.034283725053396955
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.05318670280000015,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "3dc0fe913239bd03029673597df8521decece92753138227c84664d806d329a1"
+    },
+    {
+      "tick": 30,
+      "audio_sample": 20000,
+      "layer": {
+        "visemes": {
+          "open": 0.042969,
+          "wide": 0.957031,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.23712888139999996,
+            "height_after": 0.035741422200000095,
+            "max_displacement": 0.047743345566931925
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.035741422200000095,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "63748c7df4c1f9df071a5a6992daa39acf425bbe6041fb6f001c3e745a0b9849"
+    },
+    {
+      "tick": 31,
+      "audio_sample": 20667,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.683594,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.2099492436,
+            "height_after": 0.03648046599999999,
+            "max_displacement": 0.03418202414058192
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.03648046599999999,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "b606208756fb2c1b2b1a0bd513fa822cf493e5381f7b2aa8fa43e7caafbe2f28"
+    },
+    {
+      "tick": 32,
+      "audio_sample": 21333,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.316406,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.17345075639999996,
+            "height_after": 0.04051953399999997,
+            "max_displacement": 0.015821375743825944
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.04051953399999997,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "dfbe05b59174f4996fb176167295c06272cba769d88c4fb3f60dcb1d4e1aae2e"
+    },
+    {
+      "tick": 33,
+      "audio_sample": 22000,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.042969,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.1462711186,
+            "height_after": 0.043527340999999886,
+            "max_displacement": 0.002148596089633136
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 40,
+        "lip_gape": 0.043527340999999886,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "04abfff79534feef68da0192c6c99bd5b8c7456b06cd4667668d2b7f58c23012"
+    },
+    {
+      "tick": 34,
+      "audio_sample": 22667,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "beb8f7bed761d5dfbcf903855da6b85c42dbb9a0f095f44400adc7e5c7c79734"
+    },
+    {
+      "tick": 35,
+      "audio_sample": 23333,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "beb8f7bed761d5dfbcf903855da6b85c42dbb9a0f095f44400adc7e5c7c79734"
+    },
+    {
+      "tick": 36,
+      "audio_sample": 24000,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "beb8f7bed761d5dfbcf903855da6b85c42dbb9a0f095f44400adc7e5c7c79734"
+    },
+    {
+      "tick": 37,
+      "audio_sample": 24667,
+      "layer": {
+        "visemes": {
+          "open": 0.0,
+          "wide": 0.0,
+          "round": 0.0,
+          "closed": 0.0
+        },
+        "blink": {
+          "left": 0,
+          "right": 0
+        },
+        "gaze": [
+          0.07142857142857142,
+          0.05555555555555555
+        ],
+        "brow": {
+          "left": 0.17,
+          "right": 0.17900000000000002
+        }
+      },
+      "readings": {
+        "schema": "mossrail.studio-face-geometry/v1",
+        "parts": {
+          "mouth": {
+            "width_before": 0.142,
+            "height_before": 0.04400000000000004,
+            "width_after": 0.142,
+            "height_after": 0.04400000000000004,
+            "max_displacement": 0.0
+          },
+          "eye-l": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "eye-r": {
+            "width_before": 0.07100000000000001,
+            "height_before": 0.062000000000000055,
+            "width_after": 0.07100000000000001,
+            "height_after": 0.062000000000000055,
+            "max_displacement": 0.0011613139110507448
+          },
+          "brow-l": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002753999999999923
+          },
+          "brow-r": {
+            "width_before": 0.1,
+            "height_before": 0.010999999999999899,
+            "width_after": 0.1,
+            "height_after": 0.010999999999999899,
+            "max_displacement": 0.002899800000000008
+          }
+        },
+        "changed_vertices": 32,
+        "lip_gape": 0.04400000000000004,
+        "eye_height": {
+          "left": 0.062000000000000055,
+          "right": 0.062000000000000055
+        },
+        "eye_aim": "local-blockout-translation-not-optical-rotation"
+      },
+      "deformed_vertex_sha256": "beb8f7bed761d5dfbcf903855da6b85c42dbb9a0f095f44400adc7e5c7c79734"
+    }
+  ],
+  "media": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 360,
+        "height": 360,
+        "coded_width": 360,
+        "coded_height": 360,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 21,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 19456,
+        "duration": "1.583333",
+        "bit_rate": "28810",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "38",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "16000",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/16000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 25344,
+        "duration": "1.584000",
+        "bit_rate": "64284",
+        "nb_frames": "26",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ]
+  },
+  "source": "actual local speech, authored emotion/gesture layer and C++ skinning",
+  "media_drift_ms": 0.6669999999999732,
+  "scope": "Synthetic English dialogue from actual offline Flite segments, not a forced aligner for recordings."
+}

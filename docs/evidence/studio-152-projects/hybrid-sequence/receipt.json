@@ -1,0 +1,72 @@
+{
+  "section": 152,
+  "projeto": "sequencia-hibrida-25d",
+  "independent_execution": true,
+  "workspace_clean_scope": "novo diretório, projeto copiado e exportado a partir de ferramentas existentes; binário do checkout não recompilado",
+  "seconds": 1.405,
+  "frames_2d_rgba_verified": 12,
+  "native_playback_samples": 6,
+  "native_export_verified": true,
+  "native_pixels_changed_vs_frozen": 139,
+  "same_gameplay_telemetry": true,
+  "sprite_visible_pixels_by_frame": [
+    232,
+    232,
+    224,
+    126,
+    95,
+    95,
+    95,
+    124,
+    220,
+    232,
+    232,
+    232
+  ],
+  "shadow_pixels_min": 612,
+  "provenance": {
+    "viajante.png": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0",
+    "rua.png": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+    "guardiao.png": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962"
+  },
+  "commands": [
+    [
+      "<checkout-limpo>/build/engine",
+      "--project",
+      "<workspace-de-teste>/jogo",
+      "--frames",
+      "36",
+      "--out",
+      "<workspace-de-teste>/jogando",
+      "--scale",
+      "1",
+      "--screenshots",
+      "6"
+    ],
+    [
+      "<checkout-limpo>/build/engine",
+      "--project",
+      "<workspace-de-teste>/jogo",
+      "--frames",
+      "36",
+      "--out",
+      "<workspace-de-teste>/controle",
+      "--scale",
+      "1",
+      "--screenshots",
+      "6"
+    ]
+  ],
+  "artifacts": {
+    "apng": "77cc4655a326890d95c9b7126bd8f5727f201d334dfdf32926f16a6dc8819854",
+    "sprite_native": "b1a22345287cdf0a3d0ce7a2ecb7639794a20cc1f91cfc6f3192c47493f983de"
+  },
+  "intervention": [
+    "copiar sources ImageGen existentes",
+    "compor cobertura, chão, câmera e trajetória em JSON",
+    "bake RGBA em cels indexadas de 6 ticks e anexar ao projeto Ronda Neon"
+  ],
+  "failures": [
+    "Sem teste em hardware físico; exportação é sequência raster, não simulação 3D jogável; paleta nativa reduz RGB/alpha."
+  ]
+}

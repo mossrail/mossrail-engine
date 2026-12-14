@@ -1,0 +1,23 @@
+#mr-terrain-dialog{
+ width:min(530px,calc(100vw - 12px));max-width:100%;max-height:calc(100dvh - 14px);
+ padding:0;border:1px solid var(--accent);border-radius:4px;background:var(--panel);color:var(--ink)
+}
+#mr-terrain-dialog::backdrop{background:#090711ab}
+#mr-terrain-dialog .mr-terrain-head{
+ position:sticky;z-index:1;top:0;display:flex;align-items:center;justify-content:space-between;
+ padding:5px 8px;background:var(--tab);border-bottom:1px solid var(--line-2)
+}
+#mr-terrain-dialog .mr-terrain-content{display:grid;gap:6px;padding:8px}
+#mr-terrain-dialog fieldset{
+ margin:0;min-width:0;border:1px solid var(--line-2);padding:5px 7px 8px;
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 7px;align-items:end
+}
+#mr-terrain-dialog legend{font-weight:700;padding:2px 5px}
+#mr-terrain-dialog label{display:grid;gap:3px;font-size:.8rem}
+#mr-terrain-dialog button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#mr-terrain-dialog input[type=checkbox]{width:auto;min-height:20px;justify-self:start}
+#mr-terrain-status{color:var(--muted);overflow-wrap:anywhere}
+#mr-terrain-status:empty{display:none}
+@media(max-width:640px){
+ #mr-terrain-dialog :is(button,select,input:not([type=checkbox])){min-height:40px}
+}

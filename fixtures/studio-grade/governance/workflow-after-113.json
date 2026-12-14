@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "spec": {
+    "path": "docs/STUDIO-GRADE-SPECIFICATION.md",
+    "sha256": "c3589127a4b7ffdadd7691211b486e3f18678905e6dc5aa446436135d09925b6"
+  },
+  "milestones": {
+    "workflow": "Verificações de implementação",
+    "benchmark": "Benchmark de certificação"
+  },
+  "scope": [
+    "SG-104.02",
+    "SG-105.06",
+    "SG-106.06",
+    "SG-107.11",
+    "SG-108.03",
+    "SG-109.07",
+    "SG-110.04",
+    "SG-111.04",
+    "SG-113.02"
+  ],
+  "baseline_scope": [
+    "SG-104.02",
+    "SG-105.06",
+    "SG-106.06",
+    "SG-107.11",
+    "SG-108.03",
+    "SG-109.07",
+    "SG-110.04",
+    "SG-111.04"
+  ],
+  "scope_changes": [
+    {
+      "decision": "retain-benchmark",
+      "add": [
+        "SG-113.02"
+      ],
+      "remove": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "review",
+      "clause": "SG-104.02",
+      "milestone": "workflow",
+      "discipline": "visual",
+      "cost": 2,
+      "deps": [],
+      "acceptance": "Corrigir somente pixels selecionados e preservar os demais.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_local_review.py",
+          "sha256": "1e286a58cd050e9f40a009da5bcd475e66a56c9f13dee1306ca688d1d91acd2f"
+        },
+        "symbol": "run",
+        "test": {
+          "path": "tests/acceptance_studio_local_review.py",
+          "sha256": "12f43b8d5136798f031d848adb5b8f5b8f1fb6d4982c5851aabcbb3c4a68f499"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-104-RECOVERY.json",
+          "sha256": "bb219c30ef5ed9e34bbf356bf4f9a47c1e6dc28c5b7c0f1ac3c693ad3306afc8"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "changed"
+            ],
+            "op": "eq",
+            "value": 48
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (visual)",
+        "discipline": "visual",
+        "test_pin": "12f43b8d5136798f031d848adb5b8f5b8f1fb6d4982c5851aabcbb3c4a68f499",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "collaboration",
+      "clause": "SG-105.06",
+      "milestone": "workflow",
+      "discipline": "production",
+      "cost": 2,
+      "deps": [
+        "review"
+      ],
+      "acceptance": "Rever dois trabalhos concorrentes e reverter sem perder trabalho independente.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_parallel.py",
+          "sha256": "b99f2e90102f6c7857c2b163f15868769be8eaa615681dcd50581e4cb16baa42"
+        },
+        "symbol": "transaction",
+        "test": {
+          "path": "tests/acceptance_studio_parallel.py",
+          "sha256": "2b3f9665d4c65f21fd576bed94fd6c6ccd9ff19ff495c8e14665fdc898677bb9"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-105-RECOVERY.json",
+          "sha256": "cee3c61c7b2577560fd3180c8483dd40c54cabac26de6aa07f46b6427c97808f"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "parallel_workers"
+            ],
+            "op": "eq",
+            "value": 2
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (production)",
+        "discipline": "production",
+        "test_pin": "2b3f9665d4c65f21fd576bed94fd6c6ccd9ff19ff495c8e14665fdc898677bb9",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "playtest",
+      "clause": "SG-106.06",
+      "milestone": "workflow",
+      "discipline": "quality",
+      "cost": 2,
+      "deps": [
+        "collaboration"
+      ],
+      "acceptance": "Registrar controles e repetir uma falha de seed registrada.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_playtest.py",
+          "sha256": "36e813dd653f318c7ad6064c4afed76c7404dea4d38bb87e2c592636b015962c"
+        },
+        "symbol": "run",
+        "test": {
+          "path": "tests/acceptance_studio_playtest.py",
+          "sha256": "200539c8cf6af76b83d6c2911defd70fc7edd7581bbc57231c30bfa5d327175c"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-106-RECOVERY.json",
+          "sha256": "16c5b3a2f817054e47aedeecaf5ba153cd9fc26feda11b67b7f99ffa5673818e"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "native_trials"
+            ],
+            "op": "eq",
+            "value": 11
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (quality)",
+        "discipline": "quality",
+        "test_pin": "200539c8cf6af76b83d6c2911defd70fc7edd7581bbc57231c30bfa5d327175c",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "discipline-qa",
+      "clause": "SG-107.11",
+      "milestone": "workflow",
+      "discipline": "quality",
+      "cost": 2,
+      "deps": [
+        "playtest"
+      ],
+      "acceptance": "Executar a sessão nativa de 2.400 ticks e o gate de gravidade.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_qa.py",
+          "sha256": "1b80993e56497c7d37b7dea600555328a21445f70ee23dec8c71399e3699337d"
+        },
+        "symbol": "replay_path",
+        "test": {
+          "path": "tests/acceptance_studio_qa.py",
+          "sha256": "45413c49c03daf3f35db1482f4730707b797f5429d3c7a9c058b5c6591dbcf1a"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-107-RECOVERY.json",
+          "sha256": "3685c702f2413c7459b628a252194932b9df695764fdad7e79ba750564b71007"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "native_soak_ticks"
+            ],
+            "op": "eq",
+            "value": 2400
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (quality)",
+        "discipline": "quality",
+        "test_pin": "45413c49c03daf3f35db1482f4730707b797f5429d3c7a9c058b5c6591dbcf1a",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "native-profile",
+      "clause": "SG-108.03",
+      "milestone": "workflow",
+      "discipline": "performance",
+      "cost": 2,
+      "deps": [
+        "discipline-qa"
+      ],
+      "acceptance": "Medir percentis no mesmo CPU e com o mesmo replay.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_perf.py",
+          "sha256": "7b873d37d03cff8117dfc88928701b5acb954afb186b459d2813c75e0d566b79"
+        },
+        "symbol": "run",
+        "test": {
+          "path": "tests/acceptance_studio_perf.py",
+          "sha256": "6927e1e06c5b015fb4311bee74577a3ad44050a5cc2b419ad72da6a236c4eb6b"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-108-RECOVERY.json",
+          "sha256": "9f7e46ba9b5e213fefcbc4f2744d6c1d95625e363bb27fef56d602bfee1eadaf"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "frames_per_build"
+            ],
+            "op": "eq",
+            "value": 228
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (performance)",
+        "discipline": "performance",
+        "test_pin": "6927e1e06c5b015fb4311bee74577a3ad44050a5cc2b419ad72da6a236c4eb6b",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "patch-recovery",
+      "clause": "SG-109.07",
+      "milestone": "workflow",
+      "discipline": "release",
+      "cost": 2,
+      "deps": [
+        "native-profile"
+      ],
+      "acceptance": "Restaurar release anterior e manter save v1 intacto após interrupção.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_maintenance.py",
+          "sha256": "7cace90d02b5fe45e5c9cef0ddb577a6f0b482198f485479612748478b1927af"
+        },
+        "symbol": "change",
+        "test": {
+          "path": "tests/acceptance_studio_maintenance.py",
+          "sha256": "0b52683558bd0645a9c63932826d33d12571554ac23314f405864553496c086c"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-109-RECOVERY.json",
+          "sha256": "c759f7baccdb69c028147256044f235cceb2f8be7c4b3968e556add604758642"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "old_save_restored"
+            ],
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (release)",
+        "discipline": "release",
+        "test_pin": "0b52683558bd0645a9c63932826d33d12571554ac23314f405864553496c086c",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "service-recovery",
+      "clause": "SG-110.04",
+      "milestone": "workflow",
+      "discipline": "release",
+      "cost": 2,
+      "deps": [
+        "patch-recovery"
+      ],
+      "acceptance": "Recuperar o serviço local sem publicar em loja externa.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_online.py",
+          "sha256": "51d32a77779568d160749e96925c75b1c9d03398baf5666ce2dca704c2f3e875"
+        },
+        "symbol": "action",
+        "test": {
+          "path": "tests/acceptance_studio_online.py",
+          "sha256": "58c9c3db76b72c0c734f845706e622d1eb6607174d356ece0733d7ab5b0ce11b"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-110-RECOVERY.json",
+          "sha256": "53eefb784367c74ec6d7c7fa76bf698b243c57547618bfa79eff13ace3ceccd9"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "worker_killed_and_reconnected"
+            ],
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (release)",
+        "discipline": "release",
+        "test_pin": "58c9c3db76b72c0c734f845706e622d1eb6607174d356ece0733d7ab5b0ce11b",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "tool-interop",
+      "clause": "SG-111.04",
+      "milestone": "workflow",
+      "discipline": "visual",
+      "cost": 2,
+      "deps": [
+        "service-recovery"
+      ],
+      "acceptance": "Importar a geometria Blender com PNG e áudio preservados.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_extension.py",
+          "sha256": "f7104885a2f5c23a66c4f5bb214cc296a98c92892623116ac33e21ec4a225286"
+        },
+        "symbol": "assemble",
+        "test": {
+          "path": "tests/acceptance_studio_extension.py",
+          "sha256": "6df66b363e25631e68d95036cfd04f3ebec519855dcec2f268a96b2915d03a3d"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-111-RECOVERY.json",
+          "sha256": "33cba61347d038d2aaa7e65e922916db05616ae2f35663a62e9fe077f4f7d57f"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "imported_triangles"
+            ],
+            "op": "eq",
+            "value": 32
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (visual)",
+        "discipline": "visual",
+        "test_pin": "6df66b363e25631e68d95036cfd04f3ebec519855dcec2f268a96b2915d03a3d",
+        "verdict": "accepted"
+      }
+    },
+    {
+      "id": "cert-benchmark",
+      "clause": "SG-113.02",
+      "milestone": "benchmark",
+      "discipline": "quality",
+      "cost": 3,
+      "deps": [
+        "tool-interop"
+      ],
+      "acceptance": "Receber benchmark controlado e evidências rastreáveis na certificação.",
+      "trace": {
+        "source": {
+          "path": "tools/mossrail_studio_certification.py",
+          "sha256": "b7cccb78d8148e994c32cee8504e988b9a87f44ab93acd46049c13ef6ce86802"
+        },
+        "symbol": "run",
+        "test": {
+          "path": "tests/acceptance_studio_certification.py",
+          "sha256": "d8a206fa4ed2c43cce80b630b2980a9d4fba12d3dd5188939f1ec2c1a2e4714c"
+        },
+        "artifact": {
+          "path": "docs/evidence/STUDIO-GRADE-113-RECOVERY.json",
+          "sha256": "e97f510eef2b44d3d0d88244671d33cd2960d848b332e6ac41e9eb1cd05daed4"
+        },
+        "assertions": [
+          {
+            "selector": [
+              "paired_projects"
+            ],
+            "op": "eq",
+            "value": 2
+          },
+          {
+            "selector": [
+              "native_replays"
+            ],
+            "op": "eq",
+            "value": 8
+          }
+        ]
+      },
+      "review": {
+        "reviewer": "Mossrail automated review (quality)",
+        "discipline": "quality",
+        "test_pin": "d8a206fa4ed2c43cce80b630b2980a9d4fba12d3dd5188939f1ec2c1a2e4714c",
+        "verdict": "accepted"
+      }
+    }
+  ],
+  "budget": {
+    "visual": 6,
+    "production": 4,
+    "quality": 9,
+    "performance": 4,
+    "release": 6
+  },
+  "risks": [
+    {
+      "task": "cert-benchmark",
+      "severity": "high",
+      "owner": "quality",
+      "mitigation": "Não aprovar certificação até receber resultados comparáveis por projeto."
+    }
+  ],
+  "decisions": {
+    "retain-benchmark": "Manter o benchmark no escopo mesmo sem evidência; não o contabilizar antes de um teste real."
+  }
+}

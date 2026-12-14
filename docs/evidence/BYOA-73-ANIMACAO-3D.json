@@ -1,0 +1,599 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 23,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "5806ee85f32d8d3880586f966471047e51bdd13726832b4553113778fb917aec",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-animation3d-flow"
+      ],
+      "exit": 0,
+      "log_sha256": "2c0050486c65689f81ecdc55b29e254e4c33b2f1f7f2ab6cb718ca4bb4f241dd"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "animation3d",
+        "run",
+        "--plan",
+        "fixtures/anim3d-flow/workshop.json"
+      ],
+      "exit": 0,
+      "log_sha256": "dc3d0e47a639f0e1004d280d3aa94bf523f0bdd058a8c5e895bcfed3835886ea"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Esqueleto, clipes, blend, estados/camadas, máscaras, root motion e eventos",
+      "verification": "C++ amostra clipes e resolve hierarquia, notifies e root delta são extraídos por tick; blends e máscara funcionam contra oráculos com transformação e vértices nativos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "FK/IK, pés/mãos, look-at, movimento procedural, retarget e seleção",
+      "verification": "Cadeias rígidas de dois ossos com alvo/polo e look-at; rig estrangeiro é escolhido por features e reatribuído por diferenças do bind. A ponta deformada chega ao alvo sem mudar comprimentos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Física/ragdoll, facial, morph e lip sync de dados",
+      "verification": "Duas massas com restrições de comprimento e chão projetado dirigem IK e camada física. Vértices reais do skin C++ mudam no morph; envelope de visema explicitamente fornecido sincroniza pesos por tick.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Instâncias, compressão, streaming, captura numérica e inspeção",
+      "verification": "Importa take TRS gravado por frame, valida no nativo, exporta poses compartilhadas por offsets de instâncias. zlib lossless com digest por bloco; leitura seletiva e rejeição de bloco adulterado.",
+      "result": "pass"
+    }
+  ],
+  "snapshot": {
+    "frames": 12,
+    "validation": {
+      "native_pose": true,
+      "native_skin": true,
+      "stream_roundtrip": true
+    },
+    "start": {
+      "tick": 0,
+      "clip": "rest",
+      "blend_ppm": 1000000,
+      "local": {
+        "head": {
+          "rotation": [
+            0.0,
+            -0.31622776601683794,
+            0.0,
+            0.9486832980505139
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "mid": {
+          "translation": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0720000228376061,
+            0.9974046303839702
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "root": {
+          "translation": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.07359183957348425,
+            0.9972884443069571
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tip": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "events": [],
+      "root_motion": [
+        0,
+        0,
+        0
+      ],
+      "ik": [
+        {
+          "kind": "look-at",
+          "joint": "head",
+          "target": [
+            8,
+            4,
+            6
+          ],
+          "forward": [
+            0.8000000000000002,
+            0.0,
+            0.6000000000000001
+          ],
+          "residual": 1.5700924586837752e-16
+        }
+      ],
+      "ragdoll": {
+        "tick": 0,
+        "model": "position-based-two-link",
+        "weight_ppm": 1000000,
+        "chain": [
+          "root",
+          "mid",
+          "tip"
+        ],
+        "solver_points": [
+          [
+            0.0,
+            3.0,
+            0.0
+          ],
+          [
+            1.9783369645748234,
+            2.706430829572553,
+            0.0
+          ],
+          [
+            3.978326775080351,
+            2.700046640190642,
+            0.0
+          ]
+        ],
+        "pose_points": [
+          [
+            0.0,
+            3.0,
+            0.0
+          ],
+          [
+            1.9783369645927624,
+            2.706430835192291,
+            0.0
+          ],
+          [
+            3.9783267750803515,
+            2.700046640190642,
+            0.0
+          ]
+        ],
+        "ground_y": 0,
+        "constraint_residuals": [
+          8.07146349757204e-10,
+          0.0
+        ],
+        "ik": {
+          "kind": "two-bone",
+          "root": "root",
+          "mid": "mid",
+          "end": "tip",
+          "target": [
+            3.978326775080351,
+            2.700046640190642,
+            0.0
+          ],
+          "clamped_target": [
+            3.978326775080351,
+            2.700046640190642,
+            0.0
+          ],
+          "endpoint": [
+            3.978326775080351,
+            2.700046640190642,
+            0.0
+          ],
+          "clamped": false,
+          "residual": 0.0
+        }
+      },
+      "vertices": [
+        [
+          0.0,
+          3.0,
+          0.0
+        ],
+        [
+          1.9783369645927622,
+          2.706430835192291,
+          0.0
+        ],
+        [
+          3.978326775080351,
+          2.700046640190642,
+          1.0
+        ]
+      ],
+      "world": {
+        "root": [
+          0.9891684822963811,
+          -0.1467845824038545,
+          -0.0,
+          0.0,
+          0.1467845824038545,
+          0.9891684822963811,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          1.0,
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          1.0
+        ],
+        "mid": [
+          0.9999949052437943,
+          -0.0031920975008244146,
+          0.0,
+          0.0,
+          0.0031920975008244146,
+          0.9999949052437943,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.9783369645927622,
+          2.706430835192291,
+          0.0,
+          1.0
+        ],
+        "tip": [
+          0.9999949052437943,
+          -0.0031920975008244146,
+          0.0,
+          0.0,
+          0.0031920975008244146,
+          0.9999949052437943,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          3.978326775080351,
+          2.700046640190642,
+          0.0,
+          1.0
+        ],
+        "head": [
+          0.7913347858371049,
+          -0.11742766592308361,
+          0.5999999999999999,
+          0.0,
+          0.1467845824038545,
+          0.9891684822963811,
+          0.0,
+          0.0,
+          -0.5935010893778285,
+          0.08807074944231268,
+          0.8,
+          0.0,
+          0.1467845824038545,
+          3.989168482296381,
+          0.0,
+          1.0
+        ]
+      },
+      "morph_weights": {
+        "visemeA": 0
+      }
+    },
+    "final": {
+      "tick": 11,
+      "clip": "move",
+      "blend_ppm": 1000000,
+      "local": {
+        "head": {
+          "rotation": [
+            0.0,
+            -0.3826834323650898,
+            0.0,
+            0.9238795325112867
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "mid": {
+          "translation": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.11939867155456402,
+            0.9928463915586365
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "root": {
+          "translation": [
+            2.0,
+            3.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -0.9329432568158637,
+            0.36002344307254425
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tip": {
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translation": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "events": [],
+      "root_motion": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ik": [
+        {
+          "kind": "look-at",
+          "joint": "head",
+          "target": [
+            8,
+            4,
+            6
+          ],
+          "forward": [
+            0.7071067811865475,
+            0.0,
+            0.7071067811865476
+          ],
+          "residual": 1.1102230246251565e-16
+        }
+      ],
+      "ragdoll": {
+        "tick": 11,
+        "model": "position-based-two-link",
+        "weight_ppm": 1000000,
+        "chain": [
+          "root",
+          "mid",
+          "tip"
+        ],
+        "solver_points": [
+          [
+            2.0,
+            3.0,
+            0.0
+          ],
+          [
+            0.5187672230759397,
+            1.6562249425974185,
+            0.0
+          ],
+          [
+            -0.6022880923710359,
+            0,
+            0.0
+          ]
+        ],
+        "pose_points": [
+          [
+            2.0,
+            3.0,
+            0.0
+          ],
+          [
+            0.5184675182472378,
+            1.6564742259593594,
+            0.0
+          ],
+          [
+            -0.6022880923710359,
+            -6.661338147750939e-16,
+            0.0
+          ]
+        ],
+        "ground_y": 0,
+        "constraint_residuals": [
+          5.451466009342987e-05,
+          3.8480176745903094e-05
+        ],
+        "ik": {
+          "kind": "two-bone",
+          "root": "root",
+          "mid": "mid",
+          "end": "tip",
+          "target": [
+            -0.6022880923710359,
+            0,
+            0.0
+          ],
+          "clamped_target": [
+            -0.6022880923710359,
+            0.0,
+            0.0
+          ],
+          "endpoint": [
+            -0.6022880923710359,
+            -6.661338147750939e-16,
+            0.0
+          ],
+          "clamped": false,
+          "residual": 6.661338147750939e-16
+        }
+      },
+      "vertices": [
+        [
+          2.0,
+          3.0,
+          0.0
+        ],
+        [
+          0.5184675182472378,
+          1.65647422595936,
+          0.0
+        ],
+        [
+          -0.6022880923710359,
+          0.0,
+          1.0
+        ]
+      ],
+      "world": {
+        "root": [
+          -0.7407662408763811,
+          -0.6717628870203203,
+          -0.0,
+          0.0,
+          0.6717628870203203,
+          -0.7407662408763811,
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          1.0,
+          0.0,
+          2.0,
+          3.0,
+          0.0,
+          1.0
+        ],
+        "mid": [
+          -0.5603778053091368,
+          -0.82823711297968,
+          0.0,
+          0.0,
+          0.82823711297968,
+          -0.5603778053091368,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.5184675182472378,
+          1.6564742259593594,
+          0.0,
+          1.0
+        ],
+        "tip": [
+          -0.5603778053091368,
+          -0.82823711297968,
+          0.0,
+          0.0,
+          0.82823711297968,
+          -0.5603778053091368,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -0.6022880923710359,
+          -4.440892098500626e-16,
+          0.0,
+          1.0
+        ],
+        "head": [
+          -0.5238008321977565,
+          -0.475008092761521,
+          0.7071067811865476,
+          0.0,
+          0.6717628870203203,
+          -0.7407662408763811,
+          0.0,
+          0.0,
+          0.5238008321977566,
+          0.47500809276152106,
+          0.7071067811865475,
+          0.0,
+          2.6717628870203205,
+          2.259233759123619,
+          0.0,
+          1.0
+        ]
+      },
+      "morph_weights": {
+        "visemeA": 0
+      }
+    }
+  },
+  "limits": [
+    "Sequential rigid chain IK, not a global whole-body optimizer; two-link ragdoll against a static plane.",
+    "Capture means recorded numeric takes and supplied phoneme timing, not hardware acquisition or speech recognition.",
+    "Crowd uses phase-shifted copies of poses, not GPU instancing/independent live agents. No raster art was made."
+  ]
+}

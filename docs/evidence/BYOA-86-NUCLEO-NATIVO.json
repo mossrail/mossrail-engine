@@ -1,0 +1,71 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 2,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "2137c77daab470df143193485937ab497f356e122e66a323a929b345d013b75d",
+  "requirements": [
+    {
+      "criterion": "Ciclo de vida, loop, timestep fixo/variável, escala, interpolação e pausa",
+      "verification": "Replay de 200 ticks usa Scene::step real e bate com o estado final da rota legada. Caso de escala 3/2, pausas distintas por trilha e teto de atraso observado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Jobs, thread pool, eventos/mensagens/comandos e async",
+      "verification": "Pool C++ drena tickets em ordem e executa jobs fora de ordem; saturação e cancelamento testados. Trilha nativa aplicou 200 comandos na ordem.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Alocadores, pool, detecção, SIMD e arquitetura",
+      "verification": "Arena alinhada, geração invalida handle antigo e 0 objetos restantes. SSE2 igual ao escalar; ARM64 gera ELF e NEON sqadd reais em teste de compilação, sem hardware ARM.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Serialização, reflexão e persistência",
+      "verification": "Registro de tipos/componentes/sistemas com IDs. Snapshot inválido não altera o registro; checkpoint do projeto Ronda recupera exatamente as mesmas propriedades.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Recursos, VFS lógico, recarga, logging, plataformas e dependências",
+      "verification": "Snapshots nomeados imutáveis e duas recargas assíncronas; versões obsoletas e falhas preservam dados. Grafo de módulos declarativos, logging JSONL, configuração e fatos de dispositivos explícitos.",
+      "result": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "log_sha256": "6d09d126acd8974dfec9515a3be53e2c37f1d1f0a511a1f474a3e8883fea5918",
+      "name": "e2e.log",
+      "exit": 0
+    },
+    {
+      "log_sha256": "7d7d4e9b73342bc9a4397183a8892958d77f658621d1839ea4c38fc7959eb64f",
+      "name": "platform.log",
+      "exit": 0
+    },
+    {
+      "log_sha256": "619222304b3bb25707be3fb57a8e108962f418c6f19b362fe91144f97a39ced8",
+      "name": "native-build.log",
+      "exit": 0
+    }
+  ],
+  "preview": {
+    "ronda_ticks": 200,
+    "ordered_commands": 200,
+    "modules": 7,
+    "resource_publications": 2,
+    "x86_vector_elements": 16,
+    "arm_simd": "NEON sqadd compiled to actual aarch64 ELF",
+    "independent_pause_scene_ticks": [
+      0,
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  "limits": [
+    "Kernel replay nativo opt-in; mantém compatibilidade da rota anterior. Física é de passo fixo; ritmo variável só na trilha de apresentação.",
+    "Recursos virtuais em memória, loader em thread; não recarrega bibliotecas de máquina nem oferece SDK de plugins.",
+    "ARM64 é prova de código de plataforma e NEON compilados, não execução de jogo no aparelho. Nenhuma publicação ou arte nova."
+  ]
+}

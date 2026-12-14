@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="mossrail-seed" content="@OF_SEED@">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>@OF_TITLE@</title>
+<style>
+:root{color-scheme:dark;--line:#425955;--ink:#e4ead6;--lime:#d9dca5;--clay:#e9aa80;--blue:#82cebc;
+background:#111c20;color:var(--ink);font:14px system-ui,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;display:grid;align-content:center;padding:12px max(12px,env(safe-area-inset-right)) 12px max(12px,env(safe-area-inset-left));background:radial-gradient(ellipse at 50% 18%,#263b39 0,transparent 66%),linear-gradient(122deg,#11191e,#192a2c)}
+main{display:grid;gap:9px;width:min(100%,770px);margin:auto}
+header{display:flex;align-items:center;gap:14px;padding:4px 3px 9px;border-bottom:1px solid var(--line)}
+header svg{width:30px;height:30px;color:var(--clay);flex-shrink:0}
+h1{margin:0;font-weight:570;font-size:clamp(19px,3vw,30px);letter-spacing:-.045em}
+small,output,.plate{font:10px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.station{border:1px solid var(--line);border-left:3px solid var(--clay);padding:7px;background:#0b1519;position:relative}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;aspect-ratio:16/9;touch-action:none;background:#111c20}
+#message{color:#ebdbb4;padding:12px;border:1px solid var(--clay)}
+#status{margin-left:auto;text-align:right}
+.dock{display:flex;justify-content:space-between;align-items:end;gap:8px;margin-top:4px}
+nav{display:flex;gap:5px;flex-wrap:wrap}
+.cross{display:grid;grid-template:repeat(2,1fr)/repeat(3,1fr);gap:4px}
+.cross [data-key="4"]{grid-area:1/2}
+.cross [data-key="1"]{grid-area:2/1}
+.cross [data-key="8"]{grid-area:2/2}
+.cross [data-key="2"]{grid-area:2/3}
+button{min-width:45px;min-height:44px;padding:6px 11px;border:1px solid var(--line);border-bottom:3px solid #10191c;
+color:var(--ink);background:#283e40;touch-action:none;font:inherit;font-weight:600;cursor:pointer;user-select:none}
+button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+button:active,button[aria-pressed="true"]{background:#426262;border-bottom-color:var(--blue)}
+.actions [data-key]{background:#664737;border-color:#9c705e;border-bottom-color:#211b1a}
+.actions [data-key][data-held]{background:#9e6953}
+.cross [data-held]{background:#426262}
+.plate{display:block;margin:.2em 0 .45em}
+footer [role=status]{display:block;min-height:1rem;text-transform:none;letter-spacing:0}
+.replay-controls{margin-top:5px;display:flex;flex-wrap:wrap;gap:5px}
+footer{color:var(--lime);border-top:1px solid var(--line);padding-top:8px;font-size:12px}
+@media (orientation:landscape) and (max-height:550px){main{width:min(100%,760px);grid-template-columns:1fr 120px}
+header,footer,.station{grid-column:1}
+.station{padding:4px;width:min(100%,calc((100dvh - 120px)*1.77))}
+.dock{grid-area:1/2/span 3;flex-direction:column;align-items:start;justify-content:center}
+.actions{display:grid;grid-template-columns:1fr 1fr}}
+@media (max-width:350px){button{min-width:43px;padding:5px}.dock{align-items:center}}
+</style>
+</head>
+<body>
+<main>
+<header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h3V3h14v3h3v12h-3v3H5v-3H2zM8 8h8v8H8zM4 12h4m8 0h4m-8-8v4m0 8v4"/></svg><div><small>Oficina / estação 06</small><h1>@OF_TITLE@</h1></div><output id="status" aria-live="polite">Carregando</output></header>
+<div class="station"><canvas id="screen" width="320" height="180" aria-label="Tela jogável"></canvas></div>
+<p id="message" hidden role="alert"></p>
+<div class="dock">
+<div><span class="plate">Movimento</span><nav class="cross" aria-label="Movimento"><button data-key="4" aria-label="Cima">↑</button><button data-key="1" aria-label="Esquerda">←</button><button data-key="8" aria-label="Baixo">↓</button><button data-key="2" aria-label="Direita">→</button></nav></div>
+<div><span class="plate">Comandos</span><nav class="actions" aria-label="Comandos"><button data-key="16">Pular</button><button data-key="32">Usar</button><button id="sound" aria-pressed="false">Som</button><button id="reset">Reiniciar</button></nav></div>
+</div>
+<footer>Setas ou WASD · Espaço para pular · E para usar. Funciona sem conexão.
+<div id="replay-controls" class="replay-controls" hidden>
+<button id="record-replay" type="button" aria-pressed="false">Reiniciar e gravar</button>
+<button id="download-replay" type="button" disabled>Baixar replay</button>
+</div><output id="record-status" role="status"></output></footer>
+<!-- MR_GAME_UI -->
+</main>
+<script id="oficina-wasm" type="application/octet-stream">@OF_WASM@</script>
+<script>@OF_JS@</script>
+</body>
+</html>

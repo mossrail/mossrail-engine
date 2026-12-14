@@ -1,0 +1,11 @@
+{
+  "version":1,"rate":48000,"duration_ms":1000,
+  "listener":{"position":[0,0,0],"velocity":[0,0,0],"yaw":0},
+  "obstacles":[],
+  "buses":[{"id":"effects","gain":1,"effects":[]}],
+  "sources":[
+    {"id":"proof-critical","bus":"effects","kind":"tone","frequency":440,"wave":"sine","event":"critical_tone","duration_ms":70,"gain":0.25},
+    {"id":"proof-heal","bus":"effects","kind":"tone","frequency":660,"wave":"triangle","event":"heal_tone","duration_ms":70,"gain":0.25}
+  ],
+  "master":[]
+}

@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mossrail:schemas:scene-graph:v1",
+  "title": "Mossrail native scene graph v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "minItems": 0,
+      "maxItems": 16384
+    }
+  },
+  "required": [
+    "version",
+    "nodes"
+  ],
+  "description": "Core native graph; visual/authoring extension fields are not interpreted by this contract.",
+  "$defs": {
+    "nodeId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[^\\u0000-\\u001f\\u007f\\ud800-\\udfff]+$(?![\\s\\S])",
+      "description": "Runtime limit is 128 UTF-8 bytes; schema length counts characters."
+    },
+    "local2d": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            },
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            }
+          ],
+          "items": false
+        },
+        "rotation_degrees": {
+          "type": "number",
+          "minimum": -1000000000,
+          "maximum": 1000000000
+        },
+        "scale": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            },
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            }
+          ],
+          "items": false
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "staticCollider2d": {
+      "type": "object",
+      "properties": {
+        "box": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "prefixItems": [
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            },
+            {
+              "type": "number",
+              "minimum": -1000000000,
+              "maximum": 1000000000
+            },
+            {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 1000000
+            },
+            {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 1000000
+            }
+          ],
+          "items": false
+        },
+        "layer": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        },
+        "mask": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4294967295
+        }
+      },
+      "required": [
+        "box"
+      ],
+      "additionalProperties": false
+    },
+    "resolvedCollider2d": {
+      "type": "object",
+      "properties": {
+        "box": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 1000000
+            },
+            {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 1000000
+            }
+          ],
+          "items": false
+        },
+        "layer": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4294967295
+        },
+        "mask": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4294967295
+        }
+      },
+      "required": [
+        "box",
+        "layer",
+        "mask"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nodeId"
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/nodeId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "local": {
+          "$ref": "#/$defs/local2d"
+        },
+        "collider2d": {
+          "$ref": "#/$defs/staticCollider2d"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "description": "The native graph resolver ignores unrecognized node metadata."
+    },
+    "worldNode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nodeId"
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/nodeId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "world": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "items": false
+        },
+        "collider2d_world": {
+          "$ref": "#/$defs/resolvedCollider2d"
+        }
+      },
+      "required": [
+        "id",
+        "parent",
+        "world"
+      ],
+      "additionalProperties": false
+    },
+    "resolved": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/worldNode"
+          },
+          "minItems": 0,
+          "maxItems": 16384
+        }
+      },
+      "required": [
+        "version",
+        "nodes"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

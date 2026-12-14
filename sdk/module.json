@@ -1,0 +1,35 @@
+{
+  "namespace": "sdk",
+  "maturity": "partial",
+  "paths": [
+    "AI_AGENT_GUIDE.md",
+    "core/ecs.hpp",
+    "core/scene_graph.hpp",
+    "docs/AGENT-SURFACE.md",
+    "mossrail",
+    "schemas/agent-scene-operations.schema.json",
+    "schemas/scene.schema.json",
+    "tools/mossrail_agent.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "schemas/agent-scene-operations.schema.json",
+      "kind": "data",
+      "usage": "Contrato declarativo de operações transacionais em cenas."
+    },
+    {
+      "path": "mossrail",
+      "kind": "protocol",
+      "usage": "./mossrail --workspace PROJETO rpc"
+    },
+    {
+      "path": "core/ecs.hpp",
+      "kind": "source",
+      "usage": "Contrato de tipos ECS nativo para leitura e extensão no próprio checkout."
+    }
+  ],
+  "limits": [
+    "O SDK disponível é a superfície de integração documentada, schemas e headers de desenvolvimento.",
+    "Não existe pacote independente de SDK, ABI binária estável ou geração de bindings."
+  ]
+}

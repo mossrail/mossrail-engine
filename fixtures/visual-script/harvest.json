@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "variables": {
+    "seeds": {"type": "int", "initial": 0},
+    "left": {"type": "int", "initial": 0},
+    "opened": {"type": "bool", "initial": false}
+  },
+  "signals": {"door_opened": {"cause": "text", "total_seeds": "int"}},
+  "events": {
+    "harvest": {
+      "args": {"count": "int", "plant": "text"},
+      "entry": "prepare",
+      "nodes": {
+        "prepare": {"op": "set", "var": "left", "value": {"arg": "count"}, "next": "has_more"},
+        "has_more": {"op": "branch", "condition": {"lt": [{"const": 0}, {"var": "left"}]}, "then": "increment", "else": "can_open"},
+        "increment": {"op": "set", "var": "seeds", "value": {"add": [{"var": "seeds"}, {"const": 1}]}, "next": "decrement"},
+        "decrement": {"op": "set", "var": "left", "value": {"sub": [{"var": "left"}, {"const": 1}]}, "next": "has_more"},
+        "can_open": {"op": "branch", "condition": {"and": [{"not": {"var": "opened"}}, {"lt": [{"const": 3}, {"var": "seeds"}]}]}, "then": "open", "else": "done"},
+        "open": {"op": "set", "var": "opened", "value": {"const": true}, "next": "notify"},
+        "notify": {"op": "emit", "signal": "door_opened", "payload": {"cause": {"arg": "plant"}, "total_seeds": {"var": "seeds"}}, "next": "done"},
+        "done": {"op": "stop"}
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "milestone": "BYOA parallel runtime slices and scene audit 08",
+  "accepted_of_original_65": 0,
+  "spec_topics_with_some_implementation": 67,
+  "gate_verification": {
+    "artifact_count": 26,
+    "commands_executed": 0,
+    "gate_count": 7,
+    "gates_passed": 7,
+    "partial_evidence_for": [
+      7,
+      9,
+      13,
+      26,
+      30,
+      40,
+      51,
+      57,
+      66,
+      75
+    ],
+    "receipt_sha256": "8bc32357cbf93276bf323c34dad96ee20305667a1741d5721a40ad67239fb278",
+    "requirements_accepted": 0,
+    "schema": "mossrail.acceptance-evidence/v1",
+    "verified": true
+  },
+  "tests_additional": {
+    "inventory_web": "Node and Chromium offline; seeded 240-operation determinism and browser persistence",
+    "quest_web": "Node and Chromium offline; identical save and journal",
+    "quest_inventory_bridge": "Node and Chromium offline; identical events and saved state, failed craft reward leaves both models unchanged",
+    "localization_native_roundtrip": "Web catalog -> C++ -> Web, versioned data preserved",
+    "npc_goap_oracle": "300 small domains independently enumerated for minimal cost",
+    "combat_replay": "100 deterministic replays with serialized state"
+  },
+  "modules_are_slices_not_complete_requirement_acceptance": true,
+  "native_media_or_game_ui_replacement": false,
+  "new_art": false
+}

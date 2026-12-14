@@ -1,0 +1,7 @@
+# Animação raster, cels e exportação
+
+`python tools/mossrail_creative_animation.py --job fixtures/studio-grade/raster-animation/ronda-timeline.json --zip > ronda.zip` exporta APNG, GIF, spritesheet, onion skin, WAV de cues e a receita que pode ser editada. A CLI usa cels da folha anterior gerada por ImageGen, sem reduzir ou redesenhar os pixels ao renderizar. Cada quadro aponta para um cel por ID. Tags oferecem uma execução, loop ou ping-pong sem repetir as pontas. Keyframes de posição usam hold, linear ou smoothstep. Operações em lote aplicam deslocamento e mudança de duração sem alterar o cel fonte.
+
+A duração de cada quadro é expressa em múltiplos de 10 ms para ser representável em GIF. O WAV mono ou estéreo é cortado no horizonte e as amostras dos eventos são ancoradas no relógio das cels. APNG é preservado pixel a pixel; GIF possui paleta de até 255 cores mais transparência binária e não garante pixels RGBA iguais. A prévia de onion skin usa frames anterior e posterior sem contaminar a exportação.
+
+O editor unificado mostra o conjunto de cels real na aba **Animação**, permite escolher quadro e reproduzir a sequência com ou sem áudio. A aba de revisões continua acessível. `python tests/acceptance_creative_animation.py` verifica 8 quadros, 740 ms nos dois formatos, links de cel, equilíbrio no ping-pong, spritesheet exato e 4 eventos no índice correto de amostra. O teste em Chromium confere a reprodução visual; o nível audível em hardware não foi medido.

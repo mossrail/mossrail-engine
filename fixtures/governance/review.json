@@ -1,0 +1,173 @@
+{
+  "schema": "mossrail.governance-plan/v1",
+  "checks": {
+    "access": {
+      "policy": "fixtures/governance/policy.json",
+      "cases": [
+        {
+          "id": "authorized-inspection",
+          "project": "ronda",
+          "actor": "reviewer",
+          "method": "scene.inspect",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json"
+          },
+          "write_session": false
+        },
+        {
+          "id": "authorized-edit-preview",
+          "project": "ronda",
+          "actor": "artist",
+          "method": "scene.apply",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json",
+            "expected_revision": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+            "operations": [
+              {
+                "op": "set_local",
+                "id": "test-asset",
+                "local": {
+                  "position": [
+                    1,
+                    0
+                  ]
+                }
+              }
+            ],
+            "dry_run": true
+          },
+          "write_session": false
+        },
+        {
+          "id": "same-edit-read-only",
+          "project": "ronda",
+          "actor": "artist",
+          "method": "scene.apply",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json",
+            "expected_revision": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+            "operations": [
+              {
+                "op": "set_local",
+                "id": "test-asset",
+                "local": {
+                  "position": [
+                    1,
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          "write_session": false
+        },
+        {
+          "id": "independent-removal-approval",
+          "project": "ronda",
+          "actor": "artist",
+          "method": "scene.apply",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json",
+            "expected_revision": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+            "operations": [
+              {
+                "op": "remove",
+                "id": "test-asset"
+              }
+            ]
+          },
+          "write_session": true
+        },
+        {
+          "id": "different-project",
+          "project": "field",
+          "actor": "artist",
+          "method": "scene.inspect",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json"
+          },
+          "write_session": false
+        },
+        {
+          "id": "outside-reviewed-directory",
+          "project": "ronda",
+          "actor": "artist",
+          "method": "scene.inspect",
+          "params": {
+            "path": "docs/CONTINUACAO.md"
+          },
+          "write_session": false
+        },
+        {
+          "id": "reviewer-cannot-mutate",
+          "project": "ronda",
+          "actor": "reviewer",
+          "method": "scene.apply",
+          "params": {
+            "path": "demos/portable/ronda-neon/project.json",
+            "expected_revision": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d",
+            "operations": [
+              {
+                "op": "set_local",
+                "id": "test-asset",
+                "local": {
+                  "position": [
+                    1,
+                    0
+                  ]
+                }
+              }
+            ]
+          },
+          "write_session": true
+        }
+      ]
+    },
+    "import": {
+      "files": [
+        {
+          "path": "demos/portable/ronda-neon/sprites/keeper.json",
+          "sha256": "a344dcdcf1fe54259f94dfef7ce9837dcce4daf861d474a165d73c548aea25d8",
+          "kind": "json"
+        },
+        {
+          "path": "fixtures/workshop/BRIEF.md",
+          "kind": "text"
+        }
+      ]
+    },
+    "storage": {
+      "project": "ronda",
+      "existing": [
+        {
+          "path": "demos/portable/ronda-neon/sprites/keeper.json",
+          "sha256": "a344dcdcf1fe54259f94dfef7ce9837dcce4daf861d474a165d73c548aea25d8"
+        }
+      ],
+      "incoming": [
+        {
+          "path": "demos/portable/ronda-neon/sfx/step.json",
+          "sha256": "d7b4186cb911c8adbf067d5197908b90d56a99fb43517420d6aba621c7d9043f"
+        }
+      ],
+      "max_bytes": 564,
+      "max_files": 2,
+      "stage_probe": true
+    },
+    "limits": {
+      "operation": "physics-query",
+      "samples": 9,
+      "limits": {
+        "cpu_seconds": 1,
+        "address_space_mib": 64,
+        "open_files": 16,
+        "file_bytes": 4096,
+        "deadline_ms": 5000
+      }
+    },
+    "concurrency": {
+      "schema": "mossrail.governance-concurrency/v1",
+      "rounds": 2
+    }
+  }
+}

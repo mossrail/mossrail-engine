@@ -1,0 +1,118 @@
+{
+  "automated_setup_actions": [
+    "crop existing street raster 128×128 without resizing",
+    "position two existing generated characters",
+    "assemble and reopen documents",
+    "nearest indexed palette conversion for runtime copy"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "node",
+        "<checkout-limpo>/tools/creative-studio/cli.cjs",
+        "<workspace-de-teste>/illustration.moss.json"
+      ],
+      "duration_ms": 250,
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "node",
+        "<checkout-limpo>/tools/creative-studio/cli.cjs",
+        "<workspace-de-teste>/illustration-reopened.moss.json"
+      ],
+      "duration_ms": 104,
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/mossrail",
+        "--workspace",
+        "<workspace-de-teste>/illustration",
+        "art-workflow",
+        "inspect-ora",
+        "--file",
+        "illustration.ora"
+      ],
+      "duration_ms": 96,
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/project.json",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--frames",
+        "200",
+        "--scale",
+        "1",
+        "--capture",
+        "1",
+        "--screenshots",
+        "200",
+        "--out",
+        "<workspace-de-teste>/control"
+      ],
+      "duration_ms": 29,
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "<checkout-limpo>/build/engine",
+        "--project",
+        "<workspace-de-teste>/scene-with-illustration.json",
+        "--input",
+        "<workspace-de-teste>/input.json",
+        "--frames",
+        "200",
+        "--scale",
+        "1",
+        "--capture",
+        "1",
+        "--screenshots",
+        "200",
+        "--out",
+        "<workspace-de-teste>/illustrated"
+      ],
+      "duration_ms": 28,
+      "returncode": 0
+    }
+  ],
+  "failures": [
+    {
+      "human_intervention": false,
+      "reason": "sprite frame required hitbox",
+      "resolution": "added inert 1x1 hitbox to background-only sprite",
+      "stage": "first native variant attempt"
+    }
+  ],
+  "human_interventions": 0,
+  "originals_verified": {
+    "personagens-imagegen.png": "7152b4af83d02bdbc63b4f738abb19f3232c0a0846e2b72327393f186a5a4193",
+    "rua-imagegen.png": "ed08c3e7e475daa2ea56d08c8507fbb6807baa8882beb6fbd2cd07c495bd5b56",
+    "telhado-imagegen.png": "a113d1e27eab173158ecf3d6bb287b32ea06d4e1944e21f49e715d839be32586"
+  },
+  "prepared_imagegen_source_sha256": {
+    "guardiao": "65a78c4600b60cfb814e792442afeb90b1932a81efce65c183e32bae2c010962",
+    "rua": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267",
+    "viajante": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+  },
+  "quality": {
+    "gameplay_trace_equal": true,
+    "goal_frames": [
+      178
+    ],
+    "indexed_channel_rmse": 3.9381768184841364,
+    "layers": 3,
+    "moss_ora_exact_rgba": true,
+    "moss_reopen_exact": true,
+    "native_changed_pixels": 5588,
+    "native_frames": 200,
+    "ora_exact_individual_layers": true
+  },
+  "schema": "mossrail.studio-benchmark-illustration/v1",
+  "scope": "Technical non-public acceptance using existing ImageGen art; no new art or human artistic rating.",
+  "seconds": 0.705
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "mossrail.art-direction/v1",
+  "scene": "demos/scene-visual/clareira.json",
+  "art_manifest": "fixtures/art-consistency/clareira.json",
+  "style": "Clareira em pixel art: preservar escala nativa e silhuetas. A luz baixa testa leitura das sombras. O emissor de prova reaproveita um sprite existente apenas como diagnóstico, não como nova arte.",
+  "references": [
+    {
+      "path": "docs/evidence/scene-visual-clareira.png",
+      "sha256": "da40be968543067bf542cc68d12353bfe02f3b0ac3b1190baef33acb8953a5ce"
+    }
+  ],
+  "presets": [
+    {
+      "id": "baseline",
+      "camera": {"x": 240, "y": 135, "width": 480, "height": 270},
+      "time_ms": 600,
+      "node_scales": {},
+      "materials": [],
+      "grade": {"light_rgb": [255, 255, 255], "light_strength_ppm": 0, "saturation_pct": 100, "contrast_pct": 100},
+      "particles": {"mode": "off"},
+      "reference": "docs/evidence/scene-visual-clareira.png",
+      "max_diff_ppm": 0
+    },
+    {
+      "id": "late-light",
+      "camera": {"x": 242, "y": 134, "width": 480, "height": 270},
+      "time_ms": 1000,
+      "node_scales": {"Batedora": [1.06, 1.04]},
+      "materials": [{"sprite": "Batedora", "role": "cool-shadow", "swatches": {"#1D162A": "#2C253C"}}],
+      "grade": {"light_rgb": [240, 218, 255], "light_strength_ppm": 360000, "saturation_pct": 92, "contrast_pct": 106},
+      "particles": {"mode": "off"},
+      "reference": "docs/evidence/scene-visual-clareira.png",
+      "max_diff_ppm": 0
+    },
+    {
+      "id": "emitter-probe",
+      "camera": {"x": 240, "y": 135, "width": 480, "height": 270},
+      "time_ms": 600,
+      "node_scales": {},
+      "materials": [],
+      "grade": {"light_rgb": [255, 255, 255], "light_strength_ppm": 0, "saturation_pct": 100, "contrast_pct": 100},
+      "particles": {
+        "mode": "authored-sprite",
+        "node": "Batedora",
+        "emitter": {"count": 3, "spread_px": 36, "rise_px": 22, "life_ms": 900, "scale_pct": 16}
+      },
+      "reference": "docs/evidence/scene-visual-clareira.png",
+      "max_diff_ppm": 0
+    }
+  ]
+}

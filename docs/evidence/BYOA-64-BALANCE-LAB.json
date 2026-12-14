@@ -1,0 +1,630 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 65,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "b6814ccf5caf61ccda7cfac8d73b42f854864294971297e8eed5ff6f9333fe5a",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-balance-lab"
+      ],
+      "exit": 0,
+      "log_sha256": "9401c9c16da0c11a7850bc2bd590f6418047005501cfd4571fcf329cbad09e4b"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_balance_lab.py"
+      ],
+      "exit": 0,
+      "log_sha256": "a9343f9382d7a8a82ff48964bfe89918d240679f0dfe21a0c63382c798e1a0f9"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "balance",
+        "run",
+        "--spec",
+        "fixtures/balance-lab/baseline.json",
+        "--candidate",
+        "fixtures/balance-lab/candidate.json",
+        "--seed",
+        "73",
+        "--trials",
+        "512",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "a1261e87f55826d88db2eae0bf6ecbb51e0cc4f82d38ced480118b874eedba32"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "balance",
+        "run",
+        "--spec",
+        "fixtures/balance-lab/baseline.json",
+        "--candidate",
+        "fixtures/balance-lab/candidate.json",
+        "--seed",
+        "73",
+        "--trials",
+        "512",
+        "--format",
+        "csv"
+      ],
+      "exit": 0,
+      "log_sha256": "bb61940383960558ea5c294ac60df106759c2161566910b76303b7edf15f31d0"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Tabelas de dados, curvas, fórmulas, limites e validação",
+      "verification": "Tabelas reais de experimento e candidato com fórmulas inteiras, interpolação por rank e limite central de dois milhões de turnos; negativos verificam orçamento, referências, ciclos e tipos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Monte Carlo, batalhas, vitórias, tempos, progressão e loot",
+      "verification": "Batalhas por turno com oráculo analítico de 50%, streams independentes, taxas, percentis e contagem explícita de censura. Odds exatas, histograma e regressão do loot nativo com 200000 sorteios e pickup do template real.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Economia, crafting e estratégias dominantes",
+      "verification": "Venda de unidade obtida, compras e taxa de receita condicionadas a saldo suficiente, sem gasto parcial; fronteira exata nas três métricas declaradas revela tradeoff.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Comparação, experimentos e exportação",
+      "verification": "Comparação pareada por seed e IDs; mudança em um nó da curva alterou apenas a estratégia alvo. JSON e CSV trazem as variantes e deltas; um gate reprovado produz saída 3 quando solicitado.",
+      "result": "pass"
+    }
+  ],
+  "experiment": {
+    "schema": "mossrail.balance-report/v1",
+    "seed": 73,
+    "trials": 512,
+    "turn_budget": 491520,
+    "strategies": {
+      "assalto": {
+        "observations": 512,
+        "wins": 8645,
+        "battles": 10240,
+        "win_ppm": 844238,
+        "reached": 512,
+        "reached_ppm": 1000000,
+        "loot": {
+          "fio": 4708,
+          "metal": 3284,
+          "selo": 653
+        },
+        "turns": {
+          "count": 10240,
+          "p50": 3,
+          "p95": 4
+        },
+        "ticks": {
+          "count": 10240,
+          "p50": 27,
+          "p95": 36
+        },
+        "goal_round": {
+          "count": 512,
+          "p50": 7,
+          "p95": 10,
+          "unreached_count": 0
+        },
+        "wallet": {
+          "count": 512,
+          "p50": 359,
+          "p95": 401,
+          "sum": 183651
+        },
+        "crafted": {
+          "count": 512,
+          "p50": 0,
+          "p95": 0,
+          "sum": 0
+        },
+        "spent": {
+          "count": 512,
+          "p50": 0,
+          "p95": 0,
+          "sum": 0
+        },
+        "final_rank": {
+          "count": 512,
+          "p50": 4,
+          "p95": 4,
+          "sum": 2048
+        }
+      },
+      "vigilia": {
+        "observations": 512,
+        "wins": 10199,
+        "battles": 10240,
+        "win_ppm": 995996,
+        "reached": 512,
+        "reached_ppm": 1000000,
+        "loot": {
+          "fio": 5559,
+          "metal": 3870,
+          "selo": 770
+        },
+        "turns": {
+          "count": 10240,
+          "p50": 3,
+          "p95": 5
+        },
+        "ticks": {
+          "count": 10240,
+          "p50": 27,
+          "p95": 45
+        },
+        "goal_round": {
+          "count": 512,
+          "p50": 7,
+          "p95": 7,
+          "unreached_count": 0
+        },
+        "wallet": {
+          "count": 512,
+          "p50": 93,
+          "p95": 108,
+          "sum": 46229
+        },
+        "crafted": {
+          "count": 512,
+          "p50": 20,
+          "p95": 20,
+          "sum": 10240
+        },
+        "spent": {
+          "count": 512,
+          "p50": 225,
+          "p95": 246,
+          "sum": 116136
+        },
+        "final_rank": {
+          "count": 512,
+          "p50": 4,
+          "p95": 4,
+          "sum": 2048
+        }
+      }
+    },
+    "pareto": {
+      "criteria": [
+        "win_rate",
+        "goal_reach_rate",
+        "wallet_p50"
+      ],
+      "front": [
+        "assalto",
+        "vigilia"
+      ],
+      "dominated_by": {
+        "assalto": [],
+        "vigilia": []
+      },
+      "insufficient_observations": []
+    },
+    "checks": {
+      "assalto": [
+        {
+          "gate": "min_win_ppm",
+          "value": 844238,
+          "limit": 800000,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "max_goal_p95_round",
+          "value": 10,
+          "limit": 12,
+          "kind": "max",
+          "passed": true
+        },
+        {
+          "gate": "min_goal_ppm",
+          "value": 1000000,
+          "limit": 980000,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "min_wallet_p50",
+          "value": 359,
+          "limit": 65,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "max_p95_ticks",
+          "value": 36,
+          "limit": 54,
+          "kind": "max",
+          "passed": true
+        }
+      ],
+      "vigilia": [
+        {
+          "gate": "min_win_ppm",
+          "value": 995996,
+          "limit": 800000,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "max_goal_p95_round",
+          "value": 7,
+          "limit": 12,
+          "kind": "max",
+          "passed": true
+        },
+        {
+          "gate": "min_goal_ppm",
+          "value": 1000000,
+          "limit": 980000,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "min_wallet_p50",
+          "value": 93,
+          "limit": 65,
+          "kind": "min",
+          "passed": true
+        },
+        {
+          "gate": "max_p95_ticks",
+          "value": 45,
+          "limit": 54,
+          "kind": "max",
+          "passed": true
+        }
+      ]
+    },
+    "passed": true,
+    "source_sha256": "f1cff053bb25de140a04bd0c6e602bbb8bc8fc145f157448317d9c4c63987554",
+    "loot_expected_per_victory": {
+      "metal": {
+        "numerator": 5,
+        "denominator": 13
+      },
+      "fio": {
+        "numerator": 7,
+        "denominator": 13
+      },
+      "selo": {
+        "numerator": 1,
+        "denominator": 13
+      }
+    },
+    "progression_curve": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        28
+      ],
+      [
+        3,
+        70
+      ],
+      [
+        4,
+        130
+      ]
+    ],
+    "candidate": {
+      "strategies": {
+        "assalto": {
+          "observations": 512,
+          "wins": 8802,
+          "battles": 10240,
+          "win_ppm": 859570,
+          "reached": 512,
+          "reached_ppm": 1000000,
+          "loot": {
+            "fio": 4797,
+            "metal": 3339,
+            "selo": 666
+          },
+          "turns": {
+            "count": 10240,
+            "p50": 3,
+            "p95": 4
+          },
+          "ticks": {
+            "count": 10240,
+            "p50": 27,
+            "p95": 36
+          },
+          "goal_round": {
+            "count": 512,
+            "p50": 7,
+            "p95": 9,
+            "unreached_count": 0
+          },
+          "wallet": {
+            "count": 512,
+            "p50": 364,
+            "p95": 403,
+            "sum": 186076
+          },
+          "crafted": {
+            "count": 512,
+            "p50": 0,
+            "p95": 0,
+            "sum": 0
+          },
+          "spent": {
+            "count": 512,
+            "p50": 0,
+            "p95": 0,
+            "sum": 0
+          },
+          "final_rank": {
+            "count": 512,
+            "p50": 4,
+            "p95": 4,
+            "sum": 2048
+          }
+        },
+        "vigilia": {
+          "observations": 512,
+          "wins": 10199,
+          "battles": 10240,
+          "win_ppm": 995996,
+          "reached": 512,
+          "reached_ppm": 1000000,
+          "loot": {
+            "fio": 5559,
+            "metal": 3870,
+            "selo": 770
+          },
+          "turns": {
+            "count": 10240,
+            "p50": 3,
+            "p95": 5
+          },
+          "ticks": {
+            "count": 10240,
+            "p50": 27,
+            "p95": 45
+          },
+          "goal_round": {
+            "count": 512,
+            "p50": 7,
+            "p95": 7,
+            "unreached_count": 0
+          },
+          "wallet": {
+            "count": 512,
+            "p50": 93,
+            "p95": 108,
+            "sum": 46229
+          },
+          "crafted": {
+            "count": 512,
+            "p50": 20,
+            "p95": 20,
+            "sum": 10240
+          },
+          "spent": {
+            "count": 512,
+            "p50": 225,
+            "p95": 246,
+            "sum": 116136
+          },
+          "final_rank": {
+            "count": 512,
+            "p50": 4,
+            "p95": 4,
+            "sum": 2048
+          }
+        }
+      },
+      "pareto": {
+        "criteria": [
+          "win_rate",
+          "goal_reach_rate",
+          "wallet_p50"
+        ],
+        "front": [
+          "assalto",
+          "vigilia"
+        ],
+        "dominated_by": {
+          "assalto": [],
+          "vigilia": []
+        },
+        "insufficient_observations": []
+      },
+      "checks": {
+        "assalto": [
+          {
+            "gate": "min_win_ppm",
+            "value": 859570,
+            "limit": 800000,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "max_goal_p95_round",
+            "value": 9,
+            "limit": 12,
+            "kind": "max",
+            "passed": true
+          },
+          {
+            "gate": "min_goal_ppm",
+            "value": 1000000,
+            "limit": 980000,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "min_wallet_p50",
+            "value": 364,
+            "limit": 65,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "max_p95_ticks",
+            "value": 36,
+            "limit": 54,
+            "kind": "max",
+            "passed": true
+          }
+        ],
+        "vigilia": [
+          {
+            "gate": "min_win_ppm",
+            "value": 995996,
+            "limit": 800000,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "max_goal_p95_round",
+            "value": 7,
+            "limit": 12,
+            "kind": "max",
+            "passed": true
+          },
+          {
+            "gate": "min_goal_ppm",
+            "value": 1000000,
+            "limit": 980000,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "min_wallet_p50",
+            "value": 93,
+            "limit": 65,
+            "kind": "min",
+            "passed": true
+          },
+          {
+            "gate": "max_p95_ticks",
+            "value": 45,
+            "limit": 54,
+            "kind": "max",
+            "passed": true
+          }
+        ]
+      },
+      "passed": true,
+      "source_sha256": "199d064b5692a2ef9b5573a1183fe07f142cb06cf01276effe6b9ae712fe794e",
+      "loot_expected_per_victory": {
+        "metal": {
+          "numerator": 5,
+          "denominator": 13
+        },
+        "fio": {
+          "numerator": 7,
+          "denominator": 13
+        },
+        "selo": {
+          "numerator": 1,
+          "denominator": 13
+        }
+      },
+      "progression_curve": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          3,
+          70
+        ],
+        [
+          4,
+          130
+        ]
+      ]
+    },
+    "comparison": {
+      "strategies": {
+        "assalto": {
+          "observations": 0,
+          "wins": 157,
+          "battles": 0,
+          "win_ppm": 15332,
+          "reached": 0,
+          "reached_ppm": 0,
+          "goal_round_unreached_count": 0,
+          "goal_round_p50": 0,
+          "goal_round_p95": -1,
+          "turns_p50": 0,
+          "turns_p95": 0,
+          "ticks_p50": 0,
+          "ticks_p95": 0,
+          "wallet_p50": 5,
+          "wallet_p95": 2,
+          "wallet_sum": 2425,
+          "crafted_p50": 0,
+          "crafted_p95": 0,
+          "crafted_sum": 0,
+          "spent_p50": 0,
+          "spent_p95": 0,
+          "spent_sum": 0,
+          "final_rank_p50": 0,
+          "final_rank_p95": 0,
+          "loot": {
+            "fio": 89,
+            "metal": 55,
+            "selo": 13
+          }
+        },
+        "vigilia": {
+          "observations": 0,
+          "wins": 0,
+          "battles": 0,
+          "win_ppm": 0,
+          "reached": 0,
+          "reached_ppm": 0,
+          "goal_round_unreached_count": 0,
+          "goal_round_p50": 0,
+          "goal_round_p95": 0,
+          "turns_p50": 0,
+          "turns_p95": 0,
+          "ticks_p50": 0,
+          "ticks_p95": 0,
+          "wallet_p50": 0,
+          "wallet_p95": 0,
+          "wallet_sum": 0,
+          "crafted_p50": 0,
+          "crafted_p95": 0,
+          "crafted_sum": 0,
+          "spent_p50": 0,
+          "spent_p95": 0,
+          "spent_sum": 0,
+          "final_rank_p50": 0,
+          "final_rank_p95": 0,
+          "loot": {
+            "fio": 0,
+            "metal": 0,
+            "selo": 0
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Combat, XP and economy are offline model estimates, not native runtime timing. Only the separate loot test compares native game draws.",
+    "Pareto is based on declared outcomes, not universal dominance. Observed samples and exact theoretical item probabilities are distinguished."
+  ]
+}

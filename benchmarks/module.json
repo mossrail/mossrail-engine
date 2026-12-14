@@ -1,0 +1,28 @@
+{
+  "namespace": "benchmarks",
+  "maturity": "partial",
+  "paths": [
+    "docs/NATIVE-BENCHMARK.md",
+    "fixtures/native-benchmark-v1.json",
+    "tests/native_benchmark.py",
+    "tools/benchmark_nav.py",
+    "tools/native_benchmark.py",
+    "tools/perf_budget.py"
+  ],
+  "entrypoints": [
+    {
+      "path": "tools/native_benchmark.py",
+      "kind": "command",
+      "usage": "python3 tools/native_benchmark.py --engine build/engine"
+    },
+    {
+      "path": "docs/NATIVE-BENCHMARK.md",
+      "kind": "document",
+      "usage": "Oráculos de regressão de navegação, consulta física e replay nativo."
+    }
+  ],
+  "limits": [
+    "Mede casos versionados locais e duração de parede; não comprova paridade geral com outras engines.",
+    "Não há cobertura completa de GPU, dispositivos físicos, custo ou produção de agentes."
+  ]
+}

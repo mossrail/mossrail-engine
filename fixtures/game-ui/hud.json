@@ -1,0 +1,374 @@
+{
+  "schema": "mossrail.game-ui/v1",
+  "theme": {
+    "background": "#101c20",
+    "surface": "#22363b",
+    "text": "#f1eee0",
+    "accent": "#edc791",
+    "font": "system-ui",
+    "scale": 1
+  },
+  "components": [
+    {
+      "id": "hud-canvas",
+      "type": "canvas",
+      "children": [
+        {
+          "id": "hud",
+          "type": "hud",
+          "anchor": "top-left",
+          "padding": 12,
+          "gap": 8,
+          "children": [
+            {
+              "id": "quest-label",
+              "type": "text",
+              "text": "Patrulha do cais"
+            },
+            {
+              "id": "progress",
+              "type": "progress",
+              "label": "Balizas verificadas",
+              "max": 8,
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-menu",
+      "type": "flex",
+      "direction": "row",
+      "gap": 12,
+      "padding": 12,
+      "children": [
+        {
+          "id": "open-map",
+          "type": "button",
+          "label": "Abrir diário",
+          "target": "journal-modal"
+        },
+        {
+          "id": "show-hint",
+          "type": "button",
+          "label": "Controles",
+          "tooltip": "Use as setas ou o direcional para navegar."
+        },
+        {
+          "id": "font-bitmap",
+          "type": "atlas-text",
+          "text": "A1",
+          "asset": "letters",
+          "atlas": {
+            "line_height": 9,
+            "fallback": "?",
+            "glyphs": {
+              "A": {
+                "rect": [
+                  45,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "rect": [
+                  20,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              },
+              "?": {
+                "rect": [
+                  40,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "scale": 4,
+          "mode": "bitmap"
+        },
+        {
+          "id": "font-sdf",
+          "type": "atlas-text",
+          "text": "A1",
+          "asset": "letters",
+          "atlas": {
+            "line_height": 9,
+            "fallback": "?",
+            "glyphs": {
+              "A": {
+                "rect": [
+                  45,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "rect": [
+                  20,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              },
+              "?": {
+                "rect": [
+                  40,
+                  0,
+                  3,
+                  8
+                ],
+                "advance": 4,
+                "bearing": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "scale": 4,
+          "mode": "sdf"
+        }
+      ]
+    },
+    {
+      "id": "journal-modal",
+      "type": "modal",
+      "label": "Diário da patrulha",
+      "children": [
+        {
+          "id": "menu-tabs",
+          "type": "tabs",
+          "children": [
+            {
+              "id": "routes-tab",
+              "type": "tab",
+              "label": "Rotas",
+              "children": [
+                {
+                  "id": "routes-list",
+                  "type": "virtual-list",
+                  "label": "Rotas da patrulha",
+                  "rows": [
+                    "Rota 01 · Verificação do cais",
+                    "Rota 02 · Verificação do farol",
+                    "Rota 03 · Verificação da praça",
+                    "Rota 04 · Verificação do jardim",
+                    "Rota 05 · Verificação do cais",
+                    "Rota 06 · Verificação do farol",
+                    "Rota 07 · Verificação da praça",
+                    "Rota 08 · Verificação do jardim",
+                    "Rota 09 · Verificação do cais",
+                    "Rota 10 · Verificação do farol",
+                    "Rota 11 · Verificação da praça",
+                    "Rota 12 · Verificação do jardim",
+                    "Rota 13 · Verificação do cais",
+                    "Rota 14 · Verificação do farol",
+                    "Rota 15 · Verificação da praça",
+                    "Rota 16 · Verificação do jardim",
+                    "Rota 17 · Verificação do cais",
+                    "Rota 18 · Verificação do farol",
+                    "Rota 19 · Verificação da praça",
+                    "Rota 20 · Verificação do jardim",
+                    "Rota 21 · Verificação do cais",
+                    "Rota 22 · Verificação do farol",
+                    "Rota 23 · Verificação da praça",
+                    "Rota 24 · Verificação do jardim",
+                    "Rota 25 · Verificação do cais",
+                    "Rota 26 · Verificação do farol",
+                    "Rota 27 · Verificação da praça",
+                    "Rota 28 · Verificação do jardim",
+                    "Rota 29 · Verificação do cais",
+                    "Rota 30 · Verificação do farol",
+                    "Rota 31 · Verificação da praça",
+                    "Rota 32 · Verificação do jardim",
+                    "Rota 33 · Verificação do cais",
+                    "Rota 34 · Verificação do farol",
+                    "Rota 35 · Verificação da praça",
+                    "Rota 36 · Verificação do jardim",
+                    "Rota 37 · Verificação do cais",
+                    "Rota 38 · Verificação do farol",
+                    "Rota 39 · Verificação da praça",
+                    "Rota 40 · Verificação do jardim",
+                    "Rota 41 · Verificação do cais",
+                    "Rota 42 · Verificação do farol",
+                    "Rota 43 · Verificação da praça",
+                    "Rota 44 · Verificação do jardim",
+                    "Rota 45 · Verificação do cais",
+                    "Rota 46 · Verificação do farol",
+                    "Rota 47 · Verificação da praça",
+                    "Rota 48 · Verificação do jardim",
+                    "Rota 49 · Verificação do cais",
+                    "Rota 50 · Verificação do farol"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "options-tab",
+              "type": "tab",
+              "label": "Opções",
+              "children": [
+                {
+                  "id": "options-panel",
+                  "type": "grid",
+                  "columns": 2,
+                  "gap": 8,
+                  "padding": 8,
+                  "children": [
+                    {
+                      "id": "brightness",
+                      "type": "slider",
+                      "label": "Brilho da interface",
+                      "min": 0,
+                      "max": 100,
+                      "value": 60
+                    },
+                    {
+                      "id": "show-objectives",
+                      "type": "checkbox",
+                      "label": "Exibir objetivos",
+                      "value": true
+                    },
+                    {
+                      "id": "legend-style",
+                      "type": "select",
+                      "label": "Detalhe das legendas",
+                      "options": [
+                        {
+                          "id": "brief",
+                          "label": "Breve"
+                        },
+                        {
+                          "id": "full",
+                          "label": "Completo"
+                        }
+                      ],
+                      "value": "brief"
+                    },
+                    {
+                      "id": "route-summary",
+                      "type": "table",
+                      "label": "Estado das rotas",
+                      "columns": [
+                        "Área",
+                        "Estado"
+                      ],
+                      "rows": [
+                        [
+                          "Cais",
+                          "Liberada"
+                        ],
+                        [
+                          "Farol",
+                          "Em revisão"
+                        ]
+                      ]
+                    },
+                    {
+                      "id": "route-marker",
+                      "type": "text",
+                      "text": "Marcador do cais",
+                      "draggable": true
+                    },
+                    {
+                      "id": "route-drop",
+                      "type": "panel",
+                      "dropTarget": true,
+                      "padding": 8,
+                      "children": [
+                        {
+                          "id": "drop-label",
+                          "type": "text",
+                          "text": "Área de inspeção"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-marker",
+      "type": "diegetic",
+      "text": "Farol",
+      "point": [
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "world-behind",
+      "type": "diegetic",
+      "text": "Observatório",
+      "point": [
+        0,
+        0,
+        2
+      ]
+    }
+  ],
+  "camera": {
+    "matrix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "assets": {
+    "letters": {
+      "path": "fixtures/workshop/letras.png",
+      "sha256": "1f1724b36930b0ac949b3e150f420a6b5ce7203e654f449f0af7e8b685fc3aa3"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 69,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_components.py",
+        "<native-engine>"
+      ],
+      "exit": 0,
+      "log_sha256": "08da17871b5d3826f3663ee97c6ee75dcdae6ee4fd230b161404def5936cdd11"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_component_compositions.py"
+      ],
+      "exit": 0,
+      "log_sha256": "55f9f369f458a8f43c225ad9b20b14c49ec2146f760d4cb365fdf99bbebafcda"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "components",
+        "catalog"
+      ],
+      "exit": 0,
+      "log_sha256": "05bf404f67238ae5af728c873b35f9e23f505f2f65c9febdff86cec50a25f478"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "components",
+        "run",
+        "--plan",
+        "fixtures/reusable-components/beacon.json",
+        "--local-transport"
+      ],
+      "exit": 0,
+      "log_sha256": "8f50db3c58becebc7e049d4711eab181166f2fe51a1402a664d24f576aca9c7b"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "components",
+        "run",
+        "--plan",
+        "fixtures/reusable-components/courier.json"
+      ],
+      "exit": 0,
+      "log_sha256": "e3681314199dfe6a0d46438a4e950abe46d79b6aeecad4ca25b92bb2153ac506"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "components",
+        "run",
+        "--plan",
+        "fixtures/reusable-components/native.json",
+        "--native-check"
+      ],
+      "exit": 0,
+      "log_sha256": "d46aa5452caca3b0bc42809353c75b9152ccf37f22962c4f9d1d6822a3556c4b"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Atores, veículos, câmeras, combate fictício, habilidades, equipamento e interação",
+      "verification": "Ações reais nos 28 tipos, estado isolado, veículo move e câmera acompanha; nove amostras reais da engine atualizam personagem/câmera; treino consome carga e não altera alvo.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Inventário, crafting, construção, economia, coleta, agricultura e sobrevivência",
+      "verification": "Receita consome estoque, sítio de construção é ocupado, clima e recursos avançam; depósito/colheita geram recibos, inventário rejeita reaproveitamento; mercado/sobrevivência atualizam valores.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Diálogos, missões, progressão, tutorial, menus e ajustes",
+      "verification": "Objetivos ordenados, recompensa uma vez após completar, texto/seleção, pilha de menu e preferências verificadas nos fluxos distintos.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Facções, reputação, percepção, furtividade, spawn e clima",
+      "verification": "Estado lógico observável, rotação de pontos de spawn, cooldown, detecção acumulada e transição linear por tick.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Checkpoints, slots e transporte multiplayer local",
+      "verification": "Restauração por catálogo/revisão/checksum, CAS, quadro serial por par transmitido em socket Unix e replay rejeitado.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Opcionais, extensíveis, substituíveis, documentados e testados",
+      "verification": "Expedição e correio reutilizam os mesmos contratos; protótipo custom só por dados sem mudar núcleo; extensão inválida tipada e save de outra definição recusado.",
+      "result": "pass"
+    }
+  ],
+  "preview": {
+    "builtins": 28,
+    "example_instances": 31,
+    "accepted_operations": 66,
+    "native_samples": 9,
+    "world_camera_eye": [
+      20,
+      4,
+      10
+    ],
+    "local_peer_bytes": 308
+  },
+  "limits": [
+    "Headless component layer, not ECS replacement. Native bridge is the pinned runtime-check workflow, not a generic editor node binding.",
+    "Stealth, spawn and climate are logical components, not rendered/VFX subsystems. Local socket transport is not remote multiplayer service or authentication.",
+    "No new art, external network or publication."
+  ]
+}

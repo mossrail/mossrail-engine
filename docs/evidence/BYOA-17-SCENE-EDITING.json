@@ -1,0 +1,255 @@
+{
+  "schema": "mossrail.scene-editing-acceptance/v1",
+  "section": 49,
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "clauses": [
+    "Gizmos 2D para posição, rotação e escala locais/globais e pivô de sprite exportável; espaço 3D com pose/escala de caixas, posição de elementos e rotação de malha da maquete.",
+    "Encaixe em grade, vértice e superfície 2D; alinhamento, distribuição, agrupamento e duplicação de ramos com refs internas preservadas.",
+    "Instância por arquivo ou por referência local com SHA-256, materialização nativa e revisão explícita de fontes alteradas.",
+    "Seleção por região/tipo, ocultação e isolamento de ramos e bloqueio de operações, sem alterar os bytes da cena.",
+    "Régua mundial, splines salvas e volumes de autoria com eventos e checkpoint 2D verificados em jogo.",
+    "Terreno 2D ortogonal com pincel/paleta e campo de altura 3D com malha renderizada pela engine; edição de colisores 2D e prova de bloqueio espacial movido no jogo.",
+    "Prévias reais de luz, áudio, animação e partículas; parâmetros exportados pelo editor afetam pixels e PCM no jogo, com paridade Linux/WebAssembly."
+  ],
+  "programs": [
+    {
+      "argv": [
+        "python3",
+        "tests/test_editor_scene_authoring.py",
+        "--engine",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "47adafc2dc759be1e0ca7625237c041ff32e102bea95337c65d4dc7390708430"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_scene_effects.cjs",
+        "tools/scene-editor.html",
+        "build/engine",
+        "--runtime-roundtrip"
+      ],
+      "exit": 0,
+      "log_sha256": "903bd291d458904ac2053a55ab16ae19c026187c17b4b5fb41cea174663940c6"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/scene_space_editor.cjs",
+        "tools/scene-space-editor.html",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "903bd291d458904ac2053a55ab16ae19c026187c17b4b5fb41cea174663940c6"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_spatial_route.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "bf59f1f0410fba1a2b05bb42335415ad76c3557cd13b38ff9a62ba02e875f8cb"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_prefab_plan.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "2346af6c8c5d4e85234a2ee1ba7069983d9405b81bfb4178377426e8d991a41b"
+    },
+    {
+      "argv": [
+        "node",
+        "tests/test_editor_scene_animation_preview.cjs"
+      ],
+      "exit": 0,
+      "log_sha256": "c057aff69ab5eec1ef126af5004b89d87069d881ff1e2e081f190845df16f0ad"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_scene_effects.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "ee438534f598733db4c9edf9a20276dea1bf412c715ab90f8370ab3a5f17c031"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_scene_volumes.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "ee438534f598733db4c9edf9a20276dea1bf412c715ab90f8370ab3a5f17c031"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/runtime_scene_colliders.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "ee438534f598733db4c9edf9a20276dea1bf412c715ab90f8370ab3a5f17c031"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/native_checkpoints.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "ee438534f598733db4c9edf9a20276dea1bf412c715ab90f8370ab3a5f17c031"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_linked_prefabs.py",
+        "build/engine",
+        "--dispatcher"
+      ],
+      "exit": 0,
+      "log_sha256": "b3744c43cb1b36af3aa4e77f9092459272c034d53d5d9f95c048d55d5a2285fb"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/test_mossrail_terrain3d.py",
+        "build/engine"
+      ],
+      "exit": 0,
+      "log_sha256": "b3744c43cb1b36af3aa4e77f9092459272c034d53d5d9f95c048d55d5a2285fb"
+    },
+    {
+      "argv": [
+        "python3",
+        "tests/portable_runtime.py",
+        "--engine",
+        "build/engine",
+        "--project",
+        "FIXTURE",
+        "--input",
+        "FIXTURE/input.json",
+        "--build",
+        "PORTABLE",
+        "--frames",
+        "200"
+      ],
+      "exit": 0,
+      "log_sha256": "21deff96b8dabc728078b4383f6e2f58ab5c044458b02c616481d41690bcd36f"
+    }
+  ],
+  "portable": {
+    "frames": 200,
+    "states_exact": 200,
+    "rgba_exact": 200,
+    "pcm_blocks_exact": 200,
+    "offline_browser": true,
+    "keyboard": true,
+    "touch_portrait_landscape": true,
+    "goal": true,
+    "events": [
+      "dialogue_end",
+      "goal",
+      "interact",
+      "step",
+      "volume_enter",
+      "volume_exit"
+    ],
+    "index_sha256": "64df5efa8b0a896856d1a4d36da475dcfd734eaf4cef7eae1734bd76d69d9544"
+  },
+  "spatial": {
+    "space3d": true,
+    "maquette": true,
+    "actual_canvas_pick": true,
+    "orbital_projection": true,
+    "local_undo": true,
+    "negative_spawn_overlap": true,
+    "billboard_native": true,
+    "native_indexed_pixels": 57600,
+    "native_maquette_triangles": 16,
+    "native_collision_x": [
+      1.7,
+      2.7000000000000015
+    ],
+    "touch_emulated": true,
+    "no_network": true
+  },
+  "route": {
+    "offline_navigation_to_spatial_editor": true,
+    "preserves_2d_autosave": true
+  },
+  "prefab_plan": {
+    "editor_sha256_plan": true,
+    "offline_file_inputs": true,
+    "materialized_in_cli": true,
+    "changed_bytes_rejected": true
+  },
+  "animation": {
+    "real_sprite_samples": 3,
+    "seek_repeat_verified": true,
+    "repeat_channel_difference": 18,
+    "editor_source_transform_unmodified": true
+  },
+  "runtime": [
+    {
+      "native_real_game": true,
+      "authored_light_pixels": true,
+      "authored_particle_pixels": true,
+      "authored_square_wave_pcm": true,
+      "telemetry_unmodified": true,
+      "deterministic": true,
+      "invalid_recipes_rejected": true
+    },
+    {
+      "ok": true,
+      "frames": 200,
+      "actual_transitions": [
+        [
+          0,
+          "volume_enter",
+          "early"
+        ],
+        [
+          93,
+          "volume_exit",
+          "early"
+        ],
+        [
+          109,
+          "volume_enter",
+          "zone-z"
+        ],
+        [
+          109,
+          "volume_enter",
+          "zone-a"
+        ],
+        [
+          144,
+          "volume_exit",
+          "zone-z"
+        ],
+        [
+          144,
+          "volume_exit",
+          "zone-a"
+        ]
+      ],
+      "unchanged_world": true,
+      "resume_exact": true,
+      "portable": false
+    }
+  ],
+  "editor_art_regenerated": false,
+  "physical_android_tested": false,
+  "limits": [
+    "Encaixe e a suíte completa de arranjo são ferramentas 2D; a viewport espacial edita Space3D e Maquette nos seus tipos nativos.",
+    "Heightfield é uma malha de maquete, sem física de altura nem streaming. Colisão espacial de sessão por caixas.",
+    "Vínculo de prefab resolve na validação/materialização; não atualiza objetos durante o jogo.",
+    "A prévia Canvas é aproximada; a paridade pixel/PCM é a do runtime Linux versus WebAssembly.",
+    "A autoria de cenas não conclui rig, renderizador, física geral 3D ou editores especializados dos outros tópicos."
+  ]
+}

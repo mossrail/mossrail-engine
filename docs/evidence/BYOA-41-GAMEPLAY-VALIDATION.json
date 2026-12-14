@@ -1,0 +1,474 @@
+{
+  "schema": "mossrail.topic-acceptance/v1",
+  "section": 53,
+  "status": "complete",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "engine_sha256": "a9317f4e53ada4a51875a99cb1f1e4d68bbb64139e7555f431c6882ebee79dae",
+  "checks": [
+    {
+      "argv": [
+        "make",
+        "test-agent-gameplay-validation"
+      ],
+      "exit": 0,
+      "log_sha256": "8daaac8f66a88bd281c07ce971816ace59799040b282f37012757430cac2095b"
+    },
+    {
+      "argv": [
+        "tests/test_mossrail_level_mission.py",
+        "make",
+        "test-agent-level-blockout"
+      ],
+      "exit": 0,
+      "log_sha256": "8a0a8f30abe02e67832b724b25aeb393a92cc225265da03a3378c8ea0a9503c1"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "gameplay",
+        "validate",
+        "--suite",
+        "suite.json",
+        "--require-pass"
+      ],
+      "exit": 0,
+      "log_sha256": "d8192467bcbb4b794c9ced10f457fe6ec5d6137bd6323bb514d531a758440d59"
+    },
+    {
+      "argv": [
+        "python3",
+        "tools/mossrail_agent_reference.py",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "d42998e67a9d8a848f28567e11b4866b3cb8575dbc24b5a85f7fa0caf4682e1d"
+    },
+    {
+      "argv": [
+        "./mossrail",
+        "docs",
+        "index",
+        "--check"
+      ],
+      "exit": 0,
+      "log_sha256": "639340bd3d13a62abc6a921e35c2fb1842c294e5828e1a47af5b78135fdbb35d"
+    }
+  ],
+  "requirements": [
+    {
+      "criterion": "Níveis impossíveis, objetivos, portas, estados sem saída, missões incompletáveis e softlocks",
+      "verification": "A* real e exploração finita das declarações de missão; suite agrega sucesso, falha de mundo, impossibilidade e softlock sem confundir com prova universal.",
+      "result": "pass"
+    },
+    {
+      "criterion": "NPCs presos, limites, quedas e colisões",
+      "verification": "Checks de AABB e movimento no trace nativo, permanência e queda contínua parametrizadas, colisões e testemunha com primeiro quadro; Ronda real e negações controladas.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Referências narrativas, itens inacessíveis, loops, recompensas duplicadas e progressão",
+      "verification": "Entidades/eventos ligados por identidade observada, avaliação de transições, limites de repetição e ciclos declarados, sem indicar prova de acesso quando falta evento.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Vitória/derrota, checkpoints, saves e transições",
+      "verification": "Vitória nativa no frame 178, fluxo de derrota configurável, checkpoint restaurado com 100 quadros e ECS final idêntico ao contínuo; regressões recusam retomada divergente.",
+      "result": "pass"
+    },
+    {
+      "criterion": "Invariantes específicas, sem detector universal",
+      "verification": "Combina formatos declarativos tipados e predicados nativos sobre campos/eventos, relatórios de evidência, pass/fail e recusa de entradas inválidas.",
+      "result": "pass"
+    }
+  ],
+  "observed_gameplay": {
+    "schema": "mossrail.gameplay-validation-report/v1",
+    "passed": true,
+    "source_sha256": "06980eda616509b8dd8d4ea9978132da22bea2c5f33deba290d756989a0ef2d9",
+    "telemetry": {
+      "path": "continuous/telemetry.json",
+      "sha256": "9dcee4b90461f372ebfaa2f39f35d7b7d9028d4d0108d9f22d9f7057712bd42b",
+      "frames": 200
+    },
+    "checks": [
+      {
+        "id": "player-world-bounds",
+        "kind": "spatial",
+        "passed": true,
+        "evidence": {
+          "frame_count": 200,
+          "missing_frames": 0,
+          "out_of_bounds_frames": 0,
+          "missing_velocity_frames": 0,
+          "longest_stationary_frames": 71,
+          "longest_fall_frames": 0,
+          "collisions": 1,
+          "first_failure": null
+        }
+      },
+      {
+        "id": "keeper-before-victory",
+        "kind": "lifecycle",
+        "passed": true,
+        "evidence": {
+          "terminal": "victory",
+          "goal_frame": 178,
+          "defeat_frame": null,
+          "minimum_goal_frame": 170,
+          "progress_frames": [
+            19,
+            178
+          ],
+          "transition_frames": [
+            {
+              "from_frame": 19,
+              "to_frame": 178
+            }
+          ],
+          "event_repeats": [
+            {
+              "type": "interact",
+              "max": 1,
+              "observed": 1
+            },
+            {
+              "type": "goal",
+              "max": 1,
+              "observed": 1
+            }
+          ],
+          "max_consecutive_progress_cycles": 1,
+          "issues": []
+        }
+      },
+      {
+        "id": "keeper-narrative-reference",
+        "kind": "references",
+        "passed": true,
+        "evidence": {
+          "required_entities": [
+            {
+              "entity": "player",
+              "passed": true,
+              "status": "observed",
+              "frame": 0
+            },
+            {
+              "entity": "keeper",
+              "passed": true,
+              "status": "observed",
+              "frame": 0
+            }
+          ],
+          "narrative": [
+            {
+              "entity": "keeper",
+              "event": "interact",
+              "passed": true,
+              "status": "observed",
+              "frame": 19
+            }
+          ],
+          "objects": []
+        }
+      },
+      {
+        "id": "resume-from-frame-100",
+        "kind": "save_equivalence",
+        "passed": true,
+        "evidence": {
+          "start_frame": 100,
+          "compared_frames": 100,
+          "first_mismatching_frame": null,
+          "resumed_sha256": "e161034a39ff9fd9b23e4490a64a03d1de6e02431941ae54a9a373e2266e8f81",
+          "continuous_ecs_sha256": "abbee711fd9f5e048fc9eb814e13b556c75451950c3020bc54a083d71700c9ae",
+          "resumed_ecs_sha256": "abbee711fd9f5e048fc9eb814e13b556c75451950c3020bc54a083d71700c9ae",
+          "ecs_equal": true
+        }
+      },
+      {
+        "id": "final-goal",
+        "kind": "invariant",
+        "passed": true,
+        "evidence": {
+          "id": "final-goal",
+          "ok": true,
+          "checked_frames": 1,
+          "matching_frames": 1
+        }
+      }
+    ],
+    "world": {
+      "schema": 1,
+      "ok": true,
+      "model": {
+        "kind": "static_tile_topdown",
+        "tile_px": 16,
+        "movement": "cardinal",
+        "columns": 24,
+        "rows": 15,
+        "grid_sha256": "460f32077a525f1f45d12267f54f302e26399a93766e138f4311a69fef405213"
+      },
+      "sources": {
+        "project": {
+          "path": "project/project.json",
+          "sha256": "bf4472e8c136241b81a698d7e4d929adef280be9e714fefc2bd598fa5789503d"
+        },
+        "rules": {
+          "path": "level-rules.json",
+          "sha256": "77d62f680872a7065791d89a9384be914db42f2117b1dac3052fbc15c1c66f77"
+        }
+      },
+      "order": [
+        "spawn",
+        "north-lookout",
+        "east-street",
+        "goal"
+      ],
+      "waypoints": {
+        "spawn": [
+          5,
+          7
+        ],
+        "goal": [
+          15,
+          5
+        ],
+        "north-lookout": [
+          5,
+          1
+        ],
+        "east-street": [
+          13,
+          7
+        ]
+      },
+      "checks": [
+        {
+          "kind": "route",
+          "from": "spawn",
+          "to": "north-lookout",
+          "start": [
+            5,
+            7
+          ],
+          "end": [
+            5,
+            1
+          ],
+          "witness": {
+            "found": true,
+            "cost_milli_tiles": 10000,
+            "cells": 11,
+            "path_sha256": "c349b1737001a4548d9533dcbc6c01367b3ab646f644be4439da24d3751f5706",
+            "path": [
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          "status": "passed"
+        },
+        {
+          "kind": "route",
+          "from": "north-lookout",
+          "to": "east-street",
+          "start": [
+            5,
+            1
+          ],
+          "end": [
+            13,
+            7
+          ],
+          "witness": {
+            "found": true,
+            "cost_milli_tiles": 14000,
+            "cells": 15,
+            "path_sha256": "249be8306b036bd64184090b9db96f1a55b1f42f107993c250a27c5c4a8ee8c1",
+            "path": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                13,
+                7
+              ]
+            ]
+          },
+          "status": "passed"
+        },
+        {
+          "kind": "route",
+          "from": "east-street",
+          "to": "goal",
+          "start": [
+            13,
+            7
+          ],
+          "end": [
+            15,
+            5
+          ],
+          "witness": {
+            "found": true,
+            "cost_milli_tiles": 4000,
+            "cells": 5,
+            "path_sha256": "dfdd7e504bd914cfc4969f64a0522361a8fc9687e94c5b2a6f627ab54edd98a3",
+            "path": [
+              [
+                13,
+                7
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                14,
+                5
+              ],
+              [
+                15,
+                5
+              ]
+            ]
+          },
+          "status": "passed"
+        },
+        {
+          "kind": "sight",
+          "id": "clear-street",
+          "from": "spawn",
+          "to": "east-street",
+          "expect": "visible",
+          "actual": "visible",
+          "blocker": null,
+          "status": "passed"
+        },
+        {
+          "kind": "sight",
+          "id": "warehouse-occludes",
+          "from": "spawn",
+          "to": "north-lookout",
+          "expect": "occluded",
+          "actual": "occluded",
+          "blocker": {
+            "kind": "solid",
+            "cells": [
+              [
+                5,
+                4
+              ]
+            ]
+          },
+          "status": "passed"
+        }
+      ],
+      "diagnostics": []
+    }
+  },
+  "limits": [
+    "Native telemetry assertions depend on authored scenario, input, and evidence.",
+    "Static top-down mission search is bounded and does not disprove failures in undeclared runtime dynamics.",
+    "No general guarantee over all checkpoints, items, or game state histories."
+  ]
+}

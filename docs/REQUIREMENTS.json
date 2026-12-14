@@ -1,0 +1,2264 @@
+{
+  "version": 1,
+  "specification": "MOSSRAIL_SPECIFICATION.md",
+  "specification_sha256": "395bb642c4c1b72de3cc9e46bb7d6e7fc79a6e672a436e2d9bc248366cc9a5fe",
+  "baseline": "Mossrail Editor 06",
+  "milestone": "BYOA 92: benchmark de agentes",
+  "totals": {
+    "complete": 66,
+    "pending": 7,
+    "partial": 2
+  },
+  "state_legend": {
+    "pending": "No matching implementation credited",
+    "partial": "Some matching capability exists, the topic is not complete.",
+    "in_development": "Implementation in progress without an acceptance result",
+    "complete": "All criteria in the corresponding topic are satisfied and validated."
+  },
+  "requirements": [
+    {
+      "id": 1,
+      "title": "Princípios fundamentais",
+      "status": "complete",
+      "implemented_slice": "Fluxo local sem fornecedor com CLI/RPC/SDK/MCP, edição independente do motor, custódia editável, compatibilidade, jobs paralelos determinísticos e compilação incremental.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "AI-native, independência de modelos/fornecedores e operação offline",
+          "evidence": "docs/evidence/BYOA-85-FUNDACAO-AI-NATIVE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Paridade funcional entre editor, CLI e API nas operações verificadas",
+          "evidence": "docs/evidence/BYOA-85-FUNDACAO-AI-NATIVE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Arquitetura orientada a dados, módulos independentes, paralelismo/determinismo",
+          "evidence": "docs/evidence/BYOA-85-FUNDACAO-AI-NATIVE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Segurança, retrocompatibilidade, incremental e custo de resultados",
+          "evidence": "docs/evidence/BYOA-85-FUNDACAO-AI-NATIVE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Documentação sincronizada e propriedade de projeto sem alterar o núcleo",
+          "evidence": "docs/evidence/BYOA-85-FUNDACAO-AI-NATIVE.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Núcleo da engine",
+      "status": "complete",
+      "implemented_slice": "Kernel nativo com relógios, pausa seletiva, jobs e mensagens, arena/SIMD, reflexão e checkpoints, snapshots VFS, recarga e módulos declarativos.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Ciclo de vida, loop, timestep fixo/variável, escala, interpolação e pausa",
+          "evidence": "docs/evidence/BYOA-86-NUCLEO-NATIVO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Jobs, thread pool, eventos/mensagens/comandos e async",
+          "evidence": "docs/evidence/BYOA-86-NUCLEO-NATIVO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Alocadores, pool, detecção, SIMD e arquitetura",
+          "evidence": "docs/evidence/BYOA-86-NUCLEO-NATIVO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Serialização, reflexão e persistência",
+          "evidence": "docs/evidence/BYOA-86-NUCLEO-NATIVO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Recursos, VFS lógico, recarga, logging, plataformas e dependências",
+          "evidence": "docs/evidence/BYOA-86-NUCLEO-NATIVO.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Entity Component System (ECS)",
+      "status": "complete",
+      "implemented_slice": "ECS nativo tipado e refletido, sistemas por ondas, lotes, estados e recursos, observação, índice de arquétipos, seleção e replicação por delta verificada.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Entidades, componentes tipados, sistemas, processamento paralelo e consultas",
+          "evidence": "docs/evidence/BYOA-72-ECS-FLOW.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Arquétipos, filtros, hierarquia, tags, valores compartilhados e observadores",
+          "evidence": "docs/evidence/BYOA-72-ECS-FLOW.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Persistência/temporárias, command buffers, snapshots, serialização seletiva e replicação",
+          "evidence": "docs/evidence/BYOA-72-ECS-FLOW.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Inspeção semântica do estado, validação e dependências",
+          "evidence": "docs/evidence/BYOA-72-ECS-FLOW.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cenas e mundos",
+      "status": "complete",
+      "implemented_slice": "Composição local de fragmentos 2D/3D com referências cruzadas, partições, precisão decimal e estado parcial; adaptadores nativos e prefabs/híbridos legados verificados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Cenas 2D, 3D, híbridas, aninhadas e aditivas",
+          "evidence": "docs/evidence/BYOA-61-ANCHORED-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Transições, streaming, partição espacial, origin rebasing e precisão",
+          "evidence": "docs/evidence/BYOA-61-ANCHORED-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Prefabs, variantes, instâncias, templates, subcenas, camadas, grupos e volumes",
+          "evidence": "docs/evidence/BYOA-61-ANCHORED-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Persistência, referências cruzadas, estado global, saves parciais, validação e diffs",
+          "evidence": "docs/evidence/BYOA-61-ANCHORED-WORLD.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "CLI completa",
+      "status": "complete",
+      "implemented_slice": "CLI local com 28 famílias mapeadas, ferramentas tipadas, formatos e autocomplete, operações em lote prevalidado com CAS e export local verificado.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Descoberta, schemas, comandos conceituais e validação prévia",
+          "evidence": "docs/evidence/BYOA-58-CLI-OPERATIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "JSON, JSONL, texto compacto, silencioso, detalhado, não interativo, autocomplete e códigos",
+          "evidence": "docs/evidence/BYOA-58-CLI-OPERATIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Lotes, transações, dry run, filtros, campos, paginação, limites, cancelamento e prazo",
+          "evidence": "docs/evidence/BYOA-58-CLI-OPERATIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Relatórios, histórico, idempotência, rollback, versionamento, build/export/package",
+          "evidence": "docs/evidence/BYOA-58-CLI-OPERATIONS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "API universal para agentes",
+      "status": "complete",
+      "implemented_slice": "SDK Python, catálogo versionado, IPC UNIX por descritor conectado, stdio JSON-RPC/MCP, eventos de revisão canceláveis, escopo por método e concorrência CAS validados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "SDK, API local, IPC, JSON-RPC, MCP por stdio e eventos de edição",
+          "evidence": "docs/evidence/BYOA-63-LOCAL-AGENT-API.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Descoberta de capacidades, tipos, componentes, sistemas, recursos e contratos",
+          "evidence": "docs/evidence/BYOA-63-LOCAL-AGENT-API.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Validação, versionamento, permissões granulares, isolamento, concorrência, conflitos e cancelamento",
+          "evidence": "docs/evidence/BYOA-63-LOCAL-AGENT-API.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "MCP opcional, arquivos e terminal suficientes",
+          "evidence": "docs/evidence/BYOA-63-LOCAL-AGENT-API.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Compreensão semântica",
+      "status": "complete",
+      "implemented_slice": "Índice offline de símbolos, docs, grafos de cena/ECS e assets; filtros, diagnóstico por recorte, revisões, deltas e atualização incremental.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Grafos de entidades, componentes, sistemas e referências com ECS nativo, rig e cenas reais.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json"
+        },
+        {
+          "criterion": "Índices coordenados de símbolos C/C++, funções, classes, eventos, cenas, assets e documentação com posições rastreáveis.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json"
+        },
+        {
+          "criterion": "Busca combinável por nome, tipo, propriedade, relacionamento e finalidade, com projeções estruturadas e paginação por revisão.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json"
+        },
+        {
+          "criterion": "Detecção de referência quebrada, ciclo, incompatibilidade verificável e recurso sem referência no recorte declarado.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json"
+        },
+        {
+          "criterion": "Consulta incremental com projeções reutilizáveis, delta entre execuções e atualização automática durante a observação limitada.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Documentação para agentes",
+      "status": "complete",
+      "implemented_slice": "Documentação versionada com índice verificável, AGENTS local, referências automáticas, schemas, diagnósticos e receitas executadas em Linux.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Contrato AGENTS global, llms.txt e guia por namespace; índice JSON versionado fixa os hashes dos documentos e reprova deriva.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-19-AGENT-DOCS.json"
+        },
+        {
+          "criterion": "Referência Markdown e JSON determinística para o CLI realmente anunciado, ajuda nativa e negociação RPC/MCP nas duas permissões.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-19-AGENT-DOCS.json"
+        },
+        {
+          "criterion": "Receitas executáveis mínimas e avançadas para plataforma, RPG top-down, roguelike e sessão espacial; arquitetura, medição, depuração, migração, segurança e preparação de pacote local verificadas.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-19-AGENT-DOCS.json"
+        },
+        {
+          "criterion": "Esquemas versionados de componentes, arquivos, entradas, eventos e comandos testados contra CLI e protocolos reais, com casos inválidos.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-19-AGENT-DOCS.json"
+        },
+        {
+          "criterion": "Catálogo JSON/Markdown de erros, efeitos e drivers de custo, com limites, diagnósticos provocados por testes e alternativas rotuladas sem inventar depreciações.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-19-AGENT-DOCS.json"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Eficiência de tokens",
+      "status": "complete",
+      "implemented_slice": "Consultas reduzidas paginadas, resumo/deltas, índice persistente opt-in, contexto seletivo e métricas comparativas por tarefa.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Consultas seletivas e respostas compactas com campos únicos, filtros, orçamento UTF-8 e páginas vinculadas à revisão.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-20-TOKEN-EFFICIENCY.json"
+        },
+        {
+          "criterion": "Resumos hierárquicos e deltas/diffs seletivos entre revisões, com identidade UID explícita e estável para renomeações.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-20-TOKEN-EFFICIENCY.json"
+        },
+        {
+          "criterion": "Índice local de projeto com cache privado explicitamente opt-in, reaproveitamento entre processos e invalidação por bytes, esquema e workspace.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-20-TOKEN-EFFICIENCY.json"
+        },
+        {
+          "criterion": "Documentação e descoberta seletiva de ferramentas sob demanda, lote de operações de leitura, limites e referências com hash, arquivo e linha.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-20-TOKEN-EFFICIENCY.json"
+        },
+        {
+          "criterion": "Compressão de diagnósticos em grupos sem repetir mensagens brutas e métricas reais por tarefa com bytes UTF-8 e equivalência verificadas.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-20-TOKEN-EFFICIENCY.json"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Feedback visual",
+      "status": "complete",
+      "implemented_slice": "Frames e gravação nativos offscreen, overlays, comparação exata, buffers CPU 3D e capturas de UI/semântica em Chromium.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Screenshots, regiões, cenas, câmeras, UI, gravação e offscreen",
+          "evidence": "docs/evidence/BYOA-46-VISUAL-FEEDBACK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Comparação visual, regressão e resoluções",
+          "evidence": "docs/evidence/BYOA-46-VISUAL-FEEDBACK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Colisores, caixas de cobertura, luz, profundidade, normais, navegação, overdraw e limites",
+          "evidence": "docs/evidence/BYOA-46-VISUAL-FEEDBACK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Metadados visíveis, coordenadas, elementos ocultos e árvore de UI",
+          "evidence": "docs/evidence/BYOA-46-VISUAL-FEEDBACK.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Simulação de gameplay",
+      "status": "complete",
+      "implemented_slice": "Simulação headless em faixas nativas, cinco entradas virtuais, inspeção de ticks e eventos, atraso/perda determinísticos e replay com checkpoint verificado.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Simulação de teclado, mouse, controle, toque e dispositivos virtuais",
+          "evidence": "docs/evidence/BYOA-68-GAMEPLAY-SIM.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Quadro a quadro, avanço/retrocesso, acelerado/lento e pausa",
+          "evidence": "docs/evidence/BYOA-68-GAMEPLAY-SIM.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Sementes, estado, entidades, eventos, replay e checkpoint",
+          "evidence": "docs/evidence/BYOA-68-GAMEPLAY-SIM.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Múltiplas faixas no headless, latência e perda de pacotes",
+          "evidence": "docs/evidence/BYOA-68-GAMEPLAY-SIM.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Diagnóstico estruturado",
+      "status": "complete",
+      "implemented_slice": "Diagnósticos normalizados por domínio, localização e pilha controladas, documentação, agrupamento reproduzível e comparação com baseline.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Stack traces, localização, códigos estáveis, causas, sugestões e documentação",
+          "evidence": "docs/evidence/BYOA-45-STRUCTURED-DIAGNOSTICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Compilação, execução, renderização, física, áudio, rede, assets e desempenho",
+          "evidence": "docs/evidence/BYOA-45-STRUCTURED-DIAGNOSTICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Agrupamento, reprodução e regressões",
+          "evidence": "docs/evidence/BYOA-45-STRUCTURED-DIAGNOSTICS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Segurança e colaboração",
+      "status": "complete",
+      "implemented_slice": "Políticas e importação inerte, limites Linux e staging pinado, concorrência CAS com atribuição, revisão de recuperação e atestado local Ed25519.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Permissões por projeto/ferramenta/diretório/operação e segurança de imports",
+          "evidence": "docs/evidence/BYOA-83-GOVERNANCA-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "CPU, memória, armazenamento e execução",
+          "evidence": "docs/evidence/BYOA-83-GOVERNANCA-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Aprovação, auditoria, transações, snapshots e rollback",
+          "evidence": "docs/evidence/BYOA-83-GOVERNANCA-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Concorrência, atribuição e Git local",
+          "evidence": "docs/evidence/BYOA-83-GOVERNANCA-LOCAL.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Renderização 2D",
+      "status": "complete",
+      "implemented_slice": "Render 2D/2.5D offline por passes com atlas, tilemaps, composição, luz e normais, vetor/efeitos, texturas e batching GLES, com integração RGBA nativa.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Sprites, atlas, batching, sheets, slicing, pixel perfect/snapping",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tilemaps animados, ortogonais, isométricos, hexagonais, autotiling e regras de terreno",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Parallax, camadas, profundidade/Y, máscaras, clipping e blends",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Luzes, sombras, normal maps, materiais e shaders",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Partículas, trails, linhas, decals, render textures, câmeras e pós",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Geometria vetorial, alta resolução, pixel art e 2.5D",
+          "evidence": "docs/evidence/BYOA-80-RENDERIZACAO-2D.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Renderização 3D",
+      "status": "complete",
+      "implemented_slice": "Mossrail render3d headless: forward, Forward+, deferred, compute/meshlets, LOD e páginas virtuais, materiais e efeitos, HDR/estéreo e destinos SDL.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "PBR, forward, forward+, deferred, grafo e compute",
+          "evidence": "docs/evidence/BYOA-87-RENDERIZACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Desenho indireto, instanciamento e seleção por frustum, oclusão e distância",
+          "evidence": "docs/evidence/BYOA-87-RENDERIZACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "LOD/HLOD, streaming de malhas/texturas e geometria/texturas virtuais com meshlets",
+          "evidence": "docs/evidence/BYOA-87-RENDERIZACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Materiais opacos/ópticos, emissivo, lobos especiais, subsurface e vegetação",
+          "evidence": "docs/evidence/BYOA-87-RENDERIZACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Decal, terreno, skin/morph, volumes, estéreo/HDR, cores e monitores",
+          "evidence": "docs/evidence/BYOA-87-RENDERIZACAO-3D.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Iluminação",
+      "status": "complete",
+      "implemented_slice": "Bake e probes 3D por raios CPU, sombras e cascatas, ambiente panorâmico, um salto indireto, reflexão, neblina e exposição com orçamento.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Luzes direcionais, pontuais, spot, área, sky e iluminação estática/dinâmica",
+          "evidence": "docs/evidence/BYOA-74-ILUMINACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Lightmaps, baking, probes difuso/reflexão, IBL e iluminação indireta",
+          "evidence": "docs/evidence/BYOA-74-ILUMINACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Volumetria, cascatas, contato, AO, reflexos e ray tracing",
+          "evidence": "docs/evidence/BYOA-74-ILUMINACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Exposição, emissivos e orçamento",
+          "evidence": "docs/evidence/BYOA-74-ILUMINACAO-3D.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Pós-processamento",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Pipeline de pós-processamento e antialiasing, escalabilidade e efeitos."
+    },
+    {
+      "id": 18,
+      "title": "APIs gráficas",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Abstração de GPU e backends Vulkan/DX12/Metal/WebGPU."
+    },
+    {
+      "id": 19,
+      "title": "Shaders e materiais",
+      "status": "complete",
+      "implemented_slice": "Grafo GLSL v1, biblioteca, UBO/textura, variantes, preview RGBA e compute SSBO em GLES/desktop Mesa; recarga CAS e exportação por estágio.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Linguagem documentada, shader graph, includes/bibliotecas, funções e templates",
+          "evidence": "docs/evidence/BYOA-67-SHADERS-MATERIAIS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Instâncias, variantes, uniform buffers, texturas, preview e materiais procedurais",
+          "evidence": "docs/evidence/BYOA-67-SHADERS-MATERIAIS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Compute, storage buffers, validação e compilação em destinos distintos",
+          "evidence": "docs/evidence/BYOA-67-SHADERS-MATERIAIS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Importação, exportação, hot reload e erros",
+          "evidence": "docs/evidence/BYOA-67-SHADERS-MATERIAIS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Física 2D",
+      "status": "complete",
+      "implemented_slice": "Física 2D nativa: formas convexas/compostas, sensores, plataformas cinemáticas e unidirecionais, molas/cordas e shape cast contínuo AABB, com regressões independentes.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Corpos estáticos, dinâmicos e cinemáticos e as quatro formas",
+          "evidence": "docs/evidence/BYOA-59-PHYSICS2D-EXTENSIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Triggers, sensores, raycasts, shape casts e CCD",
+          "evidence": "docs/evidence/BYOA-59-PHYSICS2D-EXTENSIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fricção, restituição, gravidade, forças, impulsos, juntas, molas, cordas e plataformas",
+          "evidence": "docs/evidence/BYOA-59-PHYSICS2D-EXTENSIONS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Character controllers, camadas, máscaras, eventos e debug",
+          "evidence": "docs/evidence/BYOA-59-PHYSICS2D-EXTENSIONS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Física 3D",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Corpos, colisores e constraints 3D validados, performance e debug."
+    },
+    {
+      "id": 22,
+      "title": "Animação 2D",
+      "status": "complete",
+      "implemented_slice": "Animação 2D nativa de autoria com rig e deformação, blend por estados, camadas, IK, retarget e onion skin; timeline e controles UI verificados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Sprites, sheets, clips, timeline, keyframes, propriedades, curvas e UI",
+          "evidence": "docs/evidence/BYOA-53-ANIMATION-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Esqueletos, deformação, IK, camadas, animação procedural e retargeting",
+          "evidence": "docs/evidence/BYOA-53-ANIMATION-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Blend trees, state machines, transições e eventos",
+          "evidence": "docs/evidence/BYOA-53-ANIMATION-2D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Onion skin e preview",
+          "evidence": "docs/evidence/BYOA-53-ANIMATION-2D.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Animação 3D",
+      "status": "complete",
+      "implemented_slice": "Fluxo 3D com blends/máscaras/retarget, IK por cadeias, ragdoll de dois elos, skinning nativo, morph/visemas, takes e stream de poses.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Esqueleto, clipes, blend, estados/camadas, máscaras, root motion e eventos",
+          "evidence": "docs/evidence/BYOA-73-ANIMACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "FK/IK, pés/mãos, look-at, movimento procedural, retarget e seleção",
+          "evidence": "docs/evidence/BYOA-73-ANIMACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Física/ragdoll, facial, morph e lip sync de dados",
+          "evidence": "docs/evidence/BYOA-73-ANIMACAO-3D.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Instâncias, compressão, streaming, captura numérica e inspeção",
+          "evidence": "docs/evidence/BYOA-73-ANIMACAO-3D.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Controladores de personagens",
+      "status": "complete",
+      "implemented_slice": "Biblioteca e runner cinemático 2D/3D de percursos, ações, rampas/apoios, plataformas, janelas de salto, câmera e varredura de movimento externo.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Controladores 2D/3D, primeira/terceira pessoa, top-down, side-scroller, isométrico e voo",
+          "evidence": "docs/evidence/BYOA-66-CHARACTER-CONTROLLERS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Caminhar, correr, salto, agachar, deslizar, escalar, nadar, voo, dash, wall jump/slide e grappling",
+          "evidence": "docs/evidence/BYOA-66-CHARACTER-CONTROLLERS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Mantling, vaulting, rampas, escadas, plataformas móveis e controle de borda",
+          "evidence": "docs/evidence/BYOA-66-CHARACTER-CONTROLLERS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Aceleração, freio, controle aéreo, estados, câmera, root motion e knockback",
+          "evidence": "docs/evidence/BYOA-66-CHARACTER-CONTROLLERS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Gameplay Framework",
+      "status": "complete",
+      "implemented_slice": "Framework local ligado ao loop nativo com objetivos, pontuação, spawn/respawn, habilidades, efeitos, tags, progressão e testes nos três gêneros.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Modos, estados, jogador, controllers, pawns, spawn e respawn",
+          "evidence": "docs/evidence/BYOA-52-GAMEPLAY-FRAMEWORK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Regras, objetivos, vitória/derrota, pontuação, timers e cooldowns",
+          "evidence": "docs/evidence/BYOA-52-GAMEPLAY-FRAMEWORK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tags, eventos, efeitos, atributos, status, buffs e debuffs",
+          "evidence": "docs/evidence/BYOA-52-GAMEPLAY-FRAMEWORK.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Habilidades, progressão, níveis, XP, skill trees, perks, facções, equipes, relacionamentos e reputação",
+          "evidence": "docs/evidence/BYOA-52-GAMEPLAY-FRAMEWORK.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Combate",
+      "status": "complete",
+      "implemented_slice": "Arena ficcional por ticks com volumes 2D/3D, recursos, defesas, combos, projéteis, área/cura, hash de replay e feedback ligado ao mixer.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Pools, defesas, tipos, escudos e volumes de contato 2D/3D",
+          "evidence": "docs/evidence/BYOA-70-FANTASY-ARENA.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Combos, bloqueio, esquiva, aparo, carga, knockback, stagger e alvo",
+          "evidence": "docs/evidence/BYOA-70-FANTASY-ARENA.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Feedback, hitstop, shake e integração de eventos",
+          "evidence": "docs/evidence/BYOA-70-FANTASY-ARENA.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Testes e replay determinístico",
+          "evidence": "docs/evidence/BYOA-70-FANTASY-ARENA.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Inventário e equipamentos",
+      "status": "partial",
+      "implemented_slice": "Inventário Web/Node por transação: slots, peso, stacks, equipamento, durabilidade, moedas, crafting, snapshot versionado e recompensas de missão. O bridge portátil recebe interação e chegada da engine, valida as transações e preserva a simulação.",
+      "remaining": "Loot/drop e integração nativa, lojas, baús, trocas, saves duráveis e replicação."
+    },
+    {
+      "id": 28,
+      "title": "Missões e narrativa",
+      "status": "complete",
+      "implemented_slice": "Redutor compartilhado para narrativa e replay nativo, missões em três tipos e ramificações guiadas por eventos, diário/codex e interface Web de escolhas localizadas, legendas e mídia local.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Missões principais, secundárias, opcionais, encadeadas e ramificadas",
+          "evidence": "docs/evidence/BYOA-55-NARRATIVE-QUESTS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Objetivos, pré-requisitos, recompensas, condições e gatilhos",
+          "evidence": "docs/evidence/BYOA-55-NARRATIVE-QUESTS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Árvore de diálogos, escolhas, consequências, flags, relações, reputação, codex e diário",
+          "evidence": "docs/evidence/BYOA-55-NARRATIVE-QUESTS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Legendas, narração, localização e validação de caminhos, referências e acessibilidade",
+          "evidence": "docs/evidence/BYOA-55-NARRATIVE-QUESTS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Câmeras",
+      "status": "complete",
+      "implemented_slice": "Direção de câmeras 3D com cinco modos, projeções, colisão, prioridades e janelas split/PiP reais, junto ao enquadramento/trilhos 2D nativos.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "2D, 3D, ortográfica, perspectiva, primeira/terceira pessoa, isométrica e top-down",
+          "evidence": "docs/evidence/BYOA-57-CAMERA-DIRECTOR.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Follow, smoothing, damping, bounds, dead zones, shake, zoom, colisão, tracking e framing",
+          "evidence": "docs/evidence/BYOA-57-CAMERA-DIRECTOR.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Prioridades, blending, câmeras cinematográficas/virtuais e transições",
+          "evidence": "docs/evidence/BYOA-57-CAMERA-DIRECTOR.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Split screen e picture-in-picture",
+          "evidence": "docs/evidence/BYOA-57-CAMERA-DIRECTOR.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "IA tradicional de gameplay",
+      "status": "complete",
+      "implemented_slice": "Simulação ficcional 2D de NPCs com percepção, quatro modos de decisão, necessidades/rotinas GOAP, A*, formação e debug verificável.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "FSM/HFSM, behavior trees, utility, GOAP, blackboards e decision trees",
+          "evidence": "docs/evidence/BYOA-47-GAMEPLAY-AI.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Steering, visão, audição, memória, ameaças e alvos",
+          "evidence": "docs/evidence/BYOA-47-GAMEPLAY-AI.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Patrulha, perseguição, fuga, busca, cobertura, grupos, formações, planejamento e debug",
+          "evidence": "docs/evidence/BYOA-47-GAMEPLAY-AI.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Rotinas, agendamento, necessidades, relacionamentos e reações",
+          "evidence": "docs/evidence/BYOA-47-GAMEPLAY-AI.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Navegação",
+      "status": "complete",
+      "implemented_slice": "Grade A* 2D nativa e malha convexa 3D offline de tiles verificados, portais, enlaces de nível, modos, obstáculos e fluxo/multidão discretos, com diagnóstico.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "A*, navmesh, grids, graphs, links/off-mesh, 2D/3D e múltiplos níveis",
+          "evidence": "docs/evidence/BYOA-60-WORLD-NAVIGATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Dinâmica incremental, obstáculos, avoidance, multidões e mundos abertos",
+          "evidence": "docs/evidence/BYOA-60-WORLD-NAVIGATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Flow fields, smoothing, custos, voo, água, veículos e alcance",
+          "evidence": "docs/evidence/BYOA-60-WORLD-NAVIGATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Validação e debug",
+          "evidence": "docs/evidence/BYOA-60-WORLD-NAVIGATION.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Terrenos e mundos abertos",
+      "status": "complete",
+      "implemented_slice": "Terreno regional com campo procedural, edição esparsa, malha LOD costurada, cache, checkpoint, clima e vegetação programáveis.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Escultura, altura, pintura, camadas e materiais",
+          "evidence": "docs/evidence/BYOA-76-OPEN-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "LOD, streaming e persistência regional",
+          "evidence": "docs/evidence/BYOA-76-OPEN-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Biomas, montanhas, vales, cavernas, águas e caminhos",
+          "evidence": "docs/evidence/BYOA-76-OPEN-WORLD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Instâncias, vento, interação e clima",
+          "evidence": "docs/evidence/BYOA-76-OPEN-WORLD.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Geração procedural",
+      "status": "complete",
+      "implemented_slice": "Geradores 2D determinísticos de terreno, estrutura e tiles; ecologia por L-system/grafo, campos, validação, distribuição e regeneração local com visualização nativa.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Terrenos, mapas, níveis, dungeons, cavernas, cidades/estruturas, biomas, texturas e materiais",
+          "evidence": "docs/evidence/BYOA-43-PROCEDURAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Vegetação, encontros, loot e missões por regras",
+          "evidence": "docs/evidence/BYOA-43-PROCEDURAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Algoritmos, grafos e restrições",
+          "evidence": "docs/evidence/BYOA-43-PROCEDURAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Seeds, validação, regeneração seletiva, preview, distribuição e diversidade",
+          "evidence": "docs/evidence/BYOA-43-PROCEDURAL.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Áudio profissional",
+      "status": "complete",
+      "implemented_slice": "Mixer de produção PCM offline com espacialização 2D/3D, buses/DSP, leitura em blocos, eventos de gameplay/animação, voz WAV local e síntese/MML nativa preservada.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Áudio 2D/3D, fontes, listener, buses, volume, pan, pitch, Doppler, atenuação e obstrução",
+          "evidence": "docs/evidence/BYOA-62-SPATIAL-AUDIO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Reverb, eco, delay, chorus, distorção, EQ, compressão, limiting, filtros e sidechain",
+          "evidence": "docs/evidence/BYOA-62-SPATIAL-AUDIO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Música adaptada, transições, crossfade, loops, streaming, variações e sincronização",
+          "evidence": "docs/evidence/BYOA-62-SPATIAL-AUDIO.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Procedural, narração, fontes simultâneas, níveis, clipping e integração de produção",
+          "evidence": "docs/evidence/BYOA-62-SPATIAL-AUDIO.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Partículas e VFX",
+      "status": "complete",
+      "implemented_slice": "Grafo VFX CPU com emissões, colisões, sub-emissores, presets, LOD, trilhas e preview; execução inteira verificada em Mesa e cues da arena.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Emissores em CPU, formas, burst/contínua/eventos e sub-emissores",
+          "evidence": "docs/evidence/BYOA-71-PARTICLE-VFX.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Forças, turbulência, vento, gravidade, colisão e computação gráfica",
+          "evidence": "docs/evidence/BYOA-71-PARTICLE-VFX.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Trilhas, ribbons, curvas, visualizações de luz/densidade e flipbooks",
+          "evidence": "docs/evidence/BYOA-71-PARTICLE-VFX.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Grafo, presets, LOD, orçamentos, eventos e inspeção de frames",
+          "evidence": "docs/evidence/BYOA-71-PARTICLE-VFX.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Pipeline de assets",
+      "status": "complete",
+      "implemented_slice": "Importação e reimportação em lote por hash, perfis, cache e dependências, RGBA/PCM e ingestão estrutural, thumbnails, recibos por bloco e bundles verificados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Lote, reimportação automática, cache e dependências fixadas",
+          "evidence": "docs/evidence/BYOA-65-ASSET-PIPELINE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Conversão, compressão, thumbnails, metadados, memória e configurações",
+          "evidence": "docs/evidence/BYOA-65-ASSET-PIPELINE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "IDs, duplicatas, licença, origem, autoria, versão, tamanho, Git LFS e gates",
+          "evidence": "docs/evidence/BYOA-65-ASSET-PIPELINE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Adaptadores e exportação locais, cache e streaming no pipeline",
+          "evidence": "docs/evidence/BYOA-65-ASSET-PIPELINE.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Produção artística",
+      "status": "complete",
+      "implemented_slice": "Fluxo artístico local de recorte/atlas RGBA e intercâmbio Aseprite/OpenRaster; CSG/LOD/UV/TBN e bake amostral via Blender, ligado a módulos existentes.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Edição de sprites, recortes, atlas e colisores",
+          "evidence": "docs/evidence/BYOA-75-OFICINA-ARTE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fluxo modular de produtores de arte e materiais",
+          "evidence": "docs/evidence/BYOA-75-OFICINA-ARTE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Geometria, CSG, LOD, normais, tangentes, UV e bake amostral",
+          "evidence": "docs/evidence/BYOA-75-OFICINA-ARTE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Integração programática com Blender, Aseprite e Krita",
+          "evidence": "docs/evidence/BYOA-75-OFICINA-ARTE.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Interface de jogos",
+      "status": "complete",
+      "implemented_slice": "Interface declarativa Web offline, navegação e widgets acessíveis, HUD diegético, atlas bitmap/SDF, inspeção e integração no player C++/WASM.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Componentes declarativos, layout, responsividade, HUD",
+          "evidence": "docs/evidence/BYOA-77-INTERFACE-JOGOS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Widgets e navegação",
+          "evidence": "docs/evidence/BYOA-77-INTERFACE-JOGOS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Visual, interação, tipos e inspeção",
+          "evidence": "docs/evidence/BYOA-77-INTERFACE-JOGOS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Integração no player de jogo",
+          "evidence": "docs/evidence/BYOA-77-INTERFACE-JOGOS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Acessibilidade",
+      "status": "complete",
+      "implemented_slice": "Player Web portátil com acessibilidade opcional, preferências, remapeamento, assistência, legendas, filtros e verificação semântica em Chromium real.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Remapeamento, múltiplos dispositivos e alternativas a ações prolongadas",
+          "evidence": "docs/evidence/BYOA-50-ACCESSIBILITY.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Legendas, falantes e sons",
+          "evidence": "docs/evidence/BYOA-50-ACCESSIBILITY.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tamanho do texto, contraste, daltonismo, redução de movimento e flashes, vista estável",
+          "evidence": "docs/evidence/BYOA-50-ACCESSIBILITY.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Dificuldade/assistências, menus acessíveis, tecnologias assistivas e testes",
+          "evidence": "docs/evidence/BYOA-50-ACCESSIBILITY.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Localização",
+      "status": "complete",
+      "implemented_slice": "Catálogo e troca de idioma ao vivo no player Web portátil, auditoria de clipping/ausências, mídia localizada offline e CSV de ida e volta.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Arquivos, chaves, idiomas, fallback, plurais, números, datas, moedas e Unicode",
+          "evidence": "docs/evidence/BYOA-51-LOCALIZATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "RTL, idiomas asiáticos, shaping e font fallback",
+          "evidence": "docs/evidence/BYOA-51-LOCALIZATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Imagens, áudio, vídeo e troca em runtime",
+          "evidence": "docs/evidence/BYOA-51-LOCALIZATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Ausências, clipping, pseudo, placeholders e importação/exportação",
+          "evidence": "docs/evidence/BYOA-51-LOCALIZATION.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Cinemáticas",
+      "status": "complete",
+      "implemented_slice": "Sequencer offline de cena com trilho, tempo, efeitos, áudio/legendas, lip cues, escolha explícita de ramo, skip e exportação determinística.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Timeline, sequencer, trilhas, quadros-chave, câmeras, personagens e objetos",
+          "evidence": "docs/evidence/BYOA-49-CINEMATICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Áudio, eventos, VFX, diálogos e luzes",
+          "evidence": "docs/evidence/BYOA-49-CINEMATICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Transições, rails, splines, foco/DOF, exposição, letterboxing, legendas e lip sync",
+          "evidence": "docs/evidence/BYOA-49-CINEMATICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Interatividade, ramificação, skip, replay determinístico e exportação offline",
+          "evidence": "docs/evidence/BYOA-49-CINEMATICS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Rede",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Rede de gameplay autoritativa, replicação, criptografia e teste de perda de pacotes."
+    },
+    {
+      "id": 43,
+      "title": "Serviços multiplayer",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Serviços multiplayer e self-hosting da engine; não confundir com jogos isolados."
+    },
+    {
+      "id": 44,
+      "title": "Persistência",
+      "status": "complete",
+      "implemented_slice": "Slots nativos e SQLite com migração v1→v2, fila assíncrona, uso incremental por chunks, backups explícitos e sincronização autorizada, separação dos dados locais e do servidor.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Save/load, autosave, slots, checkpoints, escrita incremental e assíncrona",
+          "evidence": "docs/evidence/BYOA-56-VERSIONED-PERSISTENCE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Serialização de entidades, componentes, mundos; migração, versões e integridade",
+          "evidence": "docs/evidence/BYOA-56-VERSIONED-PERSISTENCE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Recuperação, backups, configurações, preferências e perfis",
+          "evidence": "docs/evidence/BYOA-56-VERSIONED-PERSISTENCE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Bancos, cloud save opcional, proteção e separação local/servidor para dados multiplayer",
+          "evidence": "docs/evidence/BYOA-56-VERSIONED-PERSISTENCE.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Scripting",
+      "status": "partial",
+      "implemented_slice": "Interpretador declarativo restrito para eventos, sinais, tipos e aritmética via CLI. O player Web opt-in executa o interpretador do grafo sobre eventos de cada quadro C++/WASM. Interpretador C++ v1 integra os mesmos bindings ao loop nativo por flag explícita, sem scripts arbitrários.",
+      "remaining": "Linguagem/bindings de outros runtimes, depuração com breakpoint/watch/LSP, SDK, módulos externos, corrotinas e recarga."
+    },
+    {
+      "id": 46,
+      "title": "Visual scripting",
+      "status": "complete",
+      "implemented_slice": "Eventos nativos e perfis de grafos tipados para animação, material, VFX, comportamento e shaders, com avaliação, edição/diff e prova real dos adaptadores.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Grafos de eventos, funções, comportamento e gameplay",
+          "evidence": "docs/evidence/BYOA-48-VISUAL-SCRIPTING.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Animação, shaders, materiais e VFX",
+          "evidence": "docs/evidence/BYOA-48-VISUAL-SCRIPTING.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Nós personalizados, subgrafos, variáveis, tipos, condições, loops e eventos",
+          "evidence": "docs/evidence/BYOA-48-VISUAL-SCRIPTING.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Debug, inspeção, validação, representação textual, edição programática, diffs e conversão",
+          "evidence": "docs/evidence/BYOA-48-VISUAL-SCRIPTING.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Plugins",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Sistema de plugins, permissões, manifests, dependências e ABI."
+    },
+    {
+      "id": 48,
+      "title": "Interface principal",
+      "status": "complete",
+      "implemented_slice": "Editor offline: Cena/Prévia/Jogo executável, comandos pesquisáveis, opções de painéis, multi-edição e restauração. Interações e regressões verificadas em Chromium com build WASM real e export validado no motor.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "O editor reúne Cena, Prévia e Game View com um build WASM executável, hierarquia, inspetor, assets e console.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-15-EDITOR-INTERFACE.json"
+        },
+        {
+          "criterion": "Toolbar, menus, busca, abas, paleta, atalhos e terminal de comandos do editor acionam funções reais.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-15-EDITOR-INTERFACE.json"
+        },
+        {
+          "criterion": "Painéis encaixam ou flutuam, com layouts, workspaces e temas recuperáveis e um espelho de Palco para outra janela.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-15-EDITOR-INTERFACE.json"
+        },
+        {
+          "criterion": "Multisseleção e multiedição funcionam no inspetor e na hierarquia, com drag/drop, contexto e transações reversíveis.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-15-EDITOR-INTERFACE.json"
+        },
+        {
+          "criterion": "Undo/redo, histórico visível, autosave validado e recuperação de dados corrompidos funcionam na interface integrada.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-15-EDITOR-INTERFACE.json"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Edição de cenas",
+      "status": "complete",
+      "implemented_slice": "Autoria de cenas 2D e dos formatos espaciais nativos, com ferramentas e dados exercitados no editor, CLI e runtimes no escopo verificável.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Gizmos 2D para posição, rotação e escala locais/globais e pivô de sprite exportável; espaço 3D com pose/escala de caixas, posição de elementos e rotação de malha da maquete.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Encaixe em grade, vértice e superfície 2D; alinhamento, distribuição, agrupamento e duplicação de ramos com refs internas preservadas.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Instância por arquivo ou por referência local com SHA-256, materialização nativa e revisão explícita de fontes alteradas.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Seleção por região/tipo, ocultação e isolamento de ramos e bloqueio de operações, sem alterar os bytes da cena.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Régua mundial, splines salvas e volumes de autoria com eventos e checkpoint 2D verificados em jogo.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Terreno 2D ortogonal com pincel/paleta e campo de altura 3D com malha renderizada pela engine; edição de colisores 2D e prova de bloqueio espacial movido no jogo.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        },
+        {
+          "criterion": "Prévias reais de luz, áudio, animação e partículas; parâmetros exportados pelo editor afetam pixels e PCM no jogo, com paridade Linux/WebAssembly.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-17-SCENE-EDITING.json"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Ferramentas especializadas",
+      "status": "complete",
+      "implemented_slice": "Painel offline e CLI de 25 ferramentas especializadas com jobs tipados, edição não destrutiva, backends reais e inspeção de quadros, tabelas e dependências.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Animation Editor/Graph, Shader, Material e VFX",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Audio Mixer, Terrain, Tilemap e UI",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Dialogue, Quest, Behavior Tree, Navigation, Cinematic Sequencer e Input",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Physics/Network Debugger, Profiler e Memory Profiler",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Frame Debugger e Render Graph Viewer",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Build/Package Manager, Localization, Data Table e Asset Dependency Viewer",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Integração das ferramentas via editor e CLI",
+          "evidence": "docs/evidence/BYOA-81-FERRAMENTAS-ESPECIALIZADAS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Monitoramento de agentes",
+      "status": "complete",
+      "implemented_slice": "Journal e painel local compartilhado por sessão/agente, observações tipadas, inspeção verificada de snapshots e monitor com cancelamento de execução nativa.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Agentes, sessões, operações, cancelamento e logs",
+          "evidence": "docs/evidence/BYOA-42-AGENT-MONITOR.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Arquivos, entidades, componentes, imports, testes, erros, propostas, alterações, diffs, aprovações e conflitos",
+          "evidence": "docs/evidence/BYOA-42-AGENT-MONITOR.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Histórico, snapshots e estado compartilhado entre pessoas e agentes",
+          "evidence": "docs/evidence/BYOA-42-AGENT-MONITOR.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Framework de testes",
+      "status": "complete",
+      "implemented_slice": "Framework QA com sete grupos locais, física por propriedades, navegador, Unix/save, estresse e gcov; suporte a recibos de hardware, sem verificação física.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Unidades, integração, componentes, cenas, gameplay, física e regressão",
+          "evidence": "docs/evidence/BYOA-90-FRAMEWORK-TESTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Renderização, áudio, UI, localização e acessibilidade",
+          "evidence": "docs/evidence/BYOA-90-FRAMEWORK-TESTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Saúde, desempenho, memória, carregamento, estresse, fuzz defensivo, determinismo e cobertura",
+          "evidence": "docs/evidence/BYOA-90-FRAMEWORK-TESTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Rede, persistência e relatórios em pipelines",
+          "evidence": "docs/evidence/BYOA-90-FRAMEWORK-TESTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Suporte a testes multiplataforma e coleta de evidência de dispositivo real",
+          "evidence": "docs/evidence/BYOA-90-FRAMEWORK-TESTES.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Validação de gameplay",
+      "status": "complete",
+      "implemented_slice": "Suíte declarativa combina gate estático de mundo e missão, invariantes de telemetria, progressão/referências e equivalência de checkpoint/ECS.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Níveis impossíveis, objetivos, portas, estados sem saída, missões incompletáveis e softlocks",
+          "evidence": "docs/evidence/BYOA-41-GAMEPLAY-VALIDATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "NPCs presos, limites, quedas e colisões",
+          "evidence": "docs/evidence/BYOA-41-GAMEPLAY-VALIDATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Referências narrativas, itens inacessíveis, loops, recompensas duplicadas e progressão",
+          "evidence": "docs/evidence/BYOA-41-GAMEPLAY-VALIDATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Vitória/derrota, checkpoints, saves e transições",
+          "evidence": "docs/evidence/BYOA-41-GAMEPLAY-VALIDATION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Invariantes específicas, sem detector universal",
+          "evidence": "docs/evidence/BYOA-41-GAMEPLAY-VALIDATION.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Qualidade visual",
+      "status": "complete",
+      "implemented_slice": "Comparação PNG de referência, contratos de cenas e pixels de visibilidade, pré-voo de shaders, inspeção do editor real em três perfis e paridade de RGBA Linux/Chromium/WASM, todos em gate local integrado.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Renders de referência são comparados pixel a pixel, com tolerância configurável, resolução e caixa das diferenças.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-14-VISUAL-QUALITY.json"
+        },
+        {
+          "criterion": "O gate de cenas detecta texturas ausentes, materiais inválidos e shaders não suportados. O pré-voo EGL/GLES detecta erros GLSL reais de compilação e link.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-14-VISUAL-QUALITY.json"
+        },
+        {
+          "criterion": "A inspeção mede invisibilidade inesperada, clipping e sobreposição na cobertura real do rasterizador.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-14-VISUAL-QUALITY.json"
+        },
+        {
+          "criterion": "A interface de cena e prévia é verificada em Chromium para fontes e texto, overflow, proporção, resolução, áreas seguras e alvos.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-14-VISUAL-QUALITY.json"
+        },
+        {
+          "criterion": "O raster nativo e do canvas Web coincide byte a byte em quadros de referência, em desktop, retrato e paisagem.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-14-VISUAL-QUALITY.json"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Profiler",
+      "status": "complete",
+      "implemented_slice": "Profiler local nativo opt-in de fases, CPU/RSS/threads, raster/áudio, timer OpenGL software, timeline/flame folded e gates comparáveis.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "CPU, memória, frame timing, FPS interno, pacing e tempos de subsistemas",
+          "evidence": "docs/evidence/BYOA-69-PROFILER.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Render, áudio, física/input, carregamento, scripts e trabalho fora do tick",
+          "evidence": "docs/evidence/BYOA-69-PROFILER.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Timer backend gráfico e escopo de medição verificável",
+          "evidence": "docs/evidence/BYOA-69-PROFILER.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Threads, flame graph, timeline, comparação, orçamento e alertas",
+          "evidence": "docs/evidence/BYOA-69-PROFILER.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Otimização",
+      "status": "complete",
+      "implemented_slice": "Comparações headless de pool, culling, batching GLES, HLOD, compressão, prefetch/cache, qualidade adaptativa, sleep, redes virtuais e pruning de pacote.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Pooling, batching, instancing, culling, LOD e HLOD",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Compressão de texturas, áudio, malha e animação",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Streaming, leitura preguiçosa/assíncrona, cache e precompilação",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Resolução dinâmica, qualidade adaptativa e trabalho de UI/partículas",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Física em repouso, distância, multidões, navegação e rede",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tamanho de build, remoção segura, gargalos e comparação",
+          "evidence": "docs/evidence/BYOA-82-OTIMIZACAO-LOCAL.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Replay e bugs",
+      "status": "complete",
+      "implemented_slice": "Replay nativo e portátil, inspeção offline, cursor em checkpoints, divergência, exportação mínima e registro de falhas de processo validados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Grava controles e eventos reais, seed, estado e hashes por tick e permite reproduzir a captura.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        },
+        {
+          "criterion": "Inspeção de snapshots ECS e checkpoint real para andar para trás, para frente e por quadro em replay determinístico.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        },
+        {
+          "criterion": "Inspector offline navega, busca quadro e roda a 0,25–4×, com estado e entrada consultáveis.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        },
+        {
+          "criterion": "Comparação nativa e no inspector informa divergências e primeiro quadro; regressão real provocada no tick 120.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        },
+        {
+          "criterion": "Exportação mínima verificável recria replay com kit e binário confiáveis, sem telemetria bruta, binário nem caminhos locais.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        },
+        {
+          "criterion": "Captura Linux headless de exit/sinal/timeout, últimos quadros disponíveis e recibos com hash que permitem repetição da falha.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-18-REPLAY-BUGS.json"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Build System",
+      "status": "complete",
+      "implemented_slice": "Build nativo e cross de prova, seis perfis, cache verificável, reproducibilidade por conteúdo, pacote Ed25519 e inspeção ELF/WASM com símbolos separados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Perfis, paralelismo, compilação total e incremental",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Configuração por arquitetura e toolchain",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Cache, identidade e reprodutibilidade",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Versão, compressão, manifesto e assinatura",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Inspeção, dependências, tamanho e símbolos",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Build incremental de ativos",
+          "evidence": "docs/evidence/BYOA-78-SISTEMA-BUILD.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Plataformas",
+      "status": "complete",
+      "implemented_slice": "Matriz e rotas de entrega com ELF Linux, WASM/Canvas, WebGPU opcional, APK WebView, Vulkan CPU, handoff Apple, validação PE/ARM e OpenXR; não é certificação de portas.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Linux/Windows e servidor: rotas de build, formato e pacote",
+          "evidence": "docs/evidence/BYOA-91-PLATAFORMAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Render paths Vulkan, WebGPU e fallback",
+          "evidence": "docs/evidence/BYOA-91-PLATAFORMAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Apple Silicon, iOS/iPadOS e Android",
+          "evidence": "docs/evidence/BYOA-91-PLATAFORMAS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Steam Deck, VR/AR e acesso oficial aos consoles",
+          "evidence": "docs/evidence/BYOA-91-PLATAFORMAS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Distribuição",
+      "status": "pending",
+      "implemented_slice": null,
+      "remaining": "Integrações de lojas, patching, consentimento, distribuição quando autorizada."
+    },
+    {
+      "id": 61,
+      "title": "CI/CD",
+      "status": "complete",
+      "implemented_slice": "Workflows GitHub sem deploy, build local isolado, validação PR e cache exato, inventário de dependências/licenças, benchmark e candidatos SemVer verificáveis.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "GitHub Actions, validação de PR, matriz e pipelines automáticos",
+          "evidence": "docs/evidence/BYOA-88-CI-CD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Build, testes, análise estática, formatação e regressão",
+          "evidence": "docs/evidence/BYOA-88-CI-CD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Inventário de dependências/licenças e segurança das credenciais",
+          "evidence": "docs/evidence/BYOA-88-CI-CD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Artefatos, versão, changelog e verificação do candidato",
+          "evidence": "docs/evidence/BYOA-88-CI-CD.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Isolamento, cache, relatórios de falhas e benchmarks",
+          "evidence": "docs/evidence/BYOA-88-CI-CD.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Game Design",
+      "status": "complete",
+      "implemented_slice": "Contrato de game design com análise determinística, distribuições, curvas, restrições e rastreabilidade vinculada ao CLI e a provas nativas.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Documentos, mecânicas, regras e objetivos",
+          "evidence": "docs/evidence/BYOA-38-GAME-DESIGN.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Progressão, dificuldade, tabelas e curvas",
+          "evidence": "docs/evidence/BYOA-38-GAME-DESIGN.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Simulação de economia, combate e recompensas",
+          "evidence": "docs/evidence/BYOA-38-GAME-DESIGN.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Probabilidades, duração, distribuição e restrições",
+          "evidence": "docs/evidence/BYOA-38-GAME-DESIGN.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Rastreabilidade de requisitos, implementação e testes",
+          "evidence": "docs/evidence/BYOA-38-GAME-DESIGN.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Direção artística",
+      "status": "complete",
+      "implemented_slice": "Perfis de direção geram render nativo 2D com presets aplicados, auditoria de arte PNG, instâncias/animadas e comparação fixada por hash.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Paletas, materiais, estilos e referências",
+          "evidence": "docs/evidence/BYOA-39-ART-DIRECTION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Proporções, composição, câmera, presets, iluminação e pós-processamento",
+          "evidence": "docs/evidence/BYOA-39-ART-DIRECTION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Partículas e animação",
+          "evidence": "docs/evidence/BYOA-39-ART-DIRECTION.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Metadados, consistência, dimensões, densidade, escalas, formatos e comparação visual",
+          "evidence": "docs/evidence/BYOA-39-ART-DIRECTION.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Level Design",
+      "status": "complete",
+      "implemented_slice": "Blockout modular 2D para cena técnica nativa, rotas por pegada, visibilidade/heatmap, volumes, portais e simulação explícita de progresso.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Blockout, greyboxing, módulos, grids, prefabs e templates",
+          "evidence": "docs/evidence/BYOA-40-LEVEL-BLOCKOUT.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Volumes, triggers, spawn, encontros, áreas seguras, checkpoints, segredos, portais e objetivos",
+          "evidence": "docs/evidence/BYOA-40-LEVEL-BLOCKOUT.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Navegação, medidas, alcançabilidade e rotas",
+          "evidence": "docs/evidence/BYOA-40-LEVEL-BLOCKOUT.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Visibilidade, linhas de visão e heatmaps",
+          "evidence": "docs/evidence/BYOA-40-LEVEL-BLOCKOUT.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Distribuição de inimigos/recursos e simulação",
+          "evidence": "docs/evidence/BYOA-40-LEVEL-BLOCKOUT.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Balanceamento",
+      "status": "complete",
+      "implemented_slice": "Laboratório de balanceamento A/B com tabelas, curvas, Monte Carlo, combate, progressão, loot, economia, crafting, dominância por métricas, CSV e gates.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Tabelas de dados, curvas, fórmulas, limites e validação",
+          "evidence": "docs/evidence/BYOA-64-BALANCE-LAB.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Monte Carlo, batalhas, vitórias, tempos, progressão e loot",
+          "evidence": "docs/evidence/BYOA-64-BALANCE-LAB.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Economia, crafting e estratégias dominantes",
+          "evidence": "docs/evidence/BYOA-64-BALANCE-LAB.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Comparação, experimentos e exportação",
+          "evidence": "docs/evidence/BYOA-64-BALANCE-LAB.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Produção",
+      "status": "complete",
+      "implemented_slice": "Plano de produção v1 com roadmap, marcos, tarefas, dependências, decisões, problemas, riscos e qualidade. Progresso por CLI, rastreabilidade por requisito, arquivo, prova e commit Git local. Troca externa por JSON/CSV em prévia revisável.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Planos versionados descrevem roadmap, marcos e tarefas com dependências, progresso verificável e atualização com revisão.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-13-PRODUCTION.json"
+        },
+        {
+          "criterion": "Decisões, problemas, riscos, qualidade e regressões são registrados e reportados; uma regressão aberta ou prova alterada impede conclusão indevida.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-13-PRODUCTION.json"
+        },
+        {
+          "criterion": "Tarefas ligam requisitos oficiais, arquivos, commits Git locais, testes, assets e cenas; inconsistências retornam diagnóstico e impacto em dependentes.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-13-PRODUCTION.json"
+        },
+        {
+          "criterion": "Troca externa local em JSON e CSV é determinística; propostas são verificadas e comparadas sem autoaplicar dados de fora.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-13-PRODUCTION.json"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Analytics e playtesting",
+      "status": "complete",
+      "implemented_slice": "Playtest local opcional e consentido, captura de eventos/células, avaliação e comparação agregada A/B com supressão de baixa cobertura, exportação JSON e CSV.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Sessões, tempo, conclusão, abandono e eventos por partida e nível",
+          "evidence": "docs/evidence/BYOA-54-PLAYTEST-ANALYTICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Mortes, habilidades e itens",
+          "evidence": "docs/evidence/BYOA-54-PLAYTEST-ANALYTICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Mapas de calor, caminhos, desempenho, estabilidade e feedback",
+          "evidence": "docs/evidence/BYOA-54-PLAYTEST-ANALYTICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Comparação, A/B, exportação, consentimento, privacidade e telemetria opcional",
+          "evidence": "docs/evidence/BYOA-54-PLAYTEST-ANALYTICS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Templates por gênero",
+      "status": "complete",
+      "implemented_slice": "Catálogo de 40 starters 2D/3D/estratégia/veículos/multiplayer, regras editáveis, replay Space3D e sessão local persistente.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Dez templates 2D incluindo plataformas, RPG, puzzle e narrativa",
+          "evidence": "docs/evidence/BYOA-89-TEMPLATES-GENEROS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Dez templates 3D, de ação até exploração e mundo aberto",
+          "evidence": "docs/evidence/BYOA-89-TEMPLATES-GENEROS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Oito templates de estratégia, economia e gestão",
+          "evidence": "docs/evidence/BYOA-89-TEMPLATES-GENEROS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Cinco templates veiculares",
+          "evidence": "docs/evidence/BYOA-89-TEMPLATES-GENEROS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Sete templates multiplayer e continuação persistente",
+          "evidence": "docs/evidence/BYOA-89-TEMPLATES-GENEROS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Componentes reutilizáveis",
+      "status": "complete",
+      "implemented_slice": "28 componentes locais opcionais com transações, composição e extensão declarativas, checkpoint, integração de câmera e transporte local de quadros.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Atores, veículos, câmeras, combate fictício, habilidades, equipamento e interação",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Inventário, crafting, construção, economia, coleta, agricultura e sobrevivência",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Diálogos, missões, progressão, tutorial, menus e ajustes",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Facções, reputação, percepção, furtividade, spawn e clima",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Checkpoints, slots e transporte multiplayer local",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Opcionais, extensíveis, substituíveis, documentados e testados",
+          "evidence": "docs/evidence/BYOA-79-COMPONENTES.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Estrutura da engine",
+      "status": "complete",
+      "implemented_slice": "Sete documentos e 20 namespaces canônicos do repositório, com fontes e limites descobríveis e compatibilidade dos caminhos antigos. Pacote extraído verificado, com fontes nativas e build equivalentes e execução validada.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Os sete documentos e vinte namespaces da seção 70 estão presentes no checkout e no pacote extraído.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-12-ENGINE-STRUCTURE.json"
+        },
+        {
+          "criterion": "O catálogo canônico aponta para arquivos e entradas reais, preserva caminhos legados e identifica fronteiras reservadas.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-12-ENGINE-STRUCTURE.json"
+        },
+        {
+          "criterion": "O pacote passa a verificação SHA-256, preserva o plano de build e as fontes nativas verificadas, inicia MCP pelos caminhos novo e legado e executa o replay nativo de 200 quadros.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-12-ENGINE-STRUCTURE.json"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Estrutura dos jogos",
+      "status": "complete",
+      "implemented_slice": "Kit cria ou migra o layout normativo, arquivos de design e categorias de assets; sela fontes sem alterações; CLI nativa abre o manifesto ou raiz e preserva a compatibilidade com projetos legados.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Estrutura de topo, arquivos de design e categorias de assets da seção 71 presentes na migração e na inicialização.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-10-PROJECT-STRUCTURE.json"
+        },
+        {
+          "criterion": "Manifesto e lock funcionais: normalizar, criar de uma semente selada, verificar drift e preservar documentos existentes.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-10-PROJECT-STRUCTURE.json"
+        },
+        {
+          "criterion": "Integração com ponto de entrada nativo: validar e reproduzir 200 quadros pelo manifesto e manter formatos legados.",
+          "result": "pass",
+          "evidence": "docs/evidence/BYOA-10-PROJECT-STRUCTURE.json"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Ciclo completo",
+      "status": "complete",
+      "implemented_slice": "Ciclo fechado verificável de produção e correção em jogo real, com importação local, inspeção, replay, pacote Linux otimizado e exportação sob digest explícito.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Brief, instalação, compreensão, planejamento e arquitetura",
+          "evidence": "docs/evidence/BYOA-44-PRODUCTION-CYCLE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Implementação, assets, nível e interface",
+          "evidence": "docs/evidence/BYOA-44-PRODUCTION-CYCLE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Simulação, inspeção, correção e polimento",
+          "evidence": "docs/evidence/BYOA-44-PRODUCTION-CYCLE.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Validação, otimização, build e distribuição mediante autorização",
+          "evidence": "docs/evidence/BYOA-44-PRODUCTION-CYCLE.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Métricas",
+      "status": "complete",
+      "implemented_slice": "CLI de eventos agrega as métricas do §73 por tarefa; coleta real fixa de build e simulação nativa headless no Linux.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Tokens por tarefa; chamadas, erros, sucesso, correções e intervenções humanas",
+          "evidence": "docs/evidence/BYOA-37-METRICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tempo até primeiro jogo e tempo de implementação",
+          "evidence": "docs/evidence/BYOA-37-METRICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Regressões, requisitos atendidos, consistência visual e bugs",
+          "evidence": "docs/evidence/BYOA-37-METRICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Tempo de build, FPS, memória e tamanho do executável",
+          "evidence": "docs/evidence/BYOA-37-METRICS.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Custo total",
+          "evidence": "docs/evidence/BYOA-37-METRICS.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Mossrail Agent Benchmark",
+      "status": "complete",
+      "implemented_slice": "Protocolo de benchmark com nove cenários, identidade e orçamento, baselines reais Mossrail/Godot e comparação de recibos equivalentes; sem métricas inventadas de Unity/Unreal.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "Nove requisitos comuns e identidade de agente, modelo, orçamento e hardware",
+          "evidence": "docs/evidence/BYOA-92-BENCHMARK-AGENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Sete baselines de jogo e correção controlada",
+          "evidence": "docs/evidence/BYOA-92-BENCHMARK-AGENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Polimento e exportação",
+          "evidence": "docs/evidence/BYOA-92-BENCHMARK-AGENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Comparativo de runtime e recebimento de resultados externos",
+          "evidence": "docs/evidence/BYOA-92-BENCHMARK-AGENTES.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "Resultado reprodutível e custódia",
+          "evidence": "docs/evidence/BYOA-92-BENCHMARK-AGENTES.json",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Regras de arquitetura",
+      "status": "complete",
+      "implemented_slice": "Gate local de 15 regras com provas da API/CLI/Editor, inspeção seletiva, transações, runtime e distribuição WebAssembly revalidada.",
+      "remaining": "",
+      "acceptance": [
+        {
+          "criterion": "equivalente programático para autoria visual",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "artefatos gerados inspecionáveis",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "diagnósticos estruturados",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "validação de alterações",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "proteção e reversão",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "contratos verificáveis e documentados",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "extensões e módulos descobríveis",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "infraestrutura de testes e critérios reproduzíveis",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "consulta seletiva e paginada",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "dependências externas opcionais",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "medição de desempenho",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "caminho de build/distribuição para projetos do editor",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "automação sem interface gráfica obrigatória",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "rastreabilidade por revisão e autor",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        },
+        {
+          "criterion": "interfaces de produção separadas de demos e sondas",
+          "evidence": "docs/evidence/BYOA-84-ARQUITETURA-VERIFICAVEL.json",
+          "result": "pass"
+        }
+      ]
+    }
+  ],
+  "evidence": "docs/evidence/BYOA-21-SEMANTIC-UNDERSTANDING.json",
+  "completion_target": {
+    "origin": "BYOA runtime ECS 03",
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      44,
+      46,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "complete": 65
+  }
+}

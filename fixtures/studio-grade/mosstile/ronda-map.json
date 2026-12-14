@@ -1,0 +1,130 @@
+{
+  "mode": "square",
+  "tile": 32,
+  "atlas": {
+    "path": "demos/portable/ronda-neon-gerador/art/game/rua.png",
+    "sha256": "34f69cb13fa5ebd3d75ee7bbcb5f42c396631891c667e513fb43d523dfc9b267"
+  },
+  "cels": {
+    "stone": [
+      0,
+      0
+    ],
+    "wet": [
+      32,
+      0
+    ],
+    "dry": [
+      0,
+      32
+    ],
+    "cover": [
+      32,
+      32
+    ]
+  },
+  "materials": {
+    ".": {
+      "default": [
+        {
+          "cel": "wet",
+          "duration_ms": 100
+        },
+        {
+          "cel": "dry",
+          "duration_ms": 100
+        }
+      ],
+      "bitmask": {
+        "15": [
+          {
+            "cel": "stone",
+            "duration_ms": 100
+          }
+        ]
+      },
+      "walkable": true,
+      "height": 0
+    },
+    "#": {
+      "default": [
+        {
+          "cel": "stone",
+          "duration_ms": 100
+        }
+      ],
+      "bitmask": {},
+      "walkable": false,
+      "height": 0
+    },
+    "c": {
+      "default": [
+        {
+          "cel": "cover",
+          "duration_ms": 100
+        }
+      ],
+      "bitmask": {},
+      "walkable": true,
+      "height": 3
+    }
+  },
+  "rows": [
+    "#####",
+    "..c..",
+    "#####"
+  ],
+  "edits": [
+    {
+      "op": "paint",
+      "plane": [
+        112,
+        48
+      ],
+      "terrain": "#"
+    },
+    {
+      "op": "tile-pixel",
+      "plane": [
+        48,
+        48
+      ],
+      "color": "15e0caff",
+      "ms": 0
+    }
+  ],
+  "ticks_ms": [
+    0,
+    140
+  ],
+  "start": [
+    0,
+    1
+  ],
+  "goal": [
+    4,
+    1
+  ],
+  "actor": {
+    "pin": {
+      "path": "demos/portable/ronda-neon-gerador/art/game/viajante.png",
+      "sha256": "0343b9f5738bef89fc550593e7ec2e8bb99dc69da5891adf2f274b27797f7da0"
+    },
+    "cell": [
+      2,
+      1
+    ],
+    "z": 0,
+    "height_px": 30
+  },
+  "seam_validation": {
+    "from": [
+      0,
+      0
+    ],
+    "size": [
+      2,
+      2
+    ]
+  }
+}
